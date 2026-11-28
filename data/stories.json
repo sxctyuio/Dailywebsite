@@ -1,215 +1,249 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "topics": [
   {
-   "id": "medicine",
-   "name": "Medicine",
-   "desc": "Health, disease and treatment",
-   "color": "#f43f5e",
+   "id": "microbiology",
+   "name": "Microbiology",
+   "desc": "Bacteria, viruses and microscopic life",
+   "color": "#14b8a6",
    "article": {
-    "title": "You Should Thank Maurice Hilleman for Helping You Live Past the Age of 10",
-    "outlet": "Smithsonian Magazine",
-    "url": "https://www.smithsonianmag.com/smithsonian-institution/you-should-thank-maurice-hilleman-helping-you-live-past-age-10-180965369/",
-    "year": 2017,
-    "summary": "This piece introduces a Smithsonian podcast about Maurice Hilleman, a driven vaccine maker whose name few people know. He developed more than 40 vaccines, including the MMR combination, chickenpox, meningitis, pneumonia and hepatitis A and B. It tells how he took a throat swab from his own daughter with mumps and used the virus to make a vaccine. Her younger sister was among the first children to get the experimental shot.",
+    "title": "Why scientists are obsessed with a tiny yellow mushroom",
+    "outlet": "AOL (syndicated news feature)",
+    "url": "https://www.aol.com/articles/why-scientists-obsessed-tiny-yellow-101910209.html",
+    "year": 2026,
+    "summary": "Dozens of lichen experts and hobbyists spread out across a California reserve on a cold day to hunt for lichens, which are a type of fungus. Fungi are still poorly understood, so conservationists lean heavily on dedicated amateurs to learn which species exist and which may be in trouble. One example is Ken Kellman, a retired heating and air-conditioning mechanic whose ten-year fascination has helped document the biodiversity around his hometown. The piece shows how one person's quiet obsession can turn into real conservation data. The AOL headline mentions a yellow mushroom, but the text I could see is mostly about lichens and amateur fungus fans.",
     "facts": [
-     "When his daughter Jeryl Lynn caught mumps, Hilleman swabbed her throat and took the virus to his lab.",
-     "His younger daughter Kirsten was among the first to receive the experimental mumps vaccine made from her sister's virus.",
-     "By his death in 2005 at age 85, he had developed more than 40 vaccines.",
-     "Smithsonian's piece includes a correction: his mother died of childbed fever, not flu, and Kirsten was among the first vaccinated, not the very first."
+     "A lichen foray mixes treasure hunt, data collection and nature hike, and people rarely get far because every rock and tree stops them.",
+     "Ken Kellman used to repair heating and air-conditioning systems. After about ten years of lichen-hunting, he knows enough to help map local biodiversity.",
+     "One lichen enthusiast says lichenologists make terrible hiking partners because they keep stopping to look.",
+     "Amateurs upload fungus photos to sites like iNaturalist and Mushroom Observer, and conservationists use those records to spot species that may be at risk."
     ],
     "questions": [
-     "What makes a scientist's obsession with safety and detail produce better medicine?",
-     "Why might the creator of most childhood vaccines be less famous than the creators of single, dramatic breakthroughs?",
-     "How does personal experience, like a sick child at 1 a.m., shape scientific discovery?"
+     "Why might amateurs with a decade of obsessive attention sometimes know more about a local ecosystem than professional scientists?",
+     "Fungi get far less conservation attention than animals or plants. Why do you think that is, and what would change it?",
+     "What small, overlooked thing in your own neighborhood would you be willing to spend ten years learning about?"
     ],
     "related": [
      {
-      "t": "John Franklin Enders (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/John_Franklin_Enders",
+      "t": "Lichenology",
+      "u": "https://en.wikipedia.org/wiki/Lichenology",
       "k": "wiki"
      },
      {
-      "t": "Rudolf Weigl (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Rudolf_Weigl",
+      "t": "North American Mycological Association",
+      "u": "https://en.wikipedia.org/wiki/North_American_Mycological_Association",
       "k": "wiki"
      },
      {
-      "t": "Maurice Hilleman, PhD (History of Vaccines)",
-      "u": "https://historyofvaccines.org/history/maurice-hilleman-phd/overview/",
+      "t": "For the Love of Fungi: an ode to the amateur mycologist",
+      "u": "http://www.holdenfg.org/blog/for-the-love-of-fungi-an-ode-to-the-amateur-mycologist/",
       "k": "sci"
      },
      {
-      "t": "The Antibody Initiative: Measles, Mumps, and Rubella Vaccines (Smithsonian)",
-      "u": "https://si.edu/spotlight/antibody-initiative/mmr",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": null
-  },
-  {
-   "id": "envsci",
-   "name": "Environmental Science",
-   "desc": "Physical, chemical and biological interactions",
-   "color": "#4ade80",
-   "article": {
-    "title": "Himalayan glaciers are wasting away, threatening mountain communities",
-    "outlet": "Mongabay India",
-    "url": "https://india.mongabay.com/2018/05/himalayan-glaciers-are-wasting-away-threatening-mountain-communities/",
-    "year": 2018,
-    "summary": "An international team reviewed the state of glaciers across the Himalaya and Karakoram. They found that most Himalayan glaciers are shrinking and losing mass, while a part of the northwest Karakoram has stayed stable. As the ice thins, rocky debris spreads over the glacier surface. That debris encourages ice cliffs and meltwater ponds, which melt the ice faster. It also feeds a growing number of glacial lakes that could burst and flood mountain communities downstream.",
-    "facts": [
-     "Ponds on a debris-covered glacier's surface can absorb about seven times more heat than the average for the whole debris-covered zone.",
-     "Ice melts fastest under a thin layer of debris a few millimetres to centimetres thick. A thick layer insulates the ice instead.",
-     "The northwest Karakoram, which spans parts of Pakistan, India and China, has had stable glacier mass while the Himalaya has lost ice.",
-     "A screening of about 2,800 Himalayan glacial lakes found 49 with potential flood volumes above 10 million cubic metres."
-    ],
-    "questions": [
-     "Why might a layer of rock on top of a glacier slow melting in some places but speed it up in others?",
-     "How should communities downstream balance the cost of monitoring glacial lakes against the risk of a sudden flood?",
-     "What could explain a region like the Karakoram holding steady while neighbouring ranges lose ice?"
-    ],
-    "related": [
-     {
-      "t": "Glacial lake outburst flood",
-      "u": "https://en.wikipedia.org/wiki/Glacial_lake_outburst_flood",
-      "k": "wiki"
-     },
-     {
-      "t": "Debris-covered glacier landsystems - AntarcticGlaciers.org",
-      "u": "https://www.antarcticglaciers.org/glacial-geology/glacial-landsystems/glaciated-valley-landsystems/debris-covered-glacier-landsystems/",
-      "k": "sci"
-     },
-     {
-      "t": "Hydrology of debris-covered glaciers in High Mountain Asia",
-      "u": "https://www.sciencedirect.com/science/article/abs/pii/S0012825220302580",
-      "k": "sci"
-     },
-     {
-      "t": "Growth and drainage of supraglacial lakes on debris-mantled Ngozumpa Glacier, Khumbu Himal, Nepal",
-      "u": "https://www.cambridge.org/core/journals/journal-of-glaciology/article/growth-and-drainage-of-supraglacial-lakes-on-debrismantled-ngozumpa-glacier-khumbu-himal-nepal/EB4EC62579E629BE72A1176DE25C1E07",
+      "t": "The Fungi-Mad Ladies of Long Ago",
+      "u": "https://daily.jstor.org/the-fungi-mad-ladies-of-long-ago/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Tibetan Glacier Holds 1,700 Ancient Viruses -- But They're Safe",
-    "outlet": "Explorersweb",
-    "url": "https://explorersweb.com/tibetan-glacier-holds-1700-ancient-viruses-but-theyre-safe/",
-    "year": 2024,
-    "summary": "Researchers drilled ice cores from the Guliya Glacier on the Tibetan Plateau and found more than 1,700 viruses that science had never seen before. All of them are bacteriophages, which infect only bacteria, so they pose no threat to people or animals. The ice layers span about 41,000 years, so the viruses show how these microbes changed as the climate warmed and cooled. The cores had to be kept frozen and free of modern contamination all the way from Tibet to Ohio.",
+    "title": "Tapping Into The Slime Mind",
+    "outlet": "Science Friday",
+    "url": "https://www.sciencefriday.com/articles/dussutour-slime-mind/",
+    "year": 2023,
+    "summary": "This profile follows French animal-behavior researcher Audrey Dussutour, who started out studying ants and never planned to build a career around slime molds. She picked up slime molds during a postdoc in Australia and took them with her to France. There, colleagues and students were not interested at first, but she became a devoted advocate and wrote the popular book Le Blob. The article explores how a brainless, single-celled blob can learn and encode information.",
     "facts": [
-     "A herd of yaks carried the ice cores down the mountain at the start of their journey.",
-     "About 97% of the viruses found were completely new to science.",
-     "The viruses came from nine separate time periods in the ice.",
-     "The team recovered about 50 times more viral information than any earlier glacier study."
+     "Dussutour has said she never wanted to work on slime molds at all, yet she became one of their best-known champions.",
+     "When she moved to France she brought slime molds along, but her students wanted to work on ants because they found slime molds dull.",
+     "She argues that slime molds show information can be encoded even at the single-cell level.",
+     "Slime molds were once classed as fungi but are no longer considered part of that kingdom, and more than 900 species are known."
     ],
     "questions": [
-     "What can frozen viruses tell us about how life responds to climate change, and what are the limits of that evidence?",
-     "Why is keeping ice cores free of contamination so hard, and what would happen to the science if it failed?",
-     "If glaciers are melting, what is lost when these frozen archives disappear, and who should decide how fast to study them?"
+     "If a single cell with no brain can learn, what should we count as intelligence?",
+     "How does a scientist's personal path, such as an accidental obsession, shape which questions get studied?",
+     "Why do you think students found ants more appealing than slime molds, and does the appeal of an organism affect the science done on it?"
     ],
     "related": [
      {
-      "t": "2026 Nepal\u2013Tibet floods",
-      "u": "https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods",
+      "t": "Physarum polycephalum",
+      "u": "https://en.wikipedia.org/wiki/Physarum_polycephalum",
       "k": "wiki"
      },
      {
-      "t": "15,000-year-old viruses discovered in Tibetan glacier ice",
-      "u": "https://news.osu.edu/15000-year-old-viruses-discovered-in-tibetan-glacier-ice/",
+      "t": "Physarum Polycephalum - microbewiki (Kenyon College)",
+      "u": "https://microbewiki.kenyon.edu/index.php/Physarum_Polycephalum",
       "k": "sci"
      },
      {
-      "t": "Ancient viral genomes preserved in glaciers reveal the history of Earth's climate",
-      "u": "https://theconversation.com/ancient-viral-genomes-preserved-in-glaciers-reveal-the-history-of-earths-climate-and-how-viruses-adapt-to-climate-change-237367",
+      "t": "The Secret Mind of Slime (NOVA)",
+      "u": "https://www.pbs.org/video/secret-mind-of-slime-oa3w89/",
       "k": "sci"
      },
      {
-      "t": "China - Guliya Ice Cap (Byrd Polar ice core group)",
-      "u": "https://research.byrd.osu.edu/Icecore/Guliya.html",
+      "t": "Creatures That Don't Conform, by Lucy Jones",
+      "u": "https://www.dailygood.org/story/3037/creatures-that-don-t-conform-lucy-jones/",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "archaeology",
-   "name": "Archaeology",
-   "desc": "Uncovering the human past",
-   "color": "#d97706",
+   "id": "paleontology",
+   "name": "Paleontology",
+   "desc": "Life in deep time",
+   "color": "#b45309",
    "article": {
-    "title": "A 100-Year-Old Fruitcake Was Found 'Perfectly Preserved' in Antarctica",
-    "outlet": "Time",
-    "url": "https://time.com/4896847/antarctic-trust-fruit-cake/",
-    "year": 2017,
-    "summary": "Conservators with the Antarctic Heritage Trust found a century-old fruitcake at Cape Adare, Antarctica. It was probably left by a team from Robert Falcon Scott's Terra Nova expedition. The tin had rusted badly, but the cake inside still looked and smelled edible. It turned up near the end of a project that conserved more than 1,500 artefacts from the site.",
+    "title": "The 1853 Dinner That First Popularized Dinosaurs",
+    "outlet": "Explorersweb",
+    "url": "https://explorersweb.com/the-1853-dinner-that-first-popularized-dinosaurs/",
+    "year": 2025,
+    "summary": "In 1853, a dinner was held inside a life-size Iguanodon model at the Crystal Palace. It launched the public's love of dinosaurs. Behind the spectacle was a bitter feud between the anatomist Richard Owen, the scientific mind behind the models, and the amateur fossil hunter Gideon Mantell. Owen thought dinosaurs were built like big mammals, while Mantell's view was more lizard-like. Owen attacked Mantell in public, and only after Mantell's death did he toast him as the discoverer of the Iguanodon.",
     "facts": [
-     "The cake was made by the British biscuit company Huntley & Palmers, and records show Scott liked that brand.",
-     "The conservators found it among the last few tins that were badly corroded and had not been identified.",
-     "The huts at Cape Adare were built in 1899 by a Norwegian-led expedition. Scott's men used them in 1911.",
-     "Conservators say fruitcake is a good high-energy food for polar conditions, and it is still popular on modern trips to the ice."
+     "Iguanodon teeth were first found by Mary Ann Mantell on a Sussex beach, in the same decade that Megalosaurus was presented.",
+     "Owen accused Mantell of plagiarism and dismissed him as a mere fossil collector who supplied material for 'real' scientists.",
+     "After Mantell died, Owen had a piece of Mantell's diseased spine added to the Hunterian Museum collection he curated.",
+     "Two Iguanodon models were built, one based on Owen's ideas and one on Mantell's. The dinner took place in Owen's version."
     ],
     "questions": [
-     "Why do you think food survives so well in Antarctica, and what does that say about what archaeologists can learn from sites there?",
-     "Is a century-old expedition hut an archaeological site, even though it's only about 100 years old? Where would you draw the line?",
-     "The artefacts are going back to their original spots in the huts instead of into a museum. What are the pros and cons of that choice?"
+     "Should a person who finds a fossil get credit for what it means, or does the person who interprets it get credit?",
+     "Why might Owen have toasted Mantell only after his death, and what does that say about scientific rivalries?",
+     "How much did the public image of dinosaurs depend on a single powerful person's opinions in the 1850s?"
     ],
     "related": [
      {
-      "t": "Historic Sites and Monuments in Antarctica",
-      "u": "https://en.wikipedia.org/wiki/Historic_Sites_and_Monuments_in_Antarctica",
+      "t": "Gideon Mantell",
+      "u": "https://en.wikipedia.org/wiki/Gideon_Mantell",
       "k": "wiki"
      },
      {
-      "t": "Research stations in Antarctica",
-      "u": "https://en.wikipedia.org/wiki/Research_stations_in_Antarctica",
+      "t": "Iguanodon",
+      "u": "https://en.wikipedia.org/wiki/Iguanodon",
       "k": "wiki"
      },
      {
-      "t": "Century-old Fruitcake (Antarctic Heritage Trust)",
-      "u": "https://nzaht.org/century-old-fruitcake/",
+      "t": "The First Dinosaurs' Dinner (Geological Society blog)",
+      "u": "https://blog.geolsoc.org.uk/2021/04/15/the-first-dinosaurs-dinner/",
       "k": "sci"
      },
      {
-      "t": "Cape Adare - Archaeopedia",
-      "u": "http://archaeopedia.com/wiki/index.php/Cape_Adare",
+      "t": "Gideon Mantell & Sir Richard Owen: The First Bone Wars",
+      "u": "https://www.dinosaurearth.com/natural-history.html",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Last meal of ancient human sacrifice victim 'Tollund Man' revealed in exquisite detail",
-    "outlet": "Live Science",
-    "url": "https://www.livescience.com/bog-body-tollund-man-last-meal.html",
-    "year": 2021,
-    "summary": "Tollund Man is a bog body found in Denmark in 1950. A 1951 study of his gut concluded that his last meal was porridge. Researchers have now re-examined a piece of his colon with modern techniques. They found fish alongside the porridge, and they say they can reconstruct the meal in enough detail to cook it again. The study also found parasite infections, which add to the picture of Iron Age health.",
+    "title": "Before Darwin, Animal Mummies Were Used to Squash Early Evolutionary Theory",
+    "outlet": "ScienceAlert",
+    "url": "https://www.sciencealert.com/before-darwin-animal-mummies-were-used-to-squash-early-evolutionary-theory",
+    "year": 2024,
+    "summary": "Georges Cuvier and Jean-Baptiste Lamarck worked at the same Paris museum but disagreed about whether species change. Cuvier thought species were fixed and that extinctions came from catastrophes. He used mummified animals brought from Egypt as evidence against Lamarck's idea of transformism. The mummies didn't settle the debate, even though Cuvier had a powerful reputation.",
     "facts": [
-     "The 1951 gut study found porridge but missed the fish, which newer protein analysis detected.",
-     "He had several parasitic infections, including the first tapeworm reported in a bog body.",
-     "Fish was eaten in Iron Age Denmark but was not a big part of the diet.",
-     "The researchers think the parasite eggs came from raw or undercooked meat and contaminated water."
+     "Cuvier mocked Lamarck in his official eulogy, ridiculing the idea that wanting to swim could give a bird webbed feet.",
+     "This was nearly 60 years before Darwin published his theory of natural selection.",
+     "Cuvier was right that extinction was real, even though he was wrong that species never change.",
+     "Mummies from Egypt were treated as a test of evolution, because they looked much like their modern descendants."
     ],
     "questions": [
-     "What does it mean for archaeology that a mid-20th-century study could be improved on decades later with new tools?",
-     "If a sacrificial victim ate an ordinary meal, what might that suggest about how ritual and everyday life were connected?",
-     "Should museums keep old human remains in storage so future technology can examine them again?"
+     "Is it fair to remember a scientist mainly for the ideas they got wrong, as happened with Lamarck?",
+     "How can a charismatic, influential scientist slow down a correct but unpopular idea?",
+     "What kinds of evidence would have convinced people in the early 1800s that species change?"
     ],
     "related": [
      {
-      "t": "Research reveals recipe of Tollund man's last meal (Aarhus University)",
-      "u": "https://mbg.au.dk/en/news-and-events/news-item/artikel/research-reveals-recipe-of-tollund-mans-last-meal/",
-      "k": "sci"
-     },
-     {
-      "t": "Embalming cache",
-      "u": "https://en.wikipedia.org/wiki/Embalming_cache",
+      "t": "Georges Cuvier",
+      "u": "https://en.wikipedia.org/wiki/Georges_Cuvier",
       "k": "wiki"
      },
      {
-      "t": "What Did Tollund Man, One of Europe's Famed Bog Bodies, Eat Before He Died?",
-      "u": "https://www.smithsonianmag.com/smart-news/tollund-man-europe-bog-body-meal-food-history-mummy-180978247/",
+      "t": "Georges Cuvier (1769-1832) \u2013 UC Museum of Paleontology",
+      "u": "https://ucmp.berkeley.edu/history/cuvier.html",
+      "k": "sci"
+     },
+     {
+      "t": "Savant Idiots \u2013 Science History Institute",
+      "u": "https://www.sciencehistory.org/stories/disappearing-pod/savant-idiots/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "astronomy",
+   "name": "Astronomy",
+   "desc": "Celestial objects, space and the universe",
+   "color": "#818cf8",
+   "article": {
+    "title": "India's Next Generation of Telescopes May Face a Disappearing Night Sky",
+    "outlet": "The India Forum",
+    "url": "https://www.theindiaforum.in/science-and-technology/indias-next-generation-telescopes-may-face-disappearing-night-sky",
+    "year": 2026,
+    "summary": "India is investing heavily in astronomy around Hanle, a high-altitude village in Ladakh that is the country's only dark sky reserve. The article explains how the reserve came about and how locals were enlisted to keep the sky dark. But light pollution there is rising as tourism grows, and India has no national law to control it. The story asks whether the country's most ambitious telescope plans can survive a brightening sky.",
+    "facts": [
+     "Hanle was officially declared India's first dark sky reserve in December 2022.",
+     "The protection came mainly from the surrounding wildlife sanctuary status, not from any light pollution law.",
+     "For years Hanle held the darkest rating, Bortle 1, on a nine-point scale of sky darkness.",
+     "Astronomers gave warm-coloured bulbs and lampshades to local homestays to cut glare."
+    ],
+    "questions": [
+     "Should dark skies be protected by national law, or is local community action enough?",
+     "How can a remote region welcome tourists without ruining the darkness that attracts them?",
+     "What do we lose, scientifically and culturally, when a place like Hanle gets brighter?"
+    ],
+    "related": [
+     {
+      "t": "Indian Astronomical Observatory",
+      "u": "https://en.wikipedia.org/wiki/Indian_Astronomical_Observatory",
+      "k": "wiki"
+     },
+     {
+      "t": "Dark Sky Places (go-astronomy)",
+      "u": "https://go-astronomy.com/dark-sky-sites.php",
+      "k": "sci"
+     },
+     {
+      "t": "How a small town in Japan fiercely defends its dark skies",
+      "u": "https://phys.org/news/2024-01-small-town-japan-fiercely-defends.html",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Where East Asia's night skies still shine",
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20260506/where-east-asias-night-skies-still-shine",
+    "year": 2026,
+    "summary": "This piece tours the places in East Asia where the Milky Way can still be seen, from Korea's Yeongyang to Japan's Kozushima, Taiwan's Hehuan Mountain and China's Huanglong. It explains how DarkSky International certifies such places by looking at the faintest stars visible and how much artificial light there is. It also shows the practical steps behind a dark sky, such as shielded streetlights and softer colours. Together these show that darkness in crowded Asia is something people choose and maintain.",
+    "facts": [
+     "South Korea has only one International Dark Sky Park, Yeongyang Firefly Eco Park, certified in 2015.",
+     "Kozushima swapped out more than 400 streetlights for shielded, softer-toned fixtures before it was certified.",
+     "Dimmer, warmer-coloured lights cause less pollution because they scatter less in the atmosphere.",
+     "China keeps the core of one dark-sky zone free of permanent artificial lighting."
+    ],
+    "questions": [
+     "Would you accept dimmer, warmer streetlights in your own neighbourhood to see more stars?",
+     "Why might dark sky places in crowded East Asia be so rare, and what makes the few that exist possible?",
+     "How could a dark sky designation help local economies as well as astronomers?"
+    ],
+    "related": [
+     {
+      "t": "Light pollution in Hong Kong",
+      "u": "https://en.wikipedia.org/wiki/Light_pollution_in_Hong_Kong",
+      "k": "wiki"
+     },
+     {
+      "t": "Lifting the Veil on the Starry Sky (HKU Knowledge Exchange)",
+      "u": "https://ke.hku.hk/story/all/lifting-the-veil-on-the-starry-sky",
+      "k": "sci"
+     },
+     {
+      "t": "How a Small Town in Japan Fiercely Defends its Dark Skies",
+      "u": "https://www.universetoday.com/articles/how-a-small-town-in-japan-fiercely-defends-its-dark-skies",
+      "k": "sci"
+     },
+     {
+      "t": "Dark Sky Places (go-astronomy)",
+      "u": "https://go-astronomy.com/dark-sky-sites.php",
       "k": "sci"
      }
     ]
@@ -221,76 +255,76 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "AI Boosts Research Careers but Flattens Scientific Discovery",
-    "outlet": "IEEE Spectrum",
-    "url": "https://spectrum.ieee.org/ai-science-research-flattens-discovery",
-    "year": 2026,
-    "summary": "An analysis of more than 40 million academic papers found that scientists who use AI tools get ahead faster than peers who don't. They publish more, get cited more, and reach team-leader roles sooner. The catch is that the work seems to bunch up in the same crowded research areas, so the range of ideas explored narrows. The article also asks whether this narrowing is temporary, and one researcher argues that well-integrated AI systems can widen discovery.",
+    "title": "Deep Learning Is Hitting a Wall",
+    "outlet": "Nautilus",
+    "url": "https://nautil.us/deep-learning-is-hitting-a-wall-238440",
+    "year": 2022,
+    "summary": "This essay traces a split in AI that began in the late 1950s. The founders of symbolic AI mostly ignored the neural-network pioneers, and the neural-network camp went its own way, sometimes with huge publicity. It covers Frank Rosenblatt's early network and the claim that it could 'think'. It also covers the later mathematical critique that cooled enthusiasm for over a decade. Rosenblatt died in a sailing accident shortly afterward, having lost some of his research funding.",
     "facts": [
-     "Researchers compared about 311,000 AI-using papers with millions of papers that didn't use AI.",
-     "On average, AI-using scientists publish about three times as many papers.",
-     "They also receive nearly five times as many citations.",
-     "They become team leaders a year or two earlier than colleagues who don't use AI."
+     "A 1957 New Yorker article described Rosenblatt's symbol-free machine as capable of what amounts to thought.",
+     "Some AI founders, such as McCarthy, Newell and Simon, hardly noticed the neural-network researchers.",
+     "Minsky and Papert's critique of simple networks looks too pessimistic in hindsight.",
+     "Rosenblatt died in a sailing accident about two years after that critique, and his funding had already shrunk."
     ],
     "questions": [
-     "If AI makes individual scientists more productive but makes science as a whole more uniform, is that a good trade?",
-     "How could funders or journals reward researchers for exploring unusual questions instead of crowded ones?",
-     "What might be lost if many scientists lean on the same AI tools to choose their next project?"
+     "Why do you think two groups of researchers working on machine intelligence stopped talking to each other?",
+     "How does media hype, like the 1957 'machine that can think' claim, help or hurt a young field of science?",
+     "If a famous critique had not stalled neural networks, how might AI have developed differently?"
     ],
     "related": [
      {
-      "t": "Applications of artificial intelligence",
-      "u": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_science",
+      "t": "Perceptrons (book)",
+      "u": "https://en.wikipedia.org/wiki/Perceptrons_(book)",
       "k": "wiki"
      },
      {
-      "t": "Discovery system (artificial intelligence)",
-      "u": "https://en.wikipedia.org/wiki/Discovery_system_(artificial_intelligence)",
+      "t": "History of artificial neural networks",
+      "u": "https://en.wikipedia.org/wiki/History_of_artificial_neural_networks",
       "k": "wiki"
      },
      {
-      "t": "Autonomous discovery defines the next era of science (Argonne National Laboratory)",
-      "u": "https://www.anl.gov/article/autonomous-discovery-defines-the-next-era-of-science",
+      "t": "Deep Feedforward Neural Networks - Serious Science",
+      "u": "https://serious-science.org/deep-feedforward-neural-networks-10374",
       "k": "sci"
      },
      {
-      "t": "AI for Science 2025 (Nature)",
-      "u": "https://www.nature.com/articles/d42473-025-00161-3",
+      "t": "Annotated History of Modern AI and Deep Learning",
+      "u": "https://people.idsia.ch/~juergen/deep-learning-history.html",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "AI Plant and Animal Identification Helps Us All Be Citizen Scientists",
-    "outlet": "Smithsonian Magazine",
-    "url": "https://www.smithsonianmag.com/innovation/ai-plant-and-animal-identification-helps-us-all-be-citizen-scientists-180963525/",
-    "year": 2017,
-    "summary": "iNaturalist is a platform where people post photos of plants and animals and a community of naturalists identifies them. The article covers the launch of an app that uses deep learning to name species automatically. The idea is to draw in a new wave of amateur citizen scientists, whose observations can help professionals track biodiversity and even spot new species. The AI learns from images that the community's experts have already verified.",
+    "title": "The Man Who Tried to Redeem the World with Logic",
+    "outlet": "Nautilus (annotated edition by The Open Notebook)",
+    "url": "https://www.theopennotebook.com/2016/09/20/storygram-amanda-gefters-the-man-who-tried-to-redeem-the-world-with-logic/",
+    "year": 2015,
+    "summary": "Amanda Gefter's award-winning feature follows Walter Pitts, a self-taught prodigy who went from the streets to MIT. With Warren McCulloch, he helped create the first mathematical model of a neuron. The story shows how his life unravelled even as the field he helped found took off. This annotated version also includes an interview with the author about how she reported and wrote the piece.",
     "facts": [
-     "The app was trained on labeled photos from iNaturalist's 'research grade' observations, which community experts had verified.",
-     "At the time, iNaturalist could add a new species to its model every 1.7 hours.",
-     "The model got the genus right 86 percent of the time.",
-     "It listed the correct species among its top 10 suggestions 77 percent of the time."
+     "Pitts was a homeless teenager when he started working with McCulloch, who took him into his own family home.",
+     "He began sitting in on university lectures uninvited as a teenager.",
+     "Fortune named him one of the ten top young scientists in the U.S. in 1954.",
+     "He destroyed his long work on three-dimensional neural networks after a bitter break with his mentors."
     ],
     "questions": [
-     "How does an AI identifier change what it means to be an amateur naturalist?",
-     "Who should be responsible when an automated tool misidentifies a rare or protected species?",
-     "Could a small town or village use a tool like this to build its own record of local wildlife, and what would it need?"
+     "What does Pitts's story say about who gets to contribute to science and how institutions treat brilliant outsiders?",
+     "Why might a person's foundational idea matter far more after their lifetime than during it?",
+     "Is it fair to call someone a 'founder' of AI if he never saw today's neural networks?"
     ],
     "related": [
      {
-      "t": "iNaturalist",
-      "u": "https://en.wikipedia.org/wiki/INaturalist",
+      "t": "Walter Pitts",
+      "u": "https://en.wikipedia.org/wiki/Walter_Pitts",
       "k": "wiki"
      },
      {
-      "t": "A digital twin for real-time biodiversity forecasting with citizen science data (Nature Ecology & Evolution)",
-      "u": "https://www.nature.com/articles/s41559-025-02966-3",
-      "k": "sci"
+      "t": "Neural network",
+      "u": "https://en.wikipedia.org/wiki/History_of_Neural_Networks",
+      "k": "wiki"
      },
      {
-      "t": "Using Citizen Scientists To Inform Machine Learning Algorithms To Automate The Detection Of Species In Ecological Imagery (University of North Dakota)",
-      "u": "https://commons.und.edu/theses/2281/",
+      "t": "Annotated History of Modern AI and Deep Learning",
+      "u": "https://people.idsia.ch/~juergen/deep-learning-history.html",
       "k": "sci"
      }
     ]
