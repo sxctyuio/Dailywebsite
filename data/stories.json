@@ -1,249 +1,254 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "topics": [
   {
-   "id": "microbiology",
-   "name": "Microbiology",
-   "desc": "Bacteria, viruses and microscopic life",
-   "color": "#14b8a6",
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
    "article": {
-    "title": "Why scientists are obsessed with a tiny yellow mushroom",
-    "outlet": "AOL (syndicated news feature)",
-    "url": "https://www.aol.com/articles/why-scientists-obsessed-tiny-yellow-101910209.html",
-    "year": 2026,
-    "summary": "Dozens of lichen experts and hobbyists spread out across a California reserve on a cold day to hunt for lichens, which are a type of fungus. Fungi are still poorly understood, so conservationists lean heavily on dedicated amateurs to learn which species exist and which may be in trouble. One example is Ken Kellman, a retired heating and air-conditioning mechanic whose ten-year fascination has helped document the biodiversity around his hometown. The piece shows how one person's quiet obsession can turn into real conservation data. The AOL headline mentions a yellow mushroom, but the text I could see is mostly about lichens and amateur fungus fans.",
-    "facts": [
-     "A lichen foray mixes treasure hunt, data collection and nature hike, and people rarely get far because every rock and tree stops them.",
-     "Ken Kellman used to repair heating and air-conditioning systems. After about ten years of lichen-hunting, he knows enough to help map local biodiversity.",
-     "One lichen enthusiast says lichenologists make terrible hiking partners because they keep stopping to look.",
-     "Amateurs upload fungus photos to sites like iNaturalist and Mushroom Observer, and conservationists use those records to spot species that may be at risk."
-    ],
-    "questions": [
-     "Why might amateurs with a decade of obsessive attention sometimes know more about a local ecosystem than professional scientists?",
-     "Fungi get far less conservation attention than animals or plants. Why do you think that is, and what would change it?",
-     "What small, overlooked thing in your own neighborhood would you be willing to spend ten years learning about?"
-    ],
-    "related": [
-     {
-      "t": "Lichenology",
-      "u": "https://en.wikipedia.org/wiki/Lichenology",
-      "k": "wiki"
-     },
-     {
-      "t": "North American Mycological Association",
-      "u": "https://en.wikipedia.org/wiki/North_American_Mycological_Association",
-      "k": "wiki"
-     },
-     {
-      "t": "For the Love of Fungi: an ode to the amateur mycologist",
-      "u": "http://www.holdenfg.org/blog/for-the-love-of-fungi-an-ode-to-the-amateur-mycologist/",
-      "k": "sci"
-     },
-     {
-      "t": "The Fungi-Mad Ladies of Long Ago",
-      "u": "https://daily.jstor.org/the-fungi-mad-ladies-of-long-ago/",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Tapping Into The Slime Mind",
-    "outlet": "Science Friday",
-    "url": "https://www.sciencefriday.com/articles/dussutour-slime-mind/",
-    "year": 2023,
-    "summary": "This profile follows French animal-behavior researcher Audrey Dussutour, who started out studying ants and never planned to build a career around slime molds. She picked up slime molds during a postdoc in Australia and took them with her to France. There, colleagues and students were not interested at first, but she became a devoted advocate and wrote the popular book Le Blob. The article explores how a brainless, single-celled blob can learn and encode information.",
-    "facts": [
-     "Dussutour has said she never wanted to work on slime molds at all, yet she became one of their best-known champions.",
-     "When she moved to France she brought slime molds along, but her students wanted to work on ants because they found slime molds dull.",
-     "She argues that slime molds show information can be encoded even at the single-cell level.",
-     "Slime molds were once classed as fungi but are no longer considered part of that kingdom, and more than 900 species are known."
-    ],
-    "questions": [
-     "If a single cell with no brain can learn, what should we count as intelligence?",
-     "How does a scientist's personal path, such as an accidental obsession, shape which questions get studied?",
-     "Why do you think students found ants more appealing than slime molds, and does the appeal of an organism affect the science done on it?"
-    ],
-    "related": [
-     {
-      "t": "Physarum polycephalum",
-      "u": "https://en.wikipedia.org/wiki/Physarum_polycephalum",
-      "k": "wiki"
-     },
-     {
-      "t": "Physarum Polycephalum - microbewiki (Kenyon College)",
-      "u": "https://microbewiki.kenyon.edu/index.php/Physarum_Polycephalum",
-      "k": "sci"
-     },
-     {
-      "t": "The Secret Mind of Slime (NOVA)",
-      "u": "https://www.pbs.org/video/secret-mind-of-slime-oa3w89/",
-      "k": "sci"
-     },
-     {
-      "t": "Creatures That Don't Conform, by Lucy Jones",
-      "u": "https://www.dailygood.org/story/3037/creatures-that-don-t-conform-lucy-jones/",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "paleontology",
-   "name": "Paleontology",
-   "desc": "Life in deep time",
-   "color": "#b45309",
-   "article": {
-    "title": "The 1853 Dinner That First Popularized Dinosaurs",
-    "outlet": "Explorersweb",
-    "url": "https://explorersweb.com/the-1853-dinner-that-first-popularized-dinosaurs/",
+    "title": "These glowing seas have baffled sailors for centuries. Science may finally have answers.",
+    "outlet": "National Geographic",
+    "url": "https://www.nationalgeographic.com/environment/article/milky-seas-database-bioluminescence-ocean-history",
     "year": 2025,
-    "summary": "In 1853, a dinner was held inside a life-size Iguanodon model at the Crystal Palace. It launched the public's love of dinosaurs. Behind the spectacle was a bitter feud between the anatomist Richard Owen, the scientific mind behind the models, and the amateur fossil hunter Gideon Mantell. Owen thought dinosaurs were built like big mammals, while Mantell's view was more lizard-like. Owen attacked Mantell in public, and only after Mantell's death did he toast him as the discoverer of the Iguanodon.",
+    "summary": "Sailors have described \"milky seas\" for centuries: huge stretches of ocean that glow steadily at night. They are among the rarest forms of bioluminescence, and the light is thought to come from bacteria. A new effort to pull together old ship logs and satellite images aims to help scientists understand when and where these glowing events happen.",
     "facts": [
-     "Iguanodon teeth were first found by Mary Ann Mantell on a Sussex beach, in the same decade that Megalosaurus was presented.",
-     "Owen accused Mantell of plagiarism and dismissed him as a mere fossil collector who supplied material for 'real' scientists.",
-     "After Mantell died, Owen had a piece of Mantell's diseased spine added to the Hunterian Museum collection he curated.",
-     "Two Iguanodon models were built, one based on Owen's ideas and one on Mantell's. The dinner took place in Owen's version."
+     "Sailors compared the glowing water to thick milk or cream, and some said it looked like green neon lights under the surface.",
+     "People who have seen milky seas often say the water looked strangely calm.",
+     "A research ship that sampled a milky sea in 1985 found glowing bacteria plus an alga that releases a mucus that calms the surface.",
+     "NOAA satellite images from 2019 captured a glowing outbreak south of Java, Indonesia."
     ],
     "questions": [
-     "Should a person who finds a fossil get credit for what it means, or does the person who interprets it get credit?",
-     "Why might Owen have toasted Mantell only after his death, and what does that say about scientific rivalries?",
-     "How much did the public image of dinosaurs depend on a single powerful person's opinions in the 1850s?"
+     "Why might a mystery that sailors reported for 400 years be so hard for modern science to study?",
+     "How can old ship logs and satellite images each fill in gaps the other leaves?",
+     "If bacteria glow in unison across thousands of square kilometers, what might that tell us about how microbes coordinate?"
     ],
     "related": [
      {
-      "t": "Gideon Mantell",
-      "u": "https://en.wikipedia.org/wiki/Gideon_Mantell",
+      "t": "Milky seas effect",
+      "u": "https://en.wikipedia.org/wiki/Milky_seas_effect",
       "k": "wiki"
      },
      {
-      "t": "Iguanodon",
-      "u": "https://en.wikipedia.org/wiki/Iguanodon",
-      "k": "wiki"
-     },
-     {
-      "t": "The First Dinosaurs' Dinner (Geological Society blog)",
-      "u": "https://blog.geolsoc.org.uk/2021/04/15/the-first-dinosaurs-dinner/",
+      "t": "Boat encounter with the 2019 Java bioluminescent milky sea: Views from on-deck confirm satellite detection",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9303900/",
       "k": "sci"
      },
      {
-      "t": "Gideon Mantell & Sir Richard Owen: The First Bone Wars",
-      "u": "https://www.dinosaurearth.com/natural-history.html",
+      "t": "Milky Seas - National Maritime Historical Society",
+      "u": "https://seahistory.org/sea-history-for-kids/milky-seas/",
+      "k": "sci"
+     },
+     {
+      "t": "Bioluminescence",
+      "u": "https://en.wikipedia.org/wiki/Bioluminescence",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "99-million-year-old fossil reveals why these strange animals glow",
+    "outlet": "Inverse",
+    "url": "https://www.inverse.com/science/evolution-of-bioluminescence-beetle-study",
+    "year": 2021,
+    "summary": "Researchers described a new family of glowing beetles preserved in amber from northern Myanmar, dating to the mid-Cretaceous. The find offers clues to how bioluminescence evolved and may change ideas about its original purpose. It also adds a missing branch to the family tree of click-beetle relatives, which include fireflies.",
+    "facts": [
+     "The amber beetle is about 99 million years old.",
+     "Bioluminescence has evolved independently more than 30 times on different branches of the tree of life, according to the study quoted.",
+     "Glowing beetles in this group often have soft bodies and keep juvenile-like features into adulthood.",
+     "Fossil evidence of light-producing insects from the age of dinosaurs is extremely rare."
+    ],
+    "questions": [
+     "If a trait like glowing evolved dozens of times, what does that say about how useful it is?",
+     "Why might light first have evolved for a purpose different from the one it serves today?",
+     "What can a single fossil in amber tell us that living animals cannot?"
+    ],
+    "related": [
+     {
+      "t": "Bioluminescence",
+      "u": "https://en.wikipedia.org/wiki/Bioluminescence",
+      "k": "wiki"
+     },
+     {
+      "t": "A light in the dark: a mid-Cretaceous bioluminescent firefly with specialized antennal sensory organs",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11387053/",
+      "k": "sci"
+     },
+     {
+      "t": "Virginia Tech researcher shines light on origin of bioluminescence",
+      "u": "https://news.vt.edu/articles/2015/05/050515-cals-bioluminescence.html",
+      "k": "sci"
+     },
+     {
+      "t": "Glowworm",
+      "u": "https://en.wikipedia.org/wiki/Glowworm",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "engineering",
+   "name": "Engineering",
+   "desc": "How things are designed and built",
+   "color": "#fb7185",
+   "article": {
+    "title": "The medieval engineering strokes of genius that led to the building of Old London Bridge",
+    "outlet": "Country Life",
+    "url": "https://www.countrylife.co.uk/architecture/the-medieval-engineering-marvels-that-led-to-the-creation-of-old-london-bridge-215363",
+    "year": 2020,
+    "summary": "Old London Bridge is remembered mostly because the nursery rhyme says it fell down, and engineers have often dismissed it as clumsy. The article argues that it was in fact a remarkable piece of civil engineering, and an unusual one. Its builders drove piles into the river to make rubble-filled pens for the foundations. Most other major medieval bridges were built by skilled masons, and around 200 of them still stand.",
+    "facts": [
+     "Building Old London Bridge took 33 years, from 1176 to 1209.",
+     "The bridge lasted until the 19th century with only two major collapses.",
+     "Its wide foundations narrowed the river so much that it acted like a dam, and the rushing water undermined the foundations.",
+     "Barnstaple and Bideford still have long medieval bridges. Bideford's has 24 arches and is more than 200 m long."
+    ],
+    "questions": [
+     "Why do you think a famous bridge is judged as a failure when it stood for centuries?",
+     "How might builders without modern calculations have learned where to place foundations in a river?",
+     "What would you keep or change about a bridge that must last 600 years but can't be fully understood by its builders?"
+    ],
+    "related": [
+     {
+      "t": "Old Exe Bridge",
+      "u": "https://en.wikipedia.org/wiki/Old_Exe_Bridge",
+      "k": "wiki"
+     },
+     {
+      "t": "Trezzo sull'Adda Bridge",
+      "u": "https://en.wikipedia.org/wiki/Trezzo_sull%27Adda_Bridge",
+      "k": "wiki"
+     },
+     {
+      "t": "Early bridge building techniques and approach ancient masons and quarrymen",
+      "u": "https://scotlandsoldestbridges.co.uk/early-bridge-building.html",
+      "k": "sci"
+     },
+     {
+      "t": "The Happy Pontist: The Bridges of Medieval England by David Harrison",
+      "u": "http://happypontist.blogspot.com/2018/02/the-bridges-of-medieval-england.html",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Before Darwin, Animal Mummies Were Used to Squash Early Evolutionary Theory",
-    "outlet": "ScienceAlert",
-    "url": "https://www.sciencealert.com/before-darwin-animal-mummies-were-used-to-squash-early-evolutionary-theory",
-    "year": 2024,
-    "summary": "Georges Cuvier and Jean-Baptiste Lamarck worked at the same Paris museum but disagreed about whether species change. Cuvier thought species were fixed and that extinctions came from catastrophes. He used mummified animals brought from Egypt as evidence against Lamarck's idea of transformism. The mummies didn't settle the debate, even though Cuvier had a powerful reputation.",
+    "title": "This Man Rebuilds the Last Inca Rope Bridge Yearly",
+    "outlet": "Atlas Obscura",
+    "url": "https://www.atlasobscura.com/articles/last-inca-rope-bridge-qeswachaka-tradition",
+    "year": 2025,
+    "summary": "The Inca built rope bridges across Andean chasms, and only one survives: the Q'eswachaka in Peru. Because grass rope doesn't last, it is cut down and rewoven from scratch every year. Victoriano Arizapana, whose family has led this work, is described as the last working bridge builder (chakaruwaq). The story asks what happens to a living engineering tradition when its last expert retires.",
     "facts": [
-     "Cuvier mocked Lamarck in his official eulogy, ridiculing the idea that wanting to swim could give a bird webbed feet.",
-     "This was nearly 60 years before Darwin published his theory of natural selection.",
-     "Cuvier was right that extinction was real, even though he was wrong that species never change.",
-     "Mummies from Egypt were treated as a test of evolution, because they looked much like their modern descendants."
+     "The Q'eswachaka hangs about 70 feet above a rushing river and spans roughly 100 feet.",
+     "The bridge builder's role is called chakaruwaq, and the article describes Arizapana as the last one working.",
+     "The tradition is described as more than 500 years old.",
+     "Every year the community cuts down the old bridge and weaves a new one from scratch, so the bridge never gets the chance to wear out."
     ],
     "questions": [
-     "Is it fair to remember a scientist mainly for the ideas they got wrong, as happened with Lamarck?",
-     "How can a charismatic, influential scientist slow down a correct but unpopular idea?",
-     "What kinds of evidence would have convinced people in the early 1800s that species change?"
+     "Is a bridge that is deliberately torn down every year a failure, or a smart design?",
+     "How can a skill that lives only in people's hands be preserved?",
+     "What might modern engineers learn from structures designed to be renewed rather than to last forever?"
     ],
     "related": [
      {
-      "t": "Georges Cuvier",
-      "u": "https://en.wikipedia.org/wiki/Georges_Cuvier",
+      "t": "Queshuachaca",
+      "u": "https://en.wikipedia.org/wiki/Queshuachaca",
       "k": "wiki"
      },
      {
-      "t": "Georges Cuvier (1769-1832) \u2013 UC Museum of Paleontology",
-      "u": "https://ucmp.berkeley.edu/history/cuvier.html",
+      "t": "Inca rope bridge",
+      "u": "https://en.wikipedia.org/wiki/Inca_rope_bridge",
+      "k": "wiki"
+     },
+     {
+      "t": "A Dozen Indigenous Craftsman From Peru Will Weave Grass into a 60-Foot Suspension Bridge in Washington, D.C.",
+      "u": "https://www.smithsonianmag.com/smithsonian-institution/inca-rope-bridge-built-span-national-mall-washington-dc-180955609/",
       "k": "sci"
      },
      {
-      "t": "Savant Idiots \u2013 Science History Institute",
-      "u": "https://www.sciencehistory.org/stories/disappearing-pod/savant-idiots/",
+      "t": "Peru's Incan Rope Bridges Are Hanging by a Thread",
+      "u": "https://www.sapiens.org/archaeology/inca-rope-bridge/",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "astronomy",
-   "name": "Astronomy",
-   "desc": "Celestial objects, space and the universe",
-   "color": "#818cf8",
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
    "article": {
-    "title": "India's Next Generation of Telescopes May Face a Disappearing Night Sky",
-    "outlet": "The India Forum",
-    "url": "https://www.theindiaforum.in/science-and-technology/indias-next-generation-telescopes-may-face-disappearing-night-sky",
-    "year": 2026,
-    "summary": "India is investing heavily in astronomy around Hanle, a high-altitude village in Ladakh that is the country's only dark sky reserve. The article explains how the reserve came about and how locals were enlisted to keep the sky dark. But light pollution there is rising as tourism grows, and India has no national law to control it. The story asks whether the country's most ambitious telescope plans can survive a brightening sky.",
+    "title": "Why a placebo can work\u2014even when you know it's fake",
+    "outlet": "National Geographic",
+    "url": "https://www.nationalgeographic.com/magazine/article/why-a-placebo-can-workeven-when-you-know-its-fake",
+    "year": 2023,
+    "summary": "Scientists have spent about a dozen years testing 'honest' or open-label placebos. In these studies, patients are told up front that the pill has no active ingredient. Researchers once thought concealment was essential for a placebo to work, yet these pills have eased pain, fatigue and migraines. The article follows a study participant and the doctors who ask whether placebos can be used ethically, without tricking anyone.",
     "facts": [
-     "Hanle was officially declared India's first dark sky reserve in December 2022.",
-     "The protection came mainly from the surrounding wildlife sanctuary status, not from any light pollution law.",
-     "For years Hanle held the darkest rating, Bortle 1, on a nine-point scale of sky darkness.",
-     "Astronomers gave warm-coloured bulbs and lampshades to local homestays to cut glare."
+     "In one study, a participant's pill bottle was clearly labeled 'open-label placebo', and it still helped her.",
+     "After six weeks, people taking honest placebos improved about as much as people taking standard hidden placebos, while the no-pill group stayed the same.",
+     "In a two-week study, the open-label placebo group used 30 percent fewer opioids but reported no higher pain.",
+     "Migraines improved more in people taking open-label placebos than in people getting no treatment."
     ],
     "questions": [
-     "Should dark skies be protected by national law, or is local community action enough?",
-     "How can a remote region welcome tourists without ruining the darkness that attracts them?",
-     "What do we lose, scientifically and culturally, when a place like Hanle gets brighter?"
+     "If a sugar pill works even when you know it is a sugar pill, what does that say about how healing really happens?",
+     "How should a doctor explain an honest placebo so patients don't wrongly assume it contains real medicine?",
+     "Would you be willing to take a prescribed placebo, and does it change your answer if it replaced part of a stronger drug?"
     ],
     "related": [
      {
-      "t": "Indian Astronomical Observatory",
-      "u": "https://en.wikipedia.org/wiki/Indian_Astronomical_Observatory",
+      "t": "Placebo in history (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Obecalp",
       "k": "wiki"
      },
      {
-      "t": "Dark Sky Places (go-astronomy)",
-      "u": "https://go-astronomy.com/dark-sky-sites.php",
+      "t": "Placebo-controlled study (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Placebo-controlled_study",
+      "k": "wiki"
+     },
+     {
+      "t": "Open-Label (Honest) Placebo Works as Well as Double-Blind Placebo in Irritable Bowel Syndrome (Beth Israel Deaconess Medical Center)",
+      "u": "https://bidmc.org/news-stories/all-news-stories/news/2021/03/honest-placebo-works-as-well-as-double-blind-placebo-in-irritable-bowel-syndrome",
       "k": "sci"
      },
      {
-      "t": "How a small town in Japan fiercely defends its dark skies",
-      "u": "https://phys.org/news/2024-01-small-town-japan-fiercely-defends.html",
+      "t": "Treating pain with open-label placebos: A qualitative study with post-surgical pain patients (PMC)",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8578133/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Where East Asia's night skies still shine",
-    "outlet": "The Korea Times",
-    "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20260506/where-east-asias-night-skies-still-shine",
+    "title": "Perkins Metallic Tractors \u2013 Connecticut's Cure for Everything That Ails You",
+    "outlet": "New England Historical Society",
+    "url": "https://newenglandhistoricalsociety.com/perkins-metallic-tractors-connecticuts-cure-everything-ails/",
     "year": 2026,
-    "summary": "This piece tours the places in East Asia where the Milky Way can still be seen, from Korea's Yeongyang to Japan's Kozushima, Taiwan's Hehuan Mountain and China's Huanglong. It explains how DarkSky International certifies such places by looking at the faintest stars visible and how much artificial light there is. It also shows the practical steps behind a dark sky, such as shielded streetlights and softer colours. Together these show that darkness in crowded Asia is something people choose and maintain.",
+    "summary": "Shortly after the American Revolution, a respected young Connecticut doctor named Elisha Perkins patented a pair of small metal rods, one brass and one iron, that he said could cure almost anything. Pamphlets full of testimonials and endorsements from prominent figures made the rods a sensation. The Connecticut Medical Society expelled him in 1797. Today scientists credit the rods' effects to the placebo effect, and the story is an early lesson in how ceremony and belief can pass for medicine.",
     "facts": [
-     "South Korea has only one International Dark Sky Park, Yeongyang Firefly Eco Park, certified in 2015.",
-     "Kozushima swapped out more than 400 streetlights for shielded, softer-toned fixtures before it was certified.",
-     "Dimmer, warmer-coloured lights cause less pollution because they scatter less in the atmosphere.",
-     "China keeps the core of one dark-sky zone free of permanent artificial lighting."
+     "George Washington reportedly owned a set of the rods.",
+     "Connecticut's Chief Justice Oliver Ellsworth endorsed the device in a letter to fellow justice John Marshall.",
+     "Sets of the rods were sometimes mailed, unordered, to ministers and doctors.",
+     "Fake wooden rods, tested by English physician John Haygarth, gave the same relief as the metal ones, which makes this one of the earliest placebo experiments."
     ],
     "questions": [
-     "Would you accept dimmer, warmer streetlights in your own neighbourhood to see more stars?",
-     "Why might dark sky places in crowded East Asia be so rare, and what makes the few that exist possible?",
-     "How could a dark sky designation help local economies as well as astronomers?"
+     "Why do you think respected people, including judges and politicians, were so convinced by a pair of metal rods?",
+     "What separates a harmless placebo from a fraud that profits from false hope?",
+     "How would you design a fair test of a miracle device today, so that expectation can't fool the results?"
     ],
     "related": [
      {
-      "t": "Light pollution in Hong Kong",
-      "u": "https://en.wikipedia.org/wiki/Light_pollution_in_Hong_Kong",
+      "t": "Placebo in history (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Obecalp",
       "k": "wiki"
      },
      {
-      "t": "Lifting the Veil on the Starry Sky (HKU Knowledge Exchange)",
-      "u": "https://ke.hku.hk/story/all/lifting-the-veil-on-the-starry-sky",
+      "t": "Elisha Perkins (Engines of Our Ingenuity, University of Houston)",
+      "u": "https://engines.egr.uh.edu/episode/3152",
       "k": "sci"
      },
      {
-      "t": "How a Small Town in Japan Fiercely Defends its Dark Skies",
-      "u": "https://www.universetoday.com/articles/how-a-small-town-in-japan-fiercely-defends-its-dark-skies",
-      "k": "sci"
-     },
-     {
-      "t": "Dark Sky Places (go-astronomy)",
-      "u": "https://go-astronomy.com/dark-sky-sites.php",
+      "t": "The use of placebos in controlled trials of surgical interventions: a brief history (James Lind Library)",
+      "u": "https://www.jameslindlibrary.org/articles/use-placebos-controlled-trials-surgical-interventions-brief-history/",
       "k": "sci"
      }
     ]
@@ -255,76 +260,66 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Deep Learning Is Hitting a Wall",
-    "outlet": "Nautilus",
-    "url": "https://nautil.us/deep-learning-is-hitting-a-wall-238440",
-    "year": 2022,
-    "summary": "This essay traces a split in AI that began in the late 1950s. The founders of symbolic AI mostly ignored the neural-network pioneers, and the neural-network camp went its own way, sometimes with huge publicity. It covers Frank Rosenblatt's early network and the claim that it could 'think'. It also covers the later mathematical critique that cooled enthusiasm for over a decade. Rosenblatt died in a sailing accident shortly afterward, having lost some of his research funding.",
+    "title": "Can AI discover new biology?",
+    "outlet": "Fast Company",
+    "url": "https://www.fastcompany.com/91594152/can-ai-discover-new-biology",
+    "year": 2026,
+    "summary": "A drug-discovery team asked an AI platform to rank possible biological targets for a new pain medicine. The AI picked a protein the company was already studying for a completely different disease, and linked it to pain signalling for the first time. A free slot in a lab testing schedule then let scientists try a newly designed molecule against that target, which led to a promising non-opioid drug candidate. The piece argues that AI can make lucky breaks happen on purpose, rather than leaving them to chance.",
     "facts": [
-     "A 1957 New Yorker article described Rosenblatt's symbol-free machine as capable of what amounts to thought.",
-     "Some AI founders, such as McCarthy, Newell and Simon, hardly noticed the neural-network researchers.",
-     "Minsky and Papert's critique of simple networks looks too pessimistic in hindsight.",
-     "Rosenblatt died in a sailing accident about two years after that critique, and his funding had already shrunk."
+     "The AI tied a protein that scientists already knew to pain signalling, a link nobody had made before.",
+     "A chance opening in the lab schedule, an unused assay slot, let the team test the new idea.",
+     "The resulting drug candidate, ISM9528, is designed to be taken by mouth and to reach the brain without using opioids.",
+     "An AI-found lung-disease drug, rentosertib, reportedly entered Phase III trials in mid-2026, billed as the first with both an AI-found target and an AI-found molecule."
     ],
     "questions": [
-     "Why do you think two groups of researchers working on machine intelligence stopped talking to each other?",
-     "How does media hype, like the 1957 'machine that can think' claim, help or hurt a young field of science?",
-     "If a famous critique had not stalled neural networks, how might AI have developed differently?"
+     "Is a lucky discovery still 'luck' if a machine is built to produce it?",
+     "How should we check that an AI's surprising suggestion is a real insight and not an artifact of its data?",
+     "What are the risks and benefits of relying on a company's own account of its AI's success?"
     ],
     "related": [
      {
-      "t": "Perceptrons (book)",
-      "u": "https://en.wikipedia.org/wiki/Perceptrons_(book)",
+      "t": "Idiopathic pulmonary fibrosis (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Idiopathic_fibrosing_alveolitis",
       "k": "wiki"
      },
      {
-      "t": "History of artificial neural networks",
-      "u": "https://en.wikipedia.org/wiki/History_of_artificial_neural_networks",
-      "k": "wiki"
-     },
-     {
-      "t": "Deep Feedforward Neural Networks - Serious Science",
-      "u": "https://serious-science.org/deep-feedforward-neural-networks-10374",
+      "t": "Idiopathic pulmonary fibrosis (MedlinePlus Genetics)",
+      "u": "https://medlineplus.gov/genetics/condition/idiopathic-pulmonary-fibrosis",
       "k": "sci"
      },
      {
-      "t": "Annotated History of Modern AI and Deep Learning",
-      "u": "https://people.idsia.ch/~juergen/deep-learning-history.html",
+      "t": "AI's Unforeseen Medical Discoveries: Unusual Associations (The Medical Futurist)",
+      "u": "https://medicalfuturist.com/the-curious-case-of-a-i-discovering-unusual-associations-in-medicine",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "The Man Who Tried to Redeem the World with Logic",
-    "outlet": "Nautilus (annotated edition by The Open Notebook)",
-    "url": "https://www.theopennotebook.com/2016/09/20/storygram-amanda-gefters-the-man-who-tried-to-redeem-the-world-with-logic/",
-    "year": 2015,
-    "summary": "Amanda Gefter's award-winning feature follows Walter Pitts, a self-taught prodigy who went from the streets to MIT. With Warren McCulloch, he helped create the first mathematical model of a neuron. The story shows how his life unravelled even as the field he helped found took off. This annotated version also includes an interview with the author about how she reported and wrote the piece.",
+    "title": "AI helped diagnose 18 children whose rare diseases had stumped doctors",
+    "outlet": "NBC News",
+    "url": "https://www.nbcnews.com/tech/innovation/ai-boston-childrens-hospital-diagnose-rare-diseases-kids-openai-rcna350387",
+    "year": 2026,
+    "summary": "Researchers at Boston Children's Hospital used commercial AI tools to re-examine hundreds of unsolved cases of children with rare conditions. The AI helped find new diagnoses for 18 of them across several disease areas, including neurodevelopmental and neuromuscular disorders. The authors say this shows doctors elsewhere could use widely available AI to speed up the search for answers. Outside experts add that doctors still need to check the results.",
     "facts": [
-     "Pitts was a homeless teenager when he started working with McCulloch, who took him into his own family home.",
-     "He began sitting in on university lectures uninvited as a teenager.",
-     "Fortune named him one of the ten top young scientists in the U.S. in 1954.",
-     "He destroyed his long work on three-dimensional neural networks after a bitter break with his mentors."
+     "The team reviewed 376 cases across four disease areas.",
+     "Ten of the new diagnoses were rare neurodevelopmental diseases.",
+     "Two of the cases were children who had died suddenly without a specific cause being identified.",
+     "Another report says the hospital's AI use has led to more than 40 solved rare-disease cases in total."
     ],
     "questions": [
-     "What does Pitts's story say about who gets to contribute to science and how institutions treat brilliant outsiders?",
-     "Why might a person's foundational idea matter far more after their lifetime than during it?",
-     "Is it fair to call someone a 'founder' of AI if he never saw today's neural networks?"
+     "Who should be responsible if an AI-suggested diagnosis turns out to be wrong?",
+     "Why might a machine notice rare conditions that busy doctors rarely see?",
+     "What would it mean for families if long 'diagnostic odysseys' became much shorter?"
     ],
     "related": [
      {
-      "t": "Walter Pitts",
-      "u": "https://en.wikipedia.org/wiki/Walter_Pitts",
-      "k": "wiki"
+      "t": "Former CTSI TL1 fellow develops AI-powered tool to help detect rare diseases (UCLA CTSI)",
+      "u": "https://ctsi.ucla.edu/news-article/former-ctsi-tl1-fellow-develops-ai-powered-tool-to-help",
+      "k": "sci"
      },
      {
-      "t": "Neural network",
-      "u": "https://en.wikipedia.org/wiki/History_of_Neural_Networks",
-      "k": "wiki"
-     },
-     {
-      "t": "Annotated History of Modern AI and Deep Learning",
-      "u": "https://people.idsia.ch/~juergen/deep-learning-history.html",
+      "t": "AI Might Spot Rare Diseases in Patients Years Earlier (HealthDay)",
+      "u": "https://www.healthday.com/health-news/general-health/ai-might-spot-rare-diseases-in-patients-years-earlier",
       "k": "sci"
      }
     ]
