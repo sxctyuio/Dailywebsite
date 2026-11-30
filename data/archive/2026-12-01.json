@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-01",
+ "topics": [
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "Stanford Scientists Discover Resting Brain Activity May Predict Alzheimer's Years Before Memory Decline",
+    "outlet": "ScienceAlert",
+    "url": "https://www.sciencealert.com/stanford-scientists-discover-resting-brain-activity-may-predict-alzheimers-years-before-memory-decline",
+    "year": 2026,
+    "published": "2026-11-15",
+    "summary": "Two people can score the same on a memory test today and still have very different futures. Stanford Medicine researchers asked whether the way brain regions coordinate while a person is simply resting could show who will have memory problems later. People whose scans looked more Alzheimer's-like at the start performed much like everyone else at first, but they declined faster over time on tests of memory and everyday functioning. The work points to an early warning marker that may one day help spot risk before symptoms appear.",
+    "facts": [
+     "Two people with identical memory test scores can follow very different paths, and a resting brain scan may reveal why.",
+     "The team compared adults 75 and older with Alzheimer's against 'super agers', who have memory typical of someone decades younger.",
+     "In the Stanford group's definition, a super ager has memory like a typical 45-year-old, plus normal executive function for their age.",
+     "The new scoring system predicted cognitive decline better than demographics, amyloid and tau biomarkers, or genetics."
+    ],
+    "questions": [
+     "If a brain scan could show your memory risk years ahead, would you want to know? Why or why not?",
+     "What might 'super agers' teach us about everyday habits or biology that protect memory?",
+     "How should doctors and patients handle an early-warning marker when no treatment is guaranteed?"
+    ],
+    "related": [
+     {
+      "t": "Brain activity patterns may predict Alzheimer's years before memory slips (Stanford Medicine)",
+      "u": "https://med.stanford.edu/news/all-news/2026/11/alzheimers-brain-activity.html",
+      "k": "sci"
+     },
+     {
+      "t": "Alzheimer's disease",
+      "u": "https://en.wikipedia.org/wiki/Alzheimer's_disease",
+      "k": "wiki"
+     },
+     {
+      "t": "Memory and dementia: A new theoretical framework (Mayo Clinic)",
+      "u": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-research-offers-new-way-to-understand-memory-and-neurodegenerative-disease/",
+      "k": "sci"
+     },
+     {
+      "t": "Alzheimer's may start shrinking two brain regions years before memory loss (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261114202130.htm",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Memory loss may not be first warning sign of Alzheimer's: Study",
+    "outlet": "The Tribune (India) / ANI",
+    "url": "https://tribuneindia.com/news/health/memory-loss-may-not-be-first-warning-sign-of-alzheimers-study",
+    "year": 2026,
+    "published": "2026-11-30",
+    "summary": "Forgetfulness is the best-known sign of Alzheimer's, but new work from Texas A&M Health suggests another mental skill may falter first. In animal models of the disease, researchers saw trouble adjusting to changing rules months before any measurable memory problems appeared. This skill, called cognitive flexibility, lets the brain learn new rules and respond to unfamiliar situations. The finding hints that tests of adaptability could someday help catch the disease earlier.",
+    "facts": [
+     "The animals struggled to adapt to changing rules months before their memory measurably declined.",
+     "Cognitive flexibility is the brain's ability to learn new rules and adjust behavior when circumstances shift.",
+     "The research comes from Texas A&M Health and was published in Nature Communications.",
+     "Earlier research found that highly active neurons produce larger amounts of amyloid-beta, a protein tied to Alzheimer's."
+    ],
+    "questions": [
+     "Why might adapting to change be more fragile than remembering facts in the earliest stage of disease?",
+     "How could everyday life tests of flexibility, rather than memory, change how we screen for dementia?",
+     "What are the limits of drawing conclusions about people from studies in animal models?"
+    ],
+    "related": [
+     {
+      "t": "Biochemistry of Alzheimer's disease",
+      "u": "https://en.wikipedia.org/wiki/Tau_hypothesis",
+      "k": "wiki"
+     },
+     {
+      "t": "Neurobiological pathways to Alzheimer's disease: Amyloid-beta, TAU protein or both?",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5618972/",
+      "k": "sci"
+     },
+     {
+      "t": "Scientists discover mysterious 'lonely' brain waves linked to memory loss (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261101010556.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Alzheimer's disease",
+      "u": "https://en.wikipedia.org/wiki/Alzheimer's_disease",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
+   "article": {
+    "title": "Exclusive: China dominates battery graphite, but this startup could break the monopoly",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/18/china-dominates-battery-graphite-but-this-startup-could-break-the-monopoly/",
+    "year": 2026,
+    "published": "2026-11-19",
+    "summary": "Graphite forms the anode of a lithium-ion battery, the part that holds the charge, and Chinese companies control almost all of its supply. Molten Industries is a five-year-old startup that has opened a new factory in Oakland. It says the factory will make graphite at a cost comparable to Chinese graphite once tariffs are included. Its process heats methane without oxygen so the molecule splits into carbon and hydrogen. The carbon is then refined for battery makers.",
+    "facts": [
+     "The company's technology began in a Silicon Valley garage.",
+     "Heating methane (CH4) with no oxygen breaks each molecule into one carbon atom and four hydrogen atoms.",
+     "The first output is about enough graphite for roughly 4,300 electric vehicles, and most of it goes to undisclosed customers testing it in their cells.",
+     "If it scaled up, the company claims the hydrogen byproduct could supply around a third of US hydrogen demand."
+    ],
+    "questions": [
+     "Is it better to make battery materials from natural gas, or does this just move the dependence on fossil fuels somewhere else?",
+     "Why might a country care about owning the supply chain for a humble material like graphite?",
+     "What other everyday materials could be made as a useful byproduct of making something else?"
+    ],
+    "related": [
+     {
+      "t": "Form Energy (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Form_Energy",
+      "k": "wiki"
+     },
+     {
+      "t": "Graphitic Energy starts up turquoise hydrogen pilot (C&EN)",
+      "u": "https://cen.acs.org/articles/103/web/2025/03/Graphitic-Energy-starts-turquoise-hydrogen-pilot.html",
+      "k": "sci"
+     },
+     {
+      "t": "Low-Carbon Hydrogen Technologies: Methane Pyrolysis for Production of Low-Carbon Hydrogen and Solid Carbons",
+      "u": "https://www.intechopen.com/chapters/1232624",
+      "k": "sci"
+     },
+     {
+      "t": "Lithium Iron Phosphate - Battery Design",
+      "u": "https://www.batterydesign.net/chemistry/lithium-ion-chemistry/lithium-iron-phosphate/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Exclusive: After dodging death, battery startup Our Next Energy is now going public",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/11/16/after-dodging-death-battery-startup-our-next-energy-is-now-going-public/",
+    "year": 2026,
+    "published": "2026-11-17",
+    "summary": "Our Next Energy is a US battery startup that nearly collapsed and is now going public through a SPAC deal. The article describes how hard it is to run a battery company in the US, where policy has shifted back and forth and failures have outnumbered successes. The company's first design combined two chemistries in one pack, a durable one for everyday use and an energy-dense one for long road trips. It has since moved into grid storage, rail and defense, partly because customers there will buy from China if the price is low enough.",
+    "facts": [
+     "The company's first design paired lithium iron phosphate (LFP) with a manganese-rich chemistry, each doing the job it suits best.",
+     "The manganese-rich chemistry is energy-dense but more fragile, so it was meant for long, infrequent trips.",
+     "The company has built a hybrid locomotive that runs on a 2.8 megawatt-hour battery.",
+     "A battery that gives the diesel engine a faster start, like a car's stop-start system, is another of its products."
+    ],
+    "questions": [
+     "Why do you think safe, cheap chemistries like LFP are winning the grid storage market?",
+     "What are the trade-offs of putting two different battery chemistries in one product?",
+     "How much should a promising scientific idea depend on government policy to become a business?"
+    ],
+    "related": [
+     {
+      "t": "Nyobolt (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Nyobolt",
+      "k": "wiki"
+     },
+     {
+      "t": "Lithium Iron Phosphate - an overview (ScienceDirect Topics)",
+      "u": "https://www.sciencedirect.com/topics/engineering/lithium-iron-phosphate",
+      "k": "sci"
+     },
+     {
+      "t": "Lithium Iron Phosphate - Battery Design",
+      "u": "https://www.batterydesign.net/chemistry/lithium-ion-chemistry/lithium-iron-phosphate/",
+      "k": "sci"
+     },
+     {
+      "t": "Hydrogen-iron flow batteries: How Elestor's tech works (Energy-Storage.News)",
+      "u": "https://www.energy-storage.news/elestor-hydrogen-iron-flow-battery/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "quantum",
+   "name": "Quantum Physics",
+   "desc": "The rules of the very small",
+   "color": "#06b6d4",
+   "article": {
+    "title": "A clever new experiment with light solves a decades-old mystery about how some materials carry perfect electricity",
+    "outlet": "Earth.com",
+    "url": "https://www.earth.com/science/a-clever-new-experiment-with-light-solves-a-decades-old-mystery-about-how-some-materials-carry-perfect-electricity/",
+    "year": 2026,
+    "published": "2026-11-18",
+    "summary": "A team at INRS in Qu\u00e9bec used a pulse of light to briefly switch off superconductivity in a copper-based material. When that happened, a strange rival quantum state appeared, and it faded as superconductivity came back. The result suggests the two states compete with each other rather than one growing out of the other. That gives new evidence in a long-running debate about how these materials carry electricity with no energy loss.",
+    "facts": [
+     "The researchers briefly knocked out a superconductor's perfect current flow using nothing but light.",
+     "A mysterious quantum state popped up while superconductivity was suppressed, then faded as it returned.",
+     "They used a technique called TR-ARPES, which tracks rapid changes in a material's electrons.",
+     "For the first time, a temporary pseudogap induced by light was directly observed."
+    ],
+    "questions": [
+     "Why might it matter whether two quantum states compete with each other or one grows out of the other?",
+     "What everyday technologies could change if we fully understood copper-based superconductors?",
+     "How does using a light pulse to \"switch off\" a property help scientists understand how a material works?"
+    ],
+    "related": [
+     {
+      "t": "Quantum materials",
+      "u": "https://en.wikipedia.org/wiki/Quantum_materials",
+      "k": "wiki"
+     },
+     {
+      "t": "Scientists Use Light to Reveal the Hidden Workings of Superconductors (Rutgers)",
+      "u": "https://www.rutgers.edu/news/scientists-use-light-reveal-hidden-workings-superconductors",
+      "k": "sci"
+     },
+     {
+      "t": "Scientists Shine New Light on One of the Greatest Mysteries in Modern Physics",
+      "u": "https://scitechdaily.com/scientists-shine-new-light-on-one-of-the-greatest-mysteries-in-modern-physics/",
+      "k": "sci"
+     },
+     {
+      "t": "News Archive - Quantum Science & Engineering (Cornell University)",
+      "u": "https://quantum.cornell.edu/news/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Elusive p-wave magnetic state observed in simple metal, could advance quantum tech",
+    "outlet": "Interesting Engineering",
+    "url": "https://interestingengineering.com/science/elusive-p-wave-magnetic-state-observed",
+    "year": 2026,
+    "published": "2026-11-21",
+    "summary": "An international team from 19 institutions found experimental evidence of p-wave magnetism in europium silicide, a chemically simple metal. They probed it with neutron scattering and spin-resolved spectroscopy. Theory says such magnets could show strong responses to electric current and unconventional superconducting states. The finding suggests a quantum material's behavior depends on its symmetry and magnetic order as well as its chemistry.",
+    "facts": [
+     "19 institutions around the world took part in the study.",
+     "The metal at the center, europium silicide, is chemically simple.",
+     "Researchers used neutron scattering and spin-resolved spectroscopy to find the magnetic state.",
+     "Theory predicts p-wave magnets could host unconventional superconducting states."
+    ],
+    "questions": [
+     "Why would a chemically simple material hosting an exotic magnetic state surprise physicists?",
+     "How might p-wave magnets change spintronics or superconductivity research?",
+     "What are the benefits and challenges of large, multi-institution collaborations in physics?"
+    ],
+    "related": [
+     {
+      "t": "Quantum materials",
+      "u": "https://en.wikipedia.org/wiki/Quantum_materials",
+      "k": "wiki"
+     },
+     {
+      "t": "Quantum (Penn State Materials Research Institute)",
+      "u": "https://www.mri.psu.edu/quantum-materials",
+      "k": "sci"
+     },
+     {
+      "t": "Xue Qikun",
+      "u": "https://en.wikipedia.org/wiki/Xue_Qikun",
+      "k": "wiki"
+     },
+     {
+      "t": "A material just one atom thick reveals a strange quantum secret (University of Osaka)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261115085554.htm",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "As mathematicians race to verify AI Riemann proof, a human proof emerges",
+    "outlet": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/updates/transformation/",
+    "year": 2026,
+    "published": "2026-11-20",
+    "summary": "An Anthropic mathematician, Levent Alp\u00f6ge, posted a short paper claiming that he and the Claude AI had proved the Riemann hypothesis, long seen as math's biggest open question. The news first spread through a cryptic tweet from another mathematician. Quanta tracks how researchers are racing to check the claim, and how a human-written proof has also appeared. It shows AI moving from helper to possible co-author in pure math.",
+    "facts": [
+     "Alp\u00f6ge says he got the result on Monday, November 16, and held it back for several days before sharing.",
+     "The claim first reached the public through a cryptic tweet, not a press release.",
+     "When Alp\u00f6ge asked Claude for a human-readable version, it produced more than 250,000 pages of text.",
+     "Helfgott's proof of the ternary Goldbach conjecture was also formally verified by computer, as of November 10."
+    ],
+    "questions": [
+     "If a proof is too long for any human to read, should we count it as understood?",
+     "How should mathematicians share credit between people and AI systems?",
+     "What kinds of checks would make you trust a result that no one can fully read?"
+    ],
+    "related": [
+     {
+      "t": "Quanta Magazine (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Quanta_Magazine",
+      "k": "wiki"
+     },
+     {
+      "t": "London Institute for Mathematical Sciences (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/London_Institute_for_Mathematical_Sciences",
+      "k": "wiki"
+     },
+     {
+      "t": "AI Proved the Quasi-Riemann Hypothesis. What Happens Now?",
+      "u": "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/",
+      "k": "sci"
+     },
+     {
+      "t": "Quanta Magazine Launches Weekly Dispatch To Cover How AI Is Changing Math (Simons Foundation)",
+      "u": "https://www.simonsfoundation.org/news/quanta-magazine-launches-weekly-dispatch-to-cover-how-ai-is-changing-math/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "New AI-driven chemistry discovery points the way to 'alien science'",
+    "outlet": "urgent.news (reporting TechCrunch)",
+    "url": "https://urgent.news/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
+    "year": 2026,
+    "published": "2026-12-01",
+    "summary": "Google and the company Molecule.one paired an AI system with an automated lab to find a commercially useful chemical reaction. The AI planned the experiments, and robotic equipment carried them out. Human chemists stepped in only to fix incompatibilities in the plan. The story suggests that self-driving labs could change how new drugs and materials are found.",
+    "facts": [
+     "The AI system, Gemini 4 Argon, worked with Molecule.one's Maria platform to plan the experiment.",
+     "The goal was to remove a single nitrogen atom from a molecule, a trick called skeletal editing.",
+     "The AI designed a one-pot experiment, where all the preparation and reactions happen in a single vessel to cut costs.",
+     "Of 384 AI-generated experiments, 37 succeeded, even though the original target wasn't reached."
+    ],
+    "questions": [
+     "What is lost, and what is gained, when robots run the experiments and AI chooses what to test?",
+     "Why might human chemists still be needed to spot problems in an AI's plan?",
+     "What does 'alien science' suggest about research directions people might never think of?"
+    ],
+    "related": [
+     {
+      "t": "London Institute for Mathematical Sciences (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/London_Institute_for_Mathematical_Sciences",
+      "k": "wiki"
+     },
+     {
+      "t": "Artificial Intelligence News -- ScienceDaily",
+      "u": "https://www.sciencedaily.com/news/computers_math/artificial_intelligence/",
+      "k": "sci"
+     },
+     {
+      "t": "AI is close to making real-world scientific discoveries on its own",
+      "u": "https://happeningnow.news/s/ai-is-close-to-making-real-world-scientific-discov-12568b45",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}
