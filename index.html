@@ -93,6 +93,15 @@ h1{font-family:"Space Grotesk",sans-serif;font-size:24px;margin:0;letter-spacing
 </div>
 
 <script>
+/* ---- View counter (GoatCounter). Put your GoatCounter site code here, e.g. "dailyspin" for dailyspin.goatcounter.com.
+   The nightly job only makes new stories if someone visited; otherwise it reuses the unviewed ones. ---- */
+const GOATCOUNTER_CODE = "";
+if (GOATCOUNTER_CODE && location.hostname !== "localhost"){
+  const s = document.createElement("script");
+  s.async = true; s.src = "https://gc.zgo.at/count.js";
+  s.dataset.goatcounter = "https://" + GOATCOUNTER_CODE + ".goatcounter.com/count";
+  document.head.appendChild(s);
+}
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl = u => /^https?:\/\//.test(String(u||"")) ? String(u) : "#";
