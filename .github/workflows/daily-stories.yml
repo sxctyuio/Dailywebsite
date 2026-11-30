@@ -30,6 +30,8 @@ jobs:
       - name: Find tomorrow's stories with Claude
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GOATCOUNTER_CODE: ${{ secrets.GOATCOUNTER_CODE }}     # optional: view check
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
         run: python scripts/make_stories.py ${{ github.event.inputs.date }}
 
       - name: Commit the new stories
