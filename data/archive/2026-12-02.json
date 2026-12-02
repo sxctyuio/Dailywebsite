@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-02",
+ "topics": [
+  {
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
+   "article": {
+    "title": "SA revives plans for R12.5bn undersea internet cable to Asia",
+    "outlet": "TimesLIVE",
+    "url": "https://www.timeslive.co.za/news/2026-11-30-sa-revives-plans-for-r125bn-undersea-internet-cable-to-asia/",
+    "year": 2026,
+    "published": "2026-12-01",
+    "summary": "South Africa's government has revived a proposed undersea internet cable linking the country directly to Singapore. The idea was first floated about ten years ago, and National Treasury now says it could cost more than R12.5 billion. The cable would follow an entirely undersea deep-ocean route, which is meant to give a resilient direct link to Asia. Supporters say it would add capacity as demand grows, while data remains expensive compared with local incomes.",
+    "facts": [
+     "The project, called SAEx, was first proposed a decade ago and is only now moving toward an investment decision.",
+     "The planned cable is about 11,750 km long and starts in Cape Town.",
+     "Besides Cape Town, it would also land at KuGompo City (East London) and Amanzimtoti on South Africa's coast.",
+     "Its 'all-wet' route is entirely under the sea, with no overland sections, and Singapore would act as a gateway for Asia-Pacific traffic."
+    ],
+    "questions": [
+     "Why might a country want its own direct cable to a distant hub rather than rely on existing shared routes?",
+     "If data stays expensive compared with local incomes, how much does adding cable capacity actually help ordinary people?",
+     "Who should pay for the internet's physical backbone: governments, private companies, or a mix of both?"
+    ],
+    "related": [
+     {
+      "t": "Submarine communications cable",
+      "u": "https://en.wikipedia.org/wiki/Submarine_communications_cable",
+      "k": "wiki"
+     },
+     {
+      "t": "SEACOM (African cable system)",
+      "u": "https://en.wikipedia.org/wiki/SEACOM_(African_cable_system)",
+      "k": "wiki"
+     },
+     {
+      "t": "Internet in Africa: A Quantitative Study of the Impact of Infrastructure Development (ACM IMC '26)",
+      "u": "https://dl.acm.org/doi/10.1145/3777912.3839834",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "WACS subsea cable returns online",
+    "outlet": "ITWeb Africa",
+    "url": "https://itweb.africa/article/wacs-subsea-cable-returns-online/lLn147mQ96Z7J6Aa",
+    "year": 2026,
+    "published": "2026-11-20",
+    "summary": "The West Africa Cable System, a key fibre link for Central and West Africa, is back in service after a fault. According to Congo Telecom, repair crews finished two days ahead of schedule after work at sea. Teams at the Matombi and Muanda landing stations supported the repair ship. The story shows how much everyday internet access, data exchange and digital services depend on a few physical cables and the crews who maintain them.",
+    "facts": [
+     "The cable was recommissioned on 16 November, two days before the 18 November target.",
+     "A repair vessel was due to reach the fault site on 11 November to begin physical restoration.",
+     "Landing stations at Matombi and Muanda backed the crews working at sea.",
+     "WACS is a roughly 14,500 km line linking Portugal to Africa's west coast, according to an earlier Rest of World report."
+    ],
+    "questions": [
+     "Why do such long cables still break, and what can be done to make repairs faster?",
+     "What should happen to internet traffic when a major cable fails, and who decides where it is rerouted?",
+     "How would you explain to a friend that 'the cloud' depends on ships and landing stations?"
+    ],
+    "related": [
+     {
+      "t": "2024 Internet outage in Africa",
+      "u": "https://en.wikipedia.org/wiki/2024_Internet_outage_in_Africa",
+      "k": "wiki"
+     },
+     {
+      "t": "2Africa",
+      "u": "https://en.wikipedia.org/wiki/2Africa",
+      "k": "wiki"
+     },
+     {
+      "t": "Beyond IXP Counts: Is Africa's Internet Exchange Ecosystem Growing Deeper? (Internet Society Pulse)",
+      "u": "https://pulse.internetsociety.org/en/blog/2026/11/beyond-ixp-counts-is-africas-internet-exchange-ecosystem-growing-deeper/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "'Electron Tesla valve' shows how electrons can flow like a fluid",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-11-electron-tesla-valve-electrons-fluid.html",
+    "year": 2026,
+    "published": "2026-12-01",
+    "summary": "Russian physicists took inspiration from a fluid valve that Nikola Tesla designed more than a century ago. They built an electronic version and found evidence that electrons can move together like a thick, syrupy liquid. The shape of the channel alone lets electrons pass much more easily one way than the other. The team hopes this could lead to electronic devices built on fluid-dynamics principles.",
+    "facts": [
+     "The device is an electronic copy of a fluid valve designed by Nikola Tesla over a hundred years ago.",
+     "A Soviet physicist, Radii Gurzhi, predicted back in 1963 that electrons could flow like a viscous fluid.",
+     "Electrons in the device flow far more easily in one direction than the other, purely because of the channel's geometry.",
+     "Earlier experiments had already seen fluid-like electron behaviour, such as vortices and smooth, pressure-driven flow, but the evidence was limited."
+    ],
+    "questions": [
+     "If electrons can behave like a fluid, what everyday fluid ideas (pressure, viscosity, vortices) might help us design better electronics?",
+     "Why might the shape of a channel, rather than any moving parts, be enough to make flow go more easily in one direction?",
+     "How much experimental evidence do you think scientists need before accepting a decades-old prediction like Gurzhi's?"
+    ],
+    "related": [
+     {
+      "t": "Upstream contamination (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Upstream_contamination",
+      "k": "wiki"
+     },
+     {
+      "t": "Two-dimensional quantum turbulence (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Two-dimensional_quantum_turbulence",
+      "k": "wiki"
+     },
+     {
+      "t": "Quanta Magazine: Fluid dynamics articles",
+      "u": "https://www.quantamagazine.org/tag/fluid-dynamics/",
+      "k": "sci"
+     },
+     {
+      "t": "MIT Physicists Created a Perfect Fluid and Captured the Sound",
+      "u": "https://scitechdaily.com/mit-physicists-created-a-perfect-fluid-and-captured-the-sound-listen-here/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": null
+  },
+  {
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
+   "article": {
+    "title": "Why Many Game-Changing Gene Therapies are Still Out of Reach",
+    "outlet": "WHYY",
+    "url": "https://whyy.org/episodes/why-many-game-changing-gene-therapies-are-still-out-of-reach",
+    "year": 2026,
+    "published": "2026-11-28",
+    "summary": "This WHYY episode looks at the promise of gene therapy for rare diseases and what keeps it from reaching patients. It follows one determined couple who reshaped their lives to help develop a treatment for their son. The reporting covers the hard choice they faced once the therapy was ready: whether to put their medically fragile child through a risky experimental procedure. It also features a startup rooted in Pennsylvania's Amish and Mennonite communities, and a gene-therapy CEO reflecting on a death in an early trial.",
+    "facts": [
+     "The Cockayne syndrome boy in the story, Riaan, became the first child given an experimental gene therapy for the condition in April 2026.",
+     "The episode profiles a biotech startup that grew out of Pennsylvania's Amish and Mennonite communities.",
+     "A gene-therapy CEO in the episode talks about lessons from the 1999 death of 18-year-old trial participant Jesse Gelsinger.",
+     "The central dilemma was not only how to make the therapy but whether to use it once it existed, given how risky an experimental procedure is for a very fragile child."
+    ],
+    "questions": [
+     "When parents with no scientific background drive the development of a treatment, what should that mean for how we think of 'citizen scientists'?",
+     "How should families, doctors and regulators weigh a small chance of more time against the risks of an experimental procedure?",
+     "If gene therapies work but remain out of reach, who should be responsible for making them scalable and affordable?"
+    ],
+    "related": [
+     {
+      "t": "Ren Pedersen (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Ren_Pedersen",
+      "k": "wiki"
+     },
+     {
+      "t": "Mayo Clinic researchers report early results from therapy designed for a single patient with rare genetic form of ALS",
+      "u": "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-researchers-report-early-results-from-therapy-designed-for-a-single-patient-with-rare-genetic-form-of-als/",
+      "k": "sci"
+     },
+     {
+      "t": "The CIRCULAR model: citizen science initiated clinical and mechanistic research in atrial fibrillation",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/42052009/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "A Groundbreaking Huntington's Treatment May Be On The Horizon",
+    "outlet": "Forbes",
+    "url": "https://www.forbes.com/sites/juergeneckhardt/2026/11/23/a-groundbreaking-huntingtons-treatment-may-be-on-the-horizon/",
+    "year": 2026,
+    "published": "2026-11-24",
+    "summary": "Forbes looks at an experimental gene therapy for Huntington's disease, a condition that has long defeated attempts to find a treatment that changes its course. Early results from a small trial gave the first real glimmer of hope. A four-year update in September 2026 got a mixed reaction from investors. Experts also question whether the trial's design will satisfy the FDA, and they point to other approaches that are being tested.",
+    "facts": [
+     "The early-stage trial behind the therapy enrolled only 29 patients.",
+     "Huntington's disease is estimated to affect about 40,000 people in the US.",
+     "Instead of a sham surgery group, the investigators compared treated patients with untreated patients drawn from a database of patient records called Enroll-HD.",
+     "A phase 3 trial of a different Huntington's drug, votoplam, is already underway."
+    ],
+    "questions": [
+     "Is a comparison group built from existing records a fair substitute for a sham-surgery control in a trial?",
+     "Should treatments that slow a disease be tested earlier in its course, or combined with other therapies?",
+     "How should patients and investors interpret a mixed update on a long-awaited therapy?"
+    ],
+    "related": [
+     {
+      "t": "RECOVERY Trial (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/RECOVERY_Trial",
+      "k": "wiki"
+     },
+     {
+      "t": "Finding hope in a lung cancer clinical trial - Fred Hutch",
+      "u": "https://www.fredhutch.org/en/news/center-news/2026/11/genetic-testing.html",
+      "k": "sci"
+     },
+     {
+      "t": "Eleven clinical trials that will shape medicine in 2026 - Nature Medicine",
+      "u": "https://www.nature.com/articles/s41591-025-04083-x",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "A UNLV lab made an autonomous car. Now, they explore the technology's limits.",
+    "outlet": "Las Vegas Review-Journal",
+    "url": "https://www.reviewjournal.com/local/education/a-unlv-lab-made-an-autonomous-car-now-they-explore-the-technologys-limits-3920136/",
+    "year": 2026,
+    "published": "2026-11-29",
+    "summary": "Students in UNLV's Real Time Intelligent Systems Lab spent about five years turning an ordinary 2018 Lincoln MKZ sedan into a self-driving car. The car drives using a mix of pre-made maps and maps it builds as it goes. A graduate student now runs the lab's simulations, which let the team test and tweak the car's machine-learning code without risking anyone's safety. The story shows how a university lab, not just a big company, can study what this technology can and can't do. The Review-Journal page doesn't show a clear publication date. I used Nov. 28, taken from a secondary summary, so the exact day is uncertain. The lab's drive on campus was photographed on Nov. 10, 2026.",
+    "facts": [
+     "The self-driving car began as a stock 2018 Lincoln MKZ sedan and took students roughly five years to convert.",
+     "According to a summary of the story, the car can pinpoint its position on the road to within about one centimeter.",
+     "It is limited to low speeds on local roads around campus, and a human emergency driver is always on board.",
+     "Simulation lets the team test self-driving code and adjust its machine learning without any risk of injury."
+    ],
+    "questions": [
+     "What can a university lab learn from building one self-driving car that a large company might miss?",
+     "Why might researchers test an autonomous car in simulation first, and what could a simulation fail to capture?",
+     "Would you ride in a car that always keeps a human emergency driver on board? Why or why not?"
+    ],
+    "related": [
+     {
+      "t": "Self-driving car (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
+      "k": "wiki"
+     },
+     {
+      "t": "Should self-driving vehicles have to pass a driving test? (University of Windsor)",
+      "u": "https://www.uwindsor.ca/news/2026-11-03/should-self-driving-vehicles-have-pass-driving-test-uwindsor-researcher-aims-find-out",
+      "k": "sci"
+     },
+     {
+      "t": "Get ready to share the road with smarter self-driving cars (University of South Carolina)",
+      "u": "https://www.sc.edu/study/colleges_schools/engineering_and_computing/news_events/news/2026/wang_research_smarter_self_driving_cars.php",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Driverless cars and digital twins need more than 5G, researchers find",
+    "outlet": "Tech Xplore",
+    "url": "https://techxplore.com/news/2026-11-driverless-cars-digital-twins-5g.html",
+    "year": 2026,
+    "published": "2026-12-01",
+    "summary": "Researchers at the University of Glasgow and Heriot-Watt University found that ordinary traffic can seriously disrupt the 5G signals that future driverless systems would rely on. They modeled cars, vans, trucks and buses moving at 10 to 70 mph. Vehicles can block signals, which could delay sensor data or push cars back onto slower 4G networks. The team also found that mounting roadside 5G units higher can reduce these blockages. The work was done for TransiT, a UK research hub that uses digital twins to find the cheapest and fastest ways to cut transport emissions.",
+    "facts": [
+     "Everyday cars and trucks can block the 5G signals that smart transport systems need.",
+     "The researchers modeled vehicles traveling at 10 to 70 miles per hour (16 to 113 km/h).",
+     "Signal problems could delay sensor data or force vehicles onto slower 4G networks.",
+     "Raising the height of roadside 5G units can reduce blockages."
+    ],
+    "questions": [
+     "If a driverless car loses its network connection, what should it do?",
+     "How could a digital twin of a city's traffic help planners, and what could go wrong with it?",
+     "Should roads be redesigned for self-driving vehicles, or should the vehicles adapt to existing roads?"
+    ],
+    "related": [
+     {
+      "t": "Self-driving car (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_cars",
+      "k": "wiki"
+     },
+     {
+      "t": "Driverless cars are on the rise \u2013 now we know why they crash (King's College London)",
+      "u": "https://www.kcl.ac.uk/news/driverless-cars-are-on-the-rise-now-we-know-why-they-crash",
+      "k": "sci"
+     },
+     {
+      "t": "Driving down the cost of self-driving cars (University of Oklahoma)",
+      "u": "https://www.ou.edu/news/articles/2026/September/driving-down-cost-self-driving-cars",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}
