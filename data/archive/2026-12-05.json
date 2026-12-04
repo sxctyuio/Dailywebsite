@@ -1,0 +1,322 @@
+{
+ "date": "2026-12-05",
+ "topics": [
+  {
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
+   "article": {
+    "title": "Sleep disorder linked to tenfold Parkinson's, dementia risk, but coffee may lower it",
+    "outlet": "South China Morning Post",
+    "url": "https://scmp.com/news/hong-kong/health-environment/article/3376718/sleep-disorder-linked-10-fold-parkinsons-dementia-risk-coffee-may-lower-it",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "A Chinese University of Hong Kong team followed people with isolated REM sleep behaviour disorder, a condition in which sleepers physically act out their dreams. They found these patients were nearly ten times more likely than people without the disorder to develop Parkinson's disease or dementia. A separate study of about 500 patients found that coffee drinking had the strongest link to lower risk of these diseases. The findings suggest that odd sleep behaviour can be an early warning sign of brain degeneration, years before other symptoms appear.",
+    "facts": [
+     "Nearly 80 percent of the patients with this sleep disorder developed a neurodegenerative disease within 13 years.",
+     "The researchers describe it as the first prospective matched cohort study comparing patients with healthy non-patients on this risk.",
+     "Patients' motor and cognitive function did not decline at a steady rate.",
+     "A separate CUHK team projects Hong Kong's dementia cases will rise from 180,000 in 2026 to 240,000 in 2036."
+    ],
+    "questions": [
+     "If acting out dreams can signal brain disease years ahead, how should people and doctors treat unusual sleep behaviour?",
+     "Coffee drinking was linked to lower risk, but the study is observational. How would you test whether coffee actually protects the brain?",
+     "How might ageing populations in Asian cities change the way health systems prepare for dementia?"
+    ],
+    "related": [
+     {
+      "t": "Rapid eye movement sleep behavior disorder",
+      "u": "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep_behavior_disorder",
+      "k": "wiki"
+     },
+     {
+      "t": "REM Sleep Behavior Disorder (RBD) - American Brain Foundation",
+      "u": "https://www.americanbrainfoundation.org/diseases/rbd/",
+      "k": "sci"
+     },
+     {
+      "t": "REM Sleep Behavior Disorder - Sleep Foundation",
+      "u": "https://www.sleepfoundation.org/parasomnias/rem-sleep-behavior-disorder",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Normal-looking sleep can mask memory problems, study suggests",
+    "outlet": "Medical Xpress",
+    "url": "https://medicalxpress.com/news/2026-11-mask-memory-problems.html",
+    "year": 2026,
+    "published": "2026-11-09",
+    "summary": "A mouse study in the journal Neuron looked at how sleep helps lock in new memories. It found a small group of hippocampal cells that become especially active during non-REM sleep. Silencing them left sleep patterns looking normal on standard measures, yet the mice formed memories less well. The cells could become a genetic target for studying circuits involved in cognitive disorders.",
+    "facts": [
+     "Silencing the cells during non-REM sleep reduced memory-linked ripples and weakened memory consolidation.",
+     "Standard sleep-wake patterns and broad brain waves looked the same in both groups of mice.",
+     "Silencing the same cells during wakefulness or REM sleep did not cause the memory deficit.",
+     "Falling acetylcholine levels during non-REM sleep release these neurons from inhibition, and a similar cell population appears in human brain data."
+    ],
+    "questions": [
+     "If sleep can look normal while memory consolidation fails, what does 'good sleep' really mean?",
+     "What would it take to show that the same cells matter in people and not only in mice?",
+     "Why might the brain keep specific cells active only during certain sleep stages?"
+    ],
+    "related": [
+     {
+      "t": "Glymphatic system",
+      "u": "https://en.wikipedia.org/wiki/Glymphatic_system",
+      "k": "wiki"
+     },
+     {
+      "t": "Sleep-sensitive neurons mediate consolidation (Nature Reviews Neuroscience)",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/42972120/",
+      "k": "sci"
+     },
+     {
+      "t": "A primer on sleep neuroscience for psychiatry",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12913715/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
+   "article": {
+    "title": "Starting HPV shots earlier could protect more kids from cancer",
+    "outlet": "Science News",
+    "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "A new JAMA study looked at more than 62,000 children to see whether the age at which HPV shots begin affects whether kids finish the series. Children who started at age 9 or 10 were much more likely to finish both doses by age 13 than children who started at 11 or 12. The two-dose series helps prevent cervical, anal and other cancers, but fewer teens get it than other routine adolescent vaccines. The finding suggests that a small change in timing could protect more kids.",
+    "facts": [
+     "The study followed more than 62,000 pediatric patients.",
+     "62 percent of children who began at age 9 or 10 had finished the series by age 13.",
+     "Only 45 percent of children who began at age 11 or 12 had finished by age 13.",
+     "The HPV vaccine protects both boys and girls, but fewer kids get it than other routine adolescent vaccines."
+    ],
+    "questions": [
+     "Why might starting a vaccine series a couple of years earlier lead to more families finishing it?",
+     "How should doctors and schools talk with parents about a vaccine that prevents cancer years later?",
+     "What other health habits or treatments might work better if we changed when we start them?"
+    ],
+    "related": [
+     {
+      "t": "Vaccine (history of vaccines)",
+      "u": "https://en.wikipedia.org/wiki/History_of_vaccines",
+      "k": "wiki"
+     },
+     {
+      "t": "New research highlights strong benefits of HPV vaccines beyond cervical cancer (CIDRAP, University of Minnesota)",
+      "u": "https://www.cidrap.umn.edu/human-papillomavirus-hpv/new-research-highlights-strong-benefits-hpv-vaccines-beyond-cervical",
+      "k": "sci"
+     },
+     {
+      "t": "A brief history of vaccination (WHO)",
+      "u": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+    "year": 2026,
+    "published": "2026-11-29",
+    "summary": "Uganda has started the first African clinical trial of an mRNA vaccine against the Bundibugyo strain of Ebola. That strain is behind a deadly outbreak in the neighbouring Democratic Republic of the Congo. The trial is run by the Uganda Virus Research Institute with Moderna. It is the second trial of this vaccine and the first to test it in children aged 1 year and older.",
+    "facts": [
+     "Bundibugyo is a less common Ebola strain than the one behind most past outbreaks.",
+     "Moderna began the first human trial of this vaccine in Canada in August, in adults aged 18 to 65.",
+     "The Ugandan trial aims to enrol 224 volunteers.",
+     "It will be the first to check the vaccine's safety and immune response in children."
+    ],
+    "questions": [
+     "Why is it important to test vaccines in the countries where an outbreak is happening?",
+     "Why are children often left out of early vaccine trials, and what risks does that create?",
+     "How might mRNA technology change how fast we can respond to rare outbreaks?"
+    ],
+    "related": [
+     {
+      "t": "Vaccine (Simple English Wikipedia)",
+      "u": "https://simple.wikipedia.org/wiki/Vaccine",
+      "k": "wiki"
+     },
+     {
+      "t": "Research Roundup: Ebola Bundibugyo vaccine trial, HIV vaccine research, Virus-fighting mosquitoes (Global Health Technologies Coalition)",
+      "u": "https://www.ghtcoalition.org/blog/research-roundup-11-30-26",
+      "k": "sci"
+     },
+     {
+      "t": "The history of vaccination (European Union vaccination info)",
+      "u": "https://vaccination-info.europa.eu/en/node/251",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "For The First Time, Physicists Have Observed Light Reflecting Backward in Time",
+    "outlet": "ScienceAlert",
+    "url": "https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "Light normally bounces off surfaces, and that is how we see the world. Physicists at the Technion in Israel have now made a light wave reverse its motion without any surface, by changing the material it travels through everywhere at once. The researchers stress that time itself isn't reversed. Only the motion of the wave flips. The trick relied on an extremely thin film made by collaborators at Penn State and an ultra-short laser flash.",
+    "facts": [
+     "The reflecting material was a film of cadmium oxide with a little indium added, only about 3 micrometers thick, which is far thinner than a human hair.",
+     "A laser flash had to change the material's refractive index by more than 0.6 in about 7 femtoseconds, roughly half of one oscillation of the infrared light.",
+     "Air has a refractive index of about 1, water about 1.33 and ordinary glass about 1.5, so the change needed was larger than the jump from air to glass.",
+     "Unlike ordinary mirror reflection, this time-reflection keeps the handedness of the light's polarization."
+    ],
+    "questions": [
+     "If a wave can reflect off a change in time rather than a change in place, what does that tell us about what a 'mirror' really is?",
+     "Why do you think time-reflection has been shown for sound and water waves long before it was shown for light?",
+     "What everyday technologies might benefit from controlling light by changing a material's properties extremely quickly?"
+    ],
+    "related": [
+     {
+      "t": "Physicists make light travel backward in time for the first time",
+      "u": "https://universemagazine.com/en/physicists-make-light-travel-backward-in-time-for-the-first-time",
+      "k": "sci"
+     },
+     {
+      "t": "2026 in science",
+      "u": "https://en.wikipedia.org/wiki/2026_in_science",
+      "k": "wiki"
+     },
+     {
+      "t": "Nature Volume 650 Issue 8103: A manner of squeaking",
+      "u": "https://www.nature.com/nature/volumes/650/issues/8103",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Sound intuition: How the brain uses familiar sound patterns to make sense of unseen events",
+    "outlet": "Phys.org (MIT)",
+    "url": "https://phys.org/news/2026-12-intuition-brain-familiar-patterns-unseen.html",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "MIT researchers in Josh McDermott's lab studied how people work out what happened just by listening to an object being dropped, tapped or scraped. They surveyed people about sounds they had recently heard, then measured how more than 400 everyday objects vibrate when struck. Listeners were less accurate when simulated sounds strayed from the acoustic patterns of real objects. This suggests our brains carry built-in knowledge of how impacts and vibrations work.",
+    "facts": [
+     "The team picked over 400 everyday objects based on survey answers about things people had recently heard dropped, struck, tapped or scraped.",
+     "An impact's sound can be predicted from two measurements: the force of the hit and the object's impulse response, meaning how it vibrates afterward.",
+     "Listeners got worse at judging simulated sounds that departed from the acoustic patterns of real objects.",
+     "The study was published in PNAS, and the team plans to look next at bouncing and rolling sounds and how hearing combines with vision."
+    ],
+    "questions": [
+     "What sounds in your day could you identify without seeing their source, and what clues do you think you use?",
+     "How might this research help design more realistic sound in video games, films or virtual reality?",
+     "Why might the brain learn the physics of vibration without us ever studying it formally?"
+    ],
+    "related": [
+     {
+      "t": "Sound intuition (MIT News)",
+      "u": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+      "k": "sci"
+     },
+     {
+      "t": "2026 in science",
+      "u": "https://en.wikipedia.org/wiki/2026_in_science",
+      "k": "wiki"
+     },
+     {
+      "t": "Nature Volume 650 Issue 8103: A manner of squeaking",
+      "u": "https://www.nature.com/nature/volumes/650/issues/8103",
+      "k": "sci"
+     },
+     {
+      "t": "How long does it take to get last liquid drops from kitchen containers?",
+      "u": "https://phys.org/news/2026-03-liquid-kitchen-physicists.html",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Brazil's Election Flooded With AI Fakes",
+    "outlet": "The Rio Times",
+    "url": "https://www.riotimesonline.com/brazil-election-ai-deepfakes-lupa-vigia-study/",
+    "year": 2026,
+    "published": "2026-11-29",
+    "summary": "Brazilian fact-checkers at Ag\u00eancia Lupa ran a project called VigIA. It monitored seven digital platforms every day during the 2026 election campaign and published its final report on 27 November. It found thousands of AI-made political posts, and many were unlabelled deepfakes. The number of fakes grew sharply during the runoff. The study shows how AI-generated media is testing democracies, and Brazil is one of the most closely watched cases in South America.",
+    "facts": [
+     "The VigIA project checked seven digital platforms every single day of the campaign.",
+     "It logged 2,563 AI-made items on social networks, roughly one new post every 40 minutes.",
+     "Of those items, 1,145 were deepfakes, which is nearly 45%.",
+     "Brazil banned deepfakes in electoral campaigns in 2024, yet the fakes still spread widely."
+    ],
+    "questions": [
+     "If a deepfake spreads faster than fact-checkers can debunk it, what responsibility should platforms, governments and voters each carry?",
+     "Is requiring AI labels realistic when many fakes are posted without any disclosure? What else might work?",
+     "What can countries in South America and elsewhere learn from Brazil's 2026 election experience before their own votes?"
+    ],
+    "related": [
+     {
+      "t": "2026 in artificial intelligence",
+      "u": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence",
+      "k": "wiki"
+     },
+     {
+      "t": "Brazil \u2013 Oxford Blavatnik School Tech and Justice research",
+      "u": "https://www.techandjustice.bsg.ox.ac.uk/research/brazil",
+      "k": "sci"
+     },
+     {
+      "t": "Latin America Makes Progress in Data Governance for Ethical and Inclusive Artificial Intelligence (UNESCO)",
+      "u": "https://www.unesco.org/en/articles/latin-america-makes-progress-data-governance-ethical-and-inclusive-artificial-intelligence",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "More people are using ChatGPT and Gemini for mental health. Research finds it linked to greater depressive and anxiety symptoms",
+    "outlet": "Digital Trends",
+    "url": "https://www.digitaltrends.com/computing/ai-chatbots-mental-health-depression-anxiety-study/",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "A new survey study of young adults in the US links using AI chatbots for mental health support with greater depression and anxiety symptoms. The same users were also more likely to turn to friends and family for help. The study can't show cause and effect. People who are already struggling may simply be more likely to try a chatbot. The article also points to separate research from India that found safety problems in nearly two-thirds of the mental health chatbot apps it tested.",
+    "facts": [
+     "A survey of 1,500 US young adults found 34% had used a chatbot for mental health at some point, and 27% had done so in the past month.",
+     "Researchers in Bengaluru tested 48 mental health chatbot apps, and 31 had at least one safety concern.",
+     "More than half of those apps failed to reliably spot suicidal thoughts.",
+     "Chatbot use was linked with more help-seeking from friends and family, not less."
+    ],
+    "questions": [
+     "Should chatbots that offer emotional support be regulated like health products? Why or why not?",
+     "If people with more distress are the ones turning to chatbots, how should researchers tell whether the chatbots help or harm?",
+     "What safeguards would make you trust an AI tool during a personal crisis?"
+    ],
+    "related": [
+     {
+      "t": "AI Security Institute",
+      "u": "https://en.wikipedia.org/wiki/AI_Security_Institute",
+      "k": "wiki"
+     },
+     {
+      "t": "AI Chatbots Often Give Unsafe or Incomplete Advice to Survivors of Tech-Enabled Abuse (NYU Tandon)",
+      "u": "https://engineering.nyu.edu/news/ai-chatbots-often-give-unsafe-or-incomplete-advice-survivors-tech-enabled-abuse-study-finds",
+      "k": "sci"
+     },
+     {
+      "t": "Dan Hendrycks",
+      "u": "https://en.wikipedia.org/wiki/Dan_Hendrycks",
+      "k": "wiki"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,250 +1,240 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-05",
  "topics": [
-  {
-   "id": "quantum",
-   "name": "Quantum Physics",
-   "desc": "The rules of the very small",
-   "color": "#06b6d4",
-   "article": {
-    "title": "Method Cuts Quantum Error Rate More Than 100-Fold in Simulations",
-    "outlet": "The Quantum Insider",
-    "url": "https://thequantuminsider.com/2026/12/01/method-cuts-quantum-error-rate-more-than-100-fold-in-simulations/",
-    "year": 2026,
-    "published": "2026-12-02",
-    "summary": "Qubits are so fragile that quantum computers must constantly find and fix errors while they run. Researchers at MIT and Northeastern borrowed a decoding technique from wireless communications and adapted it for a family of error-correcting schemes called quantum Tanner codes. In simulations, errors that slipped past correction dropped by more than 100 times compared with a standard method. The team now hopes to build a dedicated chip to run the decoder and to test it on other kinds of codes.",
-    "facts": [
-     "The decoding idea was first developed for wireless communications, not for quantum machines.",
-     "Quantum error correction spreads one piece of information across many physical qubits to form a single 'logical' qubit.",
-     "The simulated codes each held 10 logical qubits, built from either 200 or 250 physical qubits.",
-     "Speed matters because the computer has to keep reading a stream of error signals while it is still calculating."
-    ],
-    "questions": [
-     "Why might an idea from phone and Wi-Fi engineering turn out to help quantum computers?",
-     "If it takes hundreds of physical qubits to protect just 10 logical ones, what does that say about how far we are from useful quantum computers?",
-     "Does a result that only shows up in simulations count as real progress? What would you want to see next?"
-    ],
-    "related": [
-     {
-      "t": "Quantum computing (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Quantum_computing",
-      "k": "wiki"
-     },
-     {
-      "t": "Qubit (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Qubit",
-      "k": "wiki"
-     },
-     {
-      "t": "New study improves error correction in quantum systems (MIT News)",
-      "u": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
-      "k": "sci"
-     },
-     {
-      "t": "Researchers develop faster laser cooling for quantum computers (Cornell Chronicle)",
-      "u": "https://news.cornell.edu/stories/2026/11/researchers-develop-faster-laser-cooling-quantum-computers",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Quantum ingenuity can sidestep limits of conventional chips\u2014while using commercially accessible components",
-    "outlet": "Phys.org",
-    "url": "https://phys.org/news/2026-11-quantum-ingenuity-sidestep-limits-conventional.html",
-    "year": 2026,
-    "published": "2026-11-25",
-    "summary": "Avik Dutt, an engineer at the University of Maryland, designs quantum chips that manipulate single particles of light. His lab builds them with methods close to those used for ordinary processor chips. That means existing factories that make chips for phones and cars could also make light-based quantum devices. Graduate student Sashank Sridhar explains the lab's trick of using internal control to mimic many dimensions in a simple system. One application is sensing gases at concentrations that regular instruments can't detect.",
-    "facts": [
-     "The chips are designed to work with photons, which are packets of light, at the quantum level.",
-     "The lab's designs resemble the chips in today's computer processors.",
-     "The same factories that make electronics for cars and phones could in principle make these quantum chips.",
-     "Each extra 'dimension' the system simulates lets the same physical structure carry more information."
-    ],
-    "questions": [
-     "What are the advantages of building quantum technology that can be made in existing chip factories?",
-     "How might a graduate student's fresh idea change a field that is still taking shape?",
-     "Where would you use a sensor that can detect gases at levels ordinary instruments miss?"
-    ],
-    "related": [
-     {
-      "t": "Qubit (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Qubit",
-      "k": "wiki"
-     },
-     {
-      "t": "Research advances quantum computing that harnesses speed of light (Purdue University)",
-      "u": "https://www.purdue.edu/newsroom/2026/Q4/research-advances-quantum-computing-that-harnesses-speed-of-light/",
-      "k": "sci"
-     },
-     {
-      "t": "Quantum computing (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Quantum_computing",
-      "k": "wiki"
-     }
-    ]
-   }
-  },
   {
    "id": "neuroscience",
    "name": "Neuroscience",
    "desc": "The brain and nervous system",
    "color": "#c084fc",
    "article": {
-    "title": "A neural 'volume control' may help the brain tell similar smells apart",
-    "outlet": "Phys.org",
-    "url": "https://phys.org/news/2026-12-neural-volume-brain-similar.html",
+    "title": "Sleep disorder linked to tenfold Parkinson's, dementia risk, but coffee may lower it",
+    "outlet": "South China Morning Post",
+    "url": "https://scmp.com/news/hong-kong/health-environment/article/3376718/sleep-disorder-linked-10-fold-parkinsons-dementia-risk-coffee-may-lower-it",
     "year": 2026,
-    "published": "2026-12-03",
-    "summary": "Many odors are chemically alike, so they first set off very similar activity in the brain. A European-led team studied mice to see how the brain separates them. They focused on the olfactory bulb, the first smell-processing hub, where signals from the nose arrive before moving on. The bulb seems to turn the strength of individual signal channels up or down, which makes different smells easier to tell apart. It is not yet known whether the same mechanism works in humans.",
+    "published": "2026-12-04",
+    "summary": "A Chinese University of Hong Kong team followed people with isolated REM sleep behaviour disorder, a condition in which sleepers physically act out their dreams. They found these patients were nearly ten times more likely than people without the disorder to develop Parkinson's disease or dementia. A separate study of about 500 patients found that coffee drinking had the strongest link to lower risk of these diseases. The findings suggest that odd sleep behaviour can be an early warning sign of brain degeneration, years before other symptoms appear.",
     "facts": [
-     "The work brought together researchers from the Francis Crick Institute in London, University College London and the University of Bonn.",
-     "The team compares the brain's trick to a volume knob that adjusts individual channels.",
-     "Mice were exposed to 47 different odors while neuron activity was recorded.",
-     "The experiments were done in mice, and researchers still have to test whether human smell works the same way."
+     "Nearly 80 percent of the patients with this sleep disorder developed a neurodegenerative disease within 13 years.",
+     "The researchers describe it as the first prospective matched cohort study comparing patients with healthy non-patients on this risk.",
+     "Patients' motor and cognitive function did not decline at a steady rate.",
+     "A separate CUHK team projects Hong Kong's dementia cases will rise from 180,000 in 2026 to 240,000 in 2036."
     ],
     "questions": [
-     "Why might it be useful for the brain to exaggerate small differences between similar signals rather than pass them along unchanged?",
-     "If this mechanism works in people, how might it change the way we think about losing or retraining the sense of smell?",
-     "What other senses might use a similar 'gain control' to separate look-alike inputs?"
+     "If acting out dreams can signal brain disease years ahead, how should people and doctors treat unusual sleep behaviour?",
+     "Coffee drinking was linked to lower risk, but the study is observational. How would you test whether coffee actually protects the brain?",
+     "How might ageing populations in Asian cities change the way health systems prepare for dementia?"
     ],
     "related": [
      {
-      "t": "Sense of smell",
-      "u": "https://en.wikipedia.org/wiki/Sense_of_smell",
+      "t": "Rapid eye movement sleep behavior disorder",
+      "u": "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep_behavior_disorder",
       "k": "wiki"
      },
      {
-      "t": "Spotlight on our senses (Karolinska Institutet)",
-      "u": "https://ki.se/en/research/popular-science-and-dialogue/spotlight-on/spotlight-on-our-senses",
+      "t": "REM Sleep Behavior Disorder (RBD) - American Brain Foundation",
+      "u": "https://www.americanbrainfoundation.org/diseases/rbd/",
       "k": "sci"
      },
      {
-      "t": "People describe smells in strikingly similar ways regardless of language",
-      "u": "https://phys.org/news/2026-12-people-similar-ways-language.html",
-      "k": "sci"
-     },
-     {
-      "t": "Brain scans reveal where taste and smell become flavor",
-      "u": "https://www.sciencenews.org/article/brain-scans-flavor-insula-taste-smell",
+      "t": "REM Sleep Behavior Disorder - Sleep Foundation",
+      "u": "https://www.sleepfoundation.org/parasomnias/rem-sleep-behavior-disorder",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Scientists challenge a Nobel Prize-winning theory of how we hear",
-    "outlet": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+    "title": "Normal-looking sleep can mask memory problems, study suggests",
+    "outlet": "Medical Xpress",
+    "url": "https://medicalxpress.com/news/2026-11-mask-memory-problems.html",
     "year": 2026,
-    "published": "2026-12-02",
-    "summary": "New experiments suggest the inner ear handles low-frequency sound in a more complex way than a long-standing, Nobel-winning theory predicts. Low-frequency sounds make widely separated parts of the cochlea vibrate in sync. The finding could change how cochlear implants are designed, so that they imitate natural hearing more richly. The work was led by Oregon Health & Science University, with collaborators including Link\u00f6ping University in Sweden.",
+    "published": "2026-11-09",
+    "summary": "A mouse study in the journal Neuron looked at how sleep helps lock in new memories. It found a small group of hippocampal cells that become especially active during non-REM sleep. Silencing them left sleep patterns looking normal on standard measures, yet the mice formed memories less well. The cells could become a genetic target for studying circuits involved in cognitive disorders.",
     "facts": [
-     "The study was published in Science Advances and included researchers from Link\u00f6ping University in Sweden.",
-     "Low-frequency sounds set off synchronized vibrations in distant regions of the inner ear.",
-     "Today's cochlear implants rely on the idea that sound pitch is mapped to a place in the ear.",
-     "One researcher said the brain may be able to tell frequencies apart without relying on a place map."
+     "Silencing the cells during non-REM sleep reduced memory-linked ripples and weakened memory consolidation.",
+     "Standard sleep-wake patterns and broad brain waves looked the same in both groups of mice.",
+     "Silencing the same cells during wakefulness or REM sleep did not cause the memory deficit.",
+     "Falling acetylcholine levels during non-REM sleep release these neurons from inhibition, and a similar cell population appears in human brain data."
     ],
     "questions": [
-     "How can a famous, well-supported theory still turn out to be incomplete, and how should scientists treat such discoveries?",
-     "How might better cochlear implants change daily life for people with hearing loss, especially in noisy places?",
-     "What does it mean for the brain to separate sounds without a simple map of the ear?"
+     "If sleep can look normal while memory consolidation fails, what does 'good sleep' really mean?",
+     "What would it take to show that the same cells matter in people and not only in mice?",
+     "Why might the brain keep specific cells active only during certain sleep stages?"
     ],
     "related": [
      {
-      "t": "Sense",
-      "u": "https://en.wikipedia.org/wiki/Sense",
+      "t": "Glymphatic system",
+      "u": "https://en.wikipedia.org/wiki/Glymphatic_system",
       "k": "wiki"
      },
      {
-      "t": "Sensory system (ScienceDaily reference)",
-      "u": "https://www.sciencedaily.com/terms/sensory_system.htm",
+      "t": "Sleep-sensitive neurons mediate consolidation (Nature Reviews Neuroscience)",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/42972120/",
       "k": "sci"
      },
      {
-      "t": "Hearing Loss Sharpens Peripheral Vision by Quieting Visual Cortex Neurons",
-      "u": "https://neurosciencenews.com/hearing-loss-visual-cortex-neurons-32369/",
-      "k": "sci"
-     },
-     {
-      "t": "New Study Challenges Hearing Theory, Could Improve Cochlear Implants",
-      "u": "https://www.world-today-news.com/new-study-challenges-hearing-theory-could-improve-cochlear-implants/",
+      "t": "A primer on sleep neuroscience for psychiatry",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12913715/",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "psychology",
-   "name": "Psychology",
-   "desc": "Mind and behavior",
-   "color": "#f472b6",
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
    "article": {
-    "title": "New Study Looks At Children's Social And Emotional Development As A Result Of The Pandemic",
-    "outlet": "Theravive",
-    "url": "https://www.theravive.com/today/post/new-study-looks-at-children-s-social-and-emotional-development-as-a-result-of-the-pandemic-0005171.aspx",
+    "title": "Starting HPV shots earlier could protect more kids from cancer",
+    "outlet": "Science News",
+    "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
     "year": 2026,
-    "published": "2026-12-02",
-    "summary": "A new study in the journal Child Development looks at how children's emotional and behavioural difficulties shifted during the pandemic. It also asks why some children were hit harder than others. The researchers focused on parenting before the pandemic, specifically how consistent parents were about expectations and limits, and how well they reassured kids while encouraging them to cope with challenges. The question was whether those habits changed how much pandemic disruption affected each child's development.",
+    "published": "2026-12-04",
+    "summary": "A new JAMA study looked at more than 62,000 children to see whether the age at which HPV shots begin affects whether kids finish the series. Children who started at age 9 or 10 were much more likely to finish both doses by age 13 than children who started at 11 or 12. The two-dose series helps prevent cervical, anal and other cancers, but fewer teens get it than other routine adolescent vaccines. The finding suggests that a small change in timing could protect more kids.",
     "facts": [
-     "The study asked whether parenting habits from before the pandemic shaped how children's development changed afterward.",
-     "The parenting traits examined were consistent limits and expectations, plus reassurance combined with encouragement to face challenges.",
-     "On average, children's emotional symptoms such as sadness and worry rose above what normal growing up would predict.",
-     "Researchers compared each child's change over time with an age-related trend, not just before-and-after snapshots."
+     "The study followed more than 62,000 pediatric patients.",
+     "62 percent of children who began at age 9 or 10 had finished the series by age 13.",
+     "Only 45 percent of children who began at age 11 or 12 had finished by age 13.",
+     "The HPV vaccine protects both boys and girls, but fewer kids get it than other routine adolescent vaccines."
     ],
     "questions": [
-     "Which everyday parenting habits do you think help children handle big disruptions, and why?",
-     "If parenting before a crisis shapes how children cope, what could schools or communities do to help families who lacked those supports?",
-     "How should we separate the effects of growing up from the effects of a major world event when studying kids?"
+     "Why might starting a vaccine series a couple of years earlier lead to more families finishing it?",
+     "How should doctors and schools talk with parents about a vaccine that prevents cancer years later?",
+     "What other health habits or treatments might work better if we changed when we start them?"
     ],
     "related": [
      {
-      "t": "Child Development advance articles (Oxford Academic)",
-      "u": "https://academic.oup.com/chidev/advance-articles",
+      "t": "Vaccine (history of vaccines)",
+      "u": "https://en.wikipedia.org/wiki/History_of_vaccines",
+      "k": "wiki"
+     },
+     {
+      "t": "New research highlights strong benefits of HPV vaccines beyond cervical cancer (CIDRAP, University of Minnesota)",
+      "u": "https://www.cidrap.umn.edu/human-papillomavirus-hpv/new-research-highlights-strong-benefits-hpv-vaccines-beyond-cervical",
       "k": "sci"
      },
      {
-      "t": "Articles on Child development (The Conversation)",
-      "u": "https://theconversation.com/topics/child-development-305",
-      "k": "sci"
-     },
-     {
-      "t": "Articles on Childhood development (The Conversation)",
-      "u": "https://theconversation.com/topics/childhood-development-310",
+      "t": "A brief history of vaccination (WHO)",
+      "u": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Babies' gut bacteria may hold early clues to language development",
-    "outlet": "Earth.com",
-    "url": "https://www.earth.com/lifestyle/babies-gut-bacteria-may-hold-early-clues-to-language-development/",
+    "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+    "outlet": "Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
     "year": 2026,
-    "published": "2026-12-03",
-    "summary": "Family hardship is strongly linked to how young children develop language and thinking skills. A new study suggests that bacteria in a baby's gut may explain part of that link. Instead of just listing which microbes were present, the scientists looked at what the microbes could do, scanning bacterial DNA for 56 groups of genes that can affect the nervous system. Babies with more butyrate-making genes tended to score better on thinking tests at ages two and three.",
+    "published": "2026-11-29",
+    "summary": "Uganda has started the first African clinical trial of an mRNA vaccine against the Bundibugyo strain of Ebola. That strain is behind a deadly outbreak in the neighbouring Democratic Republic of the Congo. The trial is run by the Uganda Virus Research Institute with Moderna. It is the second trial of this vaccine and the first to test it in children aged 1 year and older.",
     "facts": [
-     "The team searched bacterial DNA for 56 groups of genes involved in making or breaking down substances that can affect the nervous system.",
-     "In babies whose mothers faced greater hardship, gut bacteria had less capacity to make a molecule called SAM, which cells use to help control which genes are active.",
-     "Differences in SAM-making ability explained only a small part of the link between hardship and language scores.",
-     "Genes for making glutamate and SAM were already common in young babies and stayed common as the children grew."
+     "Bundibugyo is a less common Ebola strain than the one behind most past outbreaks.",
+     "Moderna began the first human trial of this vaccine in Canada in August, in adults aged 18 to 65.",
+     "The Ugandan trial aims to enrol 224 volunteers.",
+     "It will be the first to check the vaccine's safety and immune response in children."
     ],
     "questions": [
-     "If gut bacteria are only one small piece of the puzzle, what other factors might link family hardship to language development?",
-     "Would you want your baby screened for developmental risk using gut samples? What would be the benefits and the worries?",
-     "How should we weigh early-life findings like this against the idea that children's development can change a lot later on?"
+     "Why is it important to test vaccines in the countries where an outbreak is happening?",
+     "Why are children often left out of early vaccine trials, and what risks does that create?",
+     "How might mRNA technology change how fast we can respond to rare outbreaks?"
     ],
     "related": [
      {
-      "t": "New study maps how brain activity changes in the first years of life (SickKids)",
-      "u": "https://www.sickkids.ca/en/news/archive/2026/new-study-maps-how-brain-activity-changes-in-the-first-years-of-life/",
+      "t": "Vaccine (Simple English Wikipedia)",
+      "u": "https://simple.wikipedia.org/wiki/Vaccine",
+      "k": "wiki"
+     },
+     {
+      "t": "Research Roundup: Ebola Bundibugyo vaccine trial, HIV vaccine research, Virus-fighting mosquitoes (Global Health Technologies Coalition)",
+      "u": "https://www.ghtcoalition.org/blog/research-roundup-11-30-26",
       "k": "sci"
      },
      {
-      "t": "Baby's gut microbiome linked to language and cognitive skills in toddlerhood (Medical Xpress)",
-      "u": "https://medicalxpress.com/news/2026-12-baby-gut-microbiome-linked-language.html",
+      "t": "The history of vaccination (European Union vaccination info)",
+      "u": "https://vaccination-info.europa.eu/en/node/251",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "For The First Time, Physicists Have Observed Light Reflecting Backward in Time",
+    "outlet": "ScienceAlert",
+    "url": "https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "Light normally bounces off surfaces, and that is how we see the world. Physicists at the Technion in Israel have now made a light wave reverse its motion without any surface, by changing the material it travels through everywhere at once. The researchers stress that time itself isn't reversed. Only the motion of the wave flips. The trick relied on an extremely thin film made by collaborators at Penn State and an ultra-short laser flash.",
+    "facts": [
+     "The reflecting material was a film of cadmium oxide with a little indium added, only about 3 micrometers thick, which is far thinner than a human hair.",
+     "A laser flash had to change the material's refractive index by more than 0.6 in about 7 femtoseconds, roughly half of one oscillation of the infrared light.",
+     "Air has a refractive index of about 1, water about 1.33 and ordinary glass about 1.5, so the change needed was larger than the jump from air to glass.",
+     "Unlike ordinary mirror reflection, this time-reflection keeps the handedness of the light's polarization."
+    ],
+    "questions": [
+     "If a wave can reflect off a change in time rather than a change in place, what does that tell us about what a 'mirror' really is?",
+     "Why do you think time-reflection has been shown for sound and water waves long before it was shown for light?",
+     "What everyday technologies might benefit from controlling light by changing a material's properties extremely quickly?"
+    ],
+    "related": [
+     {
+      "t": "Physicists make light travel backward in time for the first time",
+      "u": "https://universemagazine.com/en/physicists-make-light-travel-backward-in-time-for-the-first-time",
       "k": "sci"
      },
      {
-      "t": "Articles on Early childhood development (The Conversation)",
-      "u": "https://theconversation.com/topics/early-childhood-development-35387",
+      "t": "2026 in science",
+      "u": "https://en.wikipedia.org/wiki/2026_in_science",
+      "k": "wiki"
+     },
+     {
+      "t": "Nature Volume 650 Issue 8103: A manner of squeaking",
+      "u": "https://www.nature.com/nature/volumes/650/issues/8103",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Sound intuition: How the brain uses familiar sound patterns to make sense of unseen events",
+    "outlet": "Phys.org (MIT)",
+    "url": "https://phys.org/news/2026-12-intuition-brain-familiar-patterns-unseen.html",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "MIT researchers in Josh McDermott's lab studied how people work out what happened just by listening to an object being dropped, tapped or scraped. They surveyed people about sounds they had recently heard, then measured how more than 400 everyday objects vibrate when struck. Listeners were less accurate when simulated sounds strayed from the acoustic patterns of real objects. This suggests our brains carry built-in knowledge of how impacts and vibrations work.",
+    "facts": [
+     "The team picked over 400 everyday objects based on survey answers about things people had recently heard dropped, struck, tapped or scraped.",
+     "An impact's sound can be predicted from two measurements: the force of the hit and the object's impulse response, meaning how it vibrates afterward.",
+     "Listeners got worse at judging simulated sounds that departed from the acoustic patterns of real objects.",
+     "The study was published in PNAS, and the team plans to look next at bouncing and rolling sounds and how hearing combines with vision."
+    ],
+    "questions": [
+     "What sounds in your day could you identify without seeing their source, and what clues do you think you use?",
+     "How might this research help design more realistic sound in video games, films or virtual reality?",
+     "Why might the brain learn the physics of vibration without us ever studying it formally?"
+    ],
+    "related": [
+     {
+      "t": "Sound intuition (MIT News)",
+      "u": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+      "k": "sci"
+     },
+     {
+      "t": "2026 in science",
+      "u": "https://en.wikipedia.org/wiki/2026_in_science",
+      "k": "wiki"
+     },
+     {
+      "t": "Nature Volume 650 Issue 8103: A manner of squeaking",
+      "u": "https://www.nature.com/nature/volumes/650/issues/8103",
+      "k": "sci"
+     },
+     {
+      "t": "How long does it take to get last liquid drops from kitchen containers?",
+      "u": "https://phys.org/news/2026-03-liquid-kitchen-physicists.html",
       "k": "sci"
      }
     ]
@@ -256,58 +246,58 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Fake AI Images Are Targeting Students and Teachers. Schools Aren't Prepared",
-    "outlet": "Education Week",
-    "url": "https://www.edweek.org/leadership/fake-ai-images-are-targeting-students-and-teachers-schools-arent-prepared/2026/11",
+    "title": "Brazil's Election Flooded With AI Fakes",
+    "outlet": "The Rio Times",
+    "url": "https://www.riotimesonline.com/brazil-election-ai-deepfakes-lupa-vigia-study/",
     "year": 2026,
-    "published": "2026-11-06",
-    "summary": "A new Education Week Research Center survey finds that deepfakes are spreading through schools faster than the policies meant to handle them. Free, easy-to-use AI tools let students make fake images or videos of classmates and teachers. Many educators haven't been trained to spot or respond to this content. Experts say schools need policies written specifically for deepfakes, and that prevention depends on students understanding the consequences.",
+    "published": "2026-11-29",
+    "summary": "Brazilian fact-checkers at Ag\u00eancia Lupa ran a project called VigIA. It monitored seven digital platforms every day during the 2026 election campaign and published its final report on 27 November. It found thousands of AI-made political posts, and many were unlabelled deepfakes. The number of fakes grew sharply during the runoff. The study shows how AI-generated media is testing democracies, and Brazil is one of the most closely watched cases in South America.",
     "facts": [
-     "The survey found that roughly one in three educators doesn't know whether their school has a policy on harmful AI-generated images and video.",
-     "Thirteen percent of the educators surveyed said they don't know what a deepfake is.",
-     "Another 22% said their school or district has no such policy at all.",
-     "Research cited in the coverage says one in four K-12 students know someone who was shown in a nonconsensual, sexually explicit deepfake."
+     "The VigIA project checked seven digital platforms every single day of the campaign.",
+     "It logged 2,563 AI-made items on social networks, roughly one new post every 40 minutes.",
+     "Of those items, 1,145 were deepfakes, which is nearly 45%.",
+     "Brazil banned deepfakes in electoral campaigns in 2024, yet the fakes still spread widely."
     ],
     "questions": [
-     "Who should be responsible for stopping deepfakes in schools: the school, parents, the app makers, or lawmakers?",
-     "Why might older cyberbullying rules fail to cover AI-made fake images, and what would a better rule look like?",
-     "How can schools teach students about consent and consequences without making them more curious about the tools?"
+     "If a deepfake spreads faster than fact-checkers can debunk it, what responsibility should platforms, governments and voters each carry?",
+     "Is requiring AI labels realistic when many fakes are posted without any disclosure? What else might work?",
+     "What can countries in South America and elsewhere learn from Brazil's 2026 election experience before their own votes?"
     ],
     "related": [
      {
-      "t": "Hany Farid Navigates the Rise of AI and Deepfakes in Education (UC Berkeley School of Information)",
-      "u": "https://www.ischool.berkeley.edu/news/2024/hany-farid-navigates-rise-ai-and-deepfakes-education",
-      "k": "sci"
-     },
-     {
-      "t": "Margaret Mitchell (scientist)",
-      "u": "https://en.wikipedia.org/wiki/Margaret_Mitchell_(scientist)",
+      "t": "2026 in artificial intelligence",
+      "u": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence",
       "k": "wiki"
      },
      {
-      "t": "AI overly affirms users asking for personal advice (Stanford News)",
-      "u": "https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research",
+      "t": "Brazil \u2013 Oxford Blavatnik School Tech and Justice research",
+      "u": "https://www.techandjustice.bsg.ox.ac.uk/research/brazil",
+      "k": "sci"
+     },
+     {
+      "t": "Latin America Makes Progress in Data Governance for Ethical and Inclusive Artificial Intelligence (UNESCO)",
+      "u": "https://www.unesco.org/en/articles/latin-america-makes-progress-data-governance-ethical-and-inclusive-artificial-intelligence",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Deepfakes, plagiarism addressed in proposed Cumberland schools AI policy",
-    "outlet": "Yahoo News (local news report)",
-    "url": "https://www.yahoo.com/news/us/articles/deepfakes-plagiarism-addressed-proposed-cumberland-100334010.html",
+    "title": "More people are using ChatGPT and Gemini for mental health. Research finds it linked to greater depressive and anxiety symptoms",
+    "outlet": "Digital Trends",
+    "url": "https://www.digitaltrends.com/computing/ai-chatbots-mental-health-depression-anxiety-study/",
     "year": 2026,
-    "published": "2026-11-21",
-    "summary": "Cumberland County Schools is weighing an update to its technology rules that would cover generative AI, deepfakes and student privacy. The proposed policy would apply to every district employee and student. It also sets limits on how staff may use AI tools with student information. The story shows how a local school system is dealing with AI ethics questions in practice.",
+    "published": "2026-12-03",
+    "summary": "A new survey study of young adults in the US links using AI chatbots for mental health support with greater depression and anxiety symptoms. The same users were also more likely to turn to friends and family for help. The study can't show cause and effect. People who are already struggling may simply be more likely to try a chatbot. The article also points to separate research from India that found safety problems in nearly two-thirds of the mental health chatbot apps it tested.",
     "facts": [
-     "The proposed policy would apply to all district employees and students.",
-     "Under it, staff couldn't put identifiable student information, such as names, addresses or photos, into AI tools without written parental permission.",
-     "The article explains deepfakes as AI-made or AI-altered photos, video or audio that look real.",
-     "The district describes generative AI as a tool that produces text, images, video and audio, and wants to use it in learning while setting limits."
+     "A survey of 1,500 US young adults found 34% had used a chatbot for mental health at some point, and 27% had done so in the past month.",
+     "Researchers in Bengaluru tested 48 mental health chatbot apps, and 31 had at least one safety concern.",
+     "More than half of those apps failed to reliably spot suicidal thoughts.",
+     "Chatbot use was linked with more help-seeking from friends and family, not less."
     ],
     "questions": [
-     "Is it fair to ask teachers to follow strict AI privacy rules when students use the same tools freely at home?",
-     "What should count as plagiarism when an AI helps write or edit an assignment?",
-     "How should a district balance the benefits of AI in the classroom against the risks to student privacy?"
+     "Should chatbots that offer emotional support be regulated like health products? Why or why not?",
+     "If people with more distress are the ones turning to chatbots, how should researchers tell whether the chatbots help or harm?",
+     "What safeguards would make you trust an AI tool during a personal crisis?"
     ],
     "related": [
      {
@@ -316,14 +306,14 @@
       "k": "wiki"
      },
      {
-      "t": "Center for AI Safety",
-      "u": "https://en.wikipedia.org/wiki/Center_for_AI_Safety",
-      "k": "wiki"
+      "t": "AI Chatbots Often Give Unsafe or Incomplete Advice to Survivors of Tech-Enabled Abuse (NYU Tandon)",
+      "u": "https://engineering.nyu.edu/news/ai-chatbots-often-give-unsafe-or-incomplete-advice-survivors-tech-enabled-abuse-study-finds",
+      "k": "sci"
      },
      {
-      "t": "Tipping Point: Researchers Warn of Harmful AI Shifts (George Washington University)",
-      "u": "https://gwtoday.gwu.edu/tipping-point-researchers-warn-harmful-ai-shifts",
-      "k": "sci"
+      "t": "Dan Hendrycks",
+      "u": "https://en.wikipedia.org/wiki/Dan_Hendrycks",
+      "k": "wiki"
      }
     ]
    }
