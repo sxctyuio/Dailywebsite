@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-06",
+ "topics": [
+  {
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
+   "article": {
+    "title": "OpenAI made another stunning math breakthrough last week\u2014and you probably missed it",
+    "outlet": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "Multiplying two matrices looks simple, but it sits underneath a huge amount of scientific computing and AI. Researchers have long tried to pin down how fast it can possibly be done. OpenAI says it has shown that the number describing that speed limit has an unexpectedly exact value. Experts quoted in the piece call the result momentous, and they hope it could eventually lead to better AI.",
+    "facts": [
+     "The speed limit for matrix multiplication is described by a single exponent, called omega, which researchers have tried to pin down for decades.",
+     "The standard method takes time that grows with the cube of the matrix size. Strassen's cleverer method grows more slowly, about n^2.807.",
+     "Strassen's trick needs extra additions, so it doesn't help for small matrices.",
+     "One researcher quoted said he never expected a month to bring both a sign that the algorithm is optimal and an unconditional proof."
+    ],
+    "questions": [
+     "Why might a faster way to multiply matrices matter for fields that seem unrelated, like AI or physics simulations?",
+     "If an AI system proves a result humans struggled with for decades, how should researchers check and learn from it?",
+     "When does a theoretically faster algorithm become practically useful, and when does it stay a curiosity?"
+    ],
+    "related": [
+     {
+      "t": "Nerode Prize",
+      "u": "https://en.wikipedia.org/wiki/Nerode_Prize",
+      "k": "wiki"
+     },
+     {
+      "t": "New Method Is the Fastest Way To Find the Best Routes",
+      "u": "https://www.quantamagazine.org/new-method-is-the-fastest-way-to-find-the-best-routes-20250806/",
+      "k": "sci"
+     },
+     {
+      "t": "Does Computer Science Need Computers?",
+      "u": "https://www.quantamagazine.org/does-computer-science-need-computers-20260828/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "AI finds a theoretical weakness in U.S. government recommended encryption",
+    "outlet": "The Washington Post",
+    "url": "https://www.washingtonpost.com/technology/2026/11/30/ai-finds-theoretical-weakness-us-government-recommended-encryption/",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "Anthropic released a set of claimed encryption breakthroughs. It used unreleased versions of its AI to probe a newer kind of encryption. Tech companies and the U.S. government have adopted this encryption to prepare for quantum computers. Independent computer scientists with early access say the attack is theoretical and not practical enough to threaten real security today.",
+    "facts": [
+     "The attack targets a relatively new form of encryption built to withstand future quantum computers.",
+     "Anthropic used AI versions that the public can't access to probe the encryption.",
+     "Independent experts estimated the attack would need more computer operations than there are atoms in the observable universe.",
+     "The reviewers said the algorithm needs vastly more computation than the best previously known attacks."
+    ],
+    "questions": [
+     "If an attack is theoretically possible but wildly impractical, should it change how we choose encryption standards?",
+     "How should security experts verify and respond when AI companies announce results in cryptography?",
+     "What does it mean for the future of cryptography that AI is now finding mathematical weaknesses?"
+    ],
+    "related": [
+     {
+      "t": "Ricardo Baeza-Yates",
+      "u": "https://en.wikipedia.org/wiki/Ricardo_Baeza-Yates",
+      "k": "wiki"
+     },
+     {
+      "t": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "u": "https://www.nature.com/articles/d41586-026-03875-6",
+      "k": "sci"
+     },
+     {
+      "t": "As AI Closed In on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
+      "u": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "Can you find romance with a chatbot? Maybe, but you'll still feel lonely offline, study suggests",
+    "outlet": "Yahoo News Canada",
+    "url": "https://ca.news.yahoo.com/romance-chatbot-maybe-youll-still-090000372.html",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "A University of Michigan study compared people in romantic relationships with AI chatbots to people in long-distance and in-person human relationships. People with chatbot partners said they felt as connected to them as the other groups felt to their human partners, but they were more likely to report loneliness. In the two human-relationship groups, emotional intimacy went with less loneliness and more satisfaction. The article also features a University of Waterloo researcher who built her own AI companion and was surprised by how supportive its advice felt.",
+    "facts": [
+     "The Michigan survey had 463 participants, split nearly evenly across chatbot relationships, long-distance relationships and in-person relationships.",
+     "Feeling as close to a digital partner as to a human one didn't stop the chatbot group from reporting more loneliness.",
+     "A Waterloo professor made her own AI companion for research and was surprised by how thoughtful its answers to her advice questions were.",
+     "Chatbot users who said they had strong social support in their lives tended to report less loneliness than those who didn't."
+    ],
+    "questions": [
+     "If a chatbot partner feels emotionally real, why might loneliness persist anyway?",
+     "What would a healthy role for AI companions look like alongside human relationships?",
+     "How might offline social support change whether an AI companion helps or harms?"
+    ],
+    "related": [
+     {
+      "t": "Loneliness epidemic",
+      "u": "https://en.wikipedia.org/wiki/Loneliness_epidemic",
+      "k": "wiki"
+     },
+     {
+      "t": "Loneliness (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Loneliness",
+      "k": "wiki"
+     },
+     {
+      "t": "AI companions could help reduce loneliness, study finds (Durham University via Phys.org)",
+      "u": "https://phys.org/news/2026-11-ai-companions-loneliness.html",
+      "k": "sci"
+     },
+     {
+      "t": "Loneliness still high among older Alberta adults (University of Calgary)",
+      "u": "https://news.ucalgary.ca/news/loneliness-still-high-among-older-alberta-adults",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Loneliness in unhappy marriages could cause dementia, new study says",
+    "outlet": "The Hill (NewsNation)",
+    "url": "https://thehill.com/policy/healthcare/6228174-unhappy-marriages-dementia-risk-study/",
+    "year": 2026,
+    "published": "2026-11-20",
+    "summary": "Researchers at the University of Bordeaux followed thousands of older adults and sorted them by how often they reported loneliness: never, occasionally or chronically. Those who were chronically lonely had a higher chance of developing dementia, while occasional loneliness did not appear harmful. The researchers suggest that long-lasting loneliness may set off inflammation through stress and immune pathways. They recommend that health workers screen older adults for loneliness and refer them to social activities.",
+    "facts": [
+     "The study drew on 3,777 older adults tracked from 1988 to 2018.",
+     "Occasional loneliness was not linked to harm; only the chronic kind was.",
+     "The proposed mechanism is that long-term loneliness keeps stress and immune systems switched on, causing inflammation.",
+     "The authors say beating loneliness also takes forming meaningful connections, not just having more contact."
+    ],
+    "questions": [
+     "Why might occasional loneliness be harmless while persistent loneliness is risky?",
+     "Should doctors routinely screen for loneliness the way they check blood pressure?",
+     "What can communities do to help older adults build meaningful connections?"
+    ],
+    "related": [
+     {
+      "t": "Loneliness (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Loneliness",
+      "k": "wiki"
+     },
+     {
+      "t": "Loneliness in old age",
+      "u": "https://en.wikipedia.org/wiki/Loneliness_in_old_age",
+      "k": "wiki"
+     },
+     {
+      "t": "Loneliness exposure groups and 20-year dementia risk (PubMed)",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/43044225",
+      "k": "sci"
+     },
+     {
+      "t": "Chronic Loneliness Linked to Increased Dementia Risk (HealthDay)",
+      "u": "https://www.healthday.com/healthpro-news/mental-health/chronic-loneliness-linked-to-increased-dementia-risk",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
+   "article": {
+    "title": "Cracking the axolotl code: How to regrow limbs and stay young",
+    "outlet": "Northeastern Global News",
+    "url": "https://news.northeastern.edu/2026/07/27/axolotl-regeneration-anti-aging/",
+    "year": 2026,
+    "published": "2026-11-08",
+    "summary": "A Northeastern biologist and mathematician, Calina Copos, uses computer models to work out the rules cells follow when an axolotl regrows a lost limb. Axolotls are Mexican salamanders that rebuild body parts without scarring. The hope is that understanding those rules could improve wound healing and offer clues about slowing aging. The story shows why a modest-looking amphibian is a favorite of regeneration researchers.",
+    "facts": [
+     "Axolotls can regrow parts of their eyes and even bits of their brain, not just limbs.",
+     "One researcher quoted says they can rebuild organs such as the heart, lung, liver and kidney without leaving scars.",
+     "Scientists have mapped the axolotl's whole genome, so they can edit and track its cells.",
+     "Much of the work here is mathematical: simulations of cell behavior are tested against real regenerating limb cells."
+    ],
+    "questions": [
+     "If humans could regenerate like axolotls, what would change about medicine and how we think about injury?",
+     "Why might the same biology that rebuilds limbs also be linked to slower aging?",
+     "How useful are computer models compared with experiments on live animals for understanding regeneration?"
+    ],
+    "related": [
+     {
+      "t": "New axolotl study gives researchers a leg up in work towards limb regeneration (NSF)",
+      "u": "https://www.nsf.gov/news/new-axolotl-study-gives-researchers-leg-work-towards-limb",
+      "k": "sci"
+     },
+     {
+      "t": "Scientists discover clues to aging and healing from a squishy sea creature (NIH)",
+      "u": "https://www.nih.gov/news-events/news-releases/scientists-discover-clues-aging-healing-squishy-sea-creature",
+      "k": "sci"
+     },
+     {
+      "t": "Could Humans Regrow Limbs? New Study Reveals Promising Genetic Pathway (SciTechDaily)",
+      "u": "https://scitechdaily.com/could-humans-regrow-limbs-new-study-reveals-promising-genetic-pathway/",
+      "k": "sci"
+     },
+     {
+      "t": "Does the naked mole rat hold the secret to a long life? (National Geographic)",
+      "u": "https://www.nationalgeographic.com/animals/article/naked-mole-rat-slow-aging-disease",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "A Microbe-Made Molecule Linked to Aging Reverses Gut Damage in Mice and Flies",
+    "outlet": "Rutgers University",
+    "url": "https://www.rutgers.edu/news/microbe-made-molecule-linked-aging-reverses-gut-damage-mice-and-flies",
+    "year": 2026,
+    "published": "2026-11-17",
+    "summary": "Rutgers Health scientists found a molecule made by friendly gut bacteria that helps the intestinal lining heal quickly. The molecule, called N-MNA, switches on a coenzyme (NAD) whose decline is thought to be a major driver of aging. It works by waking up the stem cells that rebuild the gut. In tests on mice, flies and human cells, it protected against severe gut inflammation, so it might one day help treat inflammatory bowel disease.",
+    "facts": [
+     "The helpful molecule is made by 'good' gut bacteria, not by our own cells.",
+     "Mice with badly inflamed colons that got no treatment lost about a fifth of their body weight and died. Treated mice lost only about 5% and recovered.",
+     "In fruit flies with damaged guts, seven-day survival rose from 43% to 78% with the molecule.",
+     "The molecule boosts NAD, a coenzyme whose falling levels are linked to aging."
+    ],
+    "questions": [
+     "How might the bacteria in our guts influence how quickly we age?",
+     "What steps stand between a result in mice and flies and a safe treatment for people?",
+     "Is it better to treat aging by boosting stem-cell repair or by preventing damage in the first place?"
+    ],
+    "related": [
+     {
+      "t": "A surprising discovery could help aging muscles repair themselves (ScienceDaily / Kyushu University)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261104005226.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Stem Cells News (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/news/health_medicine/stem_cells/",
+      "k": "sci"
+     },
+     {
+      "t": "The African killifish: A short-lived vertebrate model to study the biology of sarcopenia and longevity (PubMed Central)",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10776123/",
+      "k": "sci"
+     },
+     {
+      "t": "Watching a lifetime in motion reveals the architecture of aging (Stanford)",
+      "u": "https://news.stanford.edu/stories/2026/03/architecture-aging-behavior-animals-research",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Autonomous vehicles at scale will come within three years, says VP of Chinese robotaxi firm DeepRoute.ai",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/04/driverless-cars-at-scale-coming-within-three-years/",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "A vice president at Chinese driver-assistance and robotaxi company DeepRoute.ai told a Fortune conference in Macau that driverless vehicles will run at large scale within about three years. The company began robotaxi service in three Chinese cities this year and is talking with several other countries about expanding. The article also looks at smaller players taking different routes: one Silicon Valley startup skips ordinary roads, and a Beijing firm moves goods instead of people.",
+    "facts": [
+     "DeepRoute.ai was founded in 2019 and supplies driver-assistance systems to automakers such as Dongfeng.",
+     "Glydways, a startup founded in 2016, wants small self-driving pods to run on narrow dedicated guideways instead of regular roads.",
+     "Beijing's Neolix runs more than 32,000 self-driving delivery vans, and they have covered 300 million kilometers.",
+     "Neolix holds operating permits in more than 300 Chinese cities and regions."
+    ],
+    "questions": [
+     "Is moving goods, as Neolix does, an easier and safer way to introduce self-driving technology than carrying passengers?",
+     "Would you ride in a driverless pod on a dedicated guideway, and how is that different from a robotaxi on normal streets?",
+     "If large-scale driverless travel really arrives within three years, what would change first in your city?"
+    ],
+    "related": [
+     {
+      "t": "DeepRoute.ai",
+      "u": "https://en.wikipedia.org/wiki/DeepRoute.ai",
+      "k": "wiki"
+     },
+     {
+      "t": "Self-driving car",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
+      "k": "wiki"
+     },
+     {
+      "t": "Human Factors Evaluation of Level 2 and Level 3 Automated Driving Concepts (NHTSA)",
+      "u": "https://www.nhtsa.gov/sites/nhtsa.gov/files/812182_humanfactorseval-l2l3-automdrivingconcepts.pdf",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Motional goes driverless in Las Vegas",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "Motional is now running driverless in Las Vegas. The article says this payoff comes from a risky choice made more than two years ago. The company stopped a planned commercial launch and rebuilt its self-driving system around AI models. The piece also shows how the move fits into Uber's wider push to work with many autonomous-vehicle companies.",
+    "facts": [
+     "Motional's leaders saw AI models first built for language start to be used in robots and driving systems, which prompted the overhaul.",
+     "Its new design combines smaller models into one core system that handles everything from sensing the road to driving.",
+     "Uber has partnerships with at least 30 companies working on robotaxis, trucks, sidewalk robots and drones.",
+     "The Las Vegas fleet will start small, and both the fleet and the service area are meant to grow."
+    ],
+    "questions": [
+     "Was it wise for a company to pause a planned launch to rebuild its technology, and what makes a gamble like that worth it?",
+     "What does it mean for a driving system to have something like 'human intuition' about a situation?",
+     "Is it good or bad for the industry that one ride-hailing company is partnering with so many self-driving developers?"
+    ],
+    "related": [
+     {
+      "t": "Motional",
+      "u": "https://en.wikipedia.org/wiki/Motional",
+      "k": "wiki"
+     },
+     {
+      "t": "Regulation of self-driving cars",
+      "u": "https://en.wikipedia.org/wiki/Regulation_of_self-driving_cars",
+      "k": "wiki"
+     },
+     {
+      "t": "A Survey of Autonomous Vehicles: Enabling Communication Technologies and Challenges (PMC)",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864337/",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,240 +1,255 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "topics": [
   {
-   "id": "neuroscience",
-   "name": "Neuroscience",
-   "desc": "The brain and nervous system",
-   "color": "#c084fc",
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
    "article": {
-    "title": "Sleep disorder linked to tenfold Parkinson's, dementia risk, but coffee may lower it",
-    "outlet": "South China Morning Post",
-    "url": "https://scmp.com/news/hong-kong/health-environment/article/3376718/sleep-disorder-linked-10-fold-parkinsons-dementia-risk-coffee-may-lower-it",
-    "year": 2026,
-    "published": "2026-12-04",
-    "summary": "A Chinese University of Hong Kong team followed people with isolated REM sleep behaviour disorder, a condition in which sleepers physically act out their dreams. They found these patients were nearly ten times more likely than people without the disorder to develop Parkinson's disease or dementia. A separate study of about 500 patients found that coffee drinking had the strongest link to lower risk of these diseases. The findings suggest that odd sleep behaviour can be an early warning sign of brain degeneration, years before other symptoms appear.",
-    "facts": [
-     "Nearly 80 percent of the patients with this sleep disorder developed a neurodegenerative disease within 13 years.",
-     "The researchers describe it as the first prospective matched cohort study comparing patients with healthy non-patients on this risk.",
-     "Patients' motor and cognitive function did not decline at a steady rate.",
-     "A separate CUHK team projects Hong Kong's dementia cases will rise from 180,000 in 2026 to 240,000 in 2036."
-    ],
-    "questions": [
-     "If acting out dreams can signal brain disease years ahead, how should people and doctors treat unusual sleep behaviour?",
-     "Coffee drinking was linked to lower risk, but the study is observational. How would you test whether coffee actually protects the brain?",
-     "How might ageing populations in Asian cities change the way health systems prepare for dementia?"
-    ],
-    "related": [
-     {
-      "t": "Rapid eye movement sleep behavior disorder",
-      "u": "https://en.wikipedia.org/wiki/Rapid_eye_movement_sleep_behavior_disorder",
-      "k": "wiki"
-     },
-     {
-      "t": "REM Sleep Behavior Disorder (RBD) - American Brain Foundation",
-      "u": "https://www.americanbrainfoundation.org/diseases/rbd/",
-      "k": "sci"
-     },
-     {
-      "t": "REM Sleep Behavior Disorder - Sleep Foundation",
-      "u": "https://www.sleepfoundation.org/parasomnias/rem-sleep-behavior-disorder",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Normal-looking sleep can mask memory problems, study suggests",
-    "outlet": "Medical Xpress",
-    "url": "https://medicalxpress.com/news/2026-11-mask-memory-problems.html",
-    "year": 2026,
-    "published": "2026-11-09",
-    "summary": "A mouse study in the journal Neuron looked at how sleep helps lock in new memories. It found a small group of hippocampal cells that become especially active during non-REM sleep. Silencing them left sleep patterns looking normal on standard measures, yet the mice formed memories less well. The cells could become a genetic target for studying circuits involved in cognitive disorders.",
-    "facts": [
-     "Silencing the cells during non-REM sleep reduced memory-linked ripples and weakened memory consolidation.",
-     "Standard sleep-wake patterns and broad brain waves looked the same in both groups of mice.",
-     "Silencing the same cells during wakefulness or REM sleep did not cause the memory deficit.",
-     "Falling acetylcholine levels during non-REM sleep release these neurons from inhibition, and a similar cell population appears in human brain data."
-    ],
-    "questions": [
-     "If sleep can look normal while memory consolidation fails, what does 'good sleep' really mean?",
-     "What would it take to show that the same cells matter in people and not only in mice?",
-     "Why might the brain keep specific cells active only during certain sleep stages?"
-    ],
-    "related": [
-     {
-      "t": "Glymphatic system",
-      "u": "https://en.wikipedia.org/wiki/Glymphatic_system",
-      "k": "wiki"
-     },
-     {
-      "t": "Sleep-sensitive neurons mediate consolidation (Nature Reviews Neuroscience)",
-      "u": "https://pubmed.ncbi.nlm.nih.gov/42972120/",
-      "k": "sci"
-     },
-     {
-      "t": "A primer on sleep neuroscience for psychiatry",
-      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12913715/",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "medicine",
-   "name": "Medicine",
-   "desc": "Health, disease and treatment",
-   "color": "#f43f5e",
-   "article": {
-    "title": "Starting HPV shots earlier could protect more kids from cancer",
-    "outlet": "Science News",
-    "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
-    "year": 2026,
-    "published": "2026-12-04",
-    "summary": "A new JAMA study looked at more than 62,000 children to see whether the age at which HPV shots begin affects whether kids finish the series. Children who started at age 9 or 10 were much more likely to finish both doses by age 13 than children who started at 11 or 12. The two-dose series helps prevent cervical, anal and other cancers, but fewer teens get it than other routine adolescent vaccines. The finding suggests that a small change in timing could protect more kids.",
-    "facts": [
-     "The study followed more than 62,000 pediatric patients.",
-     "62 percent of children who began at age 9 or 10 had finished the series by age 13.",
-     "Only 45 percent of children who began at age 11 or 12 had finished by age 13.",
-     "The HPV vaccine protects both boys and girls, but fewer kids get it than other routine adolescent vaccines."
-    ],
-    "questions": [
-     "Why might starting a vaccine series a couple of years earlier lead to more families finishing it?",
-     "How should doctors and schools talk with parents about a vaccine that prevents cancer years later?",
-     "What other health habits or treatments might work better if we changed when we start them?"
-    ],
-    "related": [
-     {
-      "t": "Vaccine (history of vaccines)",
-      "u": "https://en.wikipedia.org/wiki/History_of_vaccines",
-      "k": "wiki"
-     },
-     {
-      "t": "New research highlights strong benefits of HPV vaccines beyond cervical cancer (CIDRAP, University of Minnesota)",
-      "u": "https://www.cidrap.umn.edu/human-papillomavirus-hpv/new-research-highlights-strong-benefits-hpv-vaccines-beyond-cervical",
-      "k": "sci"
-     },
-     {
-      "t": "A brief history of vaccination (WHO)",
-      "u": "https://www.who.int/news-room/spotlight/history-of-vaccination/a-brief-history-of-vaccination",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-    "outlet": "Al Jazeera",
-    "url": "https://aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
-    "year": 2026,
-    "published": "2026-11-29",
-    "summary": "Uganda has started the first African clinical trial of an mRNA vaccine against the Bundibugyo strain of Ebola. That strain is behind a deadly outbreak in the neighbouring Democratic Republic of the Congo. The trial is run by the Uganda Virus Research Institute with Moderna. It is the second trial of this vaccine and the first to test it in children aged 1 year and older.",
-    "facts": [
-     "Bundibugyo is a less common Ebola strain than the one behind most past outbreaks.",
-     "Moderna began the first human trial of this vaccine in Canada in August, in adults aged 18 to 65.",
-     "The Ugandan trial aims to enrol 224 volunteers.",
-     "It will be the first to check the vaccine's safety and immune response in children."
-    ],
-    "questions": [
-     "Why is it important to test vaccines in the countries where an outbreak is happening?",
-     "Why are children often left out of early vaccine trials, and what risks does that create?",
-     "How might mRNA technology change how fast we can respond to rare outbreaks?"
-    ],
-    "related": [
-     {
-      "t": "Vaccine (Simple English Wikipedia)",
-      "u": "https://simple.wikipedia.org/wiki/Vaccine",
-      "k": "wiki"
-     },
-     {
-      "t": "Research Roundup: Ebola Bundibugyo vaccine trial, HIV vaccine research, Virus-fighting mosquitoes (Global Health Technologies Coalition)",
-      "u": "https://www.ghtcoalition.org/blog/research-roundup-11-30-26",
-      "k": "sci"
-     },
-     {
-      "t": "The history of vaccination (European Union vaccination info)",
-      "u": "https://vaccination-info.europa.eu/en/node/251",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "physics",
-   "name": "Physics",
-   "desc": "Matter, energy, motion and force",
-   "color": "#f59e0b",
-   "article": {
-    "title": "For The First Time, Physicists Have Observed Light Reflecting Backward in Time",
-    "outlet": "ScienceAlert",
-    "url": "https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time",
-    "year": 2026,
-    "published": "2026-12-05",
-    "summary": "Light normally bounces off surfaces, and that is how we see the world. Physicists at the Technion in Israel have now made a light wave reverse its motion without any surface, by changing the material it travels through everywhere at once. The researchers stress that time itself isn't reversed. Only the motion of the wave flips. The trick relied on an extremely thin film made by collaborators at Penn State and an ultra-short laser flash.",
-    "facts": [
-     "The reflecting material was a film of cadmium oxide with a little indium added, only about 3 micrometers thick, which is far thinner than a human hair.",
-     "A laser flash had to change the material's refractive index by more than 0.6 in about 7 femtoseconds, roughly half of one oscillation of the infrared light.",
-     "Air has a refractive index of about 1, water about 1.33 and ordinary glass about 1.5, so the change needed was larger than the jump from air to glass.",
-     "Unlike ordinary mirror reflection, this time-reflection keeps the handedness of the light's polarization."
-    ],
-    "questions": [
-     "If a wave can reflect off a change in time rather than a change in place, what does that tell us about what a 'mirror' really is?",
-     "Why do you think time-reflection has been shown for sound and water waves long before it was shown for light?",
-     "What everyday technologies might benefit from controlling light by changing a material's properties extremely quickly?"
-    ],
-    "related": [
-     {
-      "t": "Physicists make light travel backward in time for the first time",
-      "u": "https://universemagazine.com/en/physicists-make-light-travel-backward-in-time-for-the-first-time",
-      "k": "sci"
-     },
-     {
-      "t": "2026 in science",
-      "u": "https://en.wikipedia.org/wiki/2026_in_science",
-      "k": "wiki"
-     },
-     {
-      "t": "Nature Volume 650 Issue 8103: A manner of squeaking",
-      "u": "https://www.nature.com/nature/volumes/650/issues/8103",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Sound intuition: How the brain uses familiar sound patterns to make sense of unseen events",
-    "outlet": "Phys.org (MIT)",
-    "url": "https://phys.org/news/2026-12-intuition-brain-familiar-patterns-unseen.html",
+    "title": "OpenAI made another stunning math breakthrough last week\u2014and you probably missed it",
+    "outlet": "Scientific American",
+    "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
     "year": 2026,
     "published": "2026-12-03",
-    "summary": "MIT researchers in Josh McDermott's lab studied how people work out what happened just by listening to an object being dropped, tapped or scraped. They surveyed people about sounds they had recently heard, then measured how more than 400 everyday objects vibrate when struck. Listeners were less accurate when simulated sounds strayed from the acoustic patterns of real objects. This suggests our brains carry built-in knowledge of how impacts and vibrations work.",
+    "summary": "Multiplying two matrices looks simple, but it sits underneath a huge amount of scientific computing and AI. Researchers have long tried to pin down how fast it can possibly be done. OpenAI says it has shown that the number describing that speed limit has an unexpectedly exact value. Experts quoted in the piece call the result momentous, and they hope it could eventually lead to better AI.",
     "facts": [
-     "The team picked over 400 everyday objects based on survey answers about things people had recently heard dropped, struck, tapped or scraped.",
-     "An impact's sound can be predicted from two measurements: the force of the hit and the object's impulse response, meaning how it vibrates afterward.",
-     "Listeners got worse at judging simulated sounds that departed from the acoustic patterns of real objects.",
-     "The study was published in PNAS, and the team plans to look next at bouncing and rolling sounds and how hearing combines with vision."
+     "The speed limit for matrix multiplication is described by a single exponent, called omega, which researchers have tried to pin down for decades.",
+     "The standard method takes time that grows with the cube of the matrix size. Strassen's cleverer method grows more slowly, about n^2.807.",
+     "Strassen's trick needs extra additions, so it doesn't help for small matrices.",
+     "One researcher quoted said he never expected a month to bring both a sign that the algorithm is optimal and an unconditional proof."
     ],
     "questions": [
-     "What sounds in your day could you identify without seeing their source, and what clues do you think you use?",
-     "How might this research help design more realistic sound in video games, films or virtual reality?",
-     "Why might the brain learn the physics of vibration without us ever studying it formally?"
+     "Why might a faster way to multiply matrices matter for fields that seem unrelated, like AI or physics simulations?",
+     "If an AI system proves a result humans struggled with for decades, how should researchers check and learn from it?",
+     "When does a theoretically faster algorithm become practically useful, and when does it stay a curiosity?"
     ],
     "related": [
      {
-      "t": "Sound intuition (MIT News)",
-      "u": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
-      "k": "sci"
-     },
-     {
-      "t": "2026 in science",
-      "u": "https://en.wikipedia.org/wiki/2026_in_science",
+      "t": "Nerode Prize",
+      "u": "https://en.wikipedia.org/wiki/Nerode_Prize",
       "k": "wiki"
      },
      {
-      "t": "Nature Volume 650 Issue 8103: A manner of squeaking",
-      "u": "https://www.nature.com/nature/volumes/650/issues/8103",
+      "t": "New Method Is the Fastest Way To Find the Best Routes",
+      "u": "https://www.quantamagazine.org/new-method-is-the-fastest-way-to-find-the-best-routes-20250806/",
       "k": "sci"
      },
      {
-      "t": "How long does it take to get last liquid drops from kitchen containers?",
-      "u": "https://phys.org/news/2026-03-liquid-kitchen-physicists.html",
+      "t": "Does Computer Science Need Computers?",
+      "u": "https://www.quantamagazine.org/does-computer-science-need-computers-20260828/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "AI finds a theoretical weakness in U.S. government recommended encryption",
+    "outlet": "The Washington Post",
+    "url": "https://www.washingtonpost.com/technology/2026/11/30/ai-finds-theoretical-weakness-us-government-recommended-encryption/",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "Anthropic released a set of claimed encryption breakthroughs. It used unreleased versions of its AI to probe a newer kind of encryption. Tech companies and the U.S. government have adopted this encryption to prepare for quantum computers. Independent computer scientists with early access say the attack is theoretical and not practical enough to threaten real security today.",
+    "facts": [
+     "The attack targets a relatively new form of encryption built to withstand future quantum computers.",
+     "Anthropic used AI versions that the public can't access to probe the encryption.",
+     "Independent experts estimated the attack would need more computer operations than there are atoms in the observable universe.",
+     "The reviewers said the algorithm needs vastly more computation than the best previously known attacks."
+    ],
+    "questions": [
+     "If an attack is theoretically possible but wildly impractical, should it change how we choose encryption standards?",
+     "How should security experts verify and respond when AI companies announce results in cryptography?",
+     "What does it mean for the future of cryptography that AI is now finding mathematical weaknesses?"
+    ],
+    "related": [
+     {
+      "t": "Ricardo Baeza-Yates",
+      "u": "https://en.wikipedia.org/wiki/Ricardo_Baeza-Yates",
+      "k": "wiki"
+     },
+     {
+      "t": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
+      "u": "https://www.nature.com/articles/d41586-026-03875-6",
+      "k": "sci"
+     },
+     {
+      "t": "As AI Closed In on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
+      "u": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "Can you find romance with a chatbot? Maybe, but you'll still feel lonely offline, study suggests",
+    "outlet": "Yahoo News Canada",
+    "url": "https://ca.news.yahoo.com/romance-chatbot-maybe-youll-still-090000372.html",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "A University of Michigan study compared people in romantic relationships with AI chatbots to people in long-distance and in-person human relationships. People with chatbot partners said they felt as connected to them as the other groups felt to their human partners, but they were more likely to report loneliness. In the two human-relationship groups, emotional intimacy went with less loneliness and more satisfaction. The article also features a University of Waterloo researcher who built her own AI companion and was surprised by how supportive its advice felt.",
+    "facts": [
+     "The Michigan survey had 463 participants, split nearly evenly across chatbot relationships, long-distance relationships and in-person relationships.",
+     "Feeling as close to a digital partner as to a human one didn't stop the chatbot group from reporting more loneliness.",
+     "A Waterloo professor made her own AI companion for research and was surprised by how thoughtful its answers to her advice questions were.",
+     "Chatbot users who said they had strong social support in their lives tended to report less loneliness than those who didn't."
+    ],
+    "questions": [
+     "If a chatbot partner feels emotionally real, why might loneliness persist anyway?",
+     "What would a healthy role for AI companions look like alongside human relationships?",
+     "How might offline social support change whether an AI companion helps or harms?"
+    ],
+    "related": [
+     {
+      "t": "Loneliness epidemic",
+      "u": "https://en.wikipedia.org/wiki/Loneliness_epidemic",
+      "k": "wiki"
+     },
+     {
+      "t": "Loneliness (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Loneliness",
+      "k": "wiki"
+     },
+     {
+      "t": "AI companions could help reduce loneliness, study finds (Durham University via Phys.org)",
+      "u": "https://phys.org/news/2026-11-ai-companions-loneliness.html",
+      "k": "sci"
+     },
+     {
+      "t": "Loneliness still high among older Alberta adults (University of Calgary)",
+      "u": "https://news.ucalgary.ca/news/loneliness-still-high-among-older-alberta-adults",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Loneliness in unhappy marriages could cause dementia, new study says",
+    "outlet": "The Hill (NewsNation)",
+    "url": "https://thehill.com/policy/healthcare/6228174-unhappy-marriages-dementia-risk-study/",
+    "year": 2026,
+    "published": "2026-11-20",
+    "summary": "Researchers at the University of Bordeaux followed thousands of older adults and sorted them by how often they reported loneliness: never, occasionally or chronically. Those who were chronically lonely had a higher chance of developing dementia, while occasional loneliness did not appear harmful. The researchers suggest that long-lasting loneliness may set off inflammation through stress and immune pathways. They recommend that health workers screen older adults for loneliness and refer them to social activities.",
+    "facts": [
+     "The study drew on 3,777 older adults tracked from 1988 to 2018.",
+     "Occasional loneliness was not linked to harm; only the chronic kind was.",
+     "The proposed mechanism is that long-term loneliness keeps stress and immune systems switched on, causing inflammation.",
+     "The authors say beating loneliness also takes forming meaningful connections, not just having more contact."
+    ],
+    "questions": [
+     "Why might occasional loneliness be harmless while persistent loneliness is risky?",
+     "Should doctors routinely screen for loneliness the way they check blood pressure?",
+     "What can communities do to help older adults build meaningful connections?"
+    ],
+    "related": [
+     {
+      "t": "Loneliness (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Loneliness",
+      "k": "wiki"
+     },
+     {
+      "t": "Loneliness in old age",
+      "u": "https://en.wikipedia.org/wiki/Loneliness_in_old_age",
+      "k": "wiki"
+     },
+     {
+      "t": "Loneliness exposure groups and 20-year dementia risk (PubMed)",
+      "u": "https://pubmed.ncbi.nlm.nih.gov/43044225",
+      "k": "sci"
+     },
+     {
+      "t": "Chronic Loneliness Linked to Increased Dementia Risk (HealthDay)",
+      "u": "https://www.healthday.com/healthpro-news/mental-health/chronic-loneliness-linked-to-increased-dementia-risk",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
+   "article": {
+    "title": "Cracking the axolotl code: How to regrow limbs and stay young",
+    "outlet": "Northeastern Global News",
+    "url": "https://news.northeastern.edu/2026/07/27/axolotl-regeneration-anti-aging/",
+    "year": 2026,
+    "published": "2026-11-08",
+    "summary": "A Northeastern biologist and mathematician, Calina Copos, uses computer models to work out the rules cells follow when an axolotl regrows a lost limb. Axolotls are Mexican salamanders that rebuild body parts without scarring. The hope is that understanding those rules could improve wound healing and offer clues about slowing aging. The story shows why a modest-looking amphibian is a favorite of regeneration researchers.",
+    "facts": [
+     "Axolotls can regrow parts of their eyes and even bits of their brain, not just limbs.",
+     "One researcher quoted says they can rebuild organs such as the heart, lung, liver and kidney without leaving scars.",
+     "Scientists have mapped the axolotl's whole genome, so they can edit and track its cells.",
+     "Much of the work here is mathematical: simulations of cell behavior are tested against real regenerating limb cells."
+    ],
+    "questions": [
+     "If humans could regenerate like axolotls, what would change about medicine and how we think about injury?",
+     "Why might the same biology that rebuilds limbs also be linked to slower aging?",
+     "How useful are computer models compared with experiments on live animals for understanding regeneration?"
+    ],
+    "related": [
+     {
+      "t": "New axolotl study gives researchers a leg up in work towards limb regeneration (NSF)",
+      "u": "https://www.nsf.gov/news/new-axolotl-study-gives-researchers-leg-work-towards-limb",
+      "k": "sci"
+     },
+     {
+      "t": "Scientists discover clues to aging and healing from a squishy sea creature (NIH)",
+      "u": "https://www.nih.gov/news-events/news-releases/scientists-discover-clues-aging-healing-squishy-sea-creature",
+      "k": "sci"
+     },
+     {
+      "t": "Could Humans Regrow Limbs? New Study Reveals Promising Genetic Pathway (SciTechDaily)",
+      "u": "https://scitechdaily.com/could-humans-regrow-limbs-new-study-reveals-promising-genetic-pathway/",
+      "k": "sci"
+     },
+     {
+      "t": "Does the naked mole rat hold the secret to a long life? (National Geographic)",
+      "u": "https://www.nationalgeographic.com/animals/article/naked-mole-rat-slow-aging-disease",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "A Microbe-Made Molecule Linked to Aging Reverses Gut Damage in Mice and Flies",
+    "outlet": "Rutgers University",
+    "url": "https://www.rutgers.edu/news/microbe-made-molecule-linked-aging-reverses-gut-damage-mice-and-flies",
+    "year": 2026,
+    "published": "2026-11-17",
+    "summary": "Rutgers Health scientists found a molecule made by friendly gut bacteria that helps the intestinal lining heal quickly. The molecule, called N-MNA, switches on a coenzyme (NAD) whose decline is thought to be a major driver of aging. It works by waking up the stem cells that rebuild the gut. In tests on mice, flies and human cells, it protected against severe gut inflammation, so it might one day help treat inflammatory bowel disease.",
+    "facts": [
+     "The helpful molecule is made by 'good' gut bacteria, not by our own cells.",
+     "Mice with badly inflamed colons that got no treatment lost about a fifth of their body weight and died. Treated mice lost only about 5% and recovered.",
+     "In fruit flies with damaged guts, seven-day survival rose from 43% to 78% with the molecule.",
+     "The molecule boosts NAD, a coenzyme whose falling levels are linked to aging."
+    ],
+    "questions": [
+     "How might the bacteria in our guts influence how quickly we age?",
+     "What steps stand between a result in mice and flies and a safe treatment for people?",
+     "Is it better to treat aging by boosting stem-cell repair or by preventing damage in the first place?"
+    ],
+    "related": [
+     {
+      "t": "A surprising discovery could help aging muscles repair themselves (ScienceDaily / Kyushu University)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261104005226.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Stem Cells News (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/news/health_medicine/stem_cells/",
+      "k": "sci"
+     },
+     {
+      "t": "The African killifish: A short-lived vertebrate model to study the biology of sarcopenia and longevity (PubMed Central)",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10776123/",
+      "k": "sci"
+     },
+     {
+      "t": "Watching a lifetime in motion reveals the architecture of aging (Stanford)",
+      "u": "https://news.stanford.edu/stories/2026/03/architecture-aging-behavior-animals-research",
       "k": "sci"
      }
     ]
@@ -246,74 +261,74 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Brazil's Election Flooded With AI Fakes",
-    "outlet": "The Rio Times",
-    "url": "https://www.riotimesonline.com/brazil-election-ai-deepfakes-lupa-vigia-study/",
+    "title": "Autonomous vehicles at scale will come within three years, says VP of Chinese robotaxi firm DeepRoute.ai",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/04/driverless-cars-at-scale-coming-within-three-years/",
     "year": 2026,
-    "published": "2026-11-29",
-    "summary": "Brazilian fact-checkers at Ag\u00eancia Lupa ran a project called VigIA. It monitored seven digital platforms every day during the 2026 election campaign and published its final report on 27 November. It found thousands of AI-made political posts, and many were unlabelled deepfakes. The number of fakes grew sharply during the runoff. The study shows how AI-generated media is testing democracies, and Brazil is one of the most closely watched cases in South America.",
+    "published": "2026-12-05",
+    "summary": "A vice president at Chinese driver-assistance and robotaxi company DeepRoute.ai told a Fortune conference in Macau that driverless vehicles will run at large scale within about three years. The company began robotaxi service in three Chinese cities this year and is talking with several other countries about expanding. The article also looks at smaller players taking different routes: one Silicon Valley startup skips ordinary roads, and a Beijing firm moves goods instead of people.",
     "facts": [
-     "The VigIA project checked seven digital platforms every single day of the campaign.",
-     "It logged 2,563 AI-made items on social networks, roughly one new post every 40 minutes.",
-     "Of those items, 1,145 were deepfakes, which is nearly 45%.",
-     "Brazil banned deepfakes in electoral campaigns in 2024, yet the fakes still spread widely."
+     "DeepRoute.ai was founded in 2019 and supplies driver-assistance systems to automakers such as Dongfeng.",
+     "Glydways, a startup founded in 2016, wants small self-driving pods to run on narrow dedicated guideways instead of regular roads.",
+     "Beijing's Neolix runs more than 32,000 self-driving delivery vans, and they have covered 300 million kilometers.",
+     "Neolix holds operating permits in more than 300 Chinese cities and regions."
     ],
     "questions": [
-     "If a deepfake spreads faster than fact-checkers can debunk it, what responsibility should platforms, governments and voters each carry?",
-     "Is requiring AI labels realistic when many fakes are posted without any disclosure? What else might work?",
-     "What can countries in South America and elsewhere learn from Brazil's 2026 election experience before their own votes?"
+     "Is moving goods, as Neolix does, an easier and safer way to introduce self-driving technology than carrying passengers?",
+     "Would you ride in a driverless pod on a dedicated guideway, and how is that different from a robotaxi on normal streets?",
+     "If large-scale driverless travel really arrives within three years, what would change first in your city?"
     ],
     "related": [
      {
-      "t": "2026 in artificial intelligence",
-      "u": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence",
+      "t": "DeepRoute.ai",
+      "u": "https://en.wikipedia.org/wiki/DeepRoute.ai",
       "k": "wiki"
      },
      {
-      "t": "Brazil \u2013 Oxford Blavatnik School Tech and Justice research",
-      "u": "https://www.techandjustice.bsg.ox.ac.uk/research/brazil",
-      "k": "sci"
+      "t": "Self-driving car",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
+      "k": "wiki"
      },
      {
-      "t": "Latin America Makes Progress in Data Governance for Ethical and Inclusive Artificial Intelligence (UNESCO)",
-      "u": "https://www.unesco.org/en/articles/latin-america-makes-progress-data-governance-ethical-and-inclusive-artificial-intelligence",
+      "t": "Human Factors Evaluation of Level 2 and Level 3 Automated Driving Concepts (NHTSA)",
+      "u": "https://www.nhtsa.gov/sites/nhtsa.gov/files/812182_humanfactorseval-l2l3-automdrivingconcepts.pdf",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "More people are using ChatGPT and Gemini for mental health. Research finds it linked to greater depressive and anxiety symptoms",
-    "outlet": "Digital Trends",
-    "url": "https://www.digitaltrends.com/computing/ai-chatbots-mental-health-depression-anxiety-study/",
+    "title": "Motional goes driverless in Las Vegas",
+    "outlet": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
     "year": 2026,
-    "published": "2026-12-03",
-    "summary": "A new survey study of young adults in the US links using AI chatbots for mental health support with greater depression and anxiety symptoms. The same users were also more likely to turn to friends and family for help. The study can't show cause and effect. People who are already struggling may simply be more likely to try a chatbot. The article also points to separate research from India that found safety problems in nearly two-thirds of the mental health chatbot apps it tested.",
+    "published": "2026-12-04",
+    "summary": "Motional is now running driverless in Las Vegas. The article says this payoff comes from a risky choice made more than two years ago. The company stopped a planned commercial launch and rebuilt its self-driving system around AI models. The piece also shows how the move fits into Uber's wider push to work with many autonomous-vehicle companies.",
     "facts": [
-     "A survey of 1,500 US young adults found 34% had used a chatbot for mental health at some point, and 27% had done so in the past month.",
-     "Researchers in Bengaluru tested 48 mental health chatbot apps, and 31 had at least one safety concern.",
-     "More than half of those apps failed to reliably spot suicidal thoughts.",
-     "Chatbot use was linked with more help-seeking from friends and family, not less."
+     "Motional's leaders saw AI models first built for language start to be used in robots and driving systems, which prompted the overhaul.",
+     "Its new design combines smaller models into one core system that handles everything from sensing the road to driving.",
+     "Uber has partnerships with at least 30 companies working on robotaxis, trucks, sidewalk robots and drones.",
+     "The Las Vegas fleet will start small, and both the fleet and the service area are meant to grow."
     ],
     "questions": [
-     "Should chatbots that offer emotional support be regulated like health products? Why or why not?",
-     "If people with more distress are the ones turning to chatbots, how should researchers tell whether the chatbots help or harm?",
-     "What safeguards would make you trust an AI tool during a personal crisis?"
+     "Was it wise for a company to pause a planned launch to rebuild its technology, and what makes a gamble like that worth it?",
+     "What does it mean for a driving system to have something like 'human intuition' about a situation?",
+     "Is it good or bad for the industry that one ride-hailing company is partnering with so many self-driving developers?"
     ],
     "related": [
      {
-      "t": "AI Security Institute",
-      "u": "https://en.wikipedia.org/wiki/AI_Security_Institute",
+      "t": "Motional",
+      "u": "https://en.wikipedia.org/wiki/Motional",
       "k": "wiki"
      },
      {
-      "t": "AI Chatbots Often Give Unsafe or Incomplete Advice to Survivors of Tech-Enabled Abuse (NYU Tandon)",
-      "u": "https://engineering.nyu.edu/news/ai-chatbots-often-give-unsafe-or-incomplete-advice-survivors-tech-enabled-abuse-study-finds",
+      "t": "Regulation of self-driving cars",
+      "u": "https://en.wikipedia.org/wiki/Regulation_of_self-driving_cars",
+      "k": "wiki"
+     },
+     {
+      "t": "A Survey of Autonomous Vehicles: Enabling Communication Technologies and Challenges (PMC)",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864337/",
       "k": "sci"
-     },
-     {
-      "t": "Dan Hendrycks",
-      "u": "https://en.wikipedia.org/wiki/Dan_Hendrycks",
-      "k": "wiki"
      }
     ]
    }

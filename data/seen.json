@@ -754,5 +754,53 @@
   "u": "https://www.digitaltrends.com/computing/ai-chatbots-mental-health-depression-anxiety-study/",
   "c": "ai",
   "d": "2026-12-05"
+ },
+ "718b61dd2bba3a02": {
+  "t": "OpenAI made another stunning math breakthrough last week\u2014and you probably missed it",
+  "u": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+  "c": "cs",
+  "d": "2026-12-06"
+ },
+ "fb6d521ff2ea0133": {
+  "t": "AI finds a theoretical weakness in U.S. government recommended encryption",
+  "u": "https://www.washingtonpost.com/technology/2026/11/30/ai-finds-theoretical-weakness-us-government-recommended-encryption/",
+  "c": "cs",
+  "d": "2026-12-06"
+ },
+ "e19058ba093baa75": {
+  "t": "Can you find romance with a chatbot? Maybe, but you'll still feel lonely offline, study suggests",
+  "u": "https://ca.news.yahoo.com/romance-chatbot-maybe-youll-still-090000372.html",
+  "c": "psychology",
+  "d": "2026-12-06"
+ },
+ "4af50600b93267bd": {
+  "t": "Loneliness in unhappy marriages could cause dementia, new study says",
+  "u": "https://thehill.com/policy/healthcare/6228174-unhappy-marriages-dementia-risk-study/",
+  "c": "psychology",
+  "d": "2026-12-06"
+ },
+ "f34483893d3c42d8": {
+  "t": "Cracking the axolotl code: How to regrow limbs and stay young",
+  "u": "https://news.northeastern.edu/2026/07/27/axolotl-regeneration-anti-aging/",
+  "c": "biology",
+  "d": "2026-12-06"
+ },
+ "6079a9ba54d2d17d": {
+  "t": "A Microbe-Made Molecule Linked to Aging Reverses Gut Damage in Mice and Flies",
+  "u": "https://www.rutgers.edu/news/microbe-made-molecule-linked-aging-reverses-gut-damage-mice-and-flies",
+  "c": "biology",
+  "d": "2026-12-06"
+ },
+ "d6c158ab36aa3a96": {
+  "t": "Autonomous vehicles at scale will come within three years, says VP of Chinese robotaxi firm DeepRoute.ai",
+  "u": "https://fortune.com/2026/12/04/driverless-cars-at-scale-coming-within-three-years/",
+  "c": "ai",
+  "d": "2026-12-06"
+ },
+ "13dd22e63416b2cc": {
+  "t": "Motional goes driverless in Las Vegas",
+  "u": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+  "c": "ai",
+  "d": "2026-12-06"
  }
 }
