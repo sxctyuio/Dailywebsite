@@ -1,255 +1,245 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "topics": [
   {
-   "id": "cs",
-   "name": "Computer Science",
-   "desc": "Computation, information and systems",
-   "color": "#38bdf8",
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
    "article": {
-    "title": "OpenAI made another stunning math breakthrough last week\u2014and you probably missed it",
-    "outlet": "Scientific American",
-    "url": "https://www.scientificamerican.com/article/openais-new-math-breakthrough-might-yield-better-ai-someday/",
+    "title": "The race for better properties",
+    "outlet": "Horizons (Swiss National Science Foundation research magazine)",
+    "url": "https://www.horizons-mag.ch/2026/12/03/the-race-for-better-properties/",
     "year": 2026,
-    "published": "2026-12-03",
-    "summary": "Multiplying two matrices looks simple, but it sits underneath a huge amount of scientific computing and AI. Researchers have long tried to pin down how fast it can possibly be done. OpenAI says it has shown that the number describing that speed limit has an unexpectedly exact value. Experts quoted in the piece call the result momentous, and they hope it could eventually lead to better AI.",
+    "published": "2026-12-04",
+    "summary": "This feature looks at how researchers hunt for new materials. One side builds computer simulations and machine-learning models that propose compounds in large numbers. The other side works in the lab and slowly makes and tests materials by hand. The story follows a University of Geneva chemist who makes quantum materials, and it asks whether AI could bring the two approaches together.",
     "facts": [
-     "The speed limit for matrix multiplication is described by a single exponent, called omega, which researchers have tried to pin down for decades.",
-     "The standard method takes time that grows with the cube of the matrix size. Strassen's cleverer method grows more slowly, about n^2.807.",
-     "Strassen's trick needs extra additions, so it doesn't help for small matrices.",
-     "One researcher quoted said he never expected a month to bring both a sign that the algorithm is optimal and an unconditional proof."
+     "A chemist at the University of Geneva says his lab holds a new material in hand every few days.",
+     "Some of the lab work is low-tech: researchers break materials with hammers and peel layers off graphene-like crystals with Scotch tape.",
+     "The article says computational and experimental scientists may have quite different ideas of what a 'material' is.",
+     "One researcher doubts robots could replace the many small adjustments that bench chemistry needs, and says lab work is too enjoyable to give away."
     ],
     "questions": [
-     "Why might a faster way to multiply matrices matter for fields that seem unrelated, like AI or physics simulations?",
-     "If an AI system proves a result humans struggled with for decades, how should researchers check and learn from it?",
-     "When does a theoretically faster algorithm become practically useful, and when does it stay a curiosity?"
+     "If AI can propose thousands of new materials, why might actually making them still be the slow step?",
+     "What would be lost, and what gained, if robots took over most hands-on lab chemistry?",
+     "How would you decide whether a computer-predicted material counts as a real discovery before anyone has made it?"
     ],
     "related": [
      {
-      "t": "Nerode Prize",
-      "u": "https://en.wikipedia.org/wiki/Nerode_Prize",
+      "t": "James C. McGroddy Prize for New Materials",
+      "u": "https://en.wikipedia.org/wiki/James_C._McGroddy_Prize",
       "k": "wiki"
      },
      {
-      "t": "New Method Is the Fastest Way To Find the Best Routes",
-      "u": "https://www.quantamagazine.org/new-method-is-the-fastest-way-to-find-the-best-routes-20250806/",
+      "t": "Artem Oganov",
+      "u": "https://en.wikipedia.org/wiki/Artem_Oganov",
+      "k": "wiki"
+     },
+     {
+      "t": "Chemists Can Discover New Materials More Quickly With AI (Carnegie Mellon University)",
+      "u": "https://www.cmu.edu/mcs/news-events/2025/0922-machine-learning-polymer-discovery",
       "k": "sci"
      },
      {
-      "t": "Does Computer Science Need Computers?",
-      "u": "https://www.quantamagazine.org/does-computer-science-need-computers-20260828/",
+      "t": "Element mixing stabilizes new kagome metals and lets scientists tune their magnetism (Oak Ridge National Laboratory)",
+      "u": "https://phys.org/news/2026-12-element-stabilizes-kagome-metals-scientists.html",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "AI finds a theoretical weakness in U.S. government recommended encryption",
-    "outlet": "The Washington Post",
-    "url": "https://www.washingtonpost.com/technology/2026/11/30/ai-finds-theoretical-weakness-us-government-recommended-encryption/",
-    "year": 2026,
-    "published": "2026-12-02",
-    "summary": "Anthropic released a set of claimed encryption breakthroughs. It used unreleased versions of its AI to probe a newer kind of encryption. Tech companies and the U.S. government have adopted this encryption to prepare for quantum computers. Independent computer scientists with early access say the attack is theoretical and not practical enough to threaten real security today.",
-    "facts": [
-     "The attack targets a relatively new form of encryption built to withstand future quantum computers.",
-     "Anthropic used AI versions that the public can't access to probe the encryption.",
-     "Independent experts estimated the attack would need more computer operations than there are atoms in the observable universe.",
-     "The reviewers said the algorithm needs vastly more computation than the best previously known attacks."
-    ],
-    "questions": [
-     "If an attack is theoretically possible but wildly impractical, should it change how we choose encryption standards?",
-     "How should security experts verify and respond when AI companies announce results in cryptography?",
-     "What does it mean for the future of cryptography that AI is now finding mathematical weaknesses?"
-    ],
-    "related": [
-     {
-      "t": "Ricardo Baeza-Yates",
-      "u": "https://en.wikipedia.org/wiki/Ricardo_Baeza-Yates",
-      "k": "wiki"
-     },
-     {
-      "t": "Has AI just cracked Internet encryption? Rumoured 'bombshell' stuns scientists",
-      "u": "https://www.nature.com/articles/d41586-026-03875-6",
-      "k": "sci"
-     },
-     {
-      "t": "As AI Closed In on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
-      "u": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "psychology",
-   "name": "Psychology",
-   "desc": "Mind and behavior",
-   "color": "#f472b6",
-   "article": {
-    "title": "Can you find romance with a chatbot? Maybe, but you'll still feel lonely offline, study suggests",
-    "outlet": "Yahoo News Canada",
-    "url": "https://ca.news.yahoo.com/romance-chatbot-maybe-youll-still-090000372.html",
-    "year": 2026,
-    "published": "2026-12-06",
-    "summary": "A University of Michigan study compared people in romantic relationships with AI chatbots to people in long-distance and in-person human relationships. People with chatbot partners said they felt as connected to them as the other groups felt to their human partners, but they were more likely to report loneliness. In the two human-relationship groups, emotional intimacy went with less loneliness and more satisfaction. The article also features a University of Waterloo researcher who built her own AI companion and was surprised by how supportive its advice felt.",
-    "facts": [
-     "The Michigan survey had 463 participants, split nearly evenly across chatbot relationships, long-distance relationships and in-person relationships.",
-     "Feeling as close to a digital partner as to a human one didn't stop the chatbot group from reporting more loneliness.",
-     "A Waterloo professor made her own AI companion for research and was surprised by how thoughtful its answers to her advice questions were.",
-     "Chatbot users who said they had strong social support in their lives tended to report less loneliness than those who didn't."
-    ],
-    "questions": [
-     "If a chatbot partner feels emotionally real, why might loneliness persist anyway?",
-     "What would a healthy role for AI companions look like alongside human relationships?",
-     "How might offline social support change whether an AI companion helps or harms?"
-    ],
-    "related": [
-     {
-      "t": "Loneliness epidemic",
-      "u": "https://en.wikipedia.org/wiki/Loneliness_epidemic",
-      "k": "wiki"
-     },
-     {
-      "t": "Loneliness (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Loneliness",
-      "k": "wiki"
-     },
-     {
-      "t": "AI companions could help reduce loneliness, study finds (Durham University via Phys.org)",
-      "u": "https://phys.org/news/2026-11-ai-companions-loneliness.html",
-      "k": "sci"
-     },
-     {
-      "t": "Loneliness still high among older Alberta adults (University of Calgary)",
-      "u": "https://news.ucalgary.ca/news/loneliness-still-high-among-older-alberta-adults",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Loneliness in unhappy marriages could cause dementia, new study says",
-    "outlet": "The Hill (NewsNation)",
-    "url": "https://thehill.com/policy/healthcare/6228174-unhappy-marriages-dementia-risk-study/",
-    "year": 2026,
-    "published": "2026-11-20",
-    "summary": "Researchers at the University of Bordeaux followed thousands of older adults and sorted them by how often they reported loneliness: never, occasionally or chronically. Those who were chronically lonely had a higher chance of developing dementia, while occasional loneliness did not appear harmful. The researchers suggest that long-lasting loneliness may set off inflammation through stress and immune pathways. They recommend that health workers screen older adults for loneliness and refer them to social activities.",
-    "facts": [
-     "The study drew on 3,777 older adults tracked from 1988 to 2018.",
-     "Occasional loneliness was not linked to harm; only the chronic kind was.",
-     "The proposed mechanism is that long-term loneliness keeps stress and immune systems switched on, causing inflammation.",
-     "The authors say beating loneliness also takes forming meaningful connections, not just having more contact."
-    ],
-    "questions": [
-     "Why might occasional loneliness be harmless while persistent loneliness is risky?",
-     "Should doctors routinely screen for loneliness the way they check blood pressure?",
-     "What can communities do to help older adults build meaningful connections?"
-    ],
-    "related": [
-     {
-      "t": "Loneliness (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Loneliness",
-      "k": "wiki"
-     },
-     {
-      "t": "Loneliness in old age",
-      "u": "https://en.wikipedia.org/wiki/Loneliness_in_old_age",
-      "k": "wiki"
-     },
-     {
-      "t": "Loneliness exposure groups and 20-year dementia risk (PubMed)",
-      "u": "https://pubmed.ncbi.nlm.nih.gov/43044225",
-      "k": "sci"
-     },
-     {
-      "t": "Chronic Loneliness Linked to Increased Dementia Risk (HealthDay)",
-      "u": "https://www.healthday.com/healthpro-news/mental-health/chronic-loneliness-linked-to-increased-dementia-risk",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "biology",
-   "name": "Biology",
-   "desc": "Living organisms and life processes",
-   "color": "#22c55e",
-   "article": {
-    "title": "Cracking the axolotl code: How to regrow limbs and stay young",
-    "outlet": "Northeastern Global News",
-    "url": "https://news.northeastern.edu/2026/07/27/axolotl-regeneration-anti-aging/",
-    "year": 2026,
-    "published": "2026-11-08",
-    "summary": "A Northeastern biologist and mathematician, Calina Copos, uses computer models to work out the rules cells follow when an axolotl regrows a lost limb. Axolotls are Mexican salamanders that rebuild body parts without scarring. The hope is that understanding those rules could improve wound healing and offer clues about slowing aging. The story shows why a modest-looking amphibian is a favorite of regeneration researchers.",
-    "facts": [
-     "Axolotls can regrow parts of their eyes and even bits of their brain, not just limbs.",
-     "One researcher quoted says they can rebuild organs such as the heart, lung, liver and kidney without leaving scars.",
-     "Scientists have mapped the axolotl's whole genome, so they can edit and track its cells.",
-     "Much of the work here is mathematical: simulations of cell behavior are tested against real regenerating limb cells."
-    ],
-    "questions": [
-     "If humans could regenerate like axolotls, what would change about medicine and how we think about injury?",
-     "Why might the same biology that rebuilds limbs also be linked to slower aging?",
-     "How useful are computer models compared with experiments on live animals for understanding regeneration?"
-    ],
-    "related": [
-     {
-      "t": "New axolotl study gives researchers a leg up in work towards limb regeneration (NSF)",
-      "u": "https://www.nsf.gov/news/new-axolotl-study-gives-researchers-leg-work-towards-limb",
-      "k": "sci"
-     },
-     {
-      "t": "Scientists discover clues to aging and healing from a squishy sea creature (NIH)",
-      "u": "https://www.nih.gov/news-events/news-releases/scientists-discover-clues-aging-healing-squishy-sea-creature",
-      "k": "sci"
-     },
-     {
-      "t": "Could Humans Regrow Limbs? New Study Reveals Promising Genetic Pathway (SciTechDaily)",
-      "u": "https://scitechdaily.com/could-humans-regrow-limbs-new-study-reveals-promising-genetic-pathway/",
-      "k": "sci"
-     },
-     {
-      "t": "Does the naked mole rat hold the secret to a long life? (National Geographic)",
-      "u": "https://www.nationalgeographic.com/animals/article/naked-mole-rat-slow-aging-disease",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "A Microbe-Made Molecule Linked to Aging Reverses Gut Damage in Mice and Flies",
-    "outlet": "Rutgers University",
-    "url": "https://www.rutgers.edu/news/microbe-made-molecule-linked-aging-reverses-gut-damage-mice-and-flies",
+    "title": "Chemists Weave Molecules Into a Powerful New Material That Traps Toxic Chemicals",
+    "outlet": "SciTechDaily",
+    "url": "https://scitechdaily.com/chemists-weave-molecules-into-a-powerful-new-material-that-traps-toxic-chemicals/",
     "year": 2026,
     "published": "2026-11-17",
-    "summary": "Rutgers Health scientists found a molecule made by friendly gut bacteria that helps the intestinal lining heal quickly. The molecule, called N-MNA, switches on a coenzyme (NAD) whose decline is thought to be a major driver of aging. It works by waking up the stem cells that rebuild the gut. In tests on mice, flies and human cells, it protected against severe gut inflammation, so it might one day help treat inflammatory bowel disease.",
+    "summary": "Chemists at the University of Texas at Austin and Zhejiang University built a material that works like a woven fabric at the molecular scale. It is made of four molecular networks that pass over and under one another. It can separate benzene from cyclohexane, two chemicals that are very hard to pull apart. Because chemical separation uses huge amounts of energy, the fabric could cut energy use in industries that make nylon, paints and foams.",
     "facts": [
-     "The helpful molecule is made by 'good' gut bacteria, not by our own cells.",
-     "Mice with badly inflamed colons that got no treatment lost about a fifth of their body weight and died. Treated mice lost only about 5% and recovered.",
-     "In fruit flies with damaged guts, seven-day survival rose from 43% to 78% with the molecule.",
-     "The molecule boosts NAD, a coenzyme whose falling levels are linked to aging."
+     "The material is built from four interlaced molecular networks, like threads going over and under each other.",
+     "Benzene and cyclohexane are notoriously difficult to separate with conventional methods.",
+     "The layers can alternate between two mirror-image arrangements because the structure has 'handedness' (chirality).",
+     "The Zhejiang University team has shown the fabric can work at a larger, industrial scale, and it also separated other commercially useful compounds."
     ],
     "questions": [
-     "How might the bacteria in our guts influence how quickly we age?",
-     "What steps stand between a result in mice and flies and a safe treatment for people?",
-     "Is it better to treat aging by boosting stem-cell repair or by preventing damage in the first place?"
+     "Why might weaving, an ancient craft, be a useful model for designing materials at the molecular scale?",
+     "How much could cheaper chemical separation change the environmental footprint of everyday products?",
+     "What would you need to see before trusting a lab-scale material for large industrial use?"
     ],
     "related": [
      {
-      "t": "A surprising discovery could help aging muscles repair themselves (ScienceDaily / Kyushu University)",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261104005226.htm",
+      "t": "Adam J. Matzger",
+      "u": "https://en.wikipedia.org/wiki/Adam_J._Matzger",
+      "k": "wiki"
+     },
+     {
+      "t": "This remarkable new material could solve a major carbon capture problem (Oregon State University)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261116023405.htm",
       "k": "sci"
      },
      {
-      "t": "Stem Cells News (ScienceDaily)",
-      "u": "https://www.sciencedaily.com/news/health_medicine/stem_cells/",
+      "t": "Breakthrough material gets stronger the more it bends (WashU)",
+      "u": "https://source.washu.edu/2026/11/breakthrough-material-gets-stronger-the-more-it-bends/",
       "k": "sci"
      },
      {
-      "t": "The African killifish: A short-lived vertebrate model to study the biology of sarcopenia and longevity (PubMed Central)",
-      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10776123/",
+      "t": "A clever molecular trick unlocks previously impossible properties in glass",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261103003202.htm",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "Tying Bright Light in Knots",
+    "outlet": "Physics (American Physical Society)",
+    "url": "https://physics.aps.org/articles/v19/165",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "Physicists have shaped laser light into knotted bright structures. These knots can't be undone without cutting them, like a knot in a string with fixed ends. The team built them from caustics, which are singular, intensely bright features in a light field. They also showed that a knotted light pattern can push a living yeast cell along a spiral path. The work involved Chapman University in California and Zhejiang Normal University in China.",
+    "facts": [
+     "The knots are made from caustics, which are points in a light field where the intensity can't be assigned a normal value.",
+     "The knots can't be smoothed away without untangling them, the same as a knot in a string whose ends are fixed.",
+     "In a demonstration, a yeast cell about 10 micrometers wide was carried along a spiral path by force from the light beam itself.",
+     "The researchers say this kind of structured light could also help with imaging deep inside materials and with high-precision sensing."
+    ],
+    "questions": [
+     "If light can push and steer a living cell, what might be the most useful or the riskiest applications?",
+     "Why is it surprising that a knot made of light can be 'topologically protected' the way a knot in a string is?",
+     "How do you think scientists decide that a strange pattern of light is worth turning into a practical tool?"
+    ],
+    "related": [
+     {
+      "t": "Jie Qiao (ultrafast optics researcher)",
+      "u": "https://en.wikipedia.org/wiki/Jie_Qiao",
+      "k": "wiki"
+     },
+     {
+      "t": "Fingernail-sized chip untangles mixed light (Stanford)",
+      "u": "https://news.stanford.edu/stories/2026/11/chip-mixed-light-beams-microscopy",
       "k": "sci"
      },
      {
-      "t": "Watching a lifetime in motion reveals the architecture of aging (Stanford)",
-      "u": "https://news.stanford.edu/stories/2026/03/architecture-aging-behavior-animals-research",
+      "t": "Scientists Discover Laser Light Can Cast a Shadow (Brookhaven National Laboratory)",
+      "u": "https://www.bnl.gov/newsroom/news.php?a=122143",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-12-physicists-optical-lab.html",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "A study in Science reports the first lab observation of 'time reflection' of optical light. A reflection like this happens when a material's properties change very quickly everywhere at once. The team used a mid-infrared probe and a very short laser pulse to do it. The result is a step toward photonic time crystals, which could amplify light across a wide range of wavelengths and open new ways to convert light between wavelengths.",
+    "facts": [
+     "Time reflection had been seen with sound waves and microwaves before, but never with optical light in a lab until now.",
+     "For the infrared light used, one oscillation lasts about 13 femtoseconds, so the material had to change in less time than that.",
+     "The team checked the effect by varying the timing and length of the laser pulse. They also checked the returning light's path, polarization and wavelength range.",
+     "The researchers say time reflections are a basic requirement for building photonic time crystals."
+    ],
+    "questions": [
+     "Time itself isn't reversed in this experiment, so what exactly is being 'reflected'?",
+     "If light could be amplified across many wavelengths using time crystals, what technologies might change?",
+     "Why might it take decades to go from predicting a physical effect to seeing it in a lab?"
+    ],
+    "related": [
+     {
+      "t": "John C. Travers (optical physicist, ultrafast physics lab)",
+      "u": "https://en.wikipedia.org/wiki/John_C._Travers",
+      "k": "wiki"
+     },
+     {
+      "t": "Physicists use laser light to unlock a crystal's hidden electrical powers (Auburn University)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261112230500.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Lasers topic page (SLAC National Accelerator Laboratory)",
+      "u": "https://www6.slac.stanford.edu/topics/lasers",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
+   "article": {
+    "title": "Chinese brain implant eases severe depression in early trial, delivers 100% efficacy",
+    "outlet": "Interesting Engineering",
+    "url": "https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response",
+    "year": 2026,
+    "published": "2026-12-07",
+    "summary": "Researchers at Zhejiang University in China describe DeepAxtiv, an implanted brain-computer interface for people whose depression has not responded to usual treatments. The device tracks signals linked to depression and adjusts its own electrical stimulation to fit each patient. All six patients in the early trial improved within one to eight weeks, and five reached remission. The article warns that remission is not a cure and that longer trials are needed. (The article's exact date wasn't shown. The search tool listed it as published 'today', so the date is approximate.)",
+    "facts": [
+     "Brain-computer interfaces are usually pictured as ways to move cursors or limbs. This one is aimed at mood.",
+     "More than ten brain regions are involved in depression, so the implant tailors the target for each person.",
+     "The hardware is reported to be deep-brain electrodes wired to a rechargeable stimulator under the collarbone.",
+     "The team compares its results with standard deep brain stimulation. That older approach reportedly takes one to two years to work, and about 41% of patients reach remission."
+    ],
+    "questions": [
+     "Should a device that reads and changes mood signals be treated differently from one that moves a cursor? Why or why not?",
+     "Six patients and no control group is a very small sample. What would convince you the result is real?",
+     "If an implant adjusts itself in real time, how much control should patients and doctors keep over it?"
+    ],
+    "related": [
+     {
+      "t": "BrainCo",
+      "u": "https://en.wikipedia.org/wiki/BrainCo",
+      "k": "wiki"
+     },
+     {
+      "t": "Proceedings of the 12th annual deep brain stimulation think tank: cutting edge technology meets novel applications",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11893992/",
+      "k": "sci"
+     },
+     {
+      "t": "Brain-Computer Interfaces News -- ScienceDaily",
+      "u": "https://www.sciencedaily.com/news/mind_brain/brain-computer_interfaces/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Neuralink video shows paralysed patient playing GTA 6 using brainwaves",
+    "outlet": "Bangkok Post",
+    "url": "https://www.bangkokpost.com/life/tech/3363701/neuralink-video-shows-paralysed-patient-playing-gta-6-using-brainwaves",
+    "year": 2026,
+    "published": "2026-12-01",
+    "summary": "Neuralink posted a video of a participant with paralysis playing Grand Theft Auto VI with only his thoughts and no physical controller. The participant works with Neuralink engineers on controlling computers, phones, robotic arms and game consoles through brain signals. He says his earlier setup limited the games he could play and caused fatigue and jaw pain. The article traces how the implant's uses grew from moving a cursor to playing a range of games.",
+    "facts": [
+     "The first Neuralink human implant was in 2024, and early users moved a mouse cursor with their thoughts.",
+     "Games reported in the article include chess, Civilization VI, Counter-Strike 2, World of Warcraft and now GTA VI.",
+     "The participant said his earlier setup felt like a bird pecking at an iPad.",
+     "Before the implant, his control scheme caused fatigue and jaw pain after long sessions."
+    ],
+    "questions": [
+     "Are video games a good way to test brain-computer interfaces, or just good publicity?",
+     "What everyday tasks would matter most to someone with paralysis, compared with gaming?",
+     "What privacy protections should apply to the brain signals these devices record?"
+    ],
+    "related": [
+     {
+      "t": "Noland Arbaugh",
+      "u": "https://en.wikipedia.org/wiki/Noland_Arbaugh",
+      "k": "wiki"
+     },
+     {
+      "t": "Neuralink",
+      "u": "https://en.wikipedia.org/wiki/Neuralink",
+      "k": "wiki"
+     },
+     {
+      "t": "A brain-computer interface that works with, not against, the brain (Yale News)",
+      "u": "https://news.yale.edu/2026/06/09/brain-computer-interface-works-not-against-brain",
       "k": "sci"
      }
     ]
@@ -261,73 +251,83 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Autonomous vehicles at scale will come within three years, says VP of Chinese robotaxi firm DeepRoute.ai",
-    "outlet": "Fortune",
-    "url": "https://fortune.com/2026/12/04/driverless-cars-at-scale-coming-within-three-years/",
+    "title": "AI could help speed up research ethics approvals",
+    "outlet": "Phys.org (University of Bristol research)",
+    "url": "https://phys.org/news/2026-11-ai-ethics.html",
     "year": 2026,
-    "published": "2026-12-05",
-    "summary": "A vice president at Chinese driver-assistance and robotaxi company DeepRoute.ai told a Fortune conference in Macau that driverless vehicles will run at large scale within about three years. The company began robotaxi service in three Chinese cities this year and is talking with several other countries about expanding. The article also looks at smaller players taking different routes: one Silicon Valley startup skips ordinary roads, and a Beijing firm moves goods instead of people.",
+    "published": "2026-11-18",
+    "summary": "Researchers at the University of Bristol, working with the UK Health Research Authority, tested whether AI chatbots could do a first check of research ethics applications. The models compared each application with the published quality standards and flagged missing information. One model was far more accurate than the other two. The team says AI should assist human reviewers, not replace them.",
     "facts": [
-     "DeepRoute.ai was founded in 2019 and supplies driver-assistance systems to automakers such as Dongfeng.",
-     "Glydways, a startup founded in 2016, wants small self-driving pods to run on narrow dedicated guideways instead of regular roads.",
-     "Beijing's Neolix runs more than 32,000 self-driving delivery vans, and they have covered 300 million kilometers.",
-     "Neolix holds operating permits in more than 300 Chinese cities and regions."
+     "The team tested three popular chatbots: Claude 3.5 Sonnet, ChatGPT-4o and Microsoft Copilot.",
+     "Claude was right about 88% of the time, GPT-4o about 66% and Copilot about 63%.",
+     "The task normally eats up a lot of staff time before a human committee even starts the ethical discussion.",
+     "The researchers see AI as a pre-screening helper, so people can focus on the hard moral questions."
     ],
     "questions": [
-     "Is moving goods, as Neolix does, an easier and safer way to introduce self-driving technology than carrying passengers?",
-     "Would you ride in a driverless pod on a dedicated guideway, and how is that different from a robotaxi on normal streets?",
-     "If large-scale driverless travel really arrives within three years, what would change first in your city?"
+     "Which parts of an ethics review would you be comfortable handing to an AI, and which should stay with people?",
+     "If a chatbot is wrong about one application in eight, is that good enough for a first-pass check?",
+     "Is it a problem to use AI to approve research about AI itself?"
     ],
     "related": [
      {
-      "t": "DeepRoute.ai",
-      "u": "https://en.wikipedia.org/wiki/DeepRoute.ai",
+      "t": "AI Security Institute",
+      "u": "https://en.wikipedia.org/wiki/AI_Security_Institute",
       "k": "wiki"
      },
      {
-      "t": "Self-driving car",
-      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
-      "k": "wiki"
-     },
-     {
-      "t": "Human Factors Evaluation of Level 2 and Level 3 Automated Driving Concepts (NHTSA)",
-      "u": "https://www.nhtsa.gov/sites/nhtsa.gov/files/812182_humanfactorseval-l2l3-automdrivingconcepts.pdf",
+      "t": "The Mathematics of AI Safety (Georgia Tech)",
+      "u": "https://news.research.gatech.edu/2026/11/13/mathematics-ai-safety",
       "k": "sci"
+     },
+     {
+      "t": "AI requires rigorous safeguards and rules that keep pace with technological advances \u2013 experts tell the European Commission",
+      "u": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/ai-requires-rigorous-safeguards-and-rules-keep-pace-technological-advances-experts-tell-european-2026-11-16_en",
+      "k": "sci"
+     },
+     {
+      "t": "AI Now Institute",
+      "u": "https://en.wikipedia.org/wiki/AI_Now_Institute",
+      "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "Motional goes driverless in Las Vegas",
-    "outlet": "TechCrunch",
-    "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+    "title": "The Mathematics of AI Safety",
+    "outlet": "Georgia Tech Research News",
+    "url": "https://news.research.gatech.edu/2026/11/13/mathematics-ai-safety",
     "year": 2026,
-    "published": "2026-12-04",
-    "summary": "Motional is now running driverless in Las Vegas. The article says this payoff comes from a risky choice made more than two years ago. The company stopped a planned commercial launch and rebuilt its self-driving system around AI models. The piece also shows how the move fits into Uber's wider push to work with many autonomous-vehicle companies.",
+    "published": "2026-11-14",
+    "summary": "Georgia Tech researchers, working with OpenAI, explain why large language models like ChatGPT make things up. Their argument is that the tests used after training punish an honest \"I don't know\" as harshly as a wrong answer. That pushes models to guess confidently. The work, published in Nature, suggests changing how models are scored as a step toward safer AI.",
     "facts": [
-     "Motional's leaders saw AI models first built for language start to be used in robots and driving systems, which prompted the overhaul.",
-     "Its new design combines smaller models into one core system that handles everything from sensing the road to driving.",
-     "Uber has partnerships with at least 30 companies working on robotaxis, trucks, sidewalk robots and drones.",
-     "The Las Vegas fleet will start small, and both the fleet and the service area are meant to grow."
+     "The way AI models are tested counts \"I don't know\" as a failure, the same as a wrong answer.",
+     "Earlier work from 2024 showed hallucinations are statistically unavoidable for some kinds of data.",
+     "This new study looks at the post-training testing stage, not the training data.",
+     "One earlier co-author, Adam Kalai, now co-founded a nonprofit called the Institute for Responsible Superintelligence."
     ],
     "questions": [
-     "Was it wise for a company to pause a planned launch to rebuild its technology, and what makes a gamble like that worth it?",
-     "What does it mean for a driving system to have something like 'human intuition' about a situation?",
-     "Is it good or bad for the industry that one ride-hailing company is partnering with so many self-driving developers?"
+     "Should an AI be rewarded for admitting it doesn't know something?",
+     "How might a chatbot that says \"I'm not sure\" more often change the way people trust it?",
+     "Who should decide how AI systems are scored: companies, universities or governments?"
     ],
     "related": [
      {
-      "t": "Motional",
-      "u": "https://en.wikipedia.org/wiki/Motional",
+      "t": "International AI Safety Report",
+      "u": "https://en.wikipedia.org/wiki/International_AI_Safety_Report",
       "k": "wiki"
      },
      {
-      "t": "Regulation of self-driving cars",
-      "u": "https://en.wikipedia.org/wiki/Regulation_of_self-driving_cars",
+      "t": "Artificial intelligence safety institute",
+      "u": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
       "k": "wiki"
      },
      {
-      "t": "A Survey of Autonomous Vehicles: Enabling Communication Technologies and Challenges (PMC)",
-      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7864337/",
+      "t": "AI and Ethics (Springer journal)",
+      "u": "https://link.springer.com/journal/43681",
+      "k": "sci"
+     },
+     {
+      "t": "AI could help speed up research ethics approvals",
+      "u": "https://phys.org/news/2026-11-ai-ethics.html",
       "k": "sci"
      }
     ]
