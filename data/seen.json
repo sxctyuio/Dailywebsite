@@ -850,5 +850,53 @@
   "u": "https://news.research.gatech.edu/2026/11/13/mathematics-ai-safety",
   "c": "ai",
   "d": "2026-12-07"
+ },
+ "53c005819b2d19cf": {
+  "t": "Hackers Direct AI Agents to Break Into University Networks, Discovering Zero-Day Along the Way",
+  "u": "https://gbhackers.com/zero-day-vulnerability-discovered/",
+  "c": "cs",
+  "d": "2026-12-08"
+ },
+ "d8ad700c827723df": {
+  "t": "You Know the Fearsome AI Hacker That's Terrorizing the World Right Now? Researchers Told It to Hack Itself and the Funniest Possible Thing Happened",
+  "u": "https://futurism.com/artificial-intelligence/artex-hacking-ai-attacks-itself",
+  "c": "cs",
+  "d": "2026-12-08"
+ },
+ "f044c3abd8925639": {
+  "t": "Premature birth may change the brain's biological clock",
+  "u": "https://www.earth.com/science/premature-birth-may-change-the-brains-biological-clock/",
+  "c": "biology",
+  "d": "2026-12-08"
+ },
+ "5757263fbc31a9d8": {
+  "t": "Scientists found a hidden 'aging clock' in human blood that can predict future diseases and early death",
+  "u": "https://www.earth.com/lifestyle/scientists-found-a-hidden-aging-clock-in-human-blood-that-can-predict-future-diseases-and-early-death/",
+  "c": "biology",
+  "d": "2026-12-08"
+ },
+ "011dda3f85c32a5c": {
+  "t": "Physicists Say They've Sidestepped a Nearly 100-Year-Old Quantum Limit Using Hindsight",
+  "u": "https://www.sciencealert.com/physicists-say-theyve-sidestepped-a-nearly-100-year-old-quantum-limit-using-hindsight",
+  "c": "quantum",
+  "d": "2026-12-08"
+ },
+ "a5361910606c1922": {
+  "t": "What if space and time don't exist? Physicists are chasing hints that our reality emerges from something deeper",
+  "u": "https://www.livescience.com/physics-mathematics/what-if-space-and-time-dont-exist-physicists-are-chasing-hints-that-our-reality-emerges-from-something-deeper",
+  "c": "quantum",
+  "d": "2026-12-08"
+ },
+ "21fcf6d59f2fa868": {
+  "t": "Q&A: Can AI judge you by how you write? Dal study looks at dialect",
+  "u": "https://cbc.ca/news/canada/nova-scotia/q-a-can-ai-judge-you-by-how-you-write-dal-study-looks-at-dialect-9.7449563",
+  "c": "ai",
+  "d": "2026-12-08"
+ },
+ "dc95ed28dd02ba77": {
+  "t": "The listening human brain exhibits AI-like language processing patterns, study finds",
+  "u": "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html",
+  "c": "ai",
+  "d": "2026-12-08"
  }
 }

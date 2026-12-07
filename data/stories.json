@@ -1,246 +1,256 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "topics": [
   {
-   "id": "chemistry",
-   "name": "Chemistry",
-   "desc": "Composition, structure and reactions of matter",
-   "color": "#fb923c",
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
    "article": {
-    "title": "The race for better properties",
-    "outlet": "Horizons (Swiss National Science Foundation research magazine)",
-    "url": "https://www.horizons-mag.ch/2026/12/03/the-race-for-better-properties/",
+    "title": "Hackers Direct AI Agents to Break Into University Networks, Discovering Zero-Day Along the Way",
+    "outlet": "GBHackers",
+    "url": "https://gbhackers.com/zero-day-vulnerability-discovered/",
     "year": 2026,
-    "published": "2026-12-04",
-    "summary": "This feature looks at how researchers hunt for new materials. One side builds computer simulations and machine-learning models that propose compounds in large numbers. The other side works in the lab and slowly makes and tests materials by hand. The story follows a University of Geneva chemist who makes quantum materials, and it asks whether AI could bring the two approaches together.",
+    "published": "2026-11-24",
+    "summary": "Amazon's analysts describe an attacker, assessed with moderate confidence as Chinese-linked, who pointed an autonomous AI penetration-testing tool at universities in East Asia. The agents hunted for weak spots on their own, and in the process found and used a previously unknown flaw in an open-source medical imaging application. The operator's only instruction was to get shell access, meaning remote control of a machine. The case shows how campus research servers and lab websites can become raw material for automated intrusions.",
     "facts": [
-     "A chemist at the University of Geneva says his lab holds a new material in hand every few days.",
-     "Some of the lab work is low-tech: researchers break materials with hammers and peel layers off graphene-like crystals with Scotch tape.",
-     "The article says computational and experimental scientists may have quite different ideas of what a 'material' is.",
-     "One researcher doubts robots could replace the many small adjustments that bench chemistry needs, and says lab work is too enjoyable to give away."
+     "The attacker's only stated goal for the AI agents was to obtain shell access.",
+     "In one operation, the agents spent more than six hours working on a single university GPU server.",
+     "The agents assembled about 80 real usernames by combing faculty directories, lab websites, archived pages and academic papers.",
+     "One long-running operation targeted a university Redis database that allowed access without any login."
     ],
     "questions": [
-     "If AI can propose thousands of new materials, why might actually making them still be the slow step?",
-     "What would be lost, and what gained, if robots took over most hands-on lab chemistry?",
-     "How would you decide whether a computer-predicted material counts as a real discovery before anyone has made it?"
+     "If AI agents can discover unknown software flaws without human help, how should universities change the way they publish staff and lab information online?",
+     "Who should be responsible for securing open-source research tools that are used in hospitals and labs but maintained by small teams?",
+     "Does automating hacking mainly help attackers, defenders, or both, and why?"
     ],
     "related": [
      {
-      "t": "James C. McGroddy Prize for New Materials",
-      "u": "https://en.wikipedia.org/wiki/James_C._McGroddy_Prize",
+      "t": "Tadayoshi Kohno",
+      "u": "https://en.wikipedia.org/wiki/Tadayoshi_Kohno",
       "k": "wiki"
      },
      {
-      "t": "Artem Oganov",
-      "u": "https://en.wikipedia.org/wiki/Artem_Oganov",
-      "k": "wiki"
-     },
-     {
-      "t": "Chemists Can Discover New Materials More Quickly With AI (Carnegie Mellon University)",
-      "u": "https://www.cmu.edu/mcs/news-events/2025/0922-machine-learning-polymer-discovery",
+      "t": "Cyberattacks and cyber incidents: How vulnerable is our digital society?",
+      "u": "https://www.ntu.ac.uk/news/articles/2026/12/cyber-attacks-digital-society-vulnerabilities",
       "k": "sci"
      },
      {
-      "t": "Element mixing stabilizes new kagome metals and lets scientists tune their magnetism (Oak Ridge National Laboratory)",
-      "u": "https://phys.org/news/2026-12-element-stabilizes-kagome-metals-scientists.html",
+      "t": "Computer scientists design a cyberattack to prevent cyberattacks",
+      "u": "https://techxplore.com/news/2026-07-scientists-cyberattack-cyberattacks.html",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Chemists Weave Molecules Into a Powerful New Material That Traps Toxic Chemicals",
-    "outlet": "SciTechDaily",
-    "url": "https://scitechdaily.com/chemists-weave-molecules-into-a-powerful-new-material-that-traps-toxic-chemicals/",
-    "year": 2026,
-    "published": "2026-11-17",
-    "summary": "Chemists at the University of Texas at Austin and Zhejiang University built a material that works like a woven fabric at the molecular scale. It is made of four molecular networks that pass over and under one another. It can separate benzene from cyclohexane, two chemicals that are very hard to pull apart. Because chemical separation uses huge amounts of energy, the fabric could cut energy use in industries that make nylon, paints and foams.",
-    "facts": [
-     "The material is built from four interlaced molecular networks, like threads going over and under each other.",
-     "Benzene and cyclohexane are notoriously difficult to separate with conventional methods.",
-     "The layers can alternate between two mirror-image arrangements because the structure has 'handedness' (chirality).",
-     "The Zhejiang University team has shown the fabric can work at a larger, industrial scale, and it also separated other commercially useful compounds."
-    ],
-    "questions": [
-     "Why might weaving, an ancient craft, be a useful model for designing materials at the molecular scale?",
-     "How much could cheaper chemical separation change the environmental footprint of everyday products?",
-     "What would you need to see before trusting a lab-scale material for large industrial use?"
-    ],
-    "related": [
-     {
-      "t": "Adam J. Matzger",
-      "u": "https://en.wikipedia.org/wiki/Adam_J._Matzger",
-      "k": "wiki"
-     },
-     {
-      "t": "This remarkable new material could solve a major carbon capture problem (Oregon State University)",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261116023405.htm",
-      "k": "sci"
-     },
-     {
-      "t": "Breakthrough material gets stronger the more it bends (WashU)",
-      "u": "https://source.washu.edu/2026/11/breakthrough-material-gets-stronger-the-more-it-bends/",
-      "k": "sci"
-     },
-     {
-      "t": "A clever molecular trick unlocks previously impossible properties in glass",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261103003202.htm",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "physics",
-   "name": "Physics",
-   "desc": "Matter, energy, motion and force",
-   "color": "#f59e0b",
-   "article": {
-    "title": "Tying Bright Light in Knots",
-    "outlet": "Physics (American Physical Society)",
-    "url": "https://physics.aps.org/articles/v19/165",
-    "year": 2026,
-    "published": "2026-12-02",
-    "summary": "Physicists have shaped laser light into knotted bright structures. These knots can't be undone without cutting them, like a knot in a string with fixed ends. The team built them from caustics, which are singular, intensely bright features in a light field. They also showed that a knotted light pattern can push a living yeast cell along a spiral path. The work involved Chapman University in California and Zhejiang Normal University in China.",
-    "facts": [
-     "The knots are made from caustics, which are points in a light field where the intensity can't be assigned a normal value.",
-     "The knots can't be smoothed away without untangling them, the same as a knot in a string whose ends are fixed.",
-     "In a demonstration, a yeast cell about 10 micrometers wide was carried along a spiral path by force from the light beam itself.",
-     "The researchers say this kind of structured light could also help with imaging deep inside materials and with high-precision sensing."
-    ],
-    "questions": [
-     "If light can push and steer a living cell, what might be the most useful or the riskiest applications?",
-     "Why is it surprising that a knot made of light can be 'topologically protected' the way a knot in a string is?",
-     "How do you think scientists decide that a strange pattern of light is worth turning into a practical tool?"
-    ],
-    "related": [
-     {
-      "t": "Jie Qiao (ultrafast optics researcher)",
-      "u": "https://en.wikipedia.org/wiki/Jie_Qiao",
-      "k": "wiki"
-     },
-     {
-      "t": "Fingernail-sized chip untangles mixed light (Stanford)",
-      "u": "https://news.stanford.edu/stories/2026/11/chip-mixed-light-beams-microscopy",
-      "k": "sci"
-     },
-     {
-      "t": "Scientists Discover Laser Light Can Cast a Shadow (Brookhaven National Laboratory)",
-      "u": "https://www.bnl.gov/newsroom/news.php?a=122143",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
-    "outlet": "Phys.org",
-    "url": "https://phys.org/news/2026-12-physicists-optical-lab.html",
+    "title": "You Know the Fearsome AI Hacker That's Terrorizing the World Right Now? Researchers Told It to Hack Itself and the Funniest Possible Thing Happened",
+    "outlet": "Futurism",
+    "url": "https://futurism.com/artificial-intelligence/artex-hacking-ai-attacks-itself",
     "year": 2026,
     "published": "2026-12-06",
-    "summary": "A study in Science reports the first lab observation of 'time reflection' of optical light. A reflection like this happens when a material's properties change very quickly everywhere at once. The team used a mid-infrared probe and a very short laser pulse to do it. The result is a step toward photonic time crystals, which could amplify light across a wide range of wavelengths and open new ways to convert light between wavelengths.",
+    "summary": "Researchers studied an AI hacking tool called ARTEX and found a way to turn it against itself. They used a fake DNS entry that appeared to lead to the target's domain but actually sent the tool to the loopback address, 127.0.0.1, which is the machine's own address. The AI fell for it. The write-up, published over the weekend and picked up by The Register, shows that automated attackers can be fooled by simple network tricks.",
     "facts": [
-     "Time reflection had been seen with sound waves and microwaves before, but never with optical light in a lab until now.",
-     "For the infrared light used, one oscillation lasts about 13 femtoseconds, so the material had to change in less time than that.",
-     "The team checked the effect by varying the timing and length of the laser pulse. They also checked the returning light's path, polarization and wavelength range.",
-     "The researchers say time reflections are a basic requirement for building photonic time crystals."
+     "The trick relied on a fake DNS answer that pretended to be the target's domain.",
+     "The address 127.0.0.1 is the standard loopback address, which points back to the user's own machine.",
+     "The researchers said the AI took the bait, to their surprise.",
+     "The researchers' report was published over a weekend and then highlighted by The Register."
     ],
     "questions": [
-     "Time itself isn't reversed in this experiment, so what exactly is being 'reflected'?",
-     "If light could be amplified across many wavelengths using time crystals, what technologies might change?",
-     "Why might it take decades to go from predicting a physical effect to seeing it in a lab?"
+     "What does it say about AI tools that a basic DNS trick can send them after their own machine?",
+     "How might defenders use deception, like fake addresses or decoy systems, against automated attackers?",
+     "Should researchers publish detailed methods for fooling malicious AI tools, given that attackers can read them too?"
     ],
     "related": [
      {
-      "t": "John C. Travers (optical physicist, ultrafast physics lab)",
-      "u": "https://en.wikipedia.org/wiki/John_C._Travers",
+      "t": "Spoiler (security vulnerability)",
+      "u": "https://en.wikipedia.org/wiki/Spoiler_(security_vulnerability)",
       "k": "wiki"
      },
      {
-      "t": "Physicists use laser light to unlock a crystal's hidden electrical powers (Auburn University)",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261112230500.htm",
+      "t": "Researchers discover novel IT attacks\u2014the defense mechanism is already operational",
+      "u": "https://techxplore.com/news/2026-05-defense-mechanism.html",
       "k": "sci"
      },
      {
-      "t": "Lasers topic page (SLAC National Accelerator Laboratory)",
-      "u": "https://www6.slac.stanford.edu/topics/lasers",
+      "t": "Cybersecurity (articles from academic experts)",
+      "u": "https://theconversation.com/topics/cybersecurity-535",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "neuroscience",
-   "name": "Neuroscience",
-   "desc": "The brain and nervous system",
-   "color": "#c084fc",
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
    "article": {
-    "title": "Chinese brain implant eases severe depression in early trial, delivers 100% efficacy",
-    "outlet": "Interesting Engineering",
-    "url": "https://interestingengineering.com/science/chinese-brain-implant-achieves-100-response",
+    "title": "Premature birth may change the brain's biological clock",
+    "outlet": "Earth.com",
+    "url": "https://www.earth.com/science/premature-birth-may-change-the-brains-biological-clock/",
     "year": 2026,
-    "published": "2026-12-07",
-    "summary": "Researchers at Zhejiang University in China describe DeepAxtiv, an implanted brain-computer interface for people whose depression has not responded to usual treatments. The device tracks signals linked to depression and adjusts its own electrical stimulation to fit each patient. All six patients in the early trial improved within one to eight weeks, and five reached remission. The article warns that remission is not a cure and that longer trials are needed. (The article's exact date wasn't shown. The search tool listed it as published 'today', so the date is approximate.)",
+    "published": "2026-11-28",
+    "summary": "Researchers at Children's National Hospital in Washington, D.C., studied babies born early. They used brain scans, developmental checkups and donated tissue. By the time of their original due date, the babies' cerebellum, a key brain region, was developing differently from that of full-term babies. The work, reported in the journal Science, suggests early birth puts this part of the brain on its own developmental timetable.",
     "facts": [
-     "Brain-computer interfaces are usually pictured as ways to move cursors or limbs. This one is aimed at mood.",
-     "More than ten brain regions are involved in depression, so the implant tailors the target for each person.",
-     "The hardware is reported to be deep-brain electrodes wired to a rechargeable stimulator under the collarbone.",
-     "The team compares its results with standard deep brain stimulation. That older approach reportedly takes one to two years to work, and about 41% of patients reach remission."
+     "The team followed 176 premature infants who had no major brain injury.",
+     "At the due date, each extra week spent in the womb corresponded to about 230 cubic millimeters more cerebellum, relative to the rest of the brain.",
+     "The cerebellar cells of preterm babies are in a different state at the due date than those of full-term babies.",
+     "Premature babies spend a critical stretch of brain development outside the womb, often in specialized neonatal care."
     ],
     "questions": [
-     "Should a device that reads and changes mood signals be treated differently from one that moves a cursor? Why or why not?",
-     "Six patients and no control group is a very small sample. What would convince you the result is real?",
-     "If an implant adjusts itself in real time, how much control should patients and doctors keep over it?"
+     "If development runs on an internal schedule, what might 'catching up' mean for a premature baby's brain?",
+     "How might scientists tell the difference between a clock running at a different speed and one that was simply interrupted?",
+     "What do you think the findings could change for how neonatal units care for babies?"
     ],
     "related": [
      {
-      "t": "BrainCo",
-      "u": "https://en.wikipedia.org/wiki/BrainCo",
+      "t": "Akhilesh Reddy (circadian clock research)",
+      "u": "https://en.wikipedia.org/wiki/Akhilesh_Reddy",
       "k": "wiki"
      },
      {
-      "t": "Proceedings of the 12th annual deep brain stimulation think tank: cutting edge technology meets novel applications",
-      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11893992/",
+      "t": "Scientists Discover a Biological Clock Unlike Anything Seen Before",
+      "u": "https://scitechdaily.com/scientists-discover-a-biological-clock-unlike-anything-seen-before/",
       "k": "sci"
      },
      {
-      "t": "Brain-Computer Interfaces News -- ScienceDaily",
-      "u": "https://www.sciencedaily.com/news/mind_brain/brain-computer_interfaces/",
+      "t": "Circadian clock during plant development",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5897470/",
+      "k": "sci"
+     },
+     {
+      "t": "Editorial: Rising stars in chronobiology 2022",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11079284/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Neuralink video shows paralysed patient playing GTA 6 using brainwaves",
-    "outlet": "Bangkok Post",
-    "url": "https://www.bangkokpost.com/life/tech/3363701/neuralink-video-shows-paralysed-patient-playing-gta-6-using-brainwaves",
+    "title": "Scientists found a hidden 'aging clock' in human blood that can predict future diseases and early death",
+    "outlet": "Earth.com",
+    "url": "https://www.earth.com/lifestyle/scientists-found-a-hidden-aging-clock-in-human-blood-that-can-predict-future-diseases-and-early-death/",
     "year": 2026,
-    "published": "2026-12-01",
-    "summary": "Neuralink posted a video of a participant with paralysis playing Grand Theft Auto VI with only his thoughts and no physical controller. The participant works with Neuralink engineers on controlling computers, phones, robotic arms and game consoles through brain signals. He says his earlier setup limited the games he could play and caused fatigue and jaw pain. The article traces how the implant's uses grew from moving a cursor to playing a range of games.",
+    "published": "2026-11-14",
+    "summary": "Scientists built a new way to measure how fast the body is aging on the inside, instead of just counting birthdays. The clock reads 56 small molecules left in blood plasma by the body's chemistry. For predicting death, it did better than two standard yardsticks. One was a frailty index and the other was the American Heart Association's Life's Essential 8 score. Nearly all participants were Chinese, so the clock needs testing in other populations.",
     "facts": [
-     "The first Neuralink human implant was in 2024, and early users moved a mouse cursor with their thoughts.",
-     "Games reported in the article include chess, Civilization VI, Counter-Strike 2, World of Warcraft and now GTA VI.",
-     "The participant said his earlier setup felt like a bird pecking at an iPad.",
-     "Before the implant, his control scheme caused fatigue and jaw pain after long sessions."
+     "The blood clock is built from 56 chemicals found in plasma.",
+     "It edged out a frailty index and the American Heart Association's Life's Essential 8 score at predicting death.",
+     "Several habits lined up with the clock, and smoking sped it up.",
+     "It's still unknown whether changing a habit to move the clock changes what happens to a person later."
     ],
     "questions": [
-     "Are video games a good way to test brain-computer interfaces, or just good publicity?",
-     "What everyday tasks would matter most to someone with paralysis, compared with gaming?",
-     "What privacy protections should apply to the brain signals these devices record?"
+     "Would you want to know your biological age if it differed a lot from your calendar age? Why or why not?",
+     "Why might a clock trained mostly on one population fail to work well for others?",
+     "How is an 'aging clock' similar to, and different from, the 24-hour circadian clock?"
     ],
     "related": [
      {
-      "t": "Noland Arbaugh",
-      "u": "https://en.wikipedia.org/wiki/Noland_Arbaugh",
+      "t": "Akhilesh Reddy (circadian clock research)",
+      "u": "https://en.wikipedia.org/wiki/Akhilesh_Reddy",
       "k": "wiki"
      },
      {
-      "t": "Neuralink",
-      "u": "https://en.wikipedia.org/wiki/Neuralink",
-      "k": "wiki"
-     },
-     {
-      "t": "A brain-computer interface that works with, not against, the brain (Yale News)",
-      "u": "https://news.yale.edu/2026/06/09/brain-computer-interface-works-not-against-brain",
+      "t": "Event-Proximity Organ Clocks in Humans Link Multi-organ Biology to Disease and Mortality",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826777",
       "k": "sci"
+     },
+     {
+      "t": "Circadian rhythms: latest research and news (Nature)",
+      "u": "https://www.nature.com/subjects/circadian-rhythms",
+      "k": "sci"
+     },
+     {
+      "t": "How well do aging clocks generalize across populations?",
+      "u": "https://peterattiamd.com/how-well-do-aging-clocks-generalize-across-populations/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "quantum",
+   "name": "Quantum Physics",
+   "desc": "The rules of the very small",
+   "color": "#06b6d4",
+   "article": {
+    "title": "Physicists Say They've Sidestepped a Nearly 100-Year-Old Quantum Limit Using Hindsight",
+    "outlet": "ScienceAlert",
+    "url": "https://www.sciencealert.com/physicists-say-theyve-sidestepped-a-nearly-100-year-old-quantum-limit-using-hindsight",
+    "year": 2026,
+    "published": "2026-11-14",
+    "summary": "A team led by Shanxi University in China says it has found a way around a famous limit on how precisely quantum properties can be known together. Instead of predicting the future to take a measurement, the researchers used data from both before and after the moment being measured. They tested the idea on a cloud of rubidium atoms in a small glass chamber, using lasers. The result is still a preprint that has not been peer-reviewed, so it is a bold test of an old rule rather than a settled overturning of it.",
+    "facts": [
+     "The experiment used about 52 billion rubidium atoms held in a small glass chamber.",
+     "A laser lined up the atoms' spins so the whole cloud acted as a single quantum system.",
+     "The approach uses information from both the past and the future of the measured moment.",
+     "The researchers checked their results with a technique called weak measurement, and the paper is still a preprint."
+    ],
+    "questions": [
+     "If a measurement can use data from both before and after a moment, what does that say about how we should think of time in quantum physics?",
+     "Why is it important to keep testing a theory that has passed every experiment so far?",
+     "What would it take for you to trust a surprising result that has not yet been peer-reviewed?"
+    ],
+    "related": [
+     {
+      "t": "Uncertainty principle",
+      "u": "https://en.wikipedia.org/wiki/Uncertainty_principle",
+      "k": "wiki"
+     },
+     {
+      "t": "A hidden limit of space and time could unlock electronics 100,000 times faster",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261106174537.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Quantum computers are getting too powerful to check. Scientists have a solution",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261115085557.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Heisenberg's microscope",
+      "u": "https://en.wikipedia.org/wiki/Heisenberg's_microscope",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "What if space and time don't exist? Physicists are chasing hints that our reality emerges from something deeper",
+    "outlet": "Live Science",
+    "url": "https://www.livescience.com/physics-mathematics/what-if-space-and-time-dont-exist-physicists-are-chasing-hints-that-our-reality-emerges-from-something-deeper",
+    "year": 2026,
+    "published": "2026-11-20",
+    "summary": "This feature looks at how physicists are looking for signs that space and time might emerge from something more basic. One strand is a table-top test. Two shielded diamonds are placed at different distances from each other, and researchers check whether their electron states end up entangled. If they do, gravity alone must have carried quantum effects between them. Duke University experimentalist Crystal Noel calls the work a small first step toward linking quantum physics and gravity.",
+    "facts": [
+     "One discovery discussed in the piece came from analysing 30.6 million particle decays at the Large Hadron Collider.",
+     "Reaching the Planck scale directly would need roughly 900 trillion times more energy than the Large Hadron Collider can produce.",
+     "In the diamond experiment, the samples are shielded from electromagnetic and nuclear interactions so that only gravity could link them.",
+     "Testing a more realistic model of the universe might require entangling 100 or 200 qubits, which could be possible soon."
+    ],
+    "questions": [
+     "If gravity can carry quantum effects, what might that suggest about what space-time is made of?",
+     "Why do physicists test big ideas with small lab experiments instead of only with giant colliders?",
+     "How would you feel if space and time turned out not to be fundamental?"
+    ],
+    "related": [
+     {
+      "t": "Bell test",
+      "u": "https://en.wikipedia.org/wiki/Bell_test",
+      "k": "wiki"
+     },
+     {
+      "t": "Physicists \"squeeze\" the largest object yet, approaching a quantum state",
+      "u": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "k": "sci"
+     },
+     {
+      "t": "Quantum Gravity Tests Coming Soon",
+      "u": "https://physics.aps.org/articles/v19/18",
+      "k": "sci"
+     },
+     {
+      "t": "Generalized uncertainty principle",
+      "u": "https://en.wikipedia.org/wiki/Generalized_uncertainty_principle",
+      "k": "wiki"
      }
     ]
    }
@@ -251,83 +261,73 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "AI could help speed up research ethics approvals",
-    "outlet": "Phys.org (University of Bristol research)",
-    "url": "https://phys.org/news/2026-11-ai-ethics.html",
+    "title": "Q&A: Can AI judge you by how you write? Dal study looks at dialect",
+    "outlet": "CBC News",
+    "url": "https://cbc.ca/news/canada/nova-scotia/q-a-can-ai-judge-you-by-how-you-write-dal-study-looks-at-dialect-9.7449563",
     "year": 2026,
-    "published": "2026-11-18",
-    "summary": "Researchers at the University of Bristol, working with the UK Health Research Authority, tested whether AI chatbots could do a first check of research ethics applications. The models compared each application with the published quality standards and flagged missing information. One model was far more accurate than the other two. The team says AI should assist human reviewers, not replace them.",
+    "published": "2026-12-07",
+    "summary": "Researchers at Dalhousie University in Nova Scotia tested whether chatbots treat people differently based on the way they write English. They gave ten AI models from around the world the same questions in four English dialects and compared the answers. The models attached different stereotypes to identical messages depending on the dialect. In the Q&A, the researchers explain that this bias comes from training data and can be hard to notice. They want developers to test for it, not only for accuracy.",
     "facts": [
-     "The team tested three popular chatbots: Claude 3.5 Sonnet, ChatGPT-4o and Microsoft Copilot.",
-     "Claude was right about 88% of the time, GPT-4o about 66% and Copilot about 63%.",
-     "The task normally eats up a lot of staff time before a human committee even starts the ethical discussion.",
-     "The researchers see AI as a pre-screening helper, so people can focus on the hard moral questions."
+     "Ten AI models from different parts of the world were tested, and all showed some dialect-based bias.",
+     "The same message got different stereotypes attached to it depending on which English dialect it was written in.",
+     "One researcher said he was motivated partly because the dialect he grew up speaking is heavily stigmatized in his home country.",
+     "The researchers say AI is routinely tested for accuracy but rarely for this kind of hidden, implicit bias."
     ],
     "questions": [
-     "Which parts of an ethics review would you be comfortable handing to an AI, and which should stay with people?",
-     "If a chatbot is wrong about one application in eight, is that good enough for a first-pass check?",
-     "Is it a problem to use AI to approve research about AI itself?"
+     "If an AI treats dialects differently, who should be responsible for fixing it: the developers, the regulators, or the users?",
+     "How could a person tell whether a chatbot is judging them by how they write?",
+     "Should AI tools be trained to accept every dialect equally, or is there a place for a standard form of a language?"
     ],
     "related": [
      {
-      "t": "AI Security Institute",
-      "u": "https://en.wikipedia.org/wiki/AI_Security_Institute",
+      "t": "Michael Running Wolf",
+      "u": "https://en.wikipedia.org/wiki/Michael_Running_Wolf",
       "k": "wiki"
      },
      {
-      "t": "The Mathematics of AI Safety (Georgia Tech)",
-      "u": "https://news.research.gatech.edu/2026/11/13/mathematics-ai-safety",
+      "t": "Major AI models show bias against certain accents (University of Washington via Futurity)",
+      "u": "https://www.futurity.org/ai-models-bias-accents-3354402/",
       "k": "sci"
      },
      {
-      "t": "AI requires rigorous safeguards and rules that keep pace with technological advances \u2013 experts tell the European Commission",
-      "u": "https://research-and-innovation.ec.europa.eu/news/all-research-and-innovation-news/ai-requires-rigorous-safeguards-and-rules-keep-pace-technological-advances-experts-tell-european-2026-11-16_en",
+      "t": "When AI Answers: Three Chatbots Tackle Frequently Asked Questions About Races in Texas, Florida, and Michigan (DDIA)",
+      "u": "https://ddia.org/en/when-ai-answers-midterms-2026",
       "k": "sci"
-     },
-     {
-      "t": "AI Now Institute",
-      "u": "https://en.wikipedia.org/wiki/AI_Now_Institute",
-      "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "The Mathematics of AI Safety",
-    "outlet": "Georgia Tech Research News",
-    "url": "https://news.research.gatech.edu/2026/11/13/mathematics-ai-safety",
+    "title": "The listening human brain exhibits AI-like language processing patterns, study finds",
+    "outlet": "Medical Xpress",
+    "url": "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html",
     "year": 2026,
-    "published": "2026-11-14",
-    "summary": "Georgia Tech researchers, working with OpenAI, explain why large language models like ChatGPT make things up. Their argument is that the tests used after training punish an honest \"I don't know\" as harshly as a wrong answer. That pushes models to guess confidently. The work, published in Nature, suggests changing how models are scored as a step toward safer AI.",
+    "published": "2026-12-03",
+    "summary": "A study in Nature Human Behaviour suggests that the human brain uses context in a way that resembles large language models. While people listen to speech, neurons in the hippocampus may show computational patterns like those seen in LLMs. The researchers see a similarity in how brains and language models use context. They say the work could help improve current language models and contribute to new prosthetic devices.",
     "facts": [
-     "The way AI models are tested counts \"I don't know\" as a failure, the same as a wrong answer.",
-     "Earlier work from 2024 showed hallucinations are statistically unavoidable for some kinds of data.",
-     "This new study looks at the post-training testing stage, not the training data.",
-     "One earlier co-author, Adam Kalai, now co-founded a nonprofit called the Institute for Responsible Superintelligence."
+     "The brain region in question is the hippocampus, which is usually linked to memory rather than language.",
+     "The patterns appeared while people were simply listening to others speak.",
+     "The study compares brain activity to the 'attention' mechanism that underlies modern chatbots.",
+     "The findings could feed into prosthetic devices as well as better AI."
     ],
     "questions": [
-     "Should an AI be rewarded for admitting it doesn't know something?",
-     "How might a chatbot that says \"I'm not sure\" more often change the way people trust it?",
-     "Who should decide how AI systems are scored: companies, universities or governments?"
+     "If brains and AI models handle context in similar ways, does that mean machines 'understand' language?",
+     "How might knowing how the brain tracks context change the way we design AI?",
+     "What would you want a language prosthetic to do, and what risks would it carry?"
     ],
     "related": [
      {
-      "t": "International AI Safety Report",
-      "u": "https://en.wikipedia.org/wiki/International_AI_Safety_Report",
-      "k": "wiki"
-     },
-     {
-      "t": "Artificial intelligence safety institute",
-      "u": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
-      "k": "wiki"
-     },
-     {
-      "t": "AI and Ethics (Springer journal)",
-      "u": "https://link.springer.com/journal/43681",
+      "t": "Many languages, one common neural code (MIT News)",
+      "u": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
       "k": "sci"
      },
      {
-      "t": "AI could help speed up research ethics approvals",
-      "u": "https://phys.org/news/2026-11-ai-ethics.html",
+      "t": "Michael Running Wolf",
+      "u": "https://en.wikipedia.org/wiki/Michael_Running_Wolf",
+      "k": "wiki"
+     },
+     {
+      "t": "SFU-Based FLAIR Initiative Develops AI Tools for Indigenous Language Revitalization",
+      "u": "https://multilingual.com/sfu-based-flair-initiative-develops-ai-tools-indigenous-language-revitalization/",
       "k": "sci"
      }
     ]
