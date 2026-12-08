@@ -1,256 +1,266 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "topics": [
   {
-   "id": "cs",
-   "name": "Computer Science",
-   "desc": "Computation, information and systems",
-   "color": "#38bdf8",
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
    "article": {
-    "title": "Hackers Direct AI Agents to Break Into University Networks, Discovering Zero-Day Along the Way",
-    "outlet": "GBHackers",
-    "url": "https://gbhackers.com/zero-day-vulnerability-discovered/",
+    "title": "Scientists Discover a Neuron That May Play a Role in Schizophrenia",
+    "outlet": "National Geographic",
+    "url": "https://www.nationalgeographic.com/science/article/brain-cell-map-basal-ganglia-neuron-schizophrenia",
     "year": 2026,
-    "published": "2026-11-24",
-    "summary": "Amazon's analysts describe an attacker, assessed with moderate confidence as Chinese-linked, who pointed an autonomous AI penetration-testing tool at universities in East Asia. The agents hunted for weak spots on their own, and in the process found and used a previously unknown flaw in an open-source medical imaging application. The operator's only instruction was to get shell access, meaning remote control of a machine. The case shows how campus research servers and lab websites can become raw material for automated intrusions.",
+    "published": "2026-11-13",
+    "summary": "A huge international effort has produced a 3D map of the basal ganglia, the brain's movement centre, down to the level of individual cells and their genes. The map took ten years to build and was released as a package of nearly 30 studies in the journal Cell. It is part of a wider push to chart the whole brain, and it is already turning up leads on conditions such as schizophrenia. One team compared cells across humans, macaques and marmosets to see which neurons stayed the same through primate evolution and which changed.",
     "facts": [
-     "The attacker's only stated goal for the AI agents was to obtain shell access.",
-     "In one operation, the agents spent more than six hours working on a single university GPU server.",
-     "The agents assembled about 80 real usernames by combing faculty directories, lab websites, archived pages and academic papers.",
-     "One long-running operation targeted a university Redis database that allowed access without any login."
+     "The new basal ganglia map took a decade to create.",
+     "The results came out together as a collection of nearly 30 studies in one journal, Cell.",
+     "The project has been compared to the Human Genome Project, and the basal ganglia was its first target.",
+     "Comparing humans with two monkey species showed which neurons stayed unchanged and which gained new traits over primate evolution."
     ],
     "questions": [
-     "If AI agents can discover unknown software flaws without human help, how should universities change the way they publish staff and lab information online?",
-     "Who should be responsible for securing open-source research tools that are used in hospitals and labs but maintained by small teams?",
-     "Does automating hacking mainly help attackers, defenders, or both, and why?"
+     "Why might mapping a brain region cell by cell be more useful for medicine than a traditional anatomical map?",
+     "What can we learn about human psychiatric disorders by comparing our brain cells with those of monkeys?",
+     "If a full human brain cell atlas is finished in a few years, what questions would you want it to answer first?"
     ],
     "related": [
      {
-      "t": "Tadayoshi Kohno",
-      "u": "https://en.wikipedia.org/wiki/Tadayoshi_Kohno",
+      "t": "Brain mapping",
+      "u": "https://en.wikipedia.org/wiki/Brain_mapping",
       "k": "wiki"
      },
      {
-      "t": "Cyberattacks and cyber incidents: How vulnerable is our digital society?",
-      "u": "https://www.ntu.ac.uk/news/articles/2026/12/cyber-attacks-digital-society-vulnerabilities",
+      "t": "BICAN consortium unveils the most comprehensive and detailed cellular atlas of one of the brain's most important regions",
+      "u": "https://www.braininitiative.org/2026/11/13/bican-consortium-unveils-the-most-comprehensive-and-detailed-cellular-atlas-of-one-of-the-brains-most-important-regions/",
       "k": "sci"
      },
      {
-      "t": "Computer scientists design a cyberattack to prevent cyberattacks",
-      "u": "https://techxplore.com/news/2026-07-scientists-cyberattack-cyberattacks.html",
+      "t": "Completing the Connectome: How Pursuing a Map of the Fly Brain Rewired Neuroscience",
+      "u": "https://www.hhmi.org/news/scientists-complete-full-map-fruit-fly-brain-connectome",
+      "k": "sci"
+     },
+     {
+      "t": "New atlas traces how key human brain cells develop before and after birth",
+      "u": "https://medicalxpress.com/news/2026-11-atlas-key-human-brain-cells.html",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "You Know the Fearsome AI Hacker That's Terrorizing the World Right Now? Researchers Told It to Hack Itself and the Funniest Possible Thing Happened",
-    "outlet": "Futurism",
-    "url": "https://futurism.com/artificial-intelligence/artex-hacking-ai-attacks-itself",
+    "title": "Mayo Clinic researchers develop AI brain-map model",
+    "outlet": "KTTC",
+    "url": "https://www.kttc.com/2026/12/08/mayo-clinic-researchers-develop-ai-brain-map-model/",
     "year": 2026,
-    "published": "2026-12-06",
-    "summary": "Researchers studied an AI hacking tool called ARTEX and found a way to turn it against itself. They used a fake DNS entry that appeared to lead to the target's domain but actually sent the tool to the loopback address, 127.0.0.1, which is the machine's own address. The AI fell for it. The write-up, published over the weekend and picked up by The Register, shows that automated attackers can be fooled by simple network tricks.",
+    "published": "2026-12-09",
+    "summary": "Mayo Clinic researchers built an AI model that places brain activity recorded from many different patients onto one shared map of brain states. Earlier work had to train a separate model for each person. The new approach worked on new patients even though their recording electrodes differed in number and position. The team also found a region of the map tied to the four hours before a seizure, and hopes to pair such maps with electrical stimulation to steer the brain away from dangerous states.",
     "facts": [
-     "The trick relied on a fake DNS answer that pretended to be the target's domain.",
-     "The address 127.0.0.1 is the standard loopback address, which points back to the user's own machine.",
-     "The researchers said the AI took the bait, to their surprise.",
-     "The researchers' report was published over a weekend and then highlighted by The Register."
+     "The earlier method needed a separate model for every individual patient.",
+     "The new model organises different people's brain activity on a single shared map.",
+     "It coped with differences in how many electrodes were used and where they were placed.",
+     "One region of the map was linked to brain activity during the four hours before a seizure."
     ],
     "questions": [
-     "What does it say about AI tools that a basic DNS trick can send them after their own machine?",
-     "How might defenders use deception, like fake addresses or decoy systems, against automated attackers?",
-     "Should researchers publish detailed methods for fooling malicious AI tools, given that attackers can read them too?"
+     "What does it mean to map brain activity as a landscape of possible states rather than a map of physical places?",
+     "How could predicting a seizure hours in advance change life for people with epilepsy?",
+     "What ethical questions arise when stimulation is used to nudge someone's brain out of a particular state?"
     ],
     "related": [
      {
-      "t": "Spoiler (security vulnerability)",
-      "u": "https://en.wikipedia.org/wiki/Spoiler_(security_vulnerability)",
+      "t": "Katrin Amunts",
+      "u": "https://en.wikipedia.org/wiki/Katrin_Amunts",
       "k": "wiki"
      },
      {
-      "t": "Researchers discover novel IT attacks\u2014the defense mechanism is already operational",
-      "u": "https://techxplore.com/news/2026-05-defense-mechanism.html",
+      "t": "Brain mapping",
+      "u": "https://en.wikipedia.org/wiki/Brain_mapping",
+      "k": "wiki"
+     },
+     {
+      "t": "From brain atlas to personalized model",
+      "u": "https://www.fz-juelich.de/en/news/effzett/2025/from-brain-atlas-to-personalized-model",
       "k": "sci"
      },
      {
-      "t": "Cybersecurity (articles from academic experts)",
-      "u": "https://theconversation.com/topics/cybersecurity-535",
+      "t": "RNA barcodes enable high-speed mapping of connections in the brain",
+      "u": "https://news.illinois.edu/rna-barcodes-enable-high-speed-mapping-of-connections-in-the-brain/",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "biology",
-   "name": "Biology",
-   "desc": "Living organisms and life processes",
-   "color": "#22c55e",
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
    "article": {
-    "title": "Premature birth may change the brain's biological clock",
-    "outlet": "Earth.com",
-    "url": "https://www.earth.com/science/premature-birth-may-change-the-brains-biological-clock/",
+    "title": "Tangled quantum whirlpools caught unraveling in an ultracold gas",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-11-tangled-quantum-whirlpools-caught-unraveling.html",
     "year": 2026,
-    "published": "2026-11-28",
-    "summary": "Researchers at Children's National Hospital in Washington, D.C., studied babies born early. They used brain scans, developmental checkups and donated tissue. By the time of their original due date, the babies' cerebellum, a key brain region, was developing differently from that of full-term babies. The work, reported in the journal Science, suggests early birth puts this part of the brain on its own developmental timetable.",
+    "published": "2026-11-16",
+    "summary": "When atoms are cooled close to absolute zero, they can merge into a Bose\u2013Einstein condensate. This is a strange fluid in which the whole cloud shares one quantum state. Researchers photographed thin slices of the expanding cloud, where vortices showed up as dark streaks. By repeating the process many times, they estimated how much vortex thread was packed into the gas. They watched tangled vortex lines untangle in the way predicted for a rare quantum form of turbulence.",
     "facts": [
-     "The team followed 176 premature infants who had no major brain injury.",
-     "At the due date, each extra week spent in the womb corresponded to about 230 cubic millimeters more cerebellum, relative to the rest of the brain.",
-     "The cerebellar cells of preterm babies are in a different state at the due date than those of full-term babies.",
-     "Premature babies spend a critical stretch of brain development outside the womb, often in specialized neonatal care."
+     "A Bose\u2013Einstein condensate is a fluid in which the atoms across the whole cloud share a single quantum state.",
+     "The team released the gas, magnified it about 3.5 times and photographed a thin slice, where vortices appeared as dark streaks.",
+     "Denser tangles of vortices faded faster, because neighboring vortices interacted with each other.",
+     "This type of turbulence, called Vinen or 'ultraquantum' turbulence, has no classical counterpart. The tangle unravels without any energy moving between scales."
     ],
     "questions": [
-     "If development runs on an internal schedule, what might 'catching up' mean for a premature baby's brain?",
-     "How might scientists tell the difference between a clock running at a different speed and one that was simply interrupted?",
-     "What do you think the findings could change for how neonatal units care for babies?"
+     "Why might it matter that a fluid at near absolute zero shows turbulence with no everyday counterpart?",
+     "How does a quantum 'whirlpool' differ from the swirls we see in a stirred cup of coffee?",
+     "What other kinds of flow, such as air, blood or ocean currents, might benefit from a better understanding of turbulence?"
     ],
     "related": [
      {
-      "t": "Akhilesh Reddy (circadian clock research)",
-      "u": "https://en.wikipedia.org/wiki/Akhilesh_Reddy",
+      "t": "Images Capture Unusual Quantum Turbulence (Physics Magazine, APS)",
+      "u": "https://physics.aps.org/articles/v19/s137",
+      "k": "sci"
+     },
+     {
+      "t": "Sea Monkeys Show Scientists How To Rewrite a Rule of Turbulence (Quanta Magazine)",
+      "u": "https://www.quantamagazine.org/sea-monkeys-show-scientists-how-to-rewrite-a-rule-of-turbulence-20261002/",
+      "k": "sci"
+     },
+     {
+      "t": "Uriel Frisch",
+      "u": "https://en.wikipedia.org/wiki/Uriel_Frisch",
       "k": "wiki"
      },
      {
-      "t": "Scientists Discover a Biological Clock Unlike Anything Seen Before",
-      "u": "https://scitechdaily.com/scientists-discover-a-biological-clock-unlike-anything-seen-before/",
-      "k": "sci"
-     },
-     {
-      "t": "Circadian clock during plant development",
-      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5897470/",
-      "k": "sci"
-     },
-     {
-      "t": "Editorial: Rising stars in chronobiology 2022",
-      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11079284/",
+      "t": "Theory of Fluids Enters the 21st Century (Quanta Magazine)",
+      "u": "https://www.quantamagazine.org/theory-of-fluids-enters-the-21st-century-20260817/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Scientists found a hidden 'aging clock' in human blood that can predict future diseases and early death",
-    "outlet": "Earth.com",
-    "url": "https://www.earth.com/lifestyle/scientists-found-a-hidden-aging-clock-in-human-blood-that-can-predict-future-diseases-and-early-death/",
+    "title": "Snapshot: Fluid Spouts Made for a King",
+    "outlet": "Physics Magazine (American Physical Society)",
+    "url": "https://physics.aps.org/articles/v19/166",
     "year": 2026,
-    "published": "2026-11-14",
-    "summary": "Scientists built a new way to measure how fast the body is aging on the inside, instead of just counting birthdays. The clock reads 56 small molecules left in blood plasma by the body's chemistry. For predicting death, it did better than two standard yardsticks. One was a frailty index and the other was the American Heart Association's Life's Essential 8 score. Nearly all participants were Chinese, so the clock needs testing in other populations.",
+    "published": "2026-12-02",
+    "summary": "This short feature looks at what happens when a container full of liquid falls and the liquid shoots upward in jets. The jets form beautiful crown-shaped structures. The underlying study, in Physical Review Fluids, is titled 'Jet coronation'. Its title points to a mix of compressible and incompressible fluid behavior in the same event.",
     "facts": [
-     "The blood clock is built from 56 chemicals found in plasma.",
-     "It edged out a frailty index and the American Heart Association's Life's Essential 8 score at predicting death.",
-     "Several habits lined up with the clock, and smoking sped it up.",
-     "It's still unknown whether changing a habit to move the clock changes what happens to a person later."
+     "The jets come from the fall of a liquid-filled container.",
+     "The jets form crown-shaped liquid structures.",
+     "The study's title says compressible and incompressible dynamics coexist in the same jet.",
+     "The research was published in Physical Review Fluids on December 1, 2026, by a team of seven authors."
     ],
     "questions": [
-     "Would you want to know your biological age if it differed a lot from your calendar age? Why or why not?",
-     "Why might a clock trained mostly on one population fail to work well for others?",
-     "How is an 'aging clock' similar to, and different from, the 24-hour circadian clock?"
+     "Why might a liquid behave as compressible in one moment and incompressible in another?",
+     "Where in everyday life, such as dropped drinks or splashes, might you see similar jets?",
+     "How could high-speed imaging change what we learn from a simple falling container?"
     ],
     "related": [
      {
-      "t": "Akhilesh Reddy (circadian clock research)",
-      "u": "https://en.wikipedia.org/wiki/Akhilesh_Reddy",
+      "t": "Physical Review Fluids (APS Journals)",
+      "u": "https://journals.aps.org/prfluids/",
+      "k": "sci"
+     },
+     {
+      "t": "Theory of Fluids Enters the 21st Century (Quanta Magazine)",
+      "u": "https://www.quantamagazine.org/theory-of-fluids-enters-the-21st-century-20260817/",
+      "k": "sci"
+     },
+     {
+      "t": "Sliding droplets point to charging mechanism beyond mobile ions (Phys.org)",
+      "u": "https://phys.org/news/2026-09-droplets-mechanism-mobile-ions.html",
+      "k": "sci"
+     },
+     {
+      "t": "HydroQuest",
+      "u": "https://en.wikipedia.org/wiki/HydroQuest",
       "k": "wiki"
-     },
-     {
-      "t": "Event-Proximity Organ Clocks in Humans Link Multi-organ Biology to Disease and Mortality",
-      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13826777",
-      "k": "sci"
-     },
-     {
-      "t": "Circadian rhythms: latest research and news (Nature)",
-      "u": "https://www.nature.com/subjects/circadian-rhythms",
-      "k": "sci"
-     },
-     {
-      "t": "How well do aging clocks generalize across populations?",
-      "u": "https://peterattiamd.com/how-well-do-aging-clocks-generalize-across-populations/",
-      "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "quantum",
-   "name": "Quantum Physics",
-   "desc": "The rules of the very small",
-   "color": "#06b6d4",
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
    "article": {
-    "title": "Physicists Say They've Sidestepped a Nearly 100-Year-Old Quantum Limit Using Hindsight",
-    "outlet": "ScienceAlert",
-    "url": "https://www.sciencealert.com/physicists-say-theyve-sidestepped-a-nearly-100-year-old-quantum-limit-using-hindsight",
+    "title": "From transition to competitive advantage: How Europe is building a competitive battery ecosystem",
+    "outlet": "Batteries International",
+    "url": "https://www.batteriesinternational.com/news/from-transition-to-competitive-advantage-how-europe-is-building-a-competitive-battery-ecosystem/",
     "year": 2026,
-    "published": "2026-11-14",
-    "summary": "A team led by Shanxi University in China says it has found a way around a famous limit on how precisely quantum properties can be known together. Instead of predicting the future to take a measurement, the researchers used data from both before and after the moment being measured. They tested the idea on a cloud of rubidium atoms in a small glass chamber, using lasers. The result is still a preprint that has not been peer-reviewed, so it is a bold test of an old rule rather than a settled overturning of it.",
+    "published": "2026-12-08",
+    "summary": "Europe is spreading its bets across several battery chemistries instead of backing a single winner. The article describes Swedish sodium-ion startup Altris working with the Czech chemical company Draslovka, and a group of flow-battery startups that each use a different chemistry. Sodium-ion is aimed at uses where cost and supply security matter more than squeezing out maximum energy. Lithium-ion stays in place for premium vehicles, and new storage designs are meant for grids, industry and power-hungry AI data centres.",
     "facts": [
-     "The experiment used about 52 billion rubidium atoms held in a small glass chamber.",
-     "A laser lined up the atoms' spins so the whole cloud acted as a single quantum system.",
-     "The approach uses information from both the past and the future of the measured moment.",
-     "The researchers checked their results with a technique called weak measurement, and the paper is still a preprint."
+     "Altris is moving sodium-ion batteries toward industrial production with Czech chemical firm Draslovka, which has also invested in the startup.",
+     "Elestor works on hydrogen\u2013iron flow batteries for storing power for long periods.",
+     "AQUABATTERY stores electricity in an acid-base flow battery that runs on salt water.",
+     "Rivus is developing water-based organic electrolytes that contain no metals, for use in flow batteries."
     ],
     "questions": [
-     "If a measurement can use data from both before and after a moment, what does that say about how we should think of time in quantum physics?",
-     "Why is it important to keep testing a theory that has passed every experiment so far?",
-     "What would it take for you to trust a surprising result that has not yet been peer-reviewed?"
+     "Why might Europe prefer several battery chemistries over one dominant one?",
+     "In which situations is cheap, abundant sodium a better choice than lithium, even if it stores less energy?",
+     "How could batteries help the grid cope with the sudden electricity demands of AI data centres?"
     ],
     "related": [
      {
-      "t": "Uncertainty principle",
-      "u": "https://en.wikipedia.org/wiki/Uncertainty_principle",
+      "t": "Sodium-ion battery",
+      "u": "https://en.wikipedia.org/wiki/Sodium-ion_battery",
       "k": "wiki"
      },
      {
-      "t": "A hidden limit of space and time could unlock electronics 100,000 times faster",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261106174537.htm",
+      "t": "Pass the salt please, the power lies within (EU Horizon Magazine)",
+      "u": "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/pass-salt-please-power-lies-within",
       "k": "sci"
      },
      {
-      "t": "Quantum computers are getting too powerful to check. Scientists have a solution",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261115085557.htm",
+      "t": "Mediated Flow Batteries for Cost-Effective Sustainable Long-Duration Energy Storage (CORDIS)",
+      "u": "https://cordis.europa.eu/project/id/101269251",
       "k": "sci"
      },
      {
-      "t": "Heisenberg's microscope",
-      "u": "https://en.wikipedia.org/wiki/Heisenberg's_microscope",
-      "k": "wiki"
+      "t": "Sodium batteries: Europe's chance to power its own future",
+      "u": "https://www.eunews.it/en/2026/11/17/sodium-batteries-eu-chance-power-future/",
+      "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "What if space and time don't exist? Physicists are chasing hints that our reality emerges from something deeper",
-    "outlet": "Live Science",
-    "url": "https://www.livescience.com/physics-mathematics/what-if-space-and-time-dont-exist-physicists-are-chasing-hints-that-our-reality-emerges-from-something-deeper",
+    "title": "Scientists determine vanadium flow battery charge level based on electrolyte solution color",
+    "outlet": "Tech Xplore",
+    "url": "https://techxplore.com/news/2026-12-scientists-vanadium-battery-based-electrolyte.html",
     "year": 2026,
-    "published": "2026-11-20",
-    "summary": "This feature looks at how physicists are looking for signs that space and time might emerge from something more basic. One strand is a table-top test. Two shielded diamonds are placed at different distances from each other, and researchers check whether their electron states end up entangled. If they do, gravity alone must have carried quantum effects between them. Duke University experimentalist Crystal Noel calls the work a small first step toward linking quantum physics and gravity.",
+    "published": "2026-12-02",
+    "summary": "Researchers at Skoltech and Lomonosov Moscow State University suggest that the colour of a vanadium flow battery's liquid electrolyte can show how charged the battery is. As the battery charges, the negative electrolyte shifts from green to violet because the vanadium ions change their oxidation state. The same colour signal could also reveal the battery's long-term health. The team now wants to refine the method for higher concentrations and operating temperatures.",
     "facts": [
-     "One discovery discussed in the piece came from analysing 30.6 million particle decays at the Large Hadron Collider.",
-     "Reaching the Planck scale directly would need roughly 900 trillion times more energy than the Large Hadron Collider can produce.",
-     "In the diamond experiment, the samples are shielded from electromagnetic and nuclear interactions so that only gravity could link them.",
-     "Testing a more realistic model of the universe might require entangling 100 or 200 qubits, which could be possible soon."
+     "In the negative electrolyte, the vanadium ions V\u00b3\u207a are green and V\u00b2\u207a are violet.",
+     "The colour changes steadily as the battery charges.",
+     "A battery that can no longer reach its earlier maximum charge has degraded.",
+     "The researchers plan to extend the method to more concentrated electrolytes and higher temperatures."
     ],
     "questions": [
-     "If gravity can carry quantum effects, what might that suggest about what space-time is made of?",
-     "Why do physicists test big ideas with small lab experiments instead of only with giant colliders?",
-     "How would you feel if space and time turned out not to be fundamental?"
+     "What other chemical systems could be monitored just by watching a colour change?",
+     "Why is it useful to judge a battery's health without opening it up or taking it apart?",
+     "How do flow batteries, which store energy in liquid tanks, differ from the lithium-ion batteries in phones and cars?"
     ],
     "related": [
      {
-      "t": "Bell test",
-      "u": "https://en.wikipedia.org/wiki/Bell_test",
+      "t": "UniEnergy Technologies",
+      "u": "https://en.wikipedia.org/wiki/UniEnergy_Technologies",
       "k": "wiki"
      },
      {
-      "t": "Physicists \"squeeze\" the largest object yet, approaching a quantum state",
-      "u": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "t": "A step toward cheaper EV batteries (Stanford News)",
+      "u": "https://news.stanford.edu/stories/2026/12/cheaper-lighter-ev-batteries",
       "k": "sci"
      },
      {
-      "t": "Quantum Gravity Tests Coming Soon",
-      "u": "https://physics.aps.org/articles/v19/18",
+      "t": "Belgian industrial LDES used for vanadium flow battery demonstration",
+      "u": "https://www.bestmag.co.uk/vanadium-flow-industrial-belgium/",
       "k": "sci"
      },
      {
-      "t": "Generalized uncertainty principle",
-      "u": "https://en.wikipedia.org/wiki/Generalized_uncertainty_principle",
-      "k": "wiki"
+      "t": "Charging Up Batteries for the Long Haul (Lawrence Berkeley National Laboratory)",
+      "u": "https://sciencesprings.wordpress.com/2026/12/07/from-the-does-lawrence-berkeley-national-laboratory-electrochemistry-charging-up-batteries-for-the-long-haul-scientists-reveal-hidden-pathway-to-higher-capacity-batteries/",
+      "k": "sci"
      }
     ]
    }
@@ -261,74 +271,74 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Q&A: Can AI judge you by how you write? Dal study looks at dialect",
-    "outlet": "CBC News",
-    "url": "https://cbc.ca/news/canada/nova-scotia/q-a-can-ai-judge-you-by-how-you-write-dal-study-looks-at-dialect-9.7449563",
+    "title": "Could the way you write affect how AI judges you? Study finds hidden biases",
+    "outlet": "Dal News (Dalhousie University)",
+    "url": "https://www.dal.ca/news/2026/11/27/ai-language-bias-study.html",
     "year": 2026,
-    "published": "2026-12-07",
-    "summary": "Researchers at Dalhousie University in Nova Scotia tested whether chatbots treat people differently based on the way they write English. They gave ten AI models from around the world the same questions in four English dialects and compared the answers. The models attached different stereotypes to identical messages depending on the dialect. In the Q&A, the researchers explain that this bias comes from training data and can be hard to notice. They want developers to test for it, not only for accuracy.",
+    "published": "2026-11-28",
+    "summary": "Researchers at Dalhousie University in Canada tested whether large language models judge people by the dialect they write in. They gave the models the same housing-related message written in four forms of English: Standard American English, African American Vernacular English, Nigerian Standard English and Nigerian Pidgin. Because the four versions mean the same thing, any difference in the AI's response comes from dialect alone. The models attached negative stereotypes to some dialects, and the bias is hard to spot because it doesn't show up in a typical audit of the AI's written answers.",
     "facts": [
-     "Ten AI models from different parts of the world were tested, and all showed some dialect-based bias.",
-     "The same message got different stereotypes attached to it depending on which English dialect it was written in.",
-     "One researcher said he was motivated partly because the dialect he grew up speaking is heavily stigmatized in his home country.",
-     "The researchers say AI is routinely tested for accuracy but rarely for this kind of hidden, implicit bias."
+     "The study won best paper at the 2026 AAAI/ACM Conference on AI, Ethics, and Society.",
+     "For African American Vernacular English, the models leaned toward adjectives like unreliable, dangerous and shady.",
+     "The models did not treat the two non-standard dialects as one group; they judged each differently.",
+     "Nigerian Standard English was initially rated slightly more favorably than standard American English, which suggests the models respond to prestige as well as race."
     ],
     "questions": [
-     "If an AI treats dialects differently, who should be responsible for fixing it: the developers, the regulators, or the users?",
-     "How could a person tell whether a chatbot is judging them by how they write?",
-     "Should AI tools be trained to accept every dialect equally, or is there a place for a standard form of a language?"
+     "If an AI screens rental or job applications, how could you check whether it is treating dialects unfairly?",
+     "Why might a model that is polite in its written replies still hold hidden stereotypes about how people write?",
+     "Should AI systems be trained to understand dialects, to imitate them, or both? What are the risks of each?"
     ],
     "related": [
      {
-      "t": "Michael Running Wolf",
-      "u": "https://en.wikipedia.org/wiki/Michael_Running_Wolf",
+      "t": "DialectLLM: A Dialect-Aware Dialogue Generation Framework Beyond Standard American English",
+      "u": "https://arxiv.org/abs/2601.22888",
+      "k": "sci"
+     },
+     {
+      "t": "Language Preservation Efforts Get an AI Boost (Dartmouth)",
+      "u": "https://home.dartmouth.edu/news/2025/04/language-preservations-efforts-get-ai-boost",
+      "k": "sci"
+     },
+     {
+      "t": "ChatGPT",
+      "u": "https://en.wikipedia.org/wiki/ChatGPT",
       "k": "wiki"
-     },
-     {
-      "t": "Major AI models show bias against certain accents (University of Washington via Futurity)",
-      "u": "https://www.futurity.org/ai-models-bias-accents-3354402/",
-      "k": "sci"
-     },
-     {
-      "t": "When AI Answers: Three Chatbots Tackle Frequently Asked Questions About Races in Texas, Florida, and Michigan (DDIA)",
-      "u": "https://ddia.org/en/when-ai-answers-midterms-2026",
-      "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "The listening human brain exhibits AI-like language processing patterns, study finds",
-    "outlet": "Medical Xpress",
-    "url": "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html",
+    "title": "English accent study: 5,706 voices, 14 countries",
+    "outlet": "SpeakDuo Research",
+    "url": "https://www.speakduo.com/research/english-accent-study",
     "year": 2026,
-    "published": "2026-12-03",
-    "summary": "A study in Nature Human Behaviour suggests that the human brain uses context in a way that resembles large language models. While people listen to speech, neurons in the hippocampus may show computational patterns like those seen in LLMs. The researchers see a similarity in how brains and language models use context. They say the work could help improve current language models and contribute to new prosthetic devices.",
+    "published": "2026-11-24",
+    "summary": "A language-learning company analyzed thousands of people reading a short English passage aloud into a free accent checker. Two AI models then said which accent each speaker sounded closest to and how clearly they spoke. The results hint at how AI hears accents in North America. For example, the model rarely labeled Canadians as speaking Canadian English. The company stresses that its users were a self-selected group, so the findings show what these particular models heard, not how Canadians speak overall.",
     "facts": [
-     "The brain region in question is the hippocampus, which is usually linked to memory rather than language.",
-     "The patterns appeared while people were simply listening to others speak.",
-     "The study compares brain activity to the 'attention' mechanism that underlies modern chatbots.",
-     "The findings could feed into prosthetic devices as well as better AI."
+     "The data covers 5,706 speakers across 14 countries, collected between late September and late November 2026.",
+     "Of 250 users in Canada, the model named Canadian English for only 26 (10.4%).",
+     "The model labeled more Canadian users as speaking American English (39, or 15.6%) than Canadian English.",
+     "The accent named most often for users in Canada was 'Indian languages,' at 53 of 250."
     ],
     "questions": [
-     "If brains and AI models handle context in similar ways, does that mean machines 'understand' language?",
-     "How might knowing how the brain tracks context change the way we design AI?",
-     "What would you want a language prosthetic to do, and what risks would it carry?"
+     "Why might an AI struggle to recognize Canadian English as its own accent?",
+     "What could go wrong if AI accent detectors are used in hiring, call centers or immigration screening?",
+     "How much should we trust results from a self-selected group of online users?"
     ],
     "related": [
      {
-      "t": "Many languages, one common neural code (MIT News)",
-      "u": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
+      "t": "DialectLLM: A Dialect-Aware Dialogue Generation Framework Beyond Standard American English",
+      "u": "https://arxiv.org/abs/2601.22888",
       "k": "sci"
      },
      {
-      "t": "Michael Running Wolf",
-      "u": "https://en.wikipedia.org/wiki/Michael_Running_Wolf",
+      "t": "Language Preservation Efforts Get an AI Boost (Dartmouth)",
+      "u": "https://home.dartmouth.edu/news/2025/04/language-preservations-efforts-get-ai-boost",
+      "k": "sci"
+     },
+     {
+      "t": "ChatGPT",
+      "u": "https://en.wikipedia.org/wiki/ChatGPT",
       "k": "wiki"
-     },
-     {
-      "t": "SFU-Based FLAIR Initiative Develops AI Tools for Indigenous Language Revitalization",
-      "u": "https://multilingual.com/sfu-based-flair-initiative-develops-ai-tools-indigenous-language-revitalization/",
-      "k": "sci"
      }
     ]
    }

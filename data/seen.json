@@ -898,5 +898,53 @@
   "u": "https://medicalxpress.com/news/2026-12-human-brain-ai-language-patterns.html",
   "c": "ai",
   "d": "2026-12-08"
+ },
+ "c2c63422714ed66f": {
+  "t": "Scientists Discover a Neuron That May Play a Role in Schizophrenia",
+  "u": "https://www.nationalgeographic.com/science/article/brain-cell-map-basal-ganglia-neuron-schizophrenia",
+  "c": "neuroscience",
+  "d": "2026-12-09"
+ },
+ "04d015a50b2c759c": {
+  "t": "Mayo Clinic researchers develop AI brain-map model",
+  "u": "https://www.kttc.com/2026/12/08/mayo-clinic-researchers-develop-ai-brain-map-model/",
+  "c": "neuroscience",
+  "d": "2026-12-09"
+ },
+ "40b5c39e2ce51fd2": {
+  "t": "Tangled quantum whirlpools caught unraveling in an ultracold gas",
+  "u": "https://phys.org/news/2026-11-tangled-quantum-whirlpools-caught-unraveling.html",
+  "c": "physics",
+  "d": "2026-12-09"
+ },
+ "9f861647925c2a77": {
+  "t": "Snapshot: Fluid Spouts Made for a King",
+  "u": "https://physics.aps.org/articles/v19/166",
+  "c": "physics",
+  "d": "2026-12-09"
+ },
+ "ab33431f7b1738c0": {
+  "t": "From transition to competitive advantage: How Europe is building a competitive battery ecosystem",
+  "u": "https://www.batteriesinternational.com/news/from-transition-to-competitive-advantage-how-europe-is-building-a-competitive-battery-ecosystem/",
+  "c": "chemistry",
+  "d": "2026-12-09"
+ },
+ "b93b895dcd1fda76": {
+  "t": "Scientists determine vanadium flow battery charge level based on electrolyte solution color",
+  "u": "https://techxplore.com/news/2026-12-scientists-vanadium-battery-based-electrolyte.html",
+  "c": "chemistry",
+  "d": "2026-12-09"
+ },
+ "2b0f2b98b19bfecf": {
+  "t": "Could the way you write affect how AI judges you? Study finds hidden biases",
+  "u": "https://www.dal.ca/news/2026/11/27/ai-language-bias-study.html",
+  "c": "ai",
+  "d": "2026-12-09"
+ },
+ "d5ca183afab6c007": {
+  "t": "English accent study: 5,706 voices, 14 countries",
+  "u": "https://www.speakduo.com/research/english-accent-study",
+  "c": "ai",
+  "d": "2026-12-09"
  }
 }

@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-09",
+ "topics": [
+  {
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
+   "article": {
+    "title": "Scientists Discover a Neuron That May Play a Role in Schizophrenia",
+    "outlet": "National Geographic",
+    "url": "https://www.nationalgeographic.com/science/article/brain-cell-map-basal-ganglia-neuron-schizophrenia",
+    "year": 2026,
+    "published": "2026-11-13",
+    "summary": "A huge international effort has produced a 3D map of the basal ganglia, the brain's movement centre, down to the level of individual cells and their genes. The map took ten years to build and was released as a package of nearly 30 studies in the journal Cell. It is part of a wider push to chart the whole brain, and it is already turning up leads on conditions such as schizophrenia. One team compared cells across humans, macaques and marmosets to see which neurons stayed the same through primate evolution and which changed.",
+    "facts": [
+     "The new basal ganglia map took a decade to create.",
+     "The results came out together as a collection of nearly 30 studies in one journal, Cell.",
+     "The project has been compared to the Human Genome Project, and the basal ganglia was its first target.",
+     "Comparing humans with two monkey species showed which neurons stayed unchanged and which gained new traits over primate evolution."
+    ],
+    "questions": [
+     "Why might mapping a brain region cell by cell be more useful for medicine than a traditional anatomical map?",
+     "What can we learn about human psychiatric disorders by comparing our brain cells with those of monkeys?",
+     "If a full human brain cell atlas is finished in a few years, what questions would you want it to answer first?"
+    ],
+    "related": [
+     {
+      "t": "Brain mapping",
+      "u": "https://en.wikipedia.org/wiki/Brain_mapping",
+      "k": "wiki"
+     },
+     {
+      "t": "BICAN consortium unveils the most comprehensive and detailed cellular atlas of one of the brain's most important regions",
+      "u": "https://www.braininitiative.org/2026/11/13/bican-consortium-unveils-the-most-comprehensive-and-detailed-cellular-atlas-of-one-of-the-brains-most-important-regions/",
+      "k": "sci"
+     },
+     {
+      "t": "Completing the Connectome: How Pursuing a Map of the Fly Brain Rewired Neuroscience",
+      "u": "https://www.hhmi.org/news/scientists-complete-full-map-fruit-fly-brain-connectome",
+      "k": "sci"
+     },
+     {
+      "t": "New atlas traces how key human brain cells develop before and after birth",
+      "u": "https://medicalxpress.com/news/2026-11-atlas-key-human-brain-cells.html",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Mayo Clinic researchers develop AI brain-map model",
+    "outlet": "KTTC",
+    "url": "https://www.kttc.com/2026/12/08/mayo-clinic-researchers-develop-ai-brain-map-model/",
+    "year": 2026,
+    "published": "2026-12-09",
+    "summary": "Mayo Clinic researchers built an AI model that places brain activity recorded from many different patients onto one shared map of brain states. Earlier work had to train a separate model for each person. The new approach worked on new patients even though their recording electrodes differed in number and position. The team also found a region of the map tied to the four hours before a seizure, and hopes to pair such maps with electrical stimulation to steer the brain away from dangerous states.",
+    "facts": [
+     "The earlier method needed a separate model for every individual patient.",
+     "The new model organises different people's brain activity on a single shared map.",
+     "It coped with differences in how many electrodes were used and where they were placed.",
+     "One region of the map was linked to brain activity during the four hours before a seizure."
+    ],
+    "questions": [
+     "What does it mean to map brain activity as a landscape of possible states rather than a map of physical places?",
+     "How could predicting a seizure hours in advance change life for people with epilepsy?",
+     "What ethical questions arise when stimulation is used to nudge someone's brain out of a particular state?"
+    ],
+    "related": [
+     {
+      "t": "Katrin Amunts",
+      "u": "https://en.wikipedia.org/wiki/Katrin_Amunts",
+      "k": "wiki"
+     },
+     {
+      "t": "Brain mapping",
+      "u": "https://en.wikipedia.org/wiki/Brain_mapping",
+      "k": "wiki"
+     },
+     {
+      "t": "From brain atlas to personalized model",
+      "u": "https://www.fz-juelich.de/en/news/effzett/2025/from-brain-atlas-to-personalized-model",
+      "k": "sci"
+     },
+     {
+      "t": "RNA barcodes enable high-speed mapping of connections in the brain",
+      "u": "https://news.illinois.edu/rna-barcodes-enable-high-speed-mapping-of-connections-in-the-brain/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "Tangled quantum whirlpools caught unraveling in an ultracold gas",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-11-tangled-quantum-whirlpools-caught-unraveling.html",
+    "year": 2026,
+    "published": "2026-11-16",
+    "summary": "When atoms are cooled close to absolute zero, they can merge into a Bose\u2013Einstein condensate. This is a strange fluid in which the whole cloud shares one quantum state. Researchers photographed thin slices of the expanding cloud, where vortices showed up as dark streaks. By repeating the process many times, they estimated how much vortex thread was packed into the gas. They watched tangled vortex lines untangle in the way predicted for a rare quantum form of turbulence.",
+    "facts": [
+     "A Bose\u2013Einstein condensate is a fluid in which the atoms across the whole cloud share a single quantum state.",
+     "The team released the gas, magnified it about 3.5 times and photographed a thin slice, where vortices appeared as dark streaks.",
+     "Denser tangles of vortices faded faster, because neighboring vortices interacted with each other.",
+     "This type of turbulence, called Vinen or 'ultraquantum' turbulence, has no classical counterpart. The tangle unravels without any energy moving between scales."
+    ],
+    "questions": [
+     "Why might it matter that a fluid at near absolute zero shows turbulence with no everyday counterpart?",
+     "How does a quantum 'whirlpool' differ from the swirls we see in a stirred cup of coffee?",
+     "What other kinds of flow, such as air, blood or ocean currents, might benefit from a better understanding of turbulence?"
+    ],
+    "related": [
+     {
+      "t": "Images Capture Unusual Quantum Turbulence (Physics Magazine, APS)",
+      "u": "https://physics.aps.org/articles/v19/s137",
+      "k": "sci"
+     },
+     {
+      "t": "Sea Monkeys Show Scientists How To Rewrite a Rule of Turbulence (Quanta Magazine)",
+      "u": "https://www.quantamagazine.org/sea-monkeys-show-scientists-how-to-rewrite-a-rule-of-turbulence-20261002/",
+      "k": "sci"
+     },
+     {
+      "t": "Uriel Frisch",
+      "u": "https://en.wikipedia.org/wiki/Uriel_Frisch",
+      "k": "wiki"
+     },
+     {
+      "t": "Theory of Fluids Enters the 21st Century (Quanta Magazine)",
+      "u": "https://www.quantamagazine.org/theory-of-fluids-enters-the-21st-century-20260817/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Snapshot: Fluid Spouts Made for a King",
+    "outlet": "Physics Magazine (American Physical Society)",
+    "url": "https://physics.aps.org/articles/v19/166",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "This short feature looks at what happens when a container full of liquid falls and the liquid shoots upward in jets. The jets form beautiful crown-shaped structures. The underlying study, in Physical Review Fluids, is titled 'Jet coronation'. Its title points to a mix of compressible and incompressible fluid behavior in the same event.",
+    "facts": [
+     "The jets come from the fall of a liquid-filled container.",
+     "The jets form crown-shaped liquid structures.",
+     "The study's title says compressible and incompressible dynamics coexist in the same jet.",
+     "The research was published in Physical Review Fluids on December 1, 2026, by a team of seven authors."
+    ],
+    "questions": [
+     "Why might a liquid behave as compressible in one moment and incompressible in another?",
+     "Where in everyday life, such as dropped drinks or splashes, might you see similar jets?",
+     "How could high-speed imaging change what we learn from a simple falling container?"
+    ],
+    "related": [
+     {
+      "t": "Physical Review Fluids (APS Journals)",
+      "u": "https://journals.aps.org/prfluids/",
+      "k": "sci"
+     },
+     {
+      "t": "Theory of Fluids Enters the 21st Century (Quanta Magazine)",
+      "u": "https://www.quantamagazine.org/theory-of-fluids-enters-the-21st-century-20260817/",
+      "k": "sci"
+     },
+     {
+      "t": "Sliding droplets point to charging mechanism beyond mobile ions (Phys.org)",
+      "u": "https://phys.org/news/2026-09-droplets-mechanism-mobile-ions.html",
+      "k": "sci"
+     },
+     {
+      "t": "HydroQuest",
+      "u": "https://en.wikipedia.org/wiki/HydroQuest",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
+   "article": {
+    "title": "From transition to competitive advantage: How Europe is building a competitive battery ecosystem",
+    "outlet": "Batteries International",
+    "url": "https://www.batteriesinternational.com/news/from-transition-to-competitive-advantage-how-europe-is-building-a-competitive-battery-ecosystem/",
+    "year": 2026,
+    "published": "2026-12-08",
+    "summary": "Europe is spreading its bets across several battery chemistries instead of backing a single winner. The article describes Swedish sodium-ion startup Altris working with the Czech chemical company Draslovka, and a group of flow-battery startups that each use a different chemistry. Sodium-ion is aimed at uses where cost and supply security matter more than squeezing out maximum energy. Lithium-ion stays in place for premium vehicles, and new storage designs are meant for grids, industry and power-hungry AI data centres.",
+    "facts": [
+     "Altris is moving sodium-ion batteries toward industrial production with Czech chemical firm Draslovka, which has also invested in the startup.",
+     "Elestor works on hydrogen\u2013iron flow batteries for storing power for long periods.",
+     "AQUABATTERY stores electricity in an acid-base flow battery that runs on salt water.",
+     "Rivus is developing water-based organic electrolytes that contain no metals, for use in flow batteries."
+    ],
+    "questions": [
+     "Why might Europe prefer several battery chemistries over one dominant one?",
+     "In which situations is cheap, abundant sodium a better choice than lithium, even if it stores less energy?",
+     "How could batteries help the grid cope with the sudden electricity demands of AI data centres?"
+    ],
+    "related": [
+     {
+      "t": "Sodium-ion battery",
+      "u": "https://en.wikipedia.org/wiki/Sodium-ion_battery",
+      "k": "wiki"
+     },
+     {
+      "t": "Pass the salt please, the power lies within (EU Horizon Magazine)",
+      "u": "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/pass-salt-please-power-lies-within",
+      "k": "sci"
+     },
+     {
+      "t": "Mediated Flow Batteries for Cost-Effective Sustainable Long-Duration Energy Storage (CORDIS)",
+      "u": "https://cordis.europa.eu/project/id/101269251",
+      "k": "sci"
+     },
+     {
+      "t": "Sodium batteries: Europe's chance to power its own future",
+      "u": "https://www.eunews.it/en/2026/11/17/sodium-batteries-eu-chance-power-future/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Scientists determine vanadium flow battery charge level based on electrolyte solution color",
+    "outlet": "Tech Xplore",
+    "url": "https://techxplore.com/news/2026-12-scientists-vanadium-battery-based-electrolyte.html",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "Researchers at Skoltech and Lomonosov Moscow State University suggest that the colour of a vanadium flow battery's liquid electrolyte can show how charged the battery is. As the battery charges, the negative electrolyte shifts from green to violet because the vanadium ions change their oxidation state. The same colour signal could also reveal the battery's long-term health. The team now wants to refine the method for higher concentrations and operating temperatures.",
+    "facts": [
+     "In the negative electrolyte, the vanadium ions V\u00b3\u207a are green and V\u00b2\u207a are violet.",
+     "The colour changes steadily as the battery charges.",
+     "A battery that can no longer reach its earlier maximum charge has degraded.",
+     "The researchers plan to extend the method to more concentrated electrolytes and higher temperatures."
+    ],
+    "questions": [
+     "What other chemical systems could be monitored just by watching a colour change?",
+     "Why is it useful to judge a battery's health without opening it up or taking it apart?",
+     "How do flow batteries, which store energy in liquid tanks, differ from the lithium-ion batteries in phones and cars?"
+    ],
+    "related": [
+     {
+      "t": "UniEnergy Technologies",
+      "u": "https://en.wikipedia.org/wiki/UniEnergy_Technologies",
+      "k": "wiki"
+     },
+     {
+      "t": "A step toward cheaper EV batteries (Stanford News)",
+      "u": "https://news.stanford.edu/stories/2026/12/cheaper-lighter-ev-batteries",
+      "k": "sci"
+     },
+     {
+      "t": "Belgian industrial LDES used for vanadium flow battery demonstration",
+      "u": "https://www.bestmag.co.uk/vanadium-flow-industrial-belgium/",
+      "k": "sci"
+     },
+     {
+      "t": "Charging Up Batteries for the Long Haul (Lawrence Berkeley National Laboratory)",
+      "u": "https://sciencesprings.wordpress.com/2026/12/07/from-the-does-lawrence-berkeley-national-laboratory-electrochemistry-charging-up-batteries-for-the-long-haul-scientists-reveal-hidden-pathway-to-higher-capacity-batteries/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Could the way you write affect how AI judges you? Study finds hidden biases",
+    "outlet": "Dal News (Dalhousie University)",
+    "url": "https://www.dal.ca/news/2026/11/27/ai-language-bias-study.html",
+    "year": 2026,
+    "published": "2026-11-28",
+    "summary": "Researchers at Dalhousie University in Canada tested whether large language models judge people by the dialect they write in. They gave the models the same housing-related message written in four forms of English: Standard American English, African American Vernacular English, Nigerian Standard English and Nigerian Pidgin. Because the four versions mean the same thing, any difference in the AI's response comes from dialect alone. The models attached negative stereotypes to some dialects, and the bias is hard to spot because it doesn't show up in a typical audit of the AI's written answers.",
+    "facts": [
+     "The study won best paper at the 2026 AAAI/ACM Conference on AI, Ethics, and Society.",
+     "For African American Vernacular English, the models leaned toward adjectives like unreliable, dangerous and shady.",
+     "The models did not treat the two non-standard dialects as one group; they judged each differently.",
+     "Nigerian Standard English was initially rated slightly more favorably than standard American English, which suggests the models respond to prestige as well as race."
+    ],
+    "questions": [
+     "If an AI screens rental or job applications, how could you check whether it is treating dialects unfairly?",
+     "Why might a model that is polite in its written replies still hold hidden stereotypes about how people write?",
+     "Should AI systems be trained to understand dialects, to imitate them, or both? What are the risks of each?"
+    ],
+    "related": [
+     {
+      "t": "DialectLLM: A Dialect-Aware Dialogue Generation Framework Beyond Standard American English",
+      "u": "https://arxiv.org/abs/2601.22888",
+      "k": "sci"
+     },
+     {
+      "t": "Language Preservation Efforts Get an AI Boost (Dartmouth)",
+      "u": "https://home.dartmouth.edu/news/2025/04/language-preservations-efforts-get-ai-boost",
+      "k": "sci"
+     },
+     {
+      "t": "ChatGPT",
+      "u": "https://en.wikipedia.org/wiki/ChatGPT",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "English accent study: 5,706 voices, 14 countries",
+    "outlet": "SpeakDuo Research",
+    "url": "https://www.speakduo.com/research/english-accent-study",
+    "year": 2026,
+    "published": "2026-11-24",
+    "summary": "A language-learning company analyzed thousands of people reading a short English passage aloud into a free accent checker. Two AI models then said which accent each speaker sounded closest to and how clearly they spoke. The results hint at how AI hears accents in North America. For example, the model rarely labeled Canadians as speaking Canadian English. The company stresses that its users were a self-selected group, so the findings show what these particular models heard, not how Canadians speak overall.",
+    "facts": [
+     "The data covers 5,706 speakers across 14 countries, collected between late September and late November 2026.",
+     "Of 250 users in Canada, the model named Canadian English for only 26 (10.4%).",
+     "The model labeled more Canadian users as speaking American English (39, or 15.6%) than Canadian English.",
+     "The accent named most often for users in Canada was 'Indian languages,' at 53 of 250."
+    ],
+    "questions": [
+     "Why might an AI struggle to recognize Canadian English as its own accent?",
+     "What could go wrong if AI accent detectors are used in hiring, call centers or immigration screening?",
+     "How much should we trust results from a self-selected group of online users?"
+    ],
+    "related": [
+     {
+      "t": "DialectLLM: A Dialect-Aware Dialogue Generation Framework Beyond Standard American English",
+      "u": "https://arxiv.org/abs/2601.22888",
+      "k": "sci"
+     },
+     {
+      "t": "Language Preservation Efforts Get an AI Boost (Dartmouth)",
+      "u": "https://home.dartmouth.edu/news/2025/04/language-preservations-efforts-get-ai-boost",
+      "k": "sci"
+     },
+     {
+      "t": "ChatGPT",
+      "u": "https://en.wikipedia.org/wiki/ChatGPT",
+      "k": "wiki"
+     }
+    ]
+   }
+  }
+ ]
+}
