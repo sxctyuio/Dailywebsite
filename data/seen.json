@@ -946,5 +946,53 @@
   "u": "https://www.speakduo.com/research/english-accent-study",
   "c": "ai",
   "d": "2026-12-09"
+ },
+ "67c30c4a8b07d10c": {
+  "t": "Rivers and lakes may be overlooked reservoirs of antibiotic resistance, study warns",
+  "u": "https://www.euronews.com/2026/12/06/rivers-and-lakes-may-be-overlooked-reservoirs-of-antibiotic-resistance-study-warns",
+  "c": "medicine",
+  "d": "2026-12-10"
+ },
+ "2e1d659783f23c6c": {
+  "t": "'An unfulfilled plan helps no one': Superbug plans have doubled, but few countries are delivering",
+  "u": "https://news.un.org/en/story/2026/11/1168819",
+  "c": "medicine",
+  "d": "2026-12-10"
+ },
+ "d2559d914828dee8": {
+  "t": "Israeli scientists study how brain handles risk",
+  "u": "https://www.jpost.com/business-and-innovation/all-news/article-916500",
+  "c": "psychology",
+  "d": "2026-12-10"
+ },
+ "b7e52b65eb9b576e": {
+  "t": "Is free will an illusion? New brain research reveals a surprising twist",
+  "u": "https://www.sciencedaily.com/releases/2026/11/261118065524.htm",
+  "c": "psychology",
+  "d": "2026-12-10"
+ },
+ "4780fdf95517ea56": {
+  "t": "Can AI agents program industrial robots without training data? Berkeley says yes",
+  "u": "https://www.therobotreport.com/can-ai-agents-program-industrial-robots-without-training-data-berkeley-says-yes/",
+  "c": "cs",
+  "d": "2026-12-10"
+ },
+ "eae8a16c0982311f": {
+  "t": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+  "u": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+  "c": "cs",
+  "d": "2026-12-10"
+ },
+ "53bac5aa5551bcb5": {
+  "t": "Waymo pauses service in San Francisco after robotaxis get stuck on flooded streets",
+  "u": "https://www.engadget.com/2321312/waymo-pauses-service-in-san-francisco-after-robotaxis-get-stuck-on-flooded-streets/",
+  "c": "ai",
+  "d": "2026-12-10"
+ },
+ "ad35283db3ed7bc6": {
+  "t": "Hyundai Motor Fails Self-Driving Test, Vows to Pass This Month",
+  "u": "https://en.sedaily.com/business/2026/12/04/hyundai-motor-fails-self-driving-test-vows-to-pass-this",
+  "c": "ai",
+  "d": "2026-12-10"
  }
 }

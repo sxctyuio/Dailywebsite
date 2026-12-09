@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-10",
+ "topics": [
+  {
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
+   "article": {
+    "title": "Rivers and lakes may be overlooked reservoirs of antibiotic resistance, study warns",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/06/rivers-and-lakes-may-be-overlooked-reservoirs-of-antibiotic-resistance-study-warns",
+    "year": 2026,
+    "published": "2026-12-07",
+    "summary": "Researchers at Hangzhou Normal University in China combed through hundreds of existing DNA datasets from freshwater sediments in Asia, Europe and North America. They found a large and varied stock of antibiotic resistance genes, plus mobile DNA pieces that can help those genes jump between microbes. Sediments from open waters held more of these genes than sediments from closed water systems. The study does not show that people are actually being exposed through these waters, but it raises questions about whether environmental monitoring is enough.",
+    "facts": [
+     "The team analysed 261 freshwater sediment datasets from three continents.",
+     "They catalogued 507 resistance-gene subtypes and 185 types of mobile genetic elements.",
+     "They also found 1,818 subtypes of virulence factors, which are traits linked to causing disease.",
+     "Genes that confer resistance to several antibiotics at once made up about two-thirds of everything found."
+    ],
+    "questions": [
+     "Should water bodies be monitored for resistance genes the way they are for chemical pollution?",
+     "How much should we worry about resistance genes in the environment if direct human exposure hasn't been shown?",
+     "What can fish farms, hospitals and cities each do to keep resistance genes out of waterways?"
+    ],
+    "related": [
+     {
+      "t": "Antimicrobial resistance (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+      "k": "wiki"
+     },
+     {
+      "t": "Multiple drug resistance (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Multiple_drug_resistance",
+      "k": "wiki"
+     },
+     {
+      "t": "Fish farms emerge as a major source of antibiotic resistance genes in rivers and lakes",
+      "u": "https://phys.org/news/2026-12-fish-farms-emerge-major-source.html",
+      "k": "sci"
+     },
+     {
+      "t": "The burden of bacterial antimicrobial resistance in the South Asia and high-income Asia-Pacific region over three decades (Frontiers in Medicine)",
+      "u": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1909305/full",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "'An unfulfilled plan helps no one': Superbug plans have doubled, but few countries are delivering",
+    "outlet": "UN News",
+    "url": "https://news.un.org/en/story/2026/11/1168819",
+    "year": 2026,
+    "published": "2026-11-18",
+    "summary": "New WHO survey data show that more countries now have national plans for tackling antimicrobial resistance. Big gaps remain in testing and treatment, however, so billions of people are still at risk. Only about a third of countries report having a national reference laboratory able to test the key bacteria and fungi. The WHO also says that about one in six bacterial infections worldwide now resists standard antibiotics.",
+    "facts": [
+     "The survey was completed by 183 countries this year.",
+     "Only 36% of countries report a national reference lab equipped to test the selected bacteria and fungi.",
+     "The global target is for 80% of countries to have comprehensive resistance-testing capacity by 2030.",
+     "World AMR Awareness Week ran 18-24 November under the theme 'One Health, one action'."
+    ],
+    "questions": [
+     "Why might many countries write plans but fail to carry them out?",
+     "How does a lack of lab testing make resistant infections harder to treat?",
+     "What does a 'One Health' approach mean for people, animals and the environment?"
+    ],
+    "related": [
+     {
+      "t": "Antibiotic (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Antibiotic",
+      "k": "wiki"
+     },
+     {
+      "t": "Antimicrobial resistance (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
+      "k": "wiki"
+     },
+     {
+      "t": "Superbugs or multidrug resistant microbes: A new threat to the society (PMC)",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10397562/",
+      "k": "sci"
+     },
+     {
+      "t": "Antibiotic Resistance: A Genetic and Physiological Perspective (PMC)",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12579171/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "Israeli scientists study how brain handles risk",
+    "outlet": "The Jerusalem Post",
+    "url": "https://www.jpost.com/business-and-innovation/all-news/article-916500",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "This feature looks at how Israeli behavioral researchers, working in the tradition of Daniel Kahneman and Amos Tversky, study why sensible people make unpredictable choices when chance is involved. It covers well-known quirks such as fearing losses, seeing patterns in randomness, and overrating our control over luck. It also looks at the pull of the near-miss. It describes how time pressure, tiredness and having other people around shift risk-taking in measurable ways.",
+    "facts": [
+     "People tend to feel a loss more strongly than an equal gain, according to the research tradition the article builds on.",
+     "A near-miss is one of the most studied effects in risk research.",
+     "Having an audience can make people bolder in some situations and more cautious in others.",
+     "Researchers can now track eye movements and brain activity live as someone decides whether to push ahead or pull back."
+    ],
+    "questions": [
+     "Can you think of a time a near-miss made you want to try again, and why did it feel that way?",
+     "If tiredness and social pressure quietly nudge our choices, how could we set up our days to protect important decisions?",
+     "Why might decisions under uncertainty depend on social setting as much as on the actual odds?"
+    ],
+    "related": [
+     {
+      "t": "Amos Tversky",
+      "u": "https://en.wikipedia.org/wiki/Amos_Tversky",
+      "k": "wiki"
+     },
+     {
+      "t": "Simulation heuristic",
+      "u": "https://en.wikipedia.org/wiki/Simulation_heuristic",
+      "k": "wiki"
+     },
+     {
+      "t": "Daniel Kahneman (Britannica)",
+      "u": "https://www.britannica.com/biography/Daniel-Kahneman",
+      "k": "sci"
+     },
+     {
+      "t": "Missed losses loom larger than missed gains: Electrodermal reactivity in a gambling task",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4785217/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Is free will an illusion? New brain research reveals a surprising twist",
+    "outlet": "ScienceDaily (from The Conversation)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261118065524.htm",
+    "year": 2026,
+    "published": "2026-11-29",
+    "summary": "Researchers recorded the brain activity of volunteers as they picked between coloured balloons. In some trials people chose freely between two balloons, and in others they were forced to take a single one. The brain activity leading up to the choice looked very similar in both cases, building up faster when people decided quickly. The authors say this doesn't show free will is an illusion. A free choice still draws on a person's own preferences, goals and experiences.",
+    "facts": [
+     "Free and forced decisions produced surprisingly similar brain activity before the button press.",
+     "The brain signal rose faster when people made quick decisions.",
+     "Even when only one option was available, the brain was still gathering evidence.",
+     "The study was published in the journal Imaging Neuroscience."
+    ],
+    "questions": [
+     "If free and forced choices look alike in the brain, what makes a choice truly yours?",
+     "Does it change how you think about responsibility if decisions are partly automatic?",
+     "How might your preferences and past experiences shape the evidence your brain weighs up?"
+    ],
+    "related": [
+     {
+      "t": "The Art of Choosing",
+      "u": "https://en.wikipedia.org/wiki/The_Art_of_Choosing",
+      "k": "wiki"
+     },
+     {
+      "t": "A new approach to decision-making can reduce stress, increase efficiency, UC Berkeley study reveals",
+      "u": "https://ls.berkeley.edu/news/new-approach-decision-making-can-reduce-stress-increase-efficiency-uc-berkeley-study-reveals",
+      "k": "sci"
+     },
+     {
+      "t": "Scientists uncover neural pathway guiding reward-based decision-making (NYU)",
+      "u": "https://www.news-medical.net/news/20261204/Scientists-uncover-neural-pathway-guiding-reward-based-decision-making.aspx",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
+   "article": {
+    "title": "Can AI agents program industrial robots without training data? Berkeley says yes",
+    "outlet": "The Robot Report",
+    "url": "https://www.therobotreport.com/can-ai-agents-program-industrial-robots-without-training-data-berkeley-says-yes/",
+    "year": 2026,
+    "published": "2026-11-12",
+    "summary": "Setting up and debugging a robot workcell has traditionally taken weeks to months of specialist programming. UC Berkeley and NVIDIA have released open-source tools in which teams of AI coding agents write, simulate and refine robot programs that people can still read. One piece, called Graph-as-Policy, breaks a job into skills like perception, grasp planning and collision-free motion, which the agents build and rehearse in simulation. The work was presented at the CoRL 2026 robot-learning conference in Austin.",
+    "facts": [
+     "Programming, tuning and troubleshooting a robotic workcell has typically eaten up weeks to months.",
+     "The new approach has AI agents write the robot's code rather than learn from piles of demonstration data.",
+     "Graph-as-Policy splits a task into separate skills, such as perception, grasp planning and collision-free motion.",
+     "RoboSimStudio, the open-source project, is built on Isaac Lab-Arena and Newton, with standardized variations and difficulty tiers."
+    ],
+    "questions": [
+     "If AI agents write the code for factory robots, what role is left for human robot programmers?",
+     "Why might readable code be safer or easier to trust than a black-box learned policy?",
+     "What could go wrong when a robot program is only tested in simulation before it meets the real world?"
+    ],
+    "related": [
+     {
+      "t": "Robot software",
+      "u": "https://en.wikipedia.org/wiki/Robot_software",
+      "k": "wiki"
+     },
+     {
+      "t": "Robot learning",
+      "u": "https://en.wikipedia.org/wiki/Robot_learning",
+      "k": "wiki"
+     },
+     {
+      "t": "A new form of memory helps robots learn complex skills (MIT News robotics)",
+      "u": "https://news.mit.edu/topic/robotics",
+      "k": "sci"
+     },
+     {
+      "t": "New App Allows Anyone to Operate a Robot From Their Phone (Georgia Tech)",
+      "u": "https://news.research.gatech.edu/2026/05/29/new-app-allows-anyone-operate-robot-their-phone",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+    "outlet": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "DARPA's Triage Challenge put drones, Spot robots and AI into a mock disaster zone called Disaster City. The goal was to help medics find victims faster and make urgent calls about who needs care first. Teams worked through software hiccups such as timer, Wi-Fi and GPS errors. In the end, robots paired with medics located every casualty on one run of the course.",
+    "facts": [
+     "One self-funded student team from Delhi Technological University flew in from India with 22 checked bags of handbuilt drones and wheeled robots.",
+     "The grand-prize winner, RoboScout, started badly because of software errors involving the competition timer and Wi-Fi.",
+     "Carnegie Mellon's team, Chiron, nearly made the final after fixing a GPS error and racing back.",
+     "A human-only team found about 50 percent of casualties in daytime simulations. Maryland's robots, paired with medics, found every one on one run."
+    ],
+    "questions": [
+     "How much should a rescue robot's software be trusted to help decide who gets treated first?",
+     "What does it say about robotics software that a timer or Wi-Fi bug can nearly sink a top team?",
+     "Where else could human-and-robot teaming help in emergencies, beyond disaster triage?"
+    ],
+    "related": [
+     {
+      "t": "Robot Operating System",
+      "u": "https://en.wikipedia.org/wiki/Robot_Operating_System",
+      "k": "wiki"
+     },
+     {
+      "t": "Robot software",
+      "u": "https://en.wikipedia.org/wiki/Robot_software",
+      "k": "wiki"
+     },
+     {
+      "t": "New App Allows Anyone to Operate a Robot From Their Phone (Georgia Tech)",
+      "u": "https://news.research.gatech.edu/2026/05/29/new-app-allows-anyone-operate-robot-their-phone",
+      "k": "sci"
+     },
+     {
+      "t": "Robotics (MIT News)",
+      "u": "https://news.mit.edu/topic/robotics",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Waymo pauses service in San Francisco after robotaxis get stuck on flooded streets",
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2321312/waymo-pauses-service-in-san-francisco-after-robotaxis-get-stuck-on-flooded-streets/",
+    "year": 2026,
+    "published": "2026-11-20",
+    "summary": "During a heavy storm, several Waymo robotaxis in San Francisco stopped in flooded intersections and caused traffic jams. Waymo then paused its service in the city. It is a surprising failure because these cars handle complicated city driving every day but were stumped by standing water. The story also links to earlier trouble, including a December 2025 power-outage shutdown. It suggests that fixing weather problems may be harder than it looks.",
+    "facts": [
+     "Waymo paused service after several of its cars blocked intersections, apparently unable or unwilling to drive through water.",
+     "The first public sign of the pause came from a city supervisor's post on X and a message in the Waymo app.",
+     "This was not the first San Francisco shutdown. A power outage in December 2025 also left robotaxis blocking streets.",
+     "The pause came one day after California's DMV barred Waymo from the state's freeways, so the company pulled its cars off freeways in all of its markets."
+    ],
+    "questions": [
+     "Should a self-driving car be expected to handle a once-in-a-century storm, or is stopping safely the right response?",
+     "If a robotaxi stalls in an intersection, who should be responsible for clearing it, and how fast?",
+     "Which unusual conditions (floods, blackouts, crowds) should driverless cars have to pass before they can run in a new city?"
+    ],
+    "related": [
+     {
+      "t": "Self-driving car",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
+      "k": "wiki"
+     },
+     {
+      "t": "System helps humans predict when self-driving cars will make mistakes (MIT News)",
+      "u": "https://news.mit.edu/2026/system-helps-humans-predict-when-self-driving-cars-will-make-mistakes-0902",
+      "k": "sci"
+     },
+     {
+      "t": "Q&A: Why self-driving cars aren't everywhere yet (University of Michigan)",
+      "u": "https://techxplore.com/news/2026-12-qa-cars.html",
+      "k": "sci"
+     },
+     {
+      "t": "Commonsense reasoning",
+      "u": "https://en.wikipedia.org/wiki/Commonsense_reasoning",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Hyundai Motor Fails Self-Driving Test, Vows to Pass This Month",
+    "outlet": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/business/2026/12/04/hyundai-motor-fails-self-driving-test-vows-to-pass-this",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "Hyundai's autonomous test vehicle failed part of a government driving evaluation in South Korea on Dec. 2. As a result, a planned demonstration in Gwangju was pushed back. Hyundai blames a shortage of data from the test track. That gap appeared while it was switching its driving software to an end-to-end AI approach. The company says more training at a dedicated test city will fix it this month.",
+    "facts": [
+     "The failed evaluation was run by a Korean transport-safety research institute, and it delayed a public demonstration in Gwangju.",
+     "Hyundai did not get temporary operating approval in time for its demo vehicle.",
+     "Hyundai says the problem came from switching to an 'end-to-end' AI system, which learns driving directly from data.",
+     "Three companies (Hyundai, A2Z and RideFlux) are each running their own self-driving technology in the same Gwangju project."
+    ],
+    "questions": [
+     "Why might a car with a newer, more AI-driven driving system do worse on a standard test than an older one?",
+     "Is it a good sign that regulators fail vehicles before they reach the public, even when the company is a giant?",
+     "How much real-world training data is enough before an AI driver is trusted on an unfamiliar road?"
+    ],
+    "related": [
+     {
+      "t": "Self-driving car (Simple English Wikipedia)",
+      "u": "https://simple.wikipedia.org/wiki/Self-driving_car",
+      "k": "wiki"
+     },
+     {
+      "t": "Q&A: Why self-driving cars aren't everywhere yet (University of Michigan)",
+      "u": "https://techxplore.com/news/2026-12-qa-cars.html",
+      "k": "sci"
+     },
+     {
+      "t": "Self-driving cars are learning when to slow down after storms (Knowridge, on University of South Florida research)",
+      "u": "https://knowridge.com/2026/12/self-driving-cars-are-learning-when-to-slow-down-after-storms/",
+      "k": "sci"
+     },
+     {
+      "t": "Self-driving car",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
+      "k": "wiki"
+     }
+    ]
+   }
+  }
+ ]
+}

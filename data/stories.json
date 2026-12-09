@@ -1,265 +1,260 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "topics": [
   {
-   "id": "neuroscience",
-   "name": "Neuroscience",
-   "desc": "The brain and nervous system",
-   "color": "#c084fc",
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
    "article": {
-    "title": "Scientists Discover a Neuron That May Play a Role in Schizophrenia",
-    "outlet": "National Geographic",
-    "url": "https://www.nationalgeographic.com/science/article/brain-cell-map-basal-ganglia-neuron-schizophrenia",
+    "title": "Rivers and lakes may be overlooked reservoirs of antibiotic resistance, study warns",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/06/rivers-and-lakes-may-be-overlooked-reservoirs-of-antibiotic-resistance-study-warns",
     "year": 2026,
-    "published": "2026-11-13",
-    "summary": "A huge international effort has produced a 3D map of the basal ganglia, the brain's movement centre, down to the level of individual cells and their genes. The map took ten years to build and was released as a package of nearly 30 studies in the journal Cell. It is part of a wider push to chart the whole brain, and it is already turning up leads on conditions such as schizophrenia. One team compared cells across humans, macaques and marmosets to see which neurons stayed the same through primate evolution and which changed.",
+    "published": "2026-12-07",
+    "summary": "Researchers at Hangzhou Normal University in China combed through hundreds of existing DNA datasets from freshwater sediments in Asia, Europe and North America. They found a large and varied stock of antibiotic resistance genes, plus mobile DNA pieces that can help those genes jump between microbes. Sediments from open waters held more of these genes than sediments from closed water systems. The study does not show that people are actually being exposed through these waters, but it raises questions about whether environmental monitoring is enough.",
     "facts": [
-     "The new basal ganglia map took a decade to create.",
-     "The results came out together as a collection of nearly 30 studies in one journal, Cell.",
-     "The project has been compared to the Human Genome Project, and the basal ganglia was its first target.",
-     "Comparing humans with two monkey species showed which neurons stayed unchanged and which gained new traits over primate evolution."
+     "The team analysed 261 freshwater sediment datasets from three continents.",
+     "They catalogued 507 resistance-gene subtypes and 185 types of mobile genetic elements.",
+     "They also found 1,818 subtypes of virulence factors, which are traits linked to causing disease.",
+     "Genes that confer resistance to several antibiotics at once made up about two-thirds of everything found."
     ],
     "questions": [
-     "Why might mapping a brain region cell by cell be more useful for medicine than a traditional anatomical map?",
-     "What can we learn about human psychiatric disorders by comparing our brain cells with those of monkeys?",
-     "If a full human brain cell atlas is finished in a few years, what questions would you want it to answer first?"
+     "Should water bodies be monitored for resistance genes the way they are for chemical pollution?",
+     "How much should we worry about resistance genes in the environment if direct human exposure hasn't been shown?",
+     "What can fish farms, hospitals and cities each do to keep resistance genes out of waterways?"
     ],
     "related": [
      {
-      "t": "Brain mapping",
-      "u": "https://en.wikipedia.org/wiki/Brain_mapping",
+      "t": "Antimicrobial resistance (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
       "k": "wiki"
      },
      {
-      "t": "BICAN consortium unveils the most comprehensive and detailed cellular atlas of one of the brain's most important regions",
-      "u": "https://www.braininitiative.org/2026/11/13/bican-consortium-unveils-the-most-comprehensive-and-detailed-cellular-atlas-of-one-of-the-brains-most-important-regions/",
+      "t": "Multiple drug resistance (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Multiple_drug_resistance",
+      "k": "wiki"
+     },
+     {
+      "t": "Fish farms emerge as a major source of antibiotic resistance genes in rivers and lakes",
+      "u": "https://phys.org/news/2026-12-fish-farms-emerge-major-source.html",
       "k": "sci"
      },
      {
-      "t": "Completing the Connectome: How Pursuing a Map of the Fly Brain Rewired Neuroscience",
-      "u": "https://www.hhmi.org/news/scientists-complete-full-map-fruit-fly-brain-connectome",
-      "k": "sci"
-     },
-     {
-      "t": "New atlas traces how key human brain cells develop before and after birth",
-      "u": "https://medicalxpress.com/news/2026-11-atlas-key-human-brain-cells.html",
+      "t": "The burden of bacterial antimicrobial resistance in the South Asia and high-income Asia-Pacific region over three decades (Frontiers in Medicine)",
+      "u": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1909305/full",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Mayo Clinic researchers develop AI brain-map model",
-    "outlet": "KTTC",
-    "url": "https://www.kttc.com/2026/12/08/mayo-clinic-researchers-develop-ai-brain-map-model/",
+    "title": "'An unfulfilled plan helps no one': Superbug plans have doubled, but few countries are delivering",
+    "outlet": "UN News",
+    "url": "https://news.un.org/en/story/2026/11/1168819",
     "year": 2026,
-    "published": "2026-12-09",
-    "summary": "Mayo Clinic researchers built an AI model that places brain activity recorded from many different patients onto one shared map of brain states. Earlier work had to train a separate model for each person. The new approach worked on new patients even though their recording electrodes differed in number and position. The team also found a region of the map tied to the four hours before a seizure, and hopes to pair such maps with electrical stimulation to steer the brain away from dangerous states.",
+    "published": "2026-11-18",
+    "summary": "New WHO survey data show that more countries now have national plans for tackling antimicrobial resistance. Big gaps remain in testing and treatment, however, so billions of people are still at risk. Only about a third of countries report having a national reference laboratory able to test the key bacteria and fungi. The WHO also says that about one in six bacterial infections worldwide now resists standard antibiotics.",
     "facts": [
-     "The earlier method needed a separate model for every individual patient.",
-     "The new model organises different people's brain activity on a single shared map.",
-     "It coped with differences in how many electrodes were used and where they were placed.",
-     "One region of the map was linked to brain activity during the four hours before a seizure."
+     "The survey was completed by 183 countries this year.",
+     "Only 36% of countries report a national reference lab equipped to test the selected bacteria and fungi.",
+     "The global target is for 80% of countries to have comprehensive resistance-testing capacity by 2030.",
+     "World AMR Awareness Week ran 18-24 November under the theme 'One Health, one action'."
     ],
     "questions": [
-     "What does it mean to map brain activity as a landscape of possible states rather than a map of physical places?",
-     "How could predicting a seizure hours in advance change life for people with epilepsy?",
-     "What ethical questions arise when stimulation is used to nudge someone's brain out of a particular state?"
+     "Why might many countries write plans but fail to carry them out?",
+     "How does a lack of lab testing make resistant infections harder to treat?",
+     "What does a 'One Health' approach mean for people, animals and the environment?"
     ],
     "related": [
      {
-      "t": "Katrin Amunts",
-      "u": "https://en.wikipedia.org/wiki/Katrin_Amunts",
+      "t": "Antibiotic (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Antibiotic",
       "k": "wiki"
      },
      {
-      "t": "Brain mapping",
-      "u": "https://en.wikipedia.org/wiki/Brain_mapping",
+      "t": "Antimicrobial resistance (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Antimicrobial_resistance",
       "k": "wiki"
      },
      {
-      "t": "From brain atlas to personalized model",
-      "u": "https://www.fz-juelich.de/en/news/effzett/2025/from-brain-atlas-to-personalized-model",
+      "t": "Superbugs or multidrug resistant microbes: A new threat to the society (PMC)",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10397562/",
       "k": "sci"
      },
      {
-      "t": "RNA barcodes enable high-speed mapping of connections in the brain",
-      "u": "https://news.illinois.edu/rna-barcodes-enable-high-speed-mapping-of-connections-in-the-brain/",
+      "t": "Antibiotic Resistance: A Genetic and Physiological Perspective (PMC)",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12579171/",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "physics",
-   "name": "Physics",
-   "desc": "Matter, energy, motion and force",
-   "color": "#f59e0b",
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
    "article": {
-    "title": "Tangled quantum whirlpools caught unraveling in an ultracold gas",
-    "outlet": "Phys.org",
-    "url": "https://phys.org/news/2026-11-tangled-quantum-whirlpools-caught-unraveling.html",
+    "title": "Israeli scientists study how brain handles risk",
+    "outlet": "The Jerusalem Post",
+    "url": "https://www.jpost.com/business-and-innovation/all-news/article-916500",
     "year": 2026,
-    "published": "2026-11-16",
-    "summary": "When atoms are cooled close to absolute zero, they can merge into a Bose\u2013Einstein condensate. This is a strange fluid in which the whole cloud shares one quantum state. Researchers photographed thin slices of the expanding cloud, where vortices showed up as dark streaks. By repeating the process many times, they estimated how much vortex thread was packed into the gas. They watched tangled vortex lines untangle in the way predicted for a rare quantum form of turbulence.",
+    "published": "2026-12-03",
+    "summary": "This feature looks at how Israeli behavioral researchers, working in the tradition of Daniel Kahneman and Amos Tversky, study why sensible people make unpredictable choices when chance is involved. It covers well-known quirks such as fearing losses, seeing patterns in randomness, and overrating our control over luck. It also looks at the pull of the near-miss. It describes how time pressure, tiredness and having other people around shift risk-taking in measurable ways.",
     "facts": [
-     "A Bose\u2013Einstein condensate is a fluid in which the atoms across the whole cloud share a single quantum state.",
-     "The team released the gas, magnified it about 3.5 times and photographed a thin slice, where vortices appeared as dark streaks.",
-     "Denser tangles of vortices faded faster, because neighboring vortices interacted with each other.",
-     "This type of turbulence, called Vinen or 'ultraquantum' turbulence, has no classical counterpart. The tangle unravels without any energy moving between scales."
+     "People tend to feel a loss more strongly than an equal gain, according to the research tradition the article builds on.",
+     "A near-miss is one of the most studied effects in risk research.",
+     "Having an audience can make people bolder in some situations and more cautious in others.",
+     "Researchers can now track eye movements and brain activity live as someone decides whether to push ahead or pull back."
     ],
     "questions": [
-     "Why might it matter that a fluid at near absolute zero shows turbulence with no everyday counterpart?",
-     "How does a quantum 'whirlpool' differ from the swirls we see in a stirred cup of coffee?",
-     "What other kinds of flow, such as air, blood or ocean currents, might benefit from a better understanding of turbulence?"
+     "Can you think of a time a near-miss made you want to try again, and why did it feel that way?",
+     "If tiredness and social pressure quietly nudge our choices, how could we set up our days to protect important decisions?",
+     "Why might decisions under uncertainty depend on social setting as much as on the actual odds?"
     ],
     "related": [
      {
-      "t": "Images Capture Unusual Quantum Turbulence (Physics Magazine, APS)",
-      "u": "https://physics.aps.org/articles/v19/s137",
-      "k": "sci"
-     },
-     {
-      "t": "Sea Monkeys Show Scientists How To Rewrite a Rule of Turbulence (Quanta Magazine)",
-      "u": "https://www.quantamagazine.org/sea-monkeys-show-scientists-how-to-rewrite-a-rule-of-turbulence-20261002/",
-      "k": "sci"
-     },
-     {
-      "t": "Uriel Frisch",
-      "u": "https://en.wikipedia.org/wiki/Uriel_Frisch",
+      "t": "Amos Tversky",
+      "u": "https://en.wikipedia.org/wiki/Amos_Tversky",
       "k": "wiki"
      },
      {
-      "t": "Theory of Fluids Enters the 21st Century (Quanta Magazine)",
-      "u": "https://www.quantamagazine.org/theory-of-fluids-enters-the-21st-century-20260817/",
+      "t": "Simulation heuristic",
+      "u": "https://en.wikipedia.org/wiki/Simulation_heuristic",
+      "k": "wiki"
+     },
+     {
+      "t": "Daniel Kahneman (Britannica)",
+      "u": "https://www.britannica.com/biography/Daniel-Kahneman",
+      "k": "sci"
+     },
+     {
+      "t": "Missed losses loom larger than missed gains: Electrodermal reactivity in a gambling task",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4785217/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Snapshot: Fluid Spouts Made for a King",
-    "outlet": "Physics Magazine (American Physical Society)",
-    "url": "https://physics.aps.org/articles/v19/166",
+    "title": "Is free will an illusion? New brain research reveals a surprising twist",
+    "outlet": "ScienceDaily (from The Conversation)",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261118065524.htm",
     "year": 2026,
-    "published": "2026-12-02",
-    "summary": "This short feature looks at what happens when a container full of liquid falls and the liquid shoots upward in jets. The jets form beautiful crown-shaped structures. The underlying study, in Physical Review Fluids, is titled 'Jet coronation'. Its title points to a mix of compressible and incompressible fluid behavior in the same event.",
+    "published": "2026-11-29",
+    "summary": "Researchers recorded the brain activity of volunteers as they picked between coloured balloons. In some trials people chose freely between two balloons, and in others they were forced to take a single one. The brain activity leading up to the choice looked very similar in both cases, building up faster when people decided quickly. The authors say this doesn't show free will is an illusion. A free choice still draws on a person's own preferences, goals and experiences.",
     "facts": [
-     "The jets come from the fall of a liquid-filled container.",
-     "The jets form crown-shaped liquid structures.",
-     "The study's title says compressible and incompressible dynamics coexist in the same jet.",
-     "The research was published in Physical Review Fluids on December 1, 2026, by a team of seven authors."
+     "Free and forced decisions produced surprisingly similar brain activity before the button press.",
+     "The brain signal rose faster when people made quick decisions.",
+     "Even when only one option was available, the brain was still gathering evidence.",
+     "The study was published in the journal Imaging Neuroscience."
     ],
     "questions": [
-     "Why might a liquid behave as compressible in one moment and incompressible in another?",
-     "Where in everyday life, such as dropped drinks or splashes, might you see similar jets?",
-     "How could high-speed imaging change what we learn from a simple falling container?"
+     "If free and forced choices look alike in the brain, what makes a choice truly yours?",
+     "Does it change how you think about responsibility if decisions are partly automatic?",
+     "How might your preferences and past experiences shape the evidence your brain weighs up?"
     ],
     "related": [
      {
-      "t": "Physical Review Fluids (APS Journals)",
-      "u": "https://journals.aps.org/prfluids/",
-      "k": "sci"
-     },
-     {
-      "t": "Theory of Fluids Enters the 21st Century (Quanta Magazine)",
-      "u": "https://www.quantamagazine.org/theory-of-fluids-enters-the-21st-century-20260817/",
-      "k": "sci"
-     },
-     {
-      "t": "Sliding droplets point to charging mechanism beyond mobile ions (Phys.org)",
-      "u": "https://phys.org/news/2026-09-droplets-mechanism-mobile-ions.html",
-      "k": "sci"
-     },
-     {
-      "t": "HydroQuest",
-      "u": "https://en.wikipedia.org/wiki/HydroQuest",
+      "t": "The Art of Choosing",
+      "u": "https://en.wikipedia.org/wiki/The_Art_of_Choosing",
       "k": "wiki"
+     },
+     {
+      "t": "A new approach to decision-making can reduce stress, increase efficiency, UC Berkeley study reveals",
+      "u": "https://ls.berkeley.edu/news/new-approach-decision-making-can-reduce-stress-increase-efficiency-uc-berkeley-study-reveals",
+      "k": "sci"
+     },
+     {
+      "t": "Scientists uncover neural pathway guiding reward-based decision-making (NYU)",
+      "u": "https://www.news-medical.net/news/20261204/Scientists-uncover-neural-pathway-guiding-reward-based-decision-making.aspx",
+      "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "chemistry",
-   "name": "Chemistry",
-   "desc": "Composition, structure and reactions of matter",
-   "color": "#fb923c",
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
    "article": {
-    "title": "From transition to competitive advantage: How Europe is building a competitive battery ecosystem",
-    "outlet": "Batteries International",
-    "url": "https://www.batteriesinternational.com/news/from-transition-to-competitive-advantage-how-europe-is-building-a-competitive-battery-ecosystem/",
+    "title": "Can AI agents program industrial robots without training data? Berkeley says yes",
+    "outlet": "The Robot Report",
+    "url": "https://www.therobotreport.com/can-ai-agents-program-industrial-robots-without-training-data-berkeley-says-yes/",
     "year": 2026,
-    "published": "2026-12-08",
-    "summary": "Europe is spreading its bets across several battery chemistries instead of backing a single winner. The article describes Swedish sodium-ion startup Altris working with the Czech chemical company Draslovka, and a group of flow-battery startups that each use a different chemistry. Sodium-ion is aimed at uses where cost and supply security matter more than squeezing out maximum energy. Lithium-ion stays in place for premium vehicles, and new storage designs are meant for grids, industry and power-hungry AI data centres.",
+    "published": "2026-11-12",
+    "summary": "Setting up and debugging a robot workcell has traditionally taken weeks to months of specialist programming. UC Berkeley and NVIDIA have released open-source tools in which teams of AI coding agents write, simulate and refine robot programs that people can still read. One piece, called Graph-as-Policy, breaks a job into skills like perception, grasp planning and collision-free motion, which the agents build and rehearse in simulation. The work was presented at the CoRL 2026 robot-learning conference in Austin.",
     "facts": [
-     "Altris is moving sodium-ion batteries toward industrial production with Czech chemical firm Draslovka, which has also invested in the startup.",
-     "Elestor works on hydrogen\u2013iron flow batteries for storing power for long periods.",
-     "AQUABATTERY stores electricity in an acid-base flow battery that runs on salt water.",
-     "Rivus is developing water-based organic electrolytes that contain no metals, for use in flow batteries."
+     "Programming, tuning and troubleshooting a robotic workcell has typically eaten up weeks to months.",
+     "The new approach has AI agents write the robot's code rather than learn from piles of demonstration data.",
+     "Graph-as-Policy splits a task into separate skills, such as perception, grasp planning and collision-free motion.",
+     "RoboSimStudio, the open-source project, is built on Isaac Lab-Arena and Newton, with standardized variations and difficulty tiers."
     ],
     "questions": [
-     "Why might Europe prefer several battery chemistries over one dominant one?",
-     "In which situations is cheap, abundant sodium a better choice than lithium, even if it stores less energy?",
-     "How could batteries help the grid cope with the sudden electricity demands of AI data centres?"
+     "If AI agents write the code for factory robots, what role is left for human robot programmers?",
+     "Why might readable code be safer or easier to trust than a black-box learned policy?",
+     "What could go wrong when a robot program is only tested in simulation before it meets the real world?"
     ],
     "related": [
      {
-      "t": "Sodium-ion battery",
-      "u": "https://en.wikipedia.org/wiki/Sodium-ion_battery",
+      "t": "Robot software",
+      "u": "https://en.wikipedia.org/wiki/Robot_software",
       "k": "wiki"
      },
      {
-      "t": "Pass the salt please, the power lies within (EU Horizon Magazine)",
-      "u": "https://projects.research-and-innovation.ec.europa.eu/en/horizon-magazine/pass-salt-please-power-lies-within",
+      "t": "Robot learning",
+      "u": "https://en.wikipedia.org/wiki/Robot_learning",
+      "k": "wiki"
+     },
+     {
+      "t": "A new form of memory helps robots learn complex skills (MIT News robotics)",
+      "u": "https://news.mit.edu/topic/robotics",
       "k": "sci"
      },
      {
-      "t": "Mediated Flow Batteries for Cost-Effective Sustainable Long-Duration Energy Storage (CORDIS)",
-      "u": "https://cordis.europa.eu/project/id/101269251",
-      "k": "sci"
-     },
-     {
-      "t": "Sodium batteries: Europe's chance to power its own future",
-      "u": "https://www.eunews.it/en/2026/11/17/sodium-batteries-eu-chance-power-future/",
+      "t": "New App Allows Anyone to Operate a Robot From Their Phone (Georgia Tech)",
+      "u": "https://news.research.gatech.edu/2026/05/29/new-app-allows-anyone-operate-robot-their-phone",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Scientists determine vanadium flow battery charge level based on electrolyte solution color",
-    "outlet": "Tech Xplore",
-    "url": "https://techxplore.com/news/2026-12-scientists-vanadium-battery-based-electrolyte.html",
+    "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+    "outlet": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
     "year": 2026,
     "published": "2026-12-02",
-    "summary": "Researchers at Skoltech and Lomonosov Moscow State University suggest that the colour of a vanadium flow battery's liquid electrolyte can show how charged the battery is. As the battery charges, the negative electrolyte shifts from green to violet because the vanadium ions change their oxidation state. The same colour signal could also reveal the battery's long-term health. The team now wants to refine the method for higher concentrations and operating temperatures.",
+    "summary": "DARPA's Triage Challenge put drones, Spot robots and AI into a mock disaster zone called Disaster City. The goal was to help medics find victims faster and make urgent calls about who needs care first. Teams worked through software hiccups such as timer, Wi-Fi and GPS errors. In the end, robots paired with medics located every casualty on one run of the course.",
     "facts": [
-     "In the negative electrolyte, the vanadium ions V\u00b3\u207a are green and V\u00b2\u207a are violet.",
-     "The colour changes steadily as the battery charges.",
-     "A battery that can no longer reach its earlier maximum charge has degraded.",
-     "The researchers plan to extend the method to more concentrated electrolytes and higher temperatures."
+     "One self-funded student team from Delhi Technological University flew in from India with 22 checked bags of handbuilt drones and wheeled robots.",
+     "The grand-prize winner, RoboScout, started badly because of software errors involving the competition timer and Wi-Fi.",
+     "Carnegie Mellon's team, Chiron, nearly made the final after fixing a GPS error and racing back.",
+     "A human-only team found about 50 percent of casualties in daytime simulations. Maryland's robots, paired with medics, found every one on one run."
     ],
     "questions": [
-     "What other chemical systems could be monitored just by watching a colour change?",
-     "Why is it useful to judge a battery's health without opening it up or taking it apart?",
-     "How do flow batteries, which store energy in liquid tanks, differ from the lithium-ion batteries in phones and cars?"
+     "How much should a rescue robot's software be trusted to help decide who gets treated first?",
+     "What does it say about robotics software that a timer or Wi-Fi bug can nearly sink a top team?",
+     "Where else could human-and-robot teaming help in emergencies, beyond disaster triage?"
     ],
     "related": [
      {
-      "t": "UniEnergy Technologies",
-      "u": "https://en.wikipedia.org/wiki/UniEnergy_Technologies",
+      "t": "Robot Operating System",
+      "u": "https://en.wikipedia.org/wiki/Robot_Operating_System",
       "k": "wiki"
      },
      {
-      "t": "A step toward cheaper EV batteries (Stanford News)",
-      "u": "https://news.stanford.edu/stories/2026/12/cheaper-lighter-ev-batteries",
+      "t": "Robot software",
+      "u": "https://en.wikipedia.org/wiki/Robot_software",
+      "k": "wiki"
+     },
+     {
+      "t": "New App Allows Anyone to Operate a Robot From Their Phone (Georgia Tech)",
+      "u": "https://news.research.gatech.edu/2026/05/29/new-app-allows-anyone-operate-robot-their-phone",
       "k": "sci"
      },
      {
-      "t": "Belgian industrial LDES used for vanadium flow battery demonstration",
-      "u": "https://www.bestmag.co.uk/vanadium-flow-industrial-belgium/",
-      "k": "sci"
-     },
-     {
-      "t": "Charging Up Batteries for the Long Haul (Lawrence Berkeley National Laboratory)",
-      "u": "https://sciencesprings.wordpress.com/2026/12/07/from-the-does-lawrence-berkeley-national-laboratory-electrochemistry-charging-up-batteries-for-the-long-haul-scientists-reveal-hidden-pathway-to-higher-capacity-batteries/",
+      "t": "Robotics (MIT News)",
+      "u": "https://news.mit.edu/topic/robotics",
       "k": "sci"
      }
     ]
@@ -271,73 +266,83 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Could the way you write affect how AI judges you? Study finds hidden biases",
-    "outlet": "Dal News (Dalhousie University)",
-    "url": "https://www.dal.ca/news/2026/11/27/ai-language-bias-study.html",
+    "title": "Waymo pauses service in San Francisco after robotaxis get stuck on flooded streets",
+    "outlet": "Engadget",
+    "url": "https://www.engadget.com/2321312/waymo-pauses-service-in-san-francisco-after-robotaxis-get-stuck-on-flooded-streets/",
     "year": 2026,
-    "published": "2026-11-28",
-    "summary": "Researchers at Dalhousie University in Canada tested whether large language models judge people by the dialect they write in. They gave the models the same housing-related message written in four forms of English: Standard American English, African American Vernacular English, Nigerian Standard English and Nigerian Pidgin. Because the four versions mean the same thing, any difference in the AI's response comes from dialect alone. The models attached negative stereotypes to some dialects, and the bias is hard to spot because it doesn't show up in a typical audit of the AI's written answers.",
+    "published": "2026-11-20",
+    "summary": "During a heavy storm, several Waymo robotaxis in San Francisco stopped in flooded intersections and caused traffic jams. Waymo then paused its service in the city. It is a surprising failure because these cars handle complicated city driving every day but were stumped by standing water. The story also links to earlier trouble, including a December 2025 power-outage shutdown. It suggests that fixing weather problems may be harder than it looks.",
     "facts": [
-     "The study won best paper at the 2026 AAAI/ACM Conference on AI, Ethics, and Society.",
-     "For African American Vernacular English, the models leaned toward adjectives like unreliable, dangerous and shady.",
-     "The models did not treat the two non-standard dialects as one group; they judged each differently.",
-     "Nigerian Standard English was initially rated slightly more favorably than standard American English, which suggests the models respond to prestige as well as race."
+     "Waymo paused service after several of its cars blocked intersections, apparently unable or unwilling to drive through water.",
+     "The first public sign of the pause came from a city supervisor's post on X and a message in the Waymo app.",
+     "This was not the first San Francisco shutdown. A power outage in December 2025 also left robotaxis blocking streets.",
+     "The pause came one day after California's DMV barred Waymo from the state's freeways, so the company pulled its cars off freeways in all of its markets."
     ],
     "questions": [
-     "If an AI screens rental or job applications, how could you check whether it is treating dialects unfairly?",
-     "Why might a model that is polite in its written replies still hold hidden stereotypes about how people write?",
-     "Should AI systems be trained to understand dialects, to imitate them, or both? What are the risks of each?"
+     "Should a self-driving car be expected to handle a once-in-a-century storm, or is stopping safely the right response?",
+     "If a robotaxi stalls in an intersection, who should be responsible for clearing it, and how fast?",
+     "Which unusual conditions (floods, blackouts, crowds) should driverless cars have to pass before they can run in a new city?"
     ],
     "related": [
      {
-      "t": "DialectLLM: A Dialect-Aware Dialogue Generation Framework Beyond Standard American English",
-      "u": "https://arxiv.org/abs/2601.22888",
+      "t": "Self-driving car",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
+      "k": "wiki"
+     },
+     {
+      "t": "System helps humans predict when self-driving cars will make mistakes (MIT News)",
+      "u": "https://news.mit.edu/2026/system-helps-humans-predict-when-self-driving-cars-will-make-mistakes-0902",
       "k": "sci"
      },
      {
-      "t": "Language Preservation Efforts Get an AI Boost (Dartmouth)",
-      "u": "https://home.dartmouth.edu/news/2025/04/language-preservations-efforts-get-ai-boost",
+      "t": "Q&A: Why self-driving cars aren't everywhere yet (University of Michigan)",
+      "u": "https://techxplore.com/news/2026-12-qa-cars.html",
       "k": "sci"
      },
      {
-      "t": "ChatGPT",
-      "u": "https://en.wikipedia.org/wiki/ChatGPT",
+      "t": "Commonsense reasoning",
+      "u": "https://en.wikipedia.org/wiki/Commonsense_reasoning",
       "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "English accent study: 5,706 voices, 14 countries",
-    "outlet": "SpeakDuo Research",
-    "url": "https://www.speakduo.com/research/english-accent-study",
+    "title": "Hyundai Motor Fails Self-Driving Test, Vows to Pass This Month",
+    "outlet": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/business/2026/12/04/hyundai-motor-fails-self-driving-test-vows-to-pass-this",
     "year": 2026,
-    "published": "2026-11-24",
-    "summary": "A language-learning company analyzed thousands of people reading a short English passage aloud into a free accent checker. Two AI models then said which accent each speaker sounded closest to and how clearly they spoke. The results hint at how AI hears accents in North America. For example, the model rarely labeled Canadians as speaking Canadian English. The company stresses that its users were a self-selected group, so the findings show what these particular models heard, not how Canadians speak overall.",
+    "published": "2026-12-05",
+    "summary": "Hyundai's autonomous test vehicle failed part of a government driving evaluation in South Korea on Dec. 2. As a result, a planned demonstration in Gwangju was pushed back. Hyundai blames a shortage of data from the test track. That gap appeared while it was switching its driving software to an end-to-end AI approach. The company says more training at a dedicated test city will fix it this month.",
     "facts": [
-     "The data covers 5,706 speakers across 14 countries, collected between late September and late November 2026.",
-     "Of 250 users in Canada, the model named Canadian English for only 26 (10.4%).",
-     "The model labeled more Canadian users as speaking American English (39, or 15.6%) than Canadian English.",
-     "The accent named most often for users in Canada was 'Indian languages,' at 53 of 250."
+     "The failed evaluation was run by a Korean transport-safety research institute, and it delayed a public demonstration in Gwangju.",
+     "Hyundai did not get temporary operating approval in time for its demo vehicle.",
+     "Hyundai says the problem came from switching to an 'end-to-end' AI system, which learns driving directly from data.",
+     "Three companies (Hyundai, A2Z and RideFlux) are each running their own self-driving technology in the same Gwangju project."
     ],
     "questions": [
-     "Why might an AI struggle to recognize Canadian English as its own accent?",
-     "What could go wrong if AI accent detectors are used in hiring, call centers or immigration screening?",
-     "How much should we trust results from a self-selected group of online users?"
+     "Why might a car with a newer, more AI-driven driving system do worse on a standard test than an older one?",
+     "Is it a good sign that regulators fail vehicles before they reach the public, even when the company is a giant?",
+     "How much real-world training data is enough before an AI driver is trusted on an unfamiliar road?"
     ],
     "related": [
      {
-      "t": "DialectLLM: A Dialect-Aware Dialogue Generation Framework Beyond Standard American English",
-      "u": "https://arxiv.org/abs/2601.22888",
+      "t": "Self-driving car (Simple English Wikipedia)",
+      "u": "https://simple.wikipedia.org/wiki/Self-driving_car",
+      "k": "wiki"
+     },
+     {
+      "t": "Q&A: Why self-driving cars aren't everywhere yet (University of Michigan)",
+      "u": "https://techxplore.com/news/2026-12-qa-cars.html",
       "k": "sci"
      },
      {
-      "t": "Language Preservation Efforts Get an AI Boost (Dartmouth)",
-      "u": "https://home.dartmouth.edu/news/2025/04/language-preservations-efforts-get-ai-boost",
+      "t": "Self-driving cars are learning when to slow down after storms (Knowridge, on University of South Florida research)",
+      "u": "https://knowridge.com/2026/12/self-driving-cars-are-learning-when-to-slow-down-after-storms/",
       "k": "sci"
      },
      {
-      "t": "ChatGPT",
-      "u": "https://en.wikipedia.org/wiki/ChatGPT",
+      "t": "Self-driving car",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
       "k": "wiki"
      }
     ]
