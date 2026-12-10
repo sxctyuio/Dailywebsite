@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-11",
+ "topics": [
+  {
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
+   "article": {
+    "title": "New review explores how faint 'glow' from plants could transform global monitoring of photosynthesis",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-11-explores-faint-global-photosynthesis.html",
+    "year": 2026,
+    "published": "2026-11-12",
+    "summary": "When plants soak up sunlight, only some of the energy powers photosynthesis, and the leftover is given off as a faint glow. A new review in the Annual Review of Plant Biology argues that satellites could read this glow to track how plants are working across the planet. Unlike ordinary greenness maps, which show where vegetation is, the glow shows what it is doing. That could help researchers understand how crops respond to drought and heat, and improve estimates of the carbon and water cycles.",
+    "facts": [
+     "Plants give off a faint glow as they absorb sunlight.",
+     "Only part of the sunlight a plant absorbs is used to drive photosynthesis.",
+     "Satellite greenness maps show where plants are, while the glow signal reveals their activity.",
+     "Better photosynthesis tracking could help show how crops cope with drought and heat stress."
+    ],
+    "questions": [
+     "If we can watch plants 'glow' from space, how might that change the way we manage farms and forests?",
+     "Why might a plant look green and healthy yet be photosynthesising poorly?",
+     "What other invisible signals from living organisms could be monitored from orbit?"
+    ],
+    "related": [
+     {
+      "t": "A double defense protects photosynthesis from extreme heat",
+      "u": "https://phys.org/news/2026-11-defense-photosynthesis-extreme.html",
+      "k": "sci"
+     },
+     {
+      "t": "Photosynthesis - Latest research and news (Nature)",
+      "u": "https://www.nature.com/subjects/photosynthesis",
+      "k": "sci"
+     },
+     {
+      "t": "Biologists reveal chlorophyll-building enzyme's structure for first time",
+      "u": "https://phys.org/news/2026-11-biologists-reveal-chlorophyll-enzyme-mechanism.html",
+      "k": "sci"
+     },
+     {
+      "t": "2025 in paleobotany",
+      "u": "https://en.wikipedia.org/wiki/2025_in_paleobotany",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Do Trees Communicate Through Sound? What Scientists Actually Found",
+    "outlet": "Prince EA",
+    "url": "https://princeea.com/plants-make-sounds-when-stressed/",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "A viral post claims forests hold constant conversations that humans can't hear. This piece separates what is proven from what is hype. Plants really do make high-pitched sounds when stressed, and researchers recorded them only a few years ago. Whether any of this counts as communication with intended meaning is where scientists disagree.",
+    "facts": [
+     "Plants make sounds at pitches too high for human ears to hear.",
+     "A healthy plant was mostly silent, making less than one sound an hour.",
+     "A thirsty or cut plant popped roughly 30 to 50 times an hour.",
+     "The sounds differed by type of stress, so a drought click differed from a wound click."
+    ],
+    "questions": [
+     "What would count as real 'communication' between plants rather than just reacting to stress?",
+     "How should we judge viral science headlines about nature that sound too beautiful to be true?",
+     "If plants make sounds when stressed, could animals or insects be using them?"
+    ],
+    "related": [
+     {
+      "t": "The silent conversations of plants",
+      "u": "https://theconversation.com/the-silent-conversations-of-plants-235127",
+      "k": "sci"
+     },
+     {
+      "t": "Barnabas Daru",
+      "u": "https://en.wikipedia.org/wiki/Barnabas_Daru",
+      "k": "wiki"
+     },
+     {
+      "t": "Plant sciences - Latest research and news (Nature)",
+      "u": "https://www.nature.com/subjects/plant-sciences",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
+   "article": {
+    "title": "Scientists use AI to make alcohol-free beer, wine and gin taste more like the real thing",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-12-scientists-ai-alcohol-free-beer.html",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "Belgian researchers used machine learning to work out what gives alcoholic drinks their aroma, body and warming feel beyond ethanol itself. They compared detailed chemical measurements of many beers with ratings from trained tasters. No single molecule recreated the effect, but custom blends of natural compounds made alcohol-free beer and a gin and tonic taste closer to the real versions.",
+    "facts": [
+     "For each beer, the team measured 224 chemical parameters, and trained tasters rated more than 80 flavor aspects.",
+     "Piperine, the compound behind black pepper's heat, could help imitate part of alcohol's warming sensation.",
+     "Vitamin B3 (nicotinic acid) also helped recreate some of that warmth.",
+     "The researchers suggest picking the right yeast strain could naturally produce more of the desired flavor compounds during brewing."
+    ],
+    "questions": [
+     "If alcohol's 'taste' comes from many molecules rather than one, what other familiar flavors might also be a team effort?",
+     "How might AI-designed flavor blends change the drinks we buy, and who might benefit most?",
+     "Is a drink that mimics alcohol through pepper heat and vitamins still the 'real thing'? Why or why not?"
+    ],
+    "related": [
+     {
+      "t": "Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages (Nature Communications)",
+      "u": "https://www.nature.com/articles/s41467-026-79234-w",
+      "k": "sci"
+     },
+     {
+      "t": "The science of flavour (University of Melbourne, Pursuit)",
+      "u": "https://pursuit.unimelb.edu.au/articles/the-science-of-flavour",
+      "k": "sci"
+     },
+     {
+      "t": "Progress in flavor research in food: Flavor chemistry in food quality, safety, and sensory properties",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11699343/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "New findings on the perception of bitter-tasting compounds in roasted cocoa and other heat-treated foods",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-12-perception-bitter-compounds-roasted-cocoa.html",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "Researchers at the Leibniz Institute for Food Systems Biology, part of the Technical University of Munich, found which human bitter receptors detect a group of ring-shaped molecules made when cocoa is roasted. These molecules are built from two amino acids joined in a ring. The work helps explain the bitterness of chocolate, coffee and other heated foods. It could also guide the design of better-balanced foods.",
+    "facts": [
+     "The bitter molecules are 2,5-diketopiperazines, which are rings made of two amino acids.",
+     "Two receptors, TAS2R14 and TAS2R43, were identified as the key sensors for them.",
+     "Their linear cousins, the dipeptides, are recognized by a different set of receptors, even though the structures are similar.",
+     "The researchers say these compounds form a distinct class of bitter-tasting substances."
+    ],
+    "questions": [
+     "Why might our bodies have so many different bitter receptors, and what might they have protected us from?",
+     "How could knowing exactly which receptors detect a bitter compound change the way chocolate or coffee is made?",
+     "Why do some people love bitter foods like dark chocolate and coffee even though bitterness can signal danger?"
+    ],
+    "related": [
+     {
+      "t": "Taste-like perception of citrus essential oils: Roles of taste receptors and retronasal aroma-taste integration",
+      "u": "https://www.sciencedirect.com/science/article/pii/S2590157526012198",
+      "k": "sci"
+     },
+     {
+      "t": "Food science (The Conversation topic page)",
+      "u": "https://theconversation.com/topics/food-science-982",
+      "k": "sci"
+     },
+     {
+      "t": "Food Perception: Taste, Smell and Flavour",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10572903/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "Physicists tied a laser beam into a glowing knot and spiral in world-first experiment",
+    "outlet": "Live Science",
+    "url": "https://www.livescience.com/physics-mathematics/physicists-tied-a-laser-beam-into-a-glowing-knot-and-spiral-in-world-first-experiment",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "Physicists have shaped a laser beam so that its brightest parts trace a three-dimensional knot. They then used the same trick to carry a living yeast cell along a twisting path of light. The project began with a simple question: does some basic law of nature make knots of bright light impossible? The result suggests light could one day act like a track for steering particles or powering tiny light-driven machines.",
+    "facts": [
+     "The team started with an ordinary red laser and bounced it off a liquid-crystal screen with about 2 million pixels.",
+     "The pattern split the beam into many overlapping cones of light, and a bright spot formed wherever the waves from the cones crossed.",
+     "The knotted beam kept its shape as it traveled, rather than smearing out.",
+     "The effect is related to the bright wiggly lines you see on the bottom of a sunlit swimming pool, which physicists call caustics."
+    ],
+    "questions": [
+     "If light can be tied into knots, what other shapes might we want to build from it, and why?",
+     "How is carrying a cell on a track of light different from moving it with tweezers or a fluid current?",
+     "The researchers began by asking whether nature forbids something. How can asking 'is this impossible?' lead to discoveries?"
+    ],
+    "related": [
+     {
+      "t": "Laser science",
+      "u": "https://en.wikipedia.org/wiki/Laser_science",
+      "k": "wiki"
+     },
+     {
+      "t": "List of laser applications",
+      "u": "https://en.wikipedia.org/wiki/List_of_laser_applications",
+      "k": "wiki"
+     },
+     {
+      "t": "Fingernail-sized chip untangles mixed light (Stanford)",
+      "u": "https://news.stanford.edu/stories/2026/11/chip-mixed-light-beams-microscopy",
+      "k": "sci"
+     },
+     {
+      "t": "Optics & Photonics News - Optics in 2026",
+      "u": "https://www.optica-opn.org/home/articles/volume_37/december_2026/features/optics_in_2026/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Physicists Observe Light Reflecting Backward at Optical Frequencies",
+    "outlet": "Yahoo News",
+    "url": "https://www.yahoo.com/news/science/articles/physicists-observe-light-reflecting-backward-171959904.html",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "Researchers at the Technion\u2013Israel Institute of Technology saw part of a light wave retrace its path after they abruptly changed a material's optical properties. This is called temporal reflection. The experiment used an ultrashort laser pulse to flip a thin film of indium-doped cadmium oxide. The lab clocks kept running forward; only the wave's direction of travel reversed. The result was published in Science.",
+    "facts": [
+     "Light oscillates so fast that the material has to change within roughly half of one optical cycle, about 7 femtoseconds.",
+     "The change in refractive index had to be larger than 0.6.",
+     "The film was only about 3 micrometers thick, and the switching laser pulse lasted around 8 femtoseconds.",
+     "Another report says the team spent six years of trial and error before the signal appeared during a night session in the lab."
+    ],
+    "questions": [
+     "What does it mean for light to bounce off a moment in time instead of a surface?",
+     "Why might a result that took six years of failed attempts still be worth the effort?",
+     "What practical devices could come from switching a material's properties faster than light can oscillate?"
+    ],
+    "related": [
+     {
+      "t": "Physicists observe the 'time reflection' of optical light for the first time in the lab (Phys.org)",
+      "u": "https://phys.org/news/2026-12-physicists-optical-lab.html",
+      "k": "sci"
+     },
+     {
+      "t": "Laser science",
+      "u": "https://en.wikipedia.org/wiki/Laser_science",
+      "k": "wiki"
+     },
+     {
+      "t": "The magnetic effect long overlooked in fibre optics (Wits University)",
+      "u": "https://www.wits.ac.za/news/latest-news/research-news/2026/2026-11/the-magnetic-effect-long-overlooked-in-fibre-optics.html",
+      "k": "sci"
+     },
+     {
+      "t": "Light bounced off a moment in time, nearly 70 years after it was predicted",
+      "u": "https://www.martincid.com/science/light-time-reflection-optical-frequencies-technion-science/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Una demanda en auge: cu\u00e1les son las academias argentinas que te capacitan para usar inteligencia artificial",
+    "outlet": "La Naci\u00f3n (Argentina)",
+    "url": "https://www.lanacion.com.ar/economia/IA/una-demanda-en-auge-cuales-son-las-academias-argentinas-que-te-capacitan-para-usar-inteligencia-nid03122026/",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "Argentine newspaper La Naci\u00f3n looks at the growing number of academies teaching people to use artificial intelligence. Demand is rising because many workers have never been trained by their employers. The piece also describes school-level efforts, including a platform that has already trained students in dozens of public schools in Mendoza province. Student projects are mentioned too, such as a prototype app for learning Argentine Sign Language.",
+    "facts": [
+     "One platform has trained more than 20,000 students across 100 public schools in Mendoza alone.",
+     "A Randstad survey of Argentina, Chile and Uruguay found 86% of Argentine workers say their employer gave them no AI training.",
+     "Even so, 48% of those workers consider AI training important for their career.",
+     "One student prototype, 'Manos que conectan', is an app meant to help deaf and hearing people communicate through Argentine Sign Language."
+    ],
+    "questions": [
+     "If most workers learn AI skills outside their employer, who should be responsible for teaching them: schools, companies or governments?",
+     "What are the advantages of teaching AI to teenagers in public schools instead of only through paid private academies?",
+     "How could student-built tools like a sign-language app show what AI education is really for?"
+    ],
+    "related": [
+     {
+      "t": "Ceibal project (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Ceibal_project",
+      "k": "wiki"
+     },
+     {
+      "t": "AI in education: a rapid and unequal adoption (UNESCO)",
+      "u": "https://www.unesco.org/en/node/256472",
+      "k": "sci"
+     },
+     {
+      "t": "Mendoza Aumentada: Argentina tiene sus primeros 500 egresados secundarios en inteligencia artificial (\u00c1mbito)",
+      "u": "https://www.ambito.com/informacion-general/mendoza-aumentada-argentina-tiene-sus-primeros-500-egresados-secundarios-inteligencia-artificial-n6349730",
+      "k": "sci"
+     },
+     {
+      "t": "Plan Ceibal in Uruguay (UNESCO Lifelong Learning case study)",
+      "u": "https://lifelonglearning-toolkit.uil.unesco.org/en/casestudies/case17/21%2C24/0/35",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Proyecto busca hacer obligatoria la ense\u00f1anza de IA en los colegios",
+    "outlet": "Diario Electr\u00f3nico (Chile)",
+    "url": "https://diarioelectronico.com/2026/12/01/proyecto-ensenanza-obligatoria-ia-colegios-chile/",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "A bill in Chile's Chamber of Deputies would make AI education a required part of schooling. Students from seventh grade of basic education through the final year of secondary school would get a dedicated subject or module. The school day would not get longer. The goal is for students to understand how AI works, what it can do and what risks it carries, and the bill is still moving through the legislature.",
+    "facts": [
+     "The bill entered Chile's Chamber of Deputies on 4 November 2026 and is in its first constitutional stage.",
+     "It would add AI classes from seventh grade of basic education to the fourth year of secondary school.",
+     "The classes would fit into the existing schedule, with no increase in total school hours.",
+     "Students would learn to check AI-generated answers, spot manipulated content and protect their personal data."
+    ],
+    "questions": [
+     "Should AI be its own school subject, or woven into maths, language and history lessons?",
+     "How can schools teach students to fact-check an AI answer when the AI sounds confident?",
+     "What might get left out if AI lessons must fit into the same total number of school hours?"
+    ],
+    "related": [
+     {
+      "t": "Education in Uruguay (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Education_in_Uruguay",
+      "k": "wiki"
+     },
+     {
+      "t": "AI in education: a rapid and unequal adoption (UNESCO)",
+      "u": "https://www.unesco.org/en/node/256472",
+      "k": "sci"
+     },
+     {
+      "t": "Inteligencia artificial: \u00bfpor qu\u00e9 no tener una materia propia en las escuelas argentinas? (Examedia)",
+      "u": "https://www.examedia.com.ar/portada/post/88359564",
+      "k": "sci"
+     },
+     {
+      "t": "AI in Latin American Classrooms: Mapping a Future Under Construction (ProFuturo)",
+      "u": "https://profuturo.education/en/observatory/inspiring-experiences/ia-en-las-aulas-latinoamericanas-mapeando-un-futuro-en-construccion-2/",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}
