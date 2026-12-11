@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-12",
+ "topics": [
+  {
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
+   "article": {
+    "title": "The brain cells of baby squid grow in an unexpected place, study finds",
+    "outlet": "Live Science",
+    "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "A new study in the journal Science finds that baby squid get their new brain cells from a pair of organs sitting between the eyes and the brain, not from inside the brain itself. The young neurons travel into the brain along two separate routes. This upends the expectation, based on vertebrates, that new neurons are made inside the brain. It helps explain how squid brains can grow hundreds of times larger within months of hatching.",
+    "facts": [
+     "A squid brain can grow more than 200-fold within months of hatching.",
+     "Much of a cephalopod's brain growth happens after it hatches, not before.",
+     "The brain-cell factories are a pair of organs outside the central nervous system, between the eyes and the brain.",
+     "When researchers transplanted tissue from these organs into hatchlings, the front portions fed the central brain and the back portions fed the optic lobe."
+    ],
+    "questions": [
+     "Why might it be useful for an animal to build neurons in a separate organ and ship them into the brain?",
+     "What might scientists learn about repairing human brains from animals that make neurons so differently from us?",
+     "If squid and humans evolved big brains by different routes, what does that say about how 'intelligence' can arise?"
+    ],
+    "related": [
+     {
+      "t": "Gut\u2013brain axis",
+      "u": "https://en.wikipedia.org/wiki/Gut%E2%80%93brain_axis",
+      "k": "wiki"
+     },
+     {
+      "t": "Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system (Science)",
+      "u": "https://www.science.org/doi/10.1126/science.aee8374",
+      "k": "sci"
+     },
+     {
+      "t": "Embryonic development of a centralised brain in coleoid cephalopods",
+      "u": "https://link.springer.com/article/10.1186/s13064-024-00186-2",
+      "k": "sci"
+     },
+     {
+      "t": "Evolution of cephalopod nervous systems (Current Biology)",
+      "u": "https://www.cell.com/current-biology/pdf/S0960-9822(23)01172-7.pdf",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Babies' Gut Health May Hold the Key to Better Brain Development, New Research Suggests",
+    "outlet": "Yahoo Health",
+    "url": "https://health.yahoo.com/your-body/childrens-health/articles/babies-gut-health-may-hold-105649711.html",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "Researchers followed 187 children from 4 months to 3 years old. They found that the bacteria living in a baby's gut during the first year may offer early clues about later language and thinking skills. Babies whose gut microbes were better able to make a compound called butyrate had higher cognitive scores. The team also linked this to family circumstances. A lower butyrate-making capacity at 4 months explained part of the connection between a mother's social disadvantage and her child's delayed language development.",
+    "facts": [
+     "The study followed 187 children from 4 months to 3 years of age.",
+     "Researchers focused on 56 'gut-brain modules', which are sets of microbial genes that make or break down compounds that act on the nervous system.",
+     "Babies with a greater capacity to make butyrate had higher cognitive scores.",
+     "The researchers suggest the microbiome may be one way hardship becomes biologically embedded in early development."
+    ],
+    "questions": [
+     "If gut microbes influence early brain development, how should that change the way we think about infant nutrition?",
+     "How might social and economic hardship physically shape a child's biology, and what could be done about it?",
+     "What would you want to see in a follow-up study before treating this link as cause and effect?"
+    ],
+    "related": [
+     {
+      "t": "Gut\u2013brain axis",
+      "u": "https://en.wikipedia.org/wiki/Gut%E2%80%93brain_axis",
+      "k": "wiki"
+     },
+     {
+      "t": "Gut\u2013memory connection",
+      "u": "https://en.wikipedia.org/wiki/Gut%E2%80%93memory_connection",
+      "k": "wiki"
+     },
+     {
+      "t": "What's next in brain development research (Stanford News)",
+      "u": "https://news.stanford.edu/stories/2026/12/whats-next-brain-development-research-wu-tsai-symposium",
+      "k": "sci"
+     },
+     {
+      "t": "Emergence of Caenorhabditis elegans as a Model Organism for Dissecting the Gut\u2013Brain Axis",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8407351/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "A Mushroom That May Improve Your Memory",
+    "outlet": "Psychology Today",
+    "url": "https://www.psychologytoday.com/us/blog/the-leading-edge/202612/a-mushroom-that-may-improve-your-memory",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "This piece looks at Lion's Mane, an edible mushroom, and whether it can help the brain build new connections without a psychedelic trip. A newly published double-blind trial followed 109 adults aged 40 to 75 who felt their memory or focus was slipping. The mushroom group scored higher than the placebo group on memory and attention tests. The author links this to how ketamine and psilocybin encourage new synapses, and cites a rat study in which blocking a growth-factor receptor erased the memory benefit.",
+    "facts": [
+     "The newest trial enrolled 109 adults aged 40 to 75 who noticed their memory or focus getting worse.",
+     "Neither participants nor researchers knew who got the mushroom, so the trial was double-blind.",
+     "In a rat study, psilocybin improved memory and raised BDNF, a brain growth-related molecule. Blocking the BDNF receptor wiped out the improvement.",
+     "The longest Lion's Mane study so far followed 41 people with mild Alzheimer's disease for a year."
+    ],
+    "questions": [
+     "How much should we trust supplement studies with fairly small groups of people?",
+     "If a food can help brain cells grow new connections, where is the line between nutrition and medicine?",
+     "Why might a drug-like effect on synapses be appealing without the psychedelic experience?"
+    ],
+    "related": [
+     {
+      "t": "Max Hodak (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Max_Hodak",
+      "k": "wiki"
+     },
+     {
+      "t": "Learning and memory - Latest research and news (Nature)",
+      "u": "https://www.nature.com/subjects/learning-and-memory",
+      "k": "sci"
+     },
+     {
+      "t": "Newfound 'Switchboard' Helps the Brain Form New Memories Without Forgetting Older Ones (NYU Langone)",
+      "u": "https://nyulangone.org/news/newfound-switchboard-helps-brain-form-new-memories-without-forgetting-older-ones",
+      "k": "sci"
+     },
+     {
+      "t": "Brain activity patterns may predict Alzheimer's years before memory slips (Stanford Medicine)",
+      "u": "https://med.stanford.edu/news/all-news/2026/11/alzheimers-brain-activity.html",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Midlife memory is improving across much of the world, but a 16-country study hints at why Americans are falling behind",
+    "outlet": "PsyPost",
+    "url": "https://www.psypost.org/midlife-memory-is-improving-across-much-of-the-world-but-a-16-country-study-hints-at-why-americans-are-falling-behind/",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "Researchers analysed a very large sample of middle-aged adults in 16 countries to see how episodic memory (recalling personal events) differs between generations. Midlife memory is getting better across much of the world. The shifts were partly explained by historical changes in education, wealth, physical health conditions and depressive symptoms. The title also points to the United States as a place where this improvement has lagged. The paper appeared in the journal Intelligence.",
+    "facts": [
+     "The analysis covered middle-aged adults in 16 different countries.",
+     "It looked at episodic memory, the kind that stores personal events.",
+     "Education, wealth, physical health and depressive symptoms each helped explain differences between generations.",
+     "The work was published in the journal Intelligence."
+    ],
+    "questions": [
+     "Which changes in society, such as schooling, income or health care, do you think matter most for memory in midlife?",
+     "Why might one wealthy country fall behind others on a measure like this?",
+     "How could improving mental health also improve memory?"
+    ],
+    "related": [
+     {
+      "t": "Crossbar, Inc. (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Crossbar,_Inc.",
+      "k": "wiki"
+     },
+     {
+      "t": "Brain activity patterns may predict Alzheimer's years before memory slips (Stanford Medicine)",
+      "u": "https://med.stanford.edu/news/all-news/2026/11/alzheimers-brain-activity.html",
+      "k": "sci"
+     },
+     {
+      "t": "Scripps Research scientists decode mechanism of remembering\u2014and forgetting",
+      "u": "https://www.scripps.edu/news-and-events/press-room/2018/20181121-davis-cell.html",
+      "k": "sci"
+     },
+     {
+      "t": "Learning and memory - Latest research and news (Nature)",
+      "u": "https://www.nature.com/subjects/learning-and-memory",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
+   "article": {
+    "title": "After her daughter's diagnosis, a neurologist built an AI tool for rare disease families",
+    "outlet": "NewsNation",
+    "url": "https://www.newsnationnow.com/business/tech/rare-genetic-disease-ai-tool-ari/",
+    "year": 2026,
+    "published": "2026-12-09",
+    "summary": "A neurologist's baby daughter was diagnosed with a rare genetic condition called FOXG1 syndrome after she began having seizures. Her mother went on to co-found Citizen Health, a company whose free AI assistant, Ari, works by text message. Ari helps families log symptoms, prepare questions for specialists and draft appeals when insurers deny coverage. The tool now serves families beyond the FOXG1 community.",
+    "facts": [
+     "The founder's daughter was diagnosed at just 9 months old, after seizures began.",
+     "Fitter says about 30 million Americans have a rare disease, and half of them are children.",
+     "Ari works through ordinary text messages and says it asks permission before sending a message or submitting a form for a user.",
+     "Fitter also helped start a research foundation with other parents to push forward research on her daughter's disorder."
+    ],
+    "questions": [
+     "What do patients and families know about their own rare condition that doctors might miss, and how can tools capture it?",
+     "What are the benefits and privacy risks of rare disease patients sharing their health data with researchers?",
+     "When a parent turns a personal crisis into a company, how should we weigh motivation against commercial incentives?"
+    ],
+    "related": [
+     {
+      "t": "Ada Health",
+      "u": "https://en.wikipedia.org/wiki/Ada_Health",
+      "k": "wiki"
+     },
+     {
+      "t": "Co-creation process of an app for people with rare diseases - a citizen science approach",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12659587/",
+      "k": "sci"
+     },
+     {
+      "t": "A rare disease reveals a hidden flaw in the immune system",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261117035052.htm",
+      "k": "sci"
+     },
+     {
+      "t": "A mom and tech entrepreneur building AI advocate for rare-disease families like hers",
+      "u": "https://www.cnbc.com/2026/04/11/citizen-health-rare-disease-treatment-ai.html",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "5 first approvals for rare conditions, including Sanfilippo syndrome, Alexander disease",
+    "outlet": "BioSpace",
+    "url": "https://www.biospace.com/fda/5-first-approvals-for-rare-conditions-including-sanfilippo-syndrome-alexander-disease",
+    "year": 2026,
+    "published": "2026-12-08",
+    "summary": "Of more than 10,000 rare diseases, fewer than 5% have an FDA-approved therapy. This piece looks at five first-ever treatments the FDA approved this year. They include a one-time gene therapy for Sanfilippo syndrome and an antisense drug for Alexander disease. The article also covers how regulators are trying to bring patient voices into rare disease drug development.",
+    "facts": [
+     "Fewer than 5% of the more than 10,000 known rare diseases have an FDA-approved therapy.",
+     "Alexander disease may affect as few as one in 3 million people worldwide.",
+     "Before this year, the most common form of Sanfilippo syndrome had no approved treatment, and its new gene therapy is priced at nearly $4 million.",
+     "A senior FDA official quoted in the article says that including the patient perspective in rare disease drug development is still optional."
+    ],
+    "questions": [
+     "How should society weigh a nearly $4 million price tag against a first-ever treatment for a devastating childhood disease?",
+     "Why might some rare diseases get treatments before others, and who decides the priorities?",
+     "What would meaningful patient involvement in drug development look like in practice?"
+    ],
+    "related": [
+     {
+      "t": "Sanfilippo syndrome",
+      "u": "https://en.wikipedia.org/wiki/Sanfilippo_syndrome",
+      "k": "wiki"
+     },
+     {
+      "t": "Current Concepts in the Management of Sanfilippo Syndrome (MPS III): A Narrative Review",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11087936/",
+      "k": "sci"
+     },
+     {
+      "t": "A new potential therapeutic target to understand and treat a rare leukodystrophy",
+      "u": "https://medicalxpress.com/news/2026-12-potential-therapeutic-rare-leukodystrophy.html",
+      "k": "sci"
+     },
+     {
+      "t": "Sanfilippo Syndrome - an overview",
+      "u": "https://www.sciencedirect.com/topics/medicine-and-dentistry/sanfilippo-syndrome",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Has Indus Script Really Been Cracked?",
+    "outlet": "National Geographic",
+    "url": "https://www.nationalgeographic.com/history/article/indus-script-ai-debate",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "An independent data scientist, Siva Raj, announced on social media that he had used the AI assistant Claude to read most of the Indus script. That is the biggest undeciphered writing system of the ancient world. His claim came in a preprint that has not been peer-reviewed, and it went viral quickly. Specialists have pushed back hard, and one critic showed the same code could also \"read\" the seals in Japanese. The article asks what it would really take to prove a decipherment.",
+    "facts": [
+     "Raj says the work began when he simply asked Claude to try cracking the script, and the AI first replied that it was impossible without a Rosetta stone.",
+     "The preprint claims readings for 150 signs, which it says make up 86 percent of the legible signs, and points to an early Tamil-like Dravidian language.",
+     "A critic ran the paper's own code with Japanese swapped in for Tamil, and the seals still appeared to \"decode\".",
+     "A decisive test would need a much longer inscription, or a bilingual one, to check the readings against."
+    ],
+    "questions": [
+     "If an AI can produce plausible readings in Tamil and in Japanese, what should count as evidence that a script has been deciphered?",
+     "What role should amateurs and independent researchers play when they use AI tools on problems that scholars have worked on for a century?",
+     "How should journalists and the public treat dramatic claims that go viral before peer review?"
+    ],
+    "related": [
+     {
+      "t": "Egbert Richter-Ushanas (an earlier Indus script decipherment claim)",
+      "u": "https://en.wikipedia.org/wiki/Egbert_Richter-Ushanas",
+      "k": "wiki"
+     },
+     {
+      "t": "Rerouting Connection: Hybrid Computer Vision Analysis of Indus and Tibetan-Yi Corridor Writing Systems",
+      "u": "https://arxiv.org/pdf/2503.21074",
+      "k": "sci"
+     },
+     {
+      "t": "Cracking the code: can AI help us decipher ancient languages?",
+      "u": "https://theconversation.com/cracking-the-code-can-ai-help-us-decipher-ancient-languages-288238",
+      "k": "sci"
+     },
+     {
+      "t": "Has AI cracked the Indus script? A Tamil connection emerges from a 4,500-year-old mystery",
+      "u": "https://www.theindiansun.com.au/2026/11/28/has-ai-cracked-the-indus-script-a-tamil-connection-emerges-from-a-4500-year-old-mystery/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Did Microsoft president warn about AI language that humans can't understand?",
+    "outlet": "Snopes",
+    "url": "https://snopes.com/fact-check/microsoft-warning-ai-language",
+    "year": 2026,
+    "published": "2026-12-10",
+    "summary": "Viral videos claimed that a Microsoft executive warned AI agents are starting to talk to each other in a language humans can't understand, called \"neuralese\". Snopes looks into where the claim came from and how much of it holds up. It traces the story to a Microsoft white paper on AI safety, which does describe some AI agents communicating in neuralese. Microsoft's own code of conduct bans its models from using it. The piece is a useful look at how a technical idea becomes an online scare.",
+    "facts": [
+     "\"Neuralese\" is the term for a way some AI agents can talk to each other that humans cannot read.",
+     "The viral posts attributed the warning to Microsoft's president, drawing on a white paper titled \"AI Safety Can't Wait\".",
+     "Microsoft's AI Code of Conduct reportedly prohibits its models from using neuralese to communicate.",
+     "The topic was in the news in early December, including an Axios piece on a \"secret language\" that only AIs understand."
+    ],
+    "questions": [
+     "Why does the idea of AIs talking in a language we can't read feel more alarming than other AI risks?",
+     "How can we check a viral claim by tracing it back to the original document?",
+     "If AI systems did communicate in a private code, what kinds of oversight would you want to be in place?"
+    ],
+    "related": [
+     {
+      "t": "ChatGPT",
+      "u": "https://en.wikipedia.org/wiki/ChatGPT",
+      "k": "wiki"
+     },
+     {
+      "t": "Many languages, one common neural code (MIT News)",
+      "u": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
+      "k": "sci"
+     },
+     {
+      "t": "Studying covert dialect bias of large language models (AIhub)",
+      "u": "https://aihub.org/2026/12/03/studying-covert-dialect-bias-of-large-language-models-an-interview-with-aies2026-best-paper-award-winners/",
+      "k": "sci"
+     },
+     {
+      "t": "When AI gives you answers, can you really trust them?",
+      "u": "https://techxplore.com/news/2026-12-ai.html",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}
