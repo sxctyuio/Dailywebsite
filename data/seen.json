@@ -1090,5 +1090,53 @@
   "u": "https://snopes.com/fact-check/microsoft-warning-ai-language",
   "c": "ai",
   "d": "2026-12-12"
+ },
+ "e855a3addb817781": {
+  "t": "Quantum entanglement could thwart hackers and scammers, physicists reveal in new experiment",
+  "u": "https://www.livescience.com/physics-mathematics/quantum-entanglement-could-thwart-hackers-and-scammers-physicists-demonstrate-in-new-experiment",
+  "c": "quantum",
+  "d": "2026-12-13"
+ },
+ "b296efcd76ad20c5": {
+  "t": "World First: Quantum Entanglement Achieved Between a Free Electron And a Photon",
+  "u": "https://www.sciencealert.com/world-first-quantum-entanglement-achieved-between-a-free-electron-and-a-photon",
+  "c": "quantum",
+  "d": "2026-12-13"
+ },
+ "e2722634a0634c98": {
+  "t": "Post-post-quantum encryption? Research suggests AI might break some 'unbreakable' algorithms",
+  "u": "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/",
+  "c": "cs",
+  "d": "2026-12-13"
+ },
+ "fa1f3b7a34d5ffba": {
+  "t": "Here Are the Best Guesses About the Undisclosed Encryption Flaws Found by Anthropic and OpenAI",
+  "u": "https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470",
+  "c": "cs",
+  "d": "2026-12-13"
+ },
+ "e38c9a4bd484cc50": {
+  "t": "Glowing scorpion joins list of species discovered in 2026",
+  "u": "https://www.yahoo.com/news/science/articles/glowing-scorpion-joins-list-species-191633404.html",
+  "c": "biology",
+  "d": "2026-12-13"
+ },
+ "26969dc4b769f9ad": {
+  "t": "New Snake Species Identified After Student Noticed an Odd Specimen in a 60-Year-Old Museum Collection",
+  "u": "https://www.discovermagazine.com/new-snake-species-identified-after-student-noticed-an-odd-specimen-in-a-60-year-old-museum-collection-50085",
+  "c": "biology",
+  "d": "2026-12-13"
+ },
+ "c10e54cbc4a103b8": {
+  "t": "AI enables mass surveillance and profiling of the public, study warns",
+  "u": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns",
+  "c": "ai",
+  "d": "2026-12-13"
+ },
+ "2d7f229aaeaee354": {
+  "t": "AI could become vastly more capable than humans by 2028, study warns",
+  "u": "https://www.euronews.com/2026/12/11/ai-could-become-vastly-more-capable-than-humans-by-2028-study-warns",
+  "c": "ai",
+  "d": "2026-12-13"
  }
 }
