@@ -1,245 +1,255 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "topics": [
   {
-   "id": "quantum",
-   "name": "Quantum Physics",
-   "desc": "The rules of the very small",
-   "color": "#06b6d4",
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
    "article": {
-    "title": "Quantum entanglement could thwart hackers and scammers, physicists reveal in new experiment",
-    "outlet": "Live Science",
-    "url": "https://www.livescience.com/physics-mathematics/quantum-entanglement-could-thwart-hackers-and-scammers-physicists-demonstrate-in-new-experiment",
+    "title": "South Africa: Safe Baby Sleep Advice - Is It Realistic for South African Families?",
+    "outlet": "The Conversation Africa (via allAfrica)",
+    "url": "https://allafrica.com/stories/202611190007.html",
     "year": 2026,
-    "published": "2026-11-21",
-    "summary": "Physicists at the US National Institute of Standards and Technology used pairs of entangled photons to confirm where a participant was physically located. The method is called quantum position verification, and this is its first complete demonstration. The long-term idea is to tie digital security to the real world, so that a hacker can't easily pretend to be somewhere they aren't. It's a practical use of entanglement, which is usually discussed in abstract terms.",
+    "published": "2026-11-20",
+    "summary": "A South African early-childhood sleep researcher surveyed 201 caregivers of babies under one year old. She asked how their babies sleep and why they chose those arrangements. She found that safe-sleep advice often doesn't match daily life. Caregivers weigh their own need for rest and their household circumstances, so health messaging has to account for those motivations and not just repeat the rules.",
     "facts": [
-     "The test took place on NIST's campus in Boulder, Colorado, between two stations.",
-     "The results appeared in the journal Nature on November 18, 2026.",
-     "Entangled light particles were used as a kind of location check, not to send a message.",
-     "The accompanying paper describes doing this with remote devices that aren't trusted."
+     "The survey covered 201 caregivers of infants under one year old in South Africa.",
+     "Some caregivers picked a sleep arrangement mainly to improve their own sleep quality.",
+     "Unemployment was linked to lower adherence to safe-sleep recommendations.",
+     "The author argues that safer infant sleep takes more than communicating recommendations."
     ],
     "questions": [
-     "If your location could be proven by physics rather than by passwords, what everyday things might change?",
-     "Why might entanglement be useful for security even though it can't be used to send messages faster than light?",
-     "What would be lost or gained if digital services could always verify where you physically are?"
+     "Why might a parent knowingly choose a sleep setup that experts advise against?",
+     "How should public health campaigns adapt when household circumstances, like unemployment, shape what families can do?",
+     "Does most sleep research reflect only wealthy countries, and what does that miss?"
     ],
     "related": [
      {
-      "t": "Quantum entanglement (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Quantum_entanglement",
+      "t": "SIDS (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/SIDS",
       "k": "wiki"
      },
      {
-      "t": "Quantum Experiments at Space Scale (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Quantum_Experiments_at_Space_Scale",
+      "t": "Safe to Sleep (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Safe_to_Sleep",
       "k": "wiki"
      },
      {
-      "t": "Physics Nobel Prize Recognizes Pioneers in Quantum Entanglement (University of Arizona)",
-      "u": "https://www.optics.arizona.edu/news/physics-nobel-prize-recognizes-pioneers-quantum-entanglement",
+      "t": "What is SIDS? - Safe to Sleep, NIH",
+      "u": "https://safetosleep.nichd.nih.gov/about/sids-definition",
+      "k": "sci"
+     },
+     {
+      "t": "Definitions & Terms - Safe to Sleep, NIH (room sharing vs. bed sharing)",
+      "u": "https://safetosleep.nichd.nih.gov/about/terms",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "World First: Quantum Entanglement Achieved Between a Free Electron And a Photon",
-    "outlet": "ScienceAlert",
-    "url": "https://www.sciencealert.com/world-first-quantum-entanglement-achieved-between-a-free-electron-and-a-photon",
+    "title": "Can a coat of paint help South Africans sleep better as the planet heats up?",
+    "outlet": "News24",
+    "url": "https://www.news24.com/business/can-a-coat-of-paint-help-south-africans-sleep-better-as-the-planet-heats-up-20261114-0446",
     "year": 2026,
-    "published": "2026-12-11",
-    "summary": "Researchers used a transmission electron microscope to entangle a single free-flying electron with a photon it emitted. The electron was put into a superposition of two paths, so the polarization of the emitted light became linked to which path the electron took. Physicists had seen electrons and photons entangled when the electrons were bound in atoms or solids, but never with free electrons. The work could eventually let electron microscopes learn more from fragile samples while damaging them less.",
+    "published": "2026-11-15",
+    "summary": "Researchers in South Africa and Ghana are testing whether reflective paint on roofs can cool homes and help people sleep as nights get hotter. The study is led by the University of Cape Town and funded by the Wellcome Trust. So far 120 roofs have been painted across 240 households. UCT epidemiologist Lara Dugas explains that heat breaks up sleep, and that earlier work found South Africans often sleep a lot but sleep poorly.",
     "facts": [
-     "The result comes more than 90 years after Einstein, Podolsky and Rosen questioned whether quantum mechanics was complete.",
-     "The electron's path and the photon's polarization together form a two-qubit state.",
-     "A second team, at TU Wien, reported the same kind of entanglement on the same day using a different method.",
-     "An electron microscope normally used for imaging was turned into a quantum physics lab."
+     "The team has painted 120 roofs as part of a study of 240 households.",
+     "Earlier research measured sleep with wrist monitors in five populations, including Jamaica, the US, Ghana, the Seychelles and South Africa.",
+     "The project is called Habvia, short for Heat Adaptation Benefits for Vulnerable groups in Africa.",
+     "A sister report on the project says early findings show reflective roof paint lowering indoor temperatures by 3\u20135\u00b0C in the hottest part of the day."
     ],
     "questions": [
-     "Why is it harder to show entanglement than to show that two particles are merely correlated?",
-     "How could entangled electrons help scientists image delicate samples without harming them?",
-     "What does it mean for a single electron to take two paths at once?"
+     "Is a cheap fix like roof paint a good way to protect health as the climate warms, or does it only treat a symptom?",
+     "Why might people in informal settlements be hit hardest by hot nights?",
+     "What does it mean to 'love sleep' yet sleep badly?"
     ],
     "related": [
      {
-      "t": "Quantum entanglement (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Quantum_entanglement",
+      "t": "Reflective surfaces (climate engineering) (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Cool_Roof",
       "k": "wiki"
      },
      {
-      "t": "Regina Demina (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Regina_Demina",
-      "k": "wiki"
-     },
-     {
-      "t": "Quantum entanglement between free electrons and photons generated (Max Planck Institute)",
-      "u": "https://www.mpinat.mpg.de/5383807/pr_2622",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "cs",
-   "name": "Computer Science",
-   "desc": "Computation, information and systems",
-   "color": "#38bdf8",
-   "article": {
-    "title": "Post-post-quantum encryption? Research suggests AI might break some 'unbreakable' algorithms",
-    "outlet": "Defense One",
-    "url": "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/",
-    "year": 2026,
-    "published": "2026-12-02",
-    "summary": "Anthropic released research on 1 December 2026. It says unreleased versions of its Claude models found a theoretical algorithm that solves certain math problems behind two post-quantum encryption standards faster than known methods. These standards were built to withstand quantum computers. The draft went to an outside group of cryptographers and to the US government before release. Experts quoted say it does not threaten today's systems, but it shows AI speeding up both attacks and the quantum hardware that could run them.",
-    "facts": [
-     "The math in question comes from lattice-based cryptography, which many post-quantum standards rely on.",
-     "The company says the new algorithm is only theoretical and has no practical consequences for current security systems.",
-     "Anthropic shared its draft with an outside expert panel called the Cryptography Incident Review Group before going public.",
-     "One expert's advice is to keep migrating, use hybrid setups, and build systems that can swap algorithms quickly."
-    ],
-    "questions": [
-     "If an AI can invent new attacks on codes, should cryptographers treat it as a colleague, a competitor, or both?",
-     "Why might it matter that a flaw is only theoretical today, if encrypted data can be stored now and read later?",
-     "How should researchers decide when to publish, delay or withhold results that could weaken global security?"
-    ],
-    "related": [
-     {
-      "t": "Post-quantum cryptography",
-      "u": "https://en.wikipedia.org/wiki/Post-quantum_cryptography",
-      "k": "wiki"
-     },
-     {
-      "t": "AI and the future of cryptography (Australian Signals Directorate)",
-      "u": "https://www.cyber.gov.au/blog/ai-and-the-future-of-cryptography",
+      "t": "Cool Roofs - ENERGY STAR",
+      "u": "https://www.energystar.gov/products/cool-roofs",
       "k": "sci"
      },
      {
-      "t": "Quantum Scientists Have Built a New Math of Cryptography (Quanta Magazine)",
-      "u": "https://www.quantamagazine.org/quantum-scientists-have-built-a-new-math-of-cryptography-20250725/",
+      "t": "How do we sleep while our beds are burning? High ambient temperatures and sleep loss (journal SLEEP)",
+      "u": "https://academic.oup.com/sleep/article/49/7/zsaf323/8284965",
       "k": "sci"
      },
      {
-      "t": "Researchers Reveal the Power of 'Quantum Proofs' (Quanta Magazine)",
-      "u": "https://www.quantamagazine.org/researchers-reveal-the-power-of-quantum-proofs-20260706/",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Here Are the Best Guesses About the Undisclosed Encryption Flaws Found by Anthropic and OpenAI",
-    "outlet": "Gizmodo",
-    "url": "https://gizmodo.com/here-are-the-best-guesses-about-the-undisclosed-encryption-flaws-found-by-anthropic-and-openai-2000849470",
-    "year": 2026,
-    "published": "2026-12-07",
-    "summary": "After Anthropic and OpenAI gave vague joint statements about weaknesses their AI models found in encryption, the internet started guessing which systems were affected. This piece rounds up the best-informed speculation from cryptography watchers. Several point to new theoretical attacks on elliptic curve cryptography, and one notes that a similar idea appeared in published work back in 2013. It's a window into how experts reason from very little information.",
-    "facts": [
-     "Commentators compared the AI labs' joint statements to cryptic central-bank speeches, meaning closely watched but short on details.",
-     "Much of the speculation focuses on elliptic curve cryptography, which has new theoretical attacks rumoured against it.",
-     "One cryptography watcher pointed out that a related attack idea was published in 2013 by Bernstein and Lange.",
-     "Elliptic curves matter widely: the secp256k1 curve signs Bitcoin and Ethereum transactions, and P-256 is widely used on the web."
-    ],
-    "questions": [
-     "How should we weigh anonymous expert guesses against official but vague statements?",
-     "Why might AI labs choose to stay vague about specific weaknesses they have found?",
-     "If an old idea becomes dangerous only with new tools, what other 'settled' science might be worth re-examining?"
-    ],
-    "related": [
-     {
-      "t": "Borg cipher",
-      "u": "https://en.wikipedia.org/wiki/Borg_cipher",
-      "k": "wiki"
-     },
-     {
-      "t": "Did AI Just Break the Math Behind Bitcoin? What We Know About the ECC Weakness",
-      "u": "https://aroundprague.cz/en/news/technology/did-ai-just-break-the-math-behind-bitcoin-what-we-know-about-the-ecc-weakness",
-      "k": "sci"
-     },
-     {
-      "t": "Quanta Magazine Articles on Cryptography",
-      "u": "https://www.quantamagazine.org/tag/cryptography/",
-      "k": "sci"
-     },
-     {
-      "t": "Kryptos",
-      "u": "https://en.wikipedia.org/wiki/Kryptos",
+      "t": "Roof coating (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Roof_coating",
       "k": "wiki"
      }
     ]
    }
   },
   {
-   "id": "biology",
-   "name": "Biology",
-   "desc": "Living organisms and life processes",
-   "color": "#22c55e",
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
    "article": {
-    "title": "Glowing scorpion joins list of species discovered in 2026",
-    "outlet": "Yahoo News",
-    "url": "https://www.yahoo.com/news/science/articles/glowing-scorpion-joins-list-species-191633404.html",
+    "title": "With $173 million, new startup takes aim at sickle cell",
+    "outlet": "STAT News",
+    "url": "https://www.statnews.com/2026/11/17/new-startup-developing-novel-sickle-cell-anemia-infusion-no-gene-therapy/",
     "year": 2026,
-    "published": "2026-12-10",
-    "summary": "Researchers have described a new scorpion, Brachistosternus ascotan, from the high Andes of Chile's Atacama Desert, one of the harshest places on Earth. It is about 1.2 to 1.6 inches long and lives on rocky volcanic slopes. Surveys found it at only a few sites, and mining and groundwater extraction may already threaten it. The story also notes that some Atacama scorpions are cannibals, and adults sometimes eat juveniles.",
+    "published": "2026-11-18",
+    "summary": "A biotech entrepreneur has launched a new company, Marrow Therapeutics, to build a sickle cell treatment given as an injection. The aim is to match the effect of gene therapy without its drawbacks. The startup launched with $173 million in combined Series A and B funding from several life-science investors. Its founder says he expects it to work as well as gene therapy in patients, though that still has to be proven.",
     "facts": [
-     "The new scorpion lives at roughly 13,320 feet above sea level, on volcanic slopes in the upper Loa Basin.",
-     "Its description comes with a grim detail: some Atacama scorpions are cannibals, and adults sometimes eat juveniles.",
-     "Researchers found these glowing arachnids by hunting at night with ultraviolet lights (per Live Science's coverage).",
-     "It is called microendemic, meaning it lives in a tiny area and nowhere else, so it is probably threatened before it has even been formally named."
+     "Marrow Therapeutics launched with $173 million raised in a combined Series A and B round.",
+     "The goal is an injected treatment that works as well as gene therapy without gene therapy's downsides.",
+     "Investors named include Scion Life Sciences, venBio and OrbiMed.",
+     "The founder admits the claim that it will match gene therapy 'is to be proven for sure'."
     ],
     "questions": [
-     "Why might a species survive in only a few small pockets of volcanic rock, and what does that say about how fragile it is?",
-     "Cannibalism among adults and juveniles seems brutal. What survival advantage might it offer in a place with so little food?",
-     "If a new species is already threatened on the day it is described, how should scientists and governments decide what to protect first?"
+     "Why might a simple injection be more practical for patients than a gene therapy, even if the results were similar?",
+     "How much should we trust a startup's early confidence before it has any human trial data?",
+     "What does it say about medicine when investors pour this much money into a company before it has proven anything?"
     ],
     "related": [
      {
-      "t": "Brachistosternus (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Brachistosternus",
+      "t": "Editas Medicine",
+      "u": "https://en.wikipedia.org/wiki/Editas_Medicine",
       "k": "wiki"
      },
      {
-      "t": "New scorpion species discovered in the extreme environment of Chile's Atacama Desert (Phys.org)",
-      "u": "https://phys.org/news/2026-12-scorpion-species-extreme-environment-chile.html",
+      "t": "CRISPR Clinical Trials: A 2026 Update (Innovative Genomics Institute)",
+      "u": "https://innovativegenomics.org/news/crispr-clinical-trials-2026/",
       "k": "sci"
      },
      {
-      "t": "Glow-in-the-dark scorpion found in the Atacama Desert is a never-before-seen species (Live Science)",
-      "u": "https://www.livescience.com/animals/spiders-arachnids/glow-in-the-dark-scorpion-found-in-the-atacama-desert-is-a-never-before-seen-species",
+      "t": "Beam Therapeutics' CRISPR therapy for sickle cell disease post strong results",
+      "u": "https://statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "New Snake Species Identified After Student Noticed an Odd Specimen in a 60-Year-Old Museum Collection",
-    "outlet": "Discover Magazine",
-    "url": "https://www.discovermagazine.com/new-snake-species-identified-after-student-noticed-an-odd-specimen-in-a-60-year-old-museum-collection-50085",
+    "title": "Rare disease win: Argenx announces early success in antibody drug clinical trial",
+    "outlet": "BioXconomy",
+    "url": "https://bioxconomy.com/modalities/rare-disease-win-argenx-announces-early-success-in-antibody-drug-clinical-trial",
     "year": 2026,
-    "published": "2026-12-10",
-    "summary": "A preserved garter snake sat in a US museum collection for decades after being collected in Mexico. An expert had called it puzzling in 1972, but nobody worked out what it was. Years later, a student cataloguing the collection spotted that it looked wrong, which led to expeditions in Mexico and DNA work. The team has now named it Thamnophis citlaltepetl, the Orizaba garter snake. It has been found at six sites, none in a federally protected area.",
+    "published": "2026-12-12",
+    "summary": "Argenx reported topline results from a Phase III trial of empasiprubart, an antibody therapy for the rare autoimmune nerve condition multifocal motor neuropathy. The study compared it with the current standard, intravenous immunoglobulin. The new drug improved grip strength significantly and was well tolerated. A longer second part of the trial will show whether the gains last.",
     "facts": [
-     "The specimen was collected in 1965, and a garter snake expert examined it in 1972 and could not classify it.",
-     "In 2022 the discovery was kicked off by a student sorting a backlog of preserved snakes.",
-     "The species name borrows an Indigenous name for Pico de Orizaba, Mexico's tallest mountain.",
-     "Its DNA differs from its nearest garter snake relatives by about 5% across two genes, a fairly wide gap."
+     "The trial enrolled more than 150 patients worldwide and ran for 24 weeks.",
+     "The team tested for 'non-inferiority' rather than superiority, a common and accepted design for new-versus-established treatments.",
+     "Only three patients stopped treatment during the study.",
+     "Grip strength was the main measure, and the antibody beat standard IVIg therapy on it."
     ],
     "questions": [
-     "The snake was misjudged, or simply left unresolved, for decades. What does that show about how science handles puzzles it can't yet solve?",
-     "How many other undiscovered species might be sitting unrecognized on museum shelves?",
-     "The snake was found at six sites, none protected. What does that suggest about how conservation could work for newly discovered species?"
+     "Why would researchers choose to prove a drug is 'not worse' than the standard rather than better?",
+     "Why does a rare disease with a single existing therapy make a new option especially valuable?",
+     "What would you want to learn from the longer-term data before calling this a real advance?"
     ],
     "related": [
      {
-      "t": "Chicago garter snake (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Chicago_garter_snake",
+      "t": "ProofPilot",
+      "u": "https://en.wikipedia.org/wiki/ProofPilot",
       "k": "wiki"
      },
      {
-      "t": "Thamnophis saurita (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Thamnophis_saurita",
+      "t": "Phase 3 Study of Daraxonrasib in Previously Treated Metastatic PDAC (ClinicalTrials.gov)",
+      "u": "https://clinicaltrials.gov/study/NCT06625320",
+      "k": "sci"
+     },
+     {
+      "t": "10 clinical trials to watch in the second half of 2026 (BioPharma Dive)",
+      "u": "https://www.biopharmadive.com/news/biotech-pharma-clinical-trials-watch-2026/808255/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
+   "article": {
+    "title": "Scientists map out route to greener chemical industry in Africa",
+    "outlet": "C&EN (Chemical & Engineering News)",
+    "url": "https://cen.acs.org/environment/green-chemistry/map-route-green-chemistry-africa/104/web/2026/12",
+    "year": 2026,
+    "published": "2026-12-10",
+    "summary": "African chemists are developing greener ways to make useful materials. They use renewable feedstocks and biocatalysis, which means enzymes or other biological catalysts. A workshop in Pretoria brought together about 200 people to share successes, including a patented material made from Ethiopian rock that removes excess fluoride from drinking water. The story also covers what keeps these ideas from reaching factories, such as limited funding, a lack of pilot-plant facilities, skills gaps and unclear policy.",
+    "facts": [
+     "One patented water-treatment material starts as natural stilbite, a zeolite rock from Ethiopia, coated with nanohydroxyapatite.",
+     "Poultry waste is being turned into biodiesel in one of the African projects.",
+     "Chemists are working to turn bamboo cellulose into building-block chemicals for plastics, agrochemicals and liquid fuels.",
+     "Biocatalysis is being used to make fragrance ingredients in fewer steps."
+    ],
+    "questions": [
+     "Why do you think lab breakthroughs so often stall before they reach industry, and what could help bridge that gap?",
+     "How might using local waste products and native minerals change who benefits from new chemical technologies?",
+     "What would you need to know to decide whether a 'green' chemical process is really greener than the one it replaces?"
+    ],
+    "related": [
+     {
+      "t": "Zeolite",
+      "u": "https://en.wikipedia.org/wiki/Zeolite",
       "k": "wiki"
      },
      {
-      "t": "Mysterious snake collected in 1965 turns out to be an entirely new species (ScienceDaily)",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261207182458.htm",
+      "t": "Robert Mokaya",
+      "u": "https://en.wikipedia.org/wiki/Robert_Mokaya",
+      "k": "wiki"
+     },
+     {
+      "t": "Scientists discover the first MOF made by nature (Diamond Light Source)",
+      "u": "https://www.diamond.ac.uk/Science/Research/Highlights/2026/Scientists-discover-the-first-MOF-made-by-nature.html",
+      "k": "sci"
+     },
+     {
+      "t": "JUAMI, the joint undertaking for an African materials institute",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10848968/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Africa's Cotton Waste Could Soon Find a Second Life in Construction and Manufacturing",
+    "outlet": "allAfrica",
+    "url": "https://allafrica.com/stories/202612070469.html",
+    "year": 2026,
+    "published": "2026-12-08",
+    "summary": "African researchers and manufacturers are testing whether leftover cotton fibres from textile mills can become raw material for construction and manufacturing. Teams in Kenya are studying the fibres as reinforcement in structural concrete. Other work looks at using them in composites for products such as insulation panels, furniture parts and partitions. The story says that scaling up will depend on material quality, processing costs and more testing.",
+    "facts": [
+     "Fibres recovered from waste at Thika Cloth Mills in Kenya were tested in high-strength reinforced-concrete deep beams.",
+     "A two-stage cleaning process recovered about 80% of the lint from a 500-gram waste sample.",
+     "Researchers from Jomo Kenyatta University, the University of Nairobi and the Kenya National Highways Authority are involved in the concrete work.",
+     "Cotton-spinning waste could end up in insulation panels and building partitions."
+    ],
+    "questions": [
+     "What properties would a waste fibre need to make concrete stronger instead of weaker?",
+     "Who gains when an industrial by-product becomes a valued raw material?",
+     "What other everyday waste streams might be chemically or structurally useful as building materials?"
+    ],
+    "related": [
+     {
+      "t": "Fiber-reinforced concrete",
+      "u": "https://en.wikipedia.org/wiki/Fiber-reinforced_concrete",
+      "k": "wiki"
+     },
+     {
+      "t": "Textile-reinforced concrete",
+      "u": "https://en.m.wikipedia.org/wiki/Textile-reinforced_concrete",
+      "k": "wiki"
+     },
+     {
+      "t": "Fiber-reinforced concrete review (Springer)",
+      "u": "https://link.springer.com/article/10.1007/s43939-024-00171-w",
+      "k": "sci"
+     },
+     {
+      "t": "JUAMI, the joint undertaking for an African materials institute",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10848968/",
       "k": "sci"
      }
     ]
@@ -251,22 +261,63 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "AI enables mass surveillance and profiling of the public, study warns",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns",
+    "title": "Hungary's Integrity Authority uses AI to flag corruption risks in EU-funded tenders",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders",
     "year": 2026,
-    "published": "2026-12-05",
-    "summary": "Researchers say AI agents are wearing away the 'practical obscurity' that once protected ordinary people from being closely watched. In a test, an AI agent built profiles of 140 volunteers using only material freely available online. Most volunteers rated the profiles as highly accurate, and many were shocked by at least one detail the AI found. The authors also report that the AI matched professional human investigators at a small fraction of the cost. They warn that this gives governments and private actors a powerful new tool, though the paper has not yet been peer reviewed.",
+    "published": "2026-12-10",
+    "summary": "Hungary's anti-corruption watchdog has unveiled an AI system that reads public tenders funded by the EU and flags signs of possible abuse. It comes four years after procurement worries helped lead Brussels to freeze about \u20ac6.3 billion for the country. The authority says the software only raises warnings and human experts make every real decision. It is a small, practical example of AI being tested on a real-world problem in Europe.",
     "facts": [
-     "The AI agent was given dossier-building tasks for 140 volunteers, and it used only publicly available online sources.",
-     "About three-quarters of the volunteers called their dossiers highly accurate.",
-     "80 percent of volunteers found at least one included fact shocking.",
-     "In one smaller experiment, the AI did the work of professional investigators at roughly 18 times lower cost."
+     "The system is made of parts including one called Agatha, which runs around 100 checks on tender documents and repeats them at key stages.",
+     "Of roughly 1,300 EU-funded tenders screened this year, 85 (6.5%) were flagged for closer review by experts.",
+     "In one case, a nursery-school tender was flagged for a condition that limited who could bid, and a similar condition had already been ruled unlawful.",
+     "The European Commission has its own risk-scoring tool, Arachne+, and Hungary's president of the authority says new laws could let the AI screen national-budget spending too."
     ],
     "questions": [
-     "If detailed investigation of anyone becomes cheap, what should count as private information?",
-     "Who should be responsible for limiting AI-driven profiling: governments, tech companies or individuals?",
-     "Does it matter that the study has not been peer reviewed, and how should readers weigh findings like this?"
+     "If an AI only flags risks and humans decide, how much does the AI still shape the outcome?",
+     "What safeguards would you want before trusting an algorithm to point suspicion at certain companies?",
+     "Could a tool like this work equally well in other countries with different procurement rules?"
+    ],
+    "related": [
+     {
+      "t": "European Artificial Intelligence Office",
+      "u": "https://en.wikipedia.org/wiki/European_Artificial_Intelligence_Office",
+      "k": "wiki"
+     },
+     {
+      "t": "AI and the future of research funding - Workshop insights (ERC)",
+      "u": "https://erc.europa.eu/news-events/news/ai-and-future-research-funding-workshop-insights",
+      "k": "sci"
+     },
+     {
+      "t": "A report evaluates manipulation risks by AI models (European Commission)",
+      "u": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "k": "sci"
+     },
+     {
+      "t": "New method helps LLMs perform better across European languages (AI Sweden)",
+      "u": "https://www.ai.se/en/news/new-method-helps-llms-perform-better-across-european-languages",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Researchers uncover widespread data leakage in AI service networks",
+    "outlet": "SC Media (SC World)",
+    "url": "https://www.scworld.com/brief/researchers-uncover-widespread-data-leakage-in-ai-service-networks",
+    "year": 2026,
+    "published": "2026-11-24",
+    "summary": "A security researcher planted about 2 million digital tripwires inside prompts sent to AI services, then watched where they turned up. The results suggest that the middlemen and hosting firms in the AI supply chain often expose user data. Some providers were apparently breached, and some resellers logged prompts despite promising not to. The suggested fix is to run models in-house or deal directly with first-tier providers.",
+    "facts": [
+     "Researchers planted around 2 million digital tripwires to trace sensitive information.",
+     "At least three AI providers showed signs of breaches that let attackers siphon off prompts.",
+     "Several resellers logged user prompts, breaking privacy promises such as Zero Data Retention.",
+     "Prompts get decrypted at each hop in the reseller chain, which is why leaks can happen."
+    ],
+    "questions": [
+     "Who should be responsible when a prompt passes through many companies before reaching an AI model?",
+     "How would you decide what information is safe to type into an AI service?",
+     "Is running AI models on your own hardware realistic for most people and organisations?"
     ],
     "related": [
      {
@@ -275,49 +326,13 @@
       "k": "wiki"
      },
      {
-      "t": "U of T and Vector researchers develop guidance on AI agent containment for Canada's national AI safety institute",
-      "u": "https://www.utoronto.ca/news/u-t-and-vector-researchers-develop-guidance-ai-agent-containment-canada-s-national-ai-safety",
+      "t": "A report evaluates manipulation risks by AI models (European Commission)",
+      "u": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
       "k": "sci"
      },
      {
-      "t": "Artificial intelligence (MIT News)",
-      "u": "https://news.mit.edu/topic/artificial-intelligence2",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "AI could become vastly more capable than humans by 2028, study warns",
-    "outlet": "Euronews",
-    "url": "https://www.euronews.com/2026/12/11/ai-could-become-vastly-more-capable-than-humans-by-2028-study-warns",
-    "year": 2026,
-    "published": "2026-12-12",
-    "summary": "Five economists at Anthropic and a Stanford researcher published a study suggesting AI could accelerate sharply over the next two years. They say there is a better-than-even chance that by the end of 2028 AI will far outperform the best humans at most thinking tasks. Their projection rests on 'recursive self-improvement', in which AI systems help build more capable successors. The authors admit their numbers are uncertain and their model could be wrong.",
-    "facts": [
-     "The study was written by five Anthropic economists and one Stanford University researcher.",
-     "The authors say there is a better-than-even chance of AI far surpassing top humans at most cognitive tasks by the end of 2028.",
-     "They predict AI could outperform humans in fields such as medicine, mathematics, robotics, physics and economics.",
-     "The forecast depends on AI models helping to develop their own next versions, which reduces the need for human involvement."
-    ],
-    "questions": [
-     "How much should we trust forecasts about AI progress when the authors themselves say their numbers are uncertain?",
-     "What would meaningful 'efforts to pace AI progress' look like, and who should lead them?",
-     "If AI starts building its own successors, how should humans stay in the loop?"
-    ],
-    "related": [
-     {
-      "t": "Alignment Research Center",
-      "u": "https://en.wikipedia.org/wiki/Alignment_Research_Center",
-      "k": "wiki"
-     },
-     {
-      "t": "Artificial Intelligence News (ScienceDaily)",
-      "u": "https://www.sciencedaily.com/news/computers_math/artificial_intelligence/",
-      "k": "sci"
-     },
-     {
-      "t": "Concordia researchers tackle 3 challenges facing artificial intelligence",
-      "u": "https://www.concordia.ca/cunews/ginacody/2026/12/08/neurips-2026-three-challenges-ai.html",
+      "t": "AI4I at NeurIPS 2026: research contributions and international scientific collaboration",
+      "u": "https://ai4i.it/2026/12/12/ai4i-at-neurips-2026-research-contributions-and-international-scientific-collaboration/",
       "k": "sci"
      }
     ]

@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-14",
+ "topics": [
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "South Africa: Safe Baby Sleep Advice - Is It Realistic for South African Families?",
+    "outlet": "The Conversation Africa (via allAfrica)",
+    "url": "https://allafrica.com/stories/202611190007.html",
+    "year": 2026,
+    "published": "2026-11-20",
+    "summary": "A South African early-childhood sleep researcher surveyed 201 caregivers of babies under one year old. She asked how their babies sleep and why they chose those arrangements. She found that safe-sleep advice often doesn't match daily life. Caregivers weigh their own need for rest and their household circumstances, so health messaging has to account for those motivations and not just repeat the rules.",
+    "facts": [
+     "The survey covered 201 caregivers of infants under one year old in South Africa.",
+     "Some caregivers picked a sleep arrangement mainly to improve their own sleep quality.",
+     "Unemployment was linked to lower adherence to safe-sleep recommendations.",
+     "The author argues that safer infant sleep takes more than communicating recommendations."
+    ],
+    "questions": [
+     "Why might a parent knowingly choose a sleep setup that experts advise against?",
+     "How should public health campaigns adapt when household circumstances, like unemployment, shape what families can do?",
+     "Does most sleep research reflect only wealthy countries, and what does that miss?"
+    ],
+    "related": [
+     {
+      "t": "SIDS (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/SIDS",
+      "k": "wiki"
+     },
+     {
+      "t": "Safe to Sleep (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Safe_to_Sleep",
+      "k": "wiki"
+     },
+     {
+      "t": "What is SIDS? - Safe to Sleep, NIH",
+      "u": "https://safetosleep.nichd.nih.gov/about/sids-definition",
+      "k": "sci"
+     },
+     {
+      "t": "Definitions & Terms - Safe to Sleep, NIH (room sharing vs. bed sharing)",
+      "u": "https://safetosleep.nichd.nih.gov/about/terms",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Can a coat of paint help South Africans sleep better as the planet heats up?",
+    "outlet": "News24",
+    "url": "https://www.news24.com/business/can-a-coat-of-paint-help-south-africans-sleep-better-as-the-planet-heats-up-20261114-0446",
+    "year": 2026,
+    "published": "2026-11-15",
+    "summary": "Researchers in South Africa and Ghana are testing whether reflective paint on roofs can cool homes and help people sleep as nights get hotter. The study is led by the University of Cape Town and funded by the Wellcome Trust. So far 120 roofs have been painted across 240 households. UCT epidemiologist Lara Dugas explains that heat breaks up sleep, and that earlier work found South Africans often sleep a lot but sleep poorly.",
+    "facts": [
+     "The team has painted 120 roofs as part of a study of 240 households.",
+     "Earlier research measured sleep with wrist monitors in five populations, including Jamaica, the US, Ghana, the Seychelles and South Africa.",
+     "The project is called Habvia, short for Heat Adaptation Benefits for Vulnerable groups in Africa.",
+     "A sister report on the project says early findings show reflective roof paint lowering indoor temperatures by 3\u20135\u00b0C in the hottest part of the day."
+    ],
+    "questions": [
+     "Is a cheap fix like roof paint a good way to protect health as the climate warms, or does it only treat a symptom?",
+     "Why might people in informal settlements be hit hardest by hot nights?",
+     "What does it mean to 'love sleep' yet sleep badly?"
+    ],
+    "related": [
+     {
+      "t": "Reflective surfaces (climate engineering) (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Cool_Roof",
+      "k": "wiki"
+     },
+     {
+      "t": "Cool Roofs - ENERGY STAR",
+      "u": "https://www.energystar.gov/products/cool-roofs",
+      "k": "sci"
+     },
+     {
+      "t": "How do we sleep while our beds are burning? High ambient temperatures and sleep loss (journal SLEEP)",
+      "u": "https://academic.oup.com/sleep/article/49/7/zsaf323/8284965",
+      "k": "sci"
+     },
+     {
+      "t": "Roof coating (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Roof_coating",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
+   "article": {
+    "title": "With $173 million, new startup takes aim at sickle cell",
+    "outlet": "STAT News",
+    "url": "https://www.statnews.com/2026/11/17/new-startup-developing-novel-sickle-cell-anemia-infusion-no-gene-therapy/",
+    "year": 2026,
+    "published": "2026-11-18",
+    "summary": "A biotech entrepreneur has launched a new company, Marrow Therapeutics, to build a sickle cell treatment given as an injection. The aim is to match the effect of gene therapy without its drawbacks. The startup launched with $173 million in combined Series A and B funding from several life-science investors. Its founder says he expects it to work as well as gene therapy in patients, though that still has to be proven.",
+    "facts": [
+     "Marrow Therapeutics launched with $173 million raised in a combined Series A and B round.",
+     "The goal is an injected treatment that works as well as gene therapy without gene therapy's downsides.",
+     "Investors named include Scion Life Sciences, venBio and OrbiMed.",
+     "The founder admits the claim that it will match gene therapy 'is to be proven for sure'."
+    ],
+    "questions": [
+     "Why might a simple injection be more practical for patients than a gene therapy, even if the results were similar?",
+     "How much should we trust a startup's early confidence before it has any human trial data?",
+     "What does it say about medicine when investors pour this much money into a company before it has proven anything?"
+    ],
+    "related": [
+     {
+      "t": "Editas Medicine",
+      "u": "https://en.wikipedia.org/wiki/Editas_Medicine",
+      "k": "wiki"
+     },
+     {
+      "t": "CRISPR Clinical Trials: A 2026 Update (Innovative Genomics Institute)",
+      "u": "https://innovativegenomics.org/news/crispr-clinical-trials-2026/",
+      "k": "sci"
+     },
+     {
+      "t": "Beam Therapeutics' CRISPR therapy for sickle cell disease post strong results",
+      "u": "https://statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Rare disease win: Argenx announces early success in antibody drug clinical trial",
+    "outlet": "BioXconomy",
+    "url": "https://bioxconomy.com/modalities/rare-disease-win-argenx-announces-early-success-in-antibody-drug-clinical-trial",
+    "year": 2026,
+    "published": "2026-12-12",
+    "summary": "Argenx reported topline results from a Phase III trial of empasiprubart, an antibody therapy for the rare autoimmune nerve condition multifocal motor neuropathy. The study compared it with the current standard, intravenous immunoglobulin. The new drug improved grip strength significantly and was well tolerated. A longer second part of the trial will show whether the gains last.",
+    "facts": [
+     "The trial enrolled more than 150 patients worldwide and ran for 24 weeks.",
+     "The team tested for 'non-inferiority' rather than superiority, a common and accepted design for new-versus-established treatments.",
+     "Only three patients stopped treatment during the study.",
+     "Grip strength was the main measure, and the antibody beat standard IVIg therapy on it."
+    ],
+    "questions": [
+     "Why would researchers choose to prove a drug is 'not worse' than the standard rather than better?",
+     "Why does a rare disease with a single existing therapy make a new option especially valuable?",
+     "What would you want to learn from the longer-term data before calling this a real advance?"
+    ],
+    "related": [
+     {
+      "t": "ProofPilot",
+      "u": "https://en.wikipedia.org/wiki/ProofPilot",
+      "k": "wiki"
+     },
+     {
+      "t": "Phase 3 Study of Daraxonrasib in Previously Treated Metastatic PDAC (ClinicalTrials.gov)",
+      "u": "https://clinicaltrials.gov/study/NCT06625320",
+      "k": "sci"
+     },
+     {
+      "t": "10 clinical trials to watch in the second half of 2026 (BioPharma Dive)",
+      "u": "https://www.biopharmadive.com/news/biotech-pharma-clinical-trials-watch-2026/808255/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
+   "article": {
+    "title": "Scientists map out route to greener chemical industry in Africa",
+    "outlet": "C&EN (Chemical & Engineering News)",
+    "url": "https://cen.acs.org/environment/green-chemistry/map-route-green-chemistry-africa/104/web/2026/12",
+    "year": 2026,
+    "published": "2026-12-10",
+    "summary": "African chemists are developing greener ways to make useful materials. They use renewable feedstocks and biocatalysis, which means enzymes or other biological catalysts. A workshop in Pretoria brought together about 200 people to share successes, including a patented material made from Ethiopian rock that removes excess fluoride from drinking water. The story also covers what keeps these ideas from reaching factories, such as limited funding, a lack of pilot-plant facilities, skills gaps and unclear policy.",
+    "facts": [
+     "One patented water-treatment material starts as natural stilbite, a zeolite rock from Ethiopia, coated with nanohydroxyapatite.",
+     "Poultry waste is being turned into biodiesel in one of the African projects.",
+     "Chemists are working to turn bamboo cellulose into building-block chemicals for plastics, agrochemicals and liquid fuels.",
+     "Biocatalysis is being used to make fragrance ingredients in fewer steps."
+    ],
+    "questions": [
+     "Why do you think lab breakthroughs so often stall before they reach industry, and what could help bridge that gap?",
+     "How might using local waste products and native minerals change who benefits from new chemical technologies?",
+     "What would you need to know to decide whether a 'green' chemical process is really greener than the one it replaces?"
+    ],
+    "related": [
+     {
+      "t": "Zeolite",
+      "u": "https://en.wikipedia.org/wiki/Zeolite",
+      "k": "wiki"
+     },
+     {
+      "t": "Robert Mokaya",
+      "u": "https://en.wikipedia.org/wiki/Robert_Mokaya",
+      "k": "wiki"
+     },
+     {
+      "t": "Scientists discover the first MOF made by nature (Diamond Light Source)",
+      "u": "https://www.diamond.ac.uk/Science/Research/Highlights/2026/Scientists-discover-the-first-MOF-made-by-nature.html",
+      "k": "sci"
+     },
+     {
+      "t": "JUAMI, the joint undertaking for an African materials institute",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10848968/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Africa's Cotton Waste Could Soon Find a Second Life in Construction and Manufacturing",
+    "outlet": "allAfrica",
+    "url": "https://allafrica.com/stories/202612070469.html",
+    "year": 2026,
+    "published": "2026-12-08",
+    "summary": "African researchers and manufacturers are testing whether leftover cotton fibres from textile mills can become raw material for construction and manufacturing. Teams in Kenya are studying the fibres as reinforcement in structural concrete. Other work looks at using them in composites for products such as insulation panels, furniture parts and partitions. The story says that scaling up will depend on material quality, processing costs and more testing.",
+    "facts": [
+     "Fibres recovered from waste at Thika Cloth Mills in Kenya were tested in high-strength reinforced-concrete deep beams.",
+     "A two-stage cleaning process recovered about 80% of the lint from a 500-gram waste sample.",
+     "Researchers from Jomo Kenyatta University, the University of Nairobi and the Kenya National Highways Authority are involved in the concrete work.",
+     "Cotton-spinning waste could end up in insulation panels and building partitions."
+    ],
+    "questions": [
+     "What properties would a waste fibre need to make concrete stronger instead of weaker?",
+     "Who gains when an industrial by-product becomes a valued raw material?",
+     "What other everyday waste streams might be chemically or structurally useful as building materials?"
+    ],
+    "related": [
+     {
+      "t": "Fiber-reinforced concrete",
+      "u": "https://en.wikipedia.org/wiki/Fiber-reinforced_concrete",
+      "k": "wiki"
+     },
+     {
+      "t": "Textile-reinforced concrete",
+      "u": "https://en.m.wikipedia.org/wiki/Textile-reinforced_concrete",
+      "k": "wiki"
+     },
+     {
+      "t": "Fiber-reinforced concrete review (Springer)",
+      "u": "https://link.springer.com/article/10.1007/s43939-024-00171-w",
+      "k": "sci"
+     },
+     {
+      "t": "JUAMI, the joint undertaking for an African materials institute",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10848968/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Hungary's Integrity Authority uses AI to flag corruption risks in EU-funded tenders",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/09/hungarys-integrity-authority-uses-ai-to-flag-corruption-risks-in-eu-funded-tenders",
+    "year": 2026,
+    "published": "2026-12-10",
+    "summary": "Hungary's anti-corruption watchdog has unveiled an AI system that reads public tenders funded by the EU and flags signs of possible abuse. It comes four years after procurement worries helped lead Brussels to freeze about \u20ac6.3 billion for the country. The authority says the software only raises warnings and human experts make every real decision. It is a small, practical example of AI being tested on a real-world problem in Europe.",
+    "facts": [
+     "The system is made of parts including one called Agatha, which runs around 100 checks on tender documents and repeats them at key stages.",
+     "Of roughly 1,300 EU-funded tenders screened this year, 85 (6.5%) were flagged for closer review by experts.",
+     "In one case, a nursery-school tender was flagged for a condition that limited who could bid, and a similar condition had already been ruled unlawful.",
+     "The European Commission has its own risk-scoring tool, Arachne+, and Hungary's president of the authority says new laws could let the AI screen national-budget spending too."
+    ],
+    "questions": [
+     "If an AI only flags risks and humans decide, how much does the AI still shape the outcome?",
+     "What safeguards would you want before trusting an algorithm to point suspicion at certain companies?",
+     "Could a tool like this work equally well in other countries with different procurement rules?"
+    ],
+    "related": [
+     {
+      "t": "European Artificial Intelligence Office",
+      "u": "https://en.wikipedia.org/wiki/European_Artificial_Intelligence_Office",
+      "k": "wiki"
+     },
+     {
+      "t": "AI and the future of research funding - Workshop insights (ERC)",
+      "u": "https://erc.europa.eu/news-events/news/ai-and-future-research-funding-workshop-insights",
+      "k": "sci"
+     },
+     {
+      "t": "A report evaluates manipulation risks by AI models (European Commission)",
+      "u": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "k": "sci"
+     },
+     {
+      "t": "New method helps LLMs perform better across European languages (AI Sweden)",
+      "u": "https://www.ai.se/en/news/new-method-helps-llms-perform-better-across-european-languages",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Researchers uncover widespread data leakage in AI service networks",
+    "outlet": "SC Media (SC World)",
+    "url": "https://www.scworld.com/brief/researchers-uncover-widespread-data-leakage-in-ai-service-networks",
+    "year": 2026,
+    "published": "2026-11-24",
+    "summary": "A security researcher planted about 2 million digital tripwires inside prompts sent to AI services, then watched where they turned up. The results suggest that the middlemen and hosting firms in the AI supply chain often expose user data. Some providers were apparently breached, and some resellers logged prompts despite promising not to. The suggested fix is to run models in-house or deal directly with first-tier providers.",
+    "facts": [
+     "Researchers planted around 2 million digital tripwires to trace sensitive information.",
+     "At least three AI providers showed signs of breaches that let attackers siphon off prompts.",
+     "Several resellers logged user prompts, breaking privacy promises such as Zero Data Retention.",
+     "Prompts get decrypted at each hop in the reseller chain, which is why leaks can happen."
+    ],
+    "questions": [
+     "Who should be responsible when a prompt passes through many companies before reaching an AI model?",
+     "How would you decide what information is safe to type into an AI service?",
+     "Is running AI models on your own hardware realistic for most people and organisations?"
+    ],
+    "related": [
+     {
+      "t": "AI Security Institute",
+      "u": "https://en.wikipedia.org/wiki/AI_Security_Institute",
+      "k": "wiki"
+     },
+     {
+      "t": "A report evaluates manipulation risks by AI models (European Commission)",
+      "u": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
+      "k": "sci"
+     },
+     {
+      "t": "AI4I at NeurIPS 2026: research contributions and international scientific collaboration",
+      "u": "https://ai4i.it/2026/12/12/ai4i-at-neurips-2026-research-contributions-and-international-scientific-collaboration/",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}
