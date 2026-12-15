@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-15",
+ "topics": [
+  {
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
+   "article": {
+    "title": "Scientists Studied Centenarians' Gut Microbes. One Pattern Stood Out",
+    "outlet": "Newsweek",
+    "url": "https://www.newsweek.com/scientists-studied-centenarians-gut-microbes-one-pattern-stood-out-12733444",
+    "year": 2026,
+    "published": "2026-11-19",
+    "summary": "Researchers at UC San Diego looked at how gut bacteria chemically modify bile acids, which are liver-made substances that help digest fat and also act as body signals. People who reached 100 had higher ratios of certain modified bile acids than younger and older adults. The team suggests that some gut changes with age may be protective adaptations rather than signs of decline. When they boosted the same microbial activity with engineered bacteria, older mice had better metabolic health.",
+    "facts": [
+     "The bile acid comparison included 48 young adults, 107 older adults and 125 centenarians.",
+     "Bile acids are made by the liver, and they also work as signaling molecules around the body.",
+     "Engineered gut bacteria carrying the enzyme improved insulin sensitivity in aged mice.",
+     "Centenarians also carried more of a bacterial gene linked to this bile-acid-modifying enzyme activity than other older adults."
+    ],
+    "questions": [
+     "If some gut changes with age are protective, how should we rethink what a 'healthy' aging microbiome looks like?",
+     "What are the pros and cons of treating metabolic problems with engineered bacteria instead of drugs?",
+     "Do centenarians' microbes help cause long life, or are they a result of it, and how could scientists tell?"
+    ],
+    "related": [
+     {
+      "t": "Gut Microbiome Activity Linked to Exceptional Longevity May Support Healthier Aging (UC San Diego)",
+      "u": "https://today.ucsd.edu/story/gut-microbiome-activity-linked-to-exceptional-longevity-may-support-healthier-aging",
+      "k": "sci"
+     },
+     {
+      "t": "People who live to 100 share a surprising gut bacteria trait (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261202080902.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Microbiome - Latest research and news (Nature)",
+      "u": "https://www.nature.com/subjects/microbiome",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Hidden Viruses in the Human Gut Offer New Clues to a Disorder Affecting Millions",
+    "outlet": "SciTechDaily",
+    "url": "https://scitechdaily.com/hidden-viruses-in-the-human-gut-offer-new-clues-to-a-disorder-affecting-millions/",
+    "year": 2026,
+    "published": "2026-11-27",
+    "summary": "Most gut microbiome research has focused on bacteria, which leaves the viruses that infect those bacteria, called bacteriophages, poorly understood. Two new studies from King's College London, Helmholtz Munich and the University of Nottingham explore this large and mostly unexplored viral population. One of them examines how bacteria and phages interact in irritable bowel syndrome. The work suggests the gut's viruses may help explain a disorder that affects millions of people.",
+    "facts": [
+     "Bacteriophages are viruses that infect bacteria rather than human cells.",
+     "Two studies on gut phages came out within days of each other, one in Nature Communications and one in Gut.",
+     "One study used large-scale shotgun metagenomic sequencing to look at bacteria\u2013phage interactions in IBS.",
+     "Researchers describe the gut's viral community as vast and largely unexplored."
+    ],
+    "questions": [
+     "Why might viruses that infect bacteria matter for human health?",
+     "How could knowing about gut phages change the way doctors approach disorders like IBS?",
+     "What other hidden 'members' of our microbiome might science be overlooking?"
+    ],
+    "related": [
+     {
+      "t": "Scientists discover a hidden world of microbial activity on your skin (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261201005914.htm",
+      "k": "sci"
+     },
+     {
+      "t": "How a soil microbe defends itself in a toxin-filled environment (MIT News)",
+      "u": "https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209",
+      "k": "sci"
+     },
+     {
+      "t": "Microbiome - Latest research and news (Nature)",
+      "u": "https://www.nature.com/subjects/microbiome",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
+   "article": {
+    "title": "MIT study finds processes that declutter brain during sleep are impaired in older adults",
+    "outlet": "The Boston Globe",
+    "url": "https://www.bostonglobe.com/2026/11/21/metro/mit-sleep-study-shows-sleep-impairment-is-common-in-older-adults/",
+    "year": 2026,
+    "published": "2026-11-22",
+    "summary": "MIT researchers watched 72 people sleep in a lab and found that older adults have much weaker waves of cerebrospinal fluid, the liquid that helps wash proteins out of the brain overnight. The study appeared in Nature Aging. The flow seems to fade before disease sets in, which may help explain how conditions like Alzheimer's develop. The researchers say they can't yet tell whether less flow causes tissue loss or tissue loss causes less flow.",
+    "facts": [
+     "The study followed 72 volunteers, aged 60 to 84 in the older group, who slept in a lab while their brain activity was monitored.",
+     "Older participants showed 'significantly smaller' waves of cerebrospinal fluid during sleep.",
+     "One of the MIT authors said these sleep problems can't be fixed just by better habits or sleeping more.",
+     "In September, the same lab reported that timed bursts of static-like pink noise strengthened these fluid waves in young people."
+    ],
+    "questions": [
+     "If the brain's overnight cleaning gets weaker with age, what could people do about it, other than just sleeping more?",
+     "Why is it hard to tell whether weaker fluid flow causes brain tissue loss or the reverse, and how might scientists untangle the two?",
+     "Would you want sound-based sleep treatments if they were shown to protect the brain, and what evidence would you need first?"
+    ],
+    "related": [
+     {
+      "t": "Sleep (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Sleep",
+      "k": "wiki"
+     },
+     {
+      "t": "MIT discovers that aging weakens the brain's nighttime cleaning system (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261114202137.htm",
+      "k": "sci"
+     },
+     {
+      "t": "MIT scientists discover a surprising way to boost the brain's nighttime cleaning system (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261115085533.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Does sleep really clean the brain? Maybe not, new paper argues (Science)",
+      "u": "https://www.science.org/content/article/does-sleep-really-clean-brain-maybe-not-new-paper-argues",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Scientists Cut Sleep by 70 Percent. The Expected Behavioral Effects Never Appeared",
+    "outlet": "Inc.",
+    "url": "https://www.inc.com/lucia-auerbach/scientists-cut-sleep-70-percent-expected-behavioral-effects-never-appeared/91441644",
+    "year": 2026,
+    "published": "2026-11-27",
+    "summary": "Researchers at the University of Basel in Switzerland found two groups of brain cells in mice that seem to track how long the animals have been awake and push them toward sleep. They compared mice on normal sleep-wake cycles, mice kept awake for a long time, and mice recovering their sleep. When the scientists switched off the two cell groups, the mice slept about 70 percent less. Surprisingly, the mice did not show the behavioral problems normally linked to sleep loss. The lead scientists think this could eventually reveal ways to build resilience to sleep deprivation.",
+    "facts": [
+     "Switching off two groups of neurons cut the mice's sleep by about 70 percent.",
+     "The mice did not show the behavioral effects normally expected from sleep deprivation.",
+     "The study compared normal sleep, extended wakefulness and recovery sleep in three groups of mice.",
+     "The work was published in Nature and led by a cell biology professor who directs the Biozentrum at the University of Basel."
+    ],
+    "questions": [
+     "Why might an animal that sleeps far less still avoid the usual harms of sleep loss?",
+     "Is it a good idea to try to reduce the human need for sleep, even if it were possible?",
+     "What do these findings suggest about whether sleepiness is a passive state or something the brain actively builds?"
+    ],
+    "related": [
+     {
+      "t": "Sleep (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Sleep",
+      "k": "wiki"
+     },
+     {
+      "t": "Could a good night's sleep help the brain heal? (CU Boulder)",
+      "u": "https://www.colorado.edu/asmagazine/2026/11/23/could-good-nights-sleep-help-brain-heal",
+      "k": "sci"
+     },
+     {
+      "t": "Scientists identify rare brain cells that promote sleep (The Brighter Side of News)",
+      "u": "https://thebrighterside.news/post/scientists-identify-rare-brain-cells-that-promote-sleep",
+      "k": "sci"
+     },
+     {
+      "t": "When the brain sleeps but the animal is awake (Max Planck Neuroscience)",
+      "u": "https://maxplanckneuroscience.org/when-the-brain-sleeps-but-the-animal-is-awake/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "Scientists solve 40-year nuclear fusion reactor puzzle on trapping superheated plasma",
+    "outlet": "Interesting Engineering",
+    "url": "https://interestingengineering.com/energy/40-year-nuclear-fusion-reactor-puzzle-solved",
+    "year": 2026,
+    "published": "2026-12-01",
+    "summary": "Researchers at the Swiss Plasma Center at EPFL, a university lab in Lausanne, built a theory that explains how fusion plasma shifts into a state where it holds its heat much better. The work was led by Brenno De Lucca and published in Physical Review Letters. The resulting mathematical model predicts how much heating power a tokamak needs to reach that improved state. For the SPARC machine being built by Commonwealth Fusion Systems, the model gives a requirement just above what the device is planned to supply.",
+    "facts": [
+     "The model says SPARC needs at least 26 megawatts of heating power, but it is planned to have 25 megawatts.",
+     "Turbulence in a plasma can suppress itself, which helps the plasma settle into a better-confined state.",
+     "Plasma density has a sweet spot: raising it can lower the heating needed in one range and raise it in another.",
+     "Reaching this high-confinement mode matters for future machines including ITER, the world's largest fusion project."
+    ],
+    "questions": [
+     "If a model shows a machine is slightly underpowered, what should engineers do: add heating, change the design, or change the plan?",
+     "Why might a single theory that explains many separate observations be more valuable than many separate rules of thumb?",
+     "How much should we trust computer simulations when planning machines that have never been run?"
+    ],
+    "related": [
+     {
+      "t": "SPARC (tokamak)",
+      "u": "https://en.wikipedia.org/wiki/SPARC_(tokamak)",
+      "k": "wiki"
+     },
+     {
+      "t": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "k": "sci"
+     },
+     {
+      "t": "From Earth, a new view of the universe (MIT News)",
+      "u": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
+      "k": "sci"
+     },
+     {
+      "t": "MIT Plasma Science and Fusion Center",
+      "u": "https://en.wikipedia.org/wiki/MIT_Plasma_Science_and_Fusion_Center",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "It Took 10,534 Tries, but a Chinese Fusion Reactor Just Kept Plasma Stable for 3 Hours",
+    "outlet": "Gizmodo",
+    "url": "https://gizmodo.com/it-took-10534-tries-but-a-chinese-fusion-reactor-just-kept-plasma-stable-for-3-hours-2000851001",
+    "year": 2026,
+    "published": "2026-12-10",
+    "summary": "Energy Singularity, a Shanghai fusion company, says its HH70 tokamak held a steady plasma for 3 hours and 9 minutes. That is far longer than earlier records. The plasma was at about 10 million degrees Celsius, which is hot but well short of what a power plant would need. The record came on the machine's 10,534th experiment, and it is the first tokamak with magnets built entirely from high-temperature superconductors.",
+    "facts": [
+     "The record run lasted 11,339 seconds, or 3 hours and 9 minutes.",
+     "It took 10,534 experiments for HH70 to reach this result.",
+     "The plasma was held at about 10 million degrees Celsius, which is 18 million degrees Fahrenheit.",
+     "Gizmodo notes the earlier benchmark for stable plasma was only about 20 minutes."
+    ],
+    "questions": [
+     "Is holding plasma for a long time or making it very hot the harder problem, and which matters more for a power plant?",
+     "What does it say about progress when a private startup, not a government lab, sets a headline record?",
+     "How should we judge a record that has been announced by a company but not yet independently checked?"
+    ],
+    "related": [
+     {
+      "t": "Tokamak Energy",
+      "u": "https://en.wikipedia.org/wiki/Tokamak_Energy",
+      "k": "wiki"
+     },
+     {
+      "t": "Fusion energy: EU leads research, China drives innovation, the US tops investments",
+      "u": "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/fusion-energy-eu-leads-research-china-drives-innovation-us-tops-investments-2026-12-03_en",
+      "k": "sci"
+     },
+     {
+      "t": "Could fusion be the world's next major electricity source? (Clemson University)",
+      "u": "https://news.clemson.edu/could-fusion-be-the-worlds-next-major-electricity-source/",
+      "k": "sci"
+     },
+     {
+      "t": "Milestone-Based Fusion Development Program",
+      "u": "https://en.wikipedia.org/wiki/Milestone-Based_Fusion_Development_Program",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "They had songs, photos and a million streams. But the band wasn't real",
+    "outlet": "UNCUT",
+    "url": "https://www.uncut.co.uk/features/they-had-songs-photos-and-a-million-streams-none-of-them-were-real-157426/",
+    "year": 2026,
+    "published": "2026-12-08",
+    "summary": "A psychedelic-rock group called The Velvet Sundown picked up a huge following, but fans grew suspicious because there were no interviews, no live shows and no history. The band turned out to be fictional, with music and images generated by AI. The hoaxers eventually admitted it was a 'synthetic music project' that they described as a mirror rather than a trick. The feature uses the episode to ask what AI-made artists mean for working musicians, streaming platforms and listeners who want authenticity.",
+    "facts": [
+     "The Velvet Sundown's Spotify page still has more than 90,000 monthly listeners even after the AI reveal.",
+     "The band's members were invented people, and both their songs and their photos were machine-made.",
+     "Listeners got suspicious because the band had no interviews, no live gigs and no past.",
+     "A 2026 report cited in the piece says nearly 40 percent of music tracks released worldwide were made wholly or partly with AI."
+    ],
+    "questions": [
+     "If you enjoyed a song and later learned an AI made it, should that change how much you value it?",
+     "Who should be responsible for telling listeners that music is AI-generated: artists, streaming platforms or regulators?",
+     "Was the Velvet Sundown 'a mirror' held up to the music industry, or just a hoax? What makes the difference?"
+    ],
+    "related": [
+     {
+      "t": "Sienna Rose",
+      "u": "https://en.wikipedia.org/wiki/Sienna_Rose",
+      "k": "wiki"
+     },
+     {
+      "t": "Papaoutai (2025 cover)",
+      "u": "https://en.wikipedia.org/wiki/Papaoutai_(2025_cover)",
+      "k": "wiki"
+     },
+     {
+      "t": "Spotify Won't Label AI Music. We Tried to Detect It Ourselves (Duke Tech Policy)",
+      "u": "https://techpolicy.sanford.duke.edu/blog/spotify-wont-label-ai-music-we-tried-to-detect-it-ourselves/",
+      "k": "sci"
+     },
+     {
+      "t": "The policy of truth: A study on measuring how much AI is in a track (BMAT)",
+      "u": "https://www.bmat.com/ai-music-detection-how-much-ai-in-a-track/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Miami Art Week doubled down on AI, but artists have mixed feelings",
+    "outlet": "WLRN",
+    "url": "https://www.wlrn.org/arts-culture/2026-12-08/miami-art-week-doubled-down-on-ai-but-artists-have-mixed-feelings",
+    "year": 2026,
+    "published": "2026-12-09",
+    "summary": "At this year's Miami Art Week, AI turned up across fairs and exhibitions. Art Basel's Zero 10 sector for tech-forward art was one example, and an installation called 'Abel & I' explored romance with an AI chatbot. Many artists who use the technology say they are critiquing it rather than celebrating it. The story sits against a year in which Americans, especially young people, have grown more negative about AI.",
+    "facts": [
+     "Art Basel's Zero 10 section, which focuses on technology-driven art, debuted last year and was back this year with AI on prominent display.",
+     "One installation, 'Abel & I', explores how people form romantic bonds with AI chatbots, and the artist shows it off by chatting with her 'AI boyfriend'.",
+     "A curator said that using the medium you want to critique is a common trope in art history.",
+     "Gallup data cited in the story show Americans' views of AI have turned more negative this year, especially among young people."
+    ],
+    "questions": [
+     "Can an artwork made with AI also be a critique of AI? Where would you draw the line?",
+     "Why might people grow more wary of AI even as they use it more?",
+     "What would you want a museum to tell you when it shows artwork made with AI?"
+    ],
+    "related": [
+     {
+      "t": "Ai-Da",
+      "u": "https://en.wikipedia.org/wiki/Ai-Da",
+      "k": "wiki"
+     },
+     {
+      "t": "Emi Kusano",
+      "u": "https://en.wikipedia.org/wiki/Emi_Kusano",
+      "k": "wiki"
+     },
+     {
+      "t": "Can you tell AI music from human music? We hear what we expect (UC San Diego researcher)",
+      "u": "https://ucsdguardian.org/2026/05/11/can-you-tell-ai-music-from-human-music-we-hear-what-we-expect/",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}
