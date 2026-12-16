@@ -1,255 +1,260 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "topics": [
   {
-   "id": "chemistry",
-   "name": "Chemistry",
-   "desc": "Composition, structure and reactions of matter",
-   "color": "#fb923c",
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
    "article": {
-    "title": "Google DeepMind veteran's Latent Labs unveils new drug design model, signs AbbVie partnership",
-    "outlet": "Fortune",
-    "url": "https://fortune.com/2026/12/10/deepmind-veterans-latent-labs-unveils-x3-for-more-selective-antibody-design-signs-abbvie-partnership/",
+    "title": "Patients have little say in how brain implant trials are done. Ian Burkhart wants to change that",
+    "outlet": "STAT",
+    "url": "https://www.statnews.com/2026/11/20/ian-burkhart-how-brain-implant-trials-can-serve-patients-better/",
     "year": 2026,
-    "published": "2026-12-11",
-    "summary": "Latent Labs is a London and San Francisco startup founded by a former Google DeepMind scientist. It has unveiled Latent-X3, an AI model for designing custom antibodies. The company says the model gives drugmakers finer control, so they can target proteins that were hard to hit before and possibly cut side effects. Latent Labs also signed a partnership with AbbVie. Its founder admits that designed molecules may still need more engineering before they work as real drugs.",
+    "published": "2026-11-21",
+    "summary": "Ian Burkhart lives with tetraplegia and was a pioneering volunteer in an experimental brain-computer interface trial. He now leads a coalition of people who have taken part in brain-implant studies. He argues that device developers should give participants a real voice in how research is designed and run. The recommendations arrive as the field grows from a niche proof-of-concept area into a startup-driven industry with many trials of implanted devices.",
     "facts": [
-     "The founder helped set up and lead DeepMind's protein design team before starting Latent Labs.",
-     "One antibody made by Latent-X3 recognized a fragment linked to cancer.",
-     "Researchers built that antibody into a larger molecule with a second binding part that recruits a T cell.",
-     "The stated goal is for scientists to say what a new molecule should attach to and what it should do once it gets there."
+     "In 2014, Burkhart's trial was the first time a paralysed person regained movement of their own arm using only their thoughts, with an implanted device helping.",
+     "He founded a coalition made up of people who have taken part in brain-implant trials.",
+     "Burkhart is a former BCI user who is now shopping around for his next device.",
+     "One of the questions raised is what happens to the data collected from your brain once a study ends."
     ],
     "questions": [
-     "If an AI can design a molecule to order, what steps still separate a design on a screen from a medicine people can take?",
-     "Why might it be useful to design drugs that avoid the side effects of older antibody treatments?",
-     "How could amateurs or citizen scientists contribute to molecule design as AI tools become more common?"
+     "What rights should volunteers have over brain data recorded during a clinical trial, and for how long?",
+     "How could participants be involved in designing a trial, and what might researchers gain from their input?",
+     "If a device helps you but the study is temporary, what do companies owe their participants when it ends?"
     ],
     "related": [
      {
-      "t": "A better way to identify unknown molecules (MIT News)",
-      "u": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "t": "Neuralink",
+      "u": "https://en.wikipedia.org/wiki/Neuralink",
+      "k": "wiki"
+     },
+     {
+      "t": "A Brain-Computer Interface May Give Unresponsive ICU Patients a Voice (Columbia University Irving Medical Center)",
+      "u": "https://www.cuimc.columbia.edu/news/brain-computer-interface-may-give-unresponsive-icu-patients-voice",
       "k": "sci"
      },
      {
-      "t": "Drugit: crowd-sourcing molecular design of non-peptidic VHL binders (Nature Communications)",
-      "u": "https://www.nature.com/articles/s41467-025-58406-0",
+      "t": "Single brain implant lets paralyzed people both talk and gesture via an avatar (Science)",
+      "u": "https://www.science.org/content/article/single-brain-implant-lets-paralyzed-people-both-talk-and-gesture-avatar",
       "k": "sci"
      },
      {
-      "t": "Open-source competition finds potential coronavirus drugs (C&EN)",
-      "u": "https://cen.acs.org/pharmaceuticals/drug-discovery/Open-source-competition-finds-potential/102/web/2024/09",
-      "k": "sci"
-     },
-     {
-      "t": "Jeannette Garcia",
-      "u": "https://en.wikipedia.org/wiki/Jeannette_Garcia",
+      "t": "Noland Arbaugh",
+      "u": "https://en.wikipedia.org/wiki/Noland_Arbaugh",
       "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "Once hard to make, a mold compound can now be produced in grams for cancer research",
-    "outlet": "Phys.org (Lund University)",
-    "url": "https://phys.org/news/2026-12-hard-mold-compound-grams-cancer.html",
+    "title": "FDA Approves Pivotal Clinical Trial for Neuralink's Brain-Computer Interface",
+    "outlet": "Singularity Hub",
+    "url": "https://singularityhub.com/2026/12/07/fda-approves-pivotal-clinical-trial-for-neuralinks-brain-computer-interface/",
     "year": 2026,
-    "published": "2026-12-04",
-    "summary": "Chetomin is a molecule made by black mold. It has shown promise against cancer cells, but chemists have struggled to make it for decades. Researchers have now synthesized it in large enough amounts to study its properties in detail. They also plan to build new variants with even greater potential. The key step is a reaction that forms the carbon-sulfur bonds with the correct three-dimensional orientation in both halves of the molecule. The work was published in Science.",
+    "published": "2026-12-09",
+    "summary": "Brain-computer interfaces could help people with severe paralysis regain independence, but they first have to prove they are safe and effective in larger studies. Neuralink has now received FDA approval to start the first pivotal trial of a neural implant in the US. The article places the company at the head of a crowded field. It notes that its closest rival, Synchron, recently paused its own trials to redesign a device that had performance problems.",
     "facts": [
-     "Chetomin is made naturally by black mold.",
-     "Chemists had been unable to make it in useful amounts for decades.",
-     "The reaction sets the 3D orientation of the carbon-sulfur bonds correctly in both parts of the molecule.",
-     "Compounds in this broad group range from the antibiotic penicillin to the hormone oxytocin."
+     "Scientists have used electrodes to capture the brain's electrical activity and turn it into computer commands for decades.",
+     "According to a post by Neuralink's president, the pivotal trial will enroll 20 participants and follow each for three months.",
+     "Synchron's 'stentrode' reaches the brain by being threaded up through blood vessels.",
+     "Synchron paused its clinical trials while it redesigns its latest device."
     ],
     "questions": [
-     "Why does it matter that a molecule can be made in the lab instead of being harvested from nature?",
-     "Why might the 3D shape of a molecule decide whether it works as a drug?",
-     "What other natural compounds from molds or fungi might be worth a second look?"
+     "What should count as enough evidence that a brain implant is safe and effective before it is sold widely?",
+     "Is a less invasive device with weaker signals better than a more powerful one that needs more surgery?",
+     "How might the technology change daily life for people with severe disabilities if implants become a mainstream treatment?"
     ],
     "related": [
      {
-      "t": "Like lab-grown diamonds: McMaster chemists develop new tech to reproduce rare medicinal molecules (McMaster University)",
-      "u": "https://healthsci.mcmaster.ca/like-lab-grown-diamonds-mcmaster-chemists-develop-new-tech-that-allows-them-to-reproduce-rare-medicinal-molecules-found-in-nature/",
-      "k": "sci"
-     },
-     {
-      "t": "Chemists develop method for the synthesis of natural compounds with potential in medicine (Phys.org)",
-      "u": "https://phys.org/news/2026-08-chemists-method-synthesis-natural-compounds.html",
-      "k": "sci"
-     },
-     {
-      "t": "Heike Br\u00f6tz-Oesterhelt",
-      "u": "https://en.wikipedia.org/wiki/Heike_Br%C3%B6tz-Oesterhelt",
+      "t": "Precision Neuroscience",
+      "u": "https://en.wikipedia.org/wiki/Precision_Neuroscience",
       "k": "wiki"
      },
      {
-      "t": "Karl O. Christe",
-      "u": "https://en.wikipedia.org/wiki/Karl_O._Christe",
+      "t": "Paradromics",
+      "u": "https://en.wikipedia.org/wiki/Paradromics",
       "k": "wiki"
+     },
+     {
+      "t": "New Wearable Brain-Computer Interface (Georgia Tech)",
+      "u": "https://neuro.gatech.edu/new-wearable-brain-computer-interface",
+      "k": "sci"
+     },
+     {
+      "t": "AI Co-Pilot Boosts Noninvasive Brain-Computer Interface by Interpreting User Intent (UCLA Samueli)",
+      "u": "https://samueli.ucla.edu/ai-co-pilot-boosts-noninvasive-brain-computer-interface-by-interpreting-user-intent/",
+      "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "psychology",
-   "name": "Psychology",
-   "desc": "Mind and behavior",
-   "color": "#f472b6",
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
    "article": {
-    "title": "Chronic loneliness linked to higher dementia risks in new study",
-    "outlet": "Euronews",
-    "url": "https://www.euronews.com/2026/11/21/chronic-loneliness-linked-to-higher-dementia-risks-in-new-study",
+    "title": "Boiling springs, acid lakes and deep-sea vents all host life. Meet the extremophiles and learn why they matter in the search for alien life.",
+    "outlet": "Nature World News",
+    "url": "https://www.natureworldnews.com/articles/74417/20261211/extremophiles-life-earths-harshest-places.htm",
     "year": 2026,
-    "published": "2026-11-22",
-    "summary": "A French team at the Bordeaux Population Health Centre followed ageing adults for about three decades. They found that people who were almost always lonely had a higher chance of developing dementia. Occasional loneliness did not raise the risk in any meaningful way. The researchers suggest health workers should screen for loneliness and encourage more social activity.",
+    "published": "2026-12-13",
+    "summary": "This explainer introduces extremophiles, the organisms that live in places like boiling springs, acidic lakes and deep-sea vents. Most are microbes, either bacteria or archaea, and many need these harsh conditions to grow rather than just putting up with them. The piece explains how scientists group them by the conditions they prefer. It also covers why they matter for medicine and for the hunt for life on other worlds.",
     "facts": [
-     "The Bordeaux study tracked people's loneliness and dementia risk over roughly 30 years.",
-     "Loneliness that comes and goes was not significantly tied to dementia, but chronic loneliness was.",
-     "The lead author says the vulnerability could come from unsatisfying relationships, caregiving burdens or a lack of meaningful activities.",
-     "An expert group convened by the Lancet counts social isolation as another dementia risk factor, and loneliness and isolation are not exactly the same thing."
+     "The word extremophile comes from Latin and means 'lovers of extremes'.",
+     "Microbes have been found living in rock and sediment several kilometres below Earth's surface.",
+     "Some of those deep-living microbes live so slowly that they may divide only rarely.",
+     "Many extremophiles don't just survive harsh conditions; they need them in order to grow."
     ],
     "questions": [
-     "Why might occasional loneliness be harmless while chronic loneliness is harmful to the brain?",
-     "Should doctors routinely screen patients for loneliness, the way they check blood pressure?",
-     "What could communities in Europe do to reach people who are lonely for years at a time?"
+     "If an organism needs extreme conditions to grow, should we still call that environment 'extreme'?",
+     "How might studying life in Earth's harshest places change where and how we search for life on other worlds?",
+     "What practical benefits could we gain from microbes that thrive in conditions that would destroy most life?"
     ],
     "related": [
      {
-      "t": "Loneliness epidemic",
-      "u": "https://en.wikipedia.org/wiki/Loneliness_epidemic",
+      "t": "Extremophile (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Extremophile",
       "k": "wiki"
      },
      {
-      "t": "Loneliness in old age",
-      "u": "https://en.wikipedia.org/wiki/Loneliness_in_old_age",
+      "t": "Extremophiles in biotechnology (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Extremophiles_in_biotechnology",
       "k": "wiki"
      },
      {
-      "t": "Every hour, 100 people die of loneliness-related causes, UN health agency reports",
-      "u": "https://news.un.org/en/story/2025/06/1165101",
+      "t": "Some liked it hot (University of Auckland)",
+      "u": "https://www.auckland.ac.nz/en/news/2019/12/09/some-liked-it-hot.html",
       "k": "sci"
      },
      {
-      "t": "Friendship research is getting an update",
-      "u": "https://theconversation.com/friendship-research-is-getting-an-update-and-thats-key-for-dealing-with-the-loneliness-epidemic-213199",
+      "t": "Ancient Antarctic microorganisms are aggressive predators (UTS)",
+      "u": "https://www.uts.edu.au/news/2024/08/ancient-antarctic-microorganisms-are-aggressive-predators",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Loneliness may be linked to how the brain makes sense of unfolding experiences, video experiment suggests",
-    "outlet": "Medical Xpress",
-    "url": "https://medicalxpress.com/news/2026-12-loneliness-linked-brain-unfolding-video.html",
-    "year": 2026,
-    "published": "2026-12-16",
-    "summary": "Researchers looked at brain scans from two groups of people watching the same videos. Those who reported more loneliness showed brain activity that was less similar to other viewers. The differences appeared mainly in higher-level regions that interpret events. This hints that lonelier people may split ongoing experience into separate events differently, which could help explain feeling out of sync with others. The study cannot show cause and effect.",
-    "facts": [
-     "The study used fMRI data from two separate datasets of viewers watching videos.",
-     "Event segmentation is the brain's way of dividing a continuous stream of experience into separate events.",
-     "The differences were mostly found in higher-order regions, including the default mode network.",
-     "The researchers say it is still unknown whether loneliness causes these processing differences or results from them."
-    ],
-    "questions": [
-     "If lonely people carve up experiences differently, how might that affect conversations with others?",
-     "Do you think feeling out of sync is a cause of loneliness or a result of it?",
-     "How could researchers test whether these brain patterns change when someone becomes less lonely?"
-    ],
-    "related": [
-     {
-      "t": "Loneliness",
-      "u": "https://en.wikipedia.org/wiki/Loneliness",
-      "k": "wiki"
-     },
-     {
-      "t": "Brain scans reveal that lonely people process the world in unique ways",
-      "u": "https://www.sciencedaily.com/releases/2023/06/230628201300.htm",
-      "k": "sci"
-     },
-     {
-      "t": "Your brain shows if you are lonely or not",
-      "u": "https://medicalxpress.com/news/2020-06-loneliness-brain-social-network.html",
-      "k": "sci"
-     },
-     {
-      "t": "Loneliness epidemic",
-      "u": "https://en.wikipedia.org/wiki/Loneliness_epidemic",
-      "k": "wiki"
-     }
-    ]
-   }
-  },
-  {
-   "id": "cs",
-   "name": "Computer Science",
-   "desc": "Computation, information and systems",
-   "color": "#38bdf8",
-   "article": {
-    "title": "AI taught robots to think. Now they need to learn to move.",
-    "outlet": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-    "year": 2026,
-    "published": "2026-12-16",
-    "summary": "Today's frontier AI models can break a big job into steps and tell a robot what to do. Actually carrying out those steps quickly, without breaking anything, is a skill the software has to learn on the robot's own body. The author argues that today's main approach, collecting human teleoperation data, won't be enough. He makes the case for training control software in simulation, where an arm can attempt a task millions of times under varied conditions.",
-    "facts": [
-     "Teleoperation training can mean a person steering a robot through one task for hundreds or even thousands of hours so the machine can imitate them.",
-     "Some robots learn from videos of people working, or from people wearing gloves with force sensors.",
-     "In simulation, engineers can add disturbances and failures on purpose so the controller learns to recover.",
-     "The simulation-first approach also makes controllers tolerant of cheaper hardware with sloppier calibration."
-    ],
-    "questions": [
-     "If robots mostly learn by copying human demonstrations, what might they miss that a simulator could teach them?",
-     "No simulator gets contact physics exactly right. Why might randomizing things like friction and weight still produce software that works in the real world?",
-     "Would cheaper, less precise robot hardware change who gets to build and program robots, including hobbyists?"
-    ],
-    "related": [
-     {
-      "t": "Robot Operating System",
-      "u": "https://en.wikipedia.org/wiki/Robot_Operating_System",
-      "k": "wiki"
-     },
-     {
-      "t": "Teaching Robots to Be Taught (UT Austin Computer Science)",
-      "u": "https://www.cs.utexas.edu/news/2026/teaching-robots-be-taught",
-      "k": "sci"
-     },
-     {
-      "t": "Making Robots Learn Smarter, Not Harder (Princeton Robotics)",
-      "u": "https://robotics.princeton.edu/events/2026/making-robots-learn-smarter-not-harder-aligning-interaction-and-uncertainty-targeted",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Video Friday: The Robot You'll Want to Hug",
-    "outlet": "IEEE Spectrum",
-    "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "title": "The Molecular Secrets of the Water Bear's Remarkable Resilience",
+    "outlet": "Nautilus",
+    "url": "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313",
     "year": 2026,
     "published": "2026-12-05",
-    "summary": "IEEE Spectrum's weekly robot-video roundup, from robotics editor Evan Ackerman, covers new machines and the software and design work behind them. Verne Robotics shows off Ardan, a general-purpose robot meant to make automation practical for everyday businesses without looking intimidating. A University of Tokyo team presents an anatomically inspired face robot headed for the Humanoids 2026 conference. The roundup also features Diligent Robotics' hospital-hallway robot Moxi and a Waymo podcast with AI experts.",
+    "summary": "This article looks at how tardigrades, or water bears, survive drying out completely. A new Nature study led by researchers at the Medical University of Vienna punctured tardigrades and examined their free-floating storage cells. About half of these cells survived drying and rehydration on their own, and cells from animals that had already dried out did better. The study suggests the animals aren't ramping up protective proteins when they dry out. They seem to be always ready to dry out.",
     "facts": [
-     "The Tokyo face robot copies human facial structure, with bones, 65 artificial muscles and silicone skin, all based on 3D anatomical data.",
-     "Verne Robotics designed Ardan with an industrial design firm to be approachable rather than scary.",
-     "Moxi, from Diligent Robotics, is built to roam crowded hospital hallways and handle routine logistics so clinical staff have more time for patients.",
-     "The Humanoids 2026 conference was scheduled for 6\u20139 December in Santa Clara, California."
+     "In 2007 a Russian satellite carried 30 tardigrades into orbit, and they were exposed to the vacuum of space for 10 days.",
+     "Many of those tardigrades were still alive after returning to Earth.",
+     "Tardigrades can dry out like a curled-up tumbleweed, stay suspended, and revive when conditions improve.",
+     "The researchers saw no big changes in protein levels during drying, which suggests the animals are permanently prepared for it."
     ],
     "questions": [
-     "Does a robot's friendly appearance change how much we trust the software running it?",
-     "What would an everyday business need a general-purpose robot's software to do reliably before adopting it?",
-     "Why might a face robot built from real anatomical data be harder to program than one with a simple screen face?"
+     "If tardigrades are always 'ready' to dry out, what does that say about how evolution prepares organisms for extremes?",
+     "Could lessons from tardigrade cells help us store medicines, food or even human cells without water?",
+     "Is a tardigrade truly an extremophile if it only withstands extremes while dried out?"
     ],
     "related": [
      {
-      "t": "Webots",
-      "u": "https://en.wikipedia.org/wiki/Webots",
+      "t": "Extremophile (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Extremophile",
       "k": "wiki"
      },
      {
-      "t": "Open Robotics",
-      "u": "https://en.wikipedia.org/wiki/Open_Robotics",
+      "t": "Tardigrade cells reveal new clues to surviving extreme dehydration (Phys.org)",
+      "u": "https://phys.org/news/2026-12-tardigrade-cells-reveal-clues-surviving.html",
+      "k": "sci"
+     },
+     {
+      "t": "The hack that super-tough tardigrades use to survive total dehydration (Nature news)",
+      "u": "https://www.nature.com/articles/d41586-026-03916-0",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "A good shake makes bubbles unpoppable, engineers discover",
+    "outlet": "Science (AAAS)",
+    "url": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "Bubbles on a surface normally burst within seconds, because gravity drains liquid down the sides and the top thins until it ruptures. Engineers who were studying how to harvest energy from rainfall wanted to shake unwanted bubbles out of their droplets. The shaking made the bubbles sturdier instead. A bubble on a surface that vibrates up and down can last for days, even when poked with a needle, and could serve as a tiny protective dome for experiments.",
+    "facts": [
+     "The discovery was an accident. The team was trying to get rid of bubbles that were spoiling a rain-energy experiment.",
+     "With the surface vibrating, the engineers could use a syringe to inflate a bubble to a much larger size.",
+     "One bubble lasted 72 hours under continuous vibration. It popped soon after the shaking stopped and gravity's drainage took over again.",
+     "Ordinary soap-style tricks, such as adding chemicals or thicker liquids, only slow a bubble's death. Vibration appears to actively hold off the thinning."
+    ],
+    "questions": [
+     "What other everyday fragile things might become more stable if you kept them gently shaking?",
+     "Why do you think a scientist's failed attempt to remove something can lead to a better discovery than the original plan?",
+     "If bubbles can be kept alive on demand, what practical uses, such as delivering medicine or protecting experiments, would you find most promising?"
+    ],
+    "related": [
+     {
+      "t": "Soap bubble",
+      "u": "https://en.wikipedia.org/wiki/Soap_bubble",
       "k": "wiki"
      },
      {
-      "t": "Teaching Robots to Be Taught (UT Austin Computer Science)",
-      "u": "https://www.cs.utexas.edu/news/2026/teaching-robots-be-taught",
+      "t": "Scientists Accidentally Created 'Unpoppable' Bubbles That Even Survive Being Pierced by a Needle",
+      "u": "https://www.sciencealert.com/scientists-accidentally-created-unpoppable-bubbles-that-even-survive-being-pierced-by-a-needle",
+      "k": "sci"
+     },
+     {
+      "t": "How soap bubbles freeze",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6582157/",
+      "k": "sci"
+     },
+     {
+      "t": "Why ice is so slippery\u2014just a millimeter of sliding can make it slicker",
+      "u": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Cracked: researchers solve the paradox of eggshells' strength",
+    "outlet": "Nature (Nature Podcast)",
+    "url": "https://www.nature.com/articles/d41586-026-03931-1",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "A new study explains how a bird's eggshell can be tough enough to survive the outside world yet weak enough for a chick to break out from within. Researchers used emu eggs, plus tests on chicken eggs and computer models, to study how the hard shell and the stretchy inner membrane work together. The design relies on tiny built-in weak points that matter most when stress comes from the inside. The work could inspire new materials that resist impact in one direction but break easily in another.",
+    "facts": [
+     "Eggshells are strong enough to bear the weight of an incubating parent bird, yet they hold microscopic 'planned defects'.",
+     "Tiny cone-shaped structures on the inner surface of the shell concentrate stress and help cracks start.",
+     "As an egg develops, calcium is removed from the shell and the link between the shell and membrane weakens, so the egg grows more fragile from inside.",
+     "Once a chick pokes a small hole in the membrane, the membrane's strength reportedly drops by about 60%."
+    ],
+    "questions": [
+     "What everyday objects, such as packaging, car glass or medicine capsules, would benefit from being strong in one direction and weak in another?",
+     "Why might evolution favor a 'sloppy-looking' inner shell structure over a perfectly precise one?",
+     "How does thinking of an egg as a system of layers, not a single hard shell, change how you think about strength?"
+    ],
+    "related": [
+     {
+      "t": "Soap bubble",
+      "u": "https://en.wikipedia.org/wiki/Soap_bubble",
+      "k": "wiki"
+     },
+     {
+      "t": "Cracking the code: How eggshells balance being protective yet breakable",
+      "u": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable",
+      "k": "sci"
+     },
+     {
+      "t": "Cracking the code: How eggshells balance protection and breakability",
+      "u": "https://phys.org/news/2026-12-code-eggshells-breakability.html",
+      "k": "sci"
+     },
+     {
+      "t": "Physics: Cracking the secret strengths of the eggshell (Nature)",
+      "u": "https://www.natureasia.com/en/info/press-releases/detail/9492",
       "k": "sci"
      }
     ]
@@ -261,83 +266,83 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Google and MIT FutureTech Map How Scientists Use AI",
-    "outlet": "Let's Data Science",
-    "url": "https://letsdatascience.com/news/google-and-mit-futuretech-map-how-scientists-use-ai-df4b1037",
+    "title": "Qualcomm buys aiMotive as Stellantis hands off its self-driving tech",
+    "outlet": "The Next Web",
+    "url": "https://thenextweb.com/news/qualcomm-completes-aimotive-acquisition-stellantis",
     "year": 2026,
     "published": "2026-12-16",
-    "summary": "Google, Google DeepMind and MIT FutureTech released a study of how working scientists use AI in their research. Researchers who use AI say it saves them about eight hours a week. Many of them also say the slow part of science has moved to physical experiments, checking results and writing. The article warns that different versions of the study report different numbers, so they shouldn't be compared directly.",
+    "summary": "Qualcomm has finished buying aiMotive, a Budapest self-driving software firm that Stellantis acquired in 2022 to build its own driving tech. Stellantis is now handing that work to a chip supplier and will run Wayve's AI Driver on its automated driving platform, with hands-free driving planned for North America from 2028. The story shows carmakers choosing to partner for self-driving software instead of building it alone. Qualcomm also says aiMotive's simulation tools could be used in robotics and other autonomous machines, which hints at uses beyond cars.",
     "facts": [
-     "Scientists who use AI report saving an average of 8 hours a week.",
-     "36% of them say their main bottleneck is now physical experiments, validation and writing, not analysis.",
-     "An earlier MIT FutureTech page for the same paper reported about 7 hours saved per week, so the figures differ between versions.",
-     "The study's abstract says AI's long-term impact depends on how tasks depend on one another and on investment in clearing new bottlenecks."
+     "Stellantis bought aiMotive in 2022 and has now sold it to Qualcomm, four years later.",
+     "Aimotive's engineers will join Qualcomm's Snapdragon Ride, the chips and software it sells to carmakers for driver assistance.",
+     "BMW named Qualcomm its lead compute supplier in July, and Qualcomm has invested in Wayve.",
+     "Qualcomm says aiMotive's simulation tools could also be used in robotics and other autonomous systems."
     ],
     "questions": [
-     "If AI speeds up analysis but experiments stay slow, where should science invest next?",
-     "How much should we trust a study of AI's usefulness that is run by companies that build AI?",
-     "What would you do with eight extra hours a week if your job were research?"
+     "Why might a carmaker prefer to buy self-driving software from a supplier rather than build it in-house?",
+     "If driving simulation tools can also train robots, what other machines could learn to move through the world this way?",
+     "What do you gain and lose when a few chip and software companies supply the 'brains' for many different car brands?"
     ],
     "related": [
      {
-      "t": "NOIRLab",
-      "u": "https://en.wikipedia.org/wiki/NOIRLab",
+      "t": "Self-driving car (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
       "k": "wiki"
      },
      {
-      "t": "Google, DeepMind and MIT publish large-scale study of how scientists use AI",
-      "u": "https://aiunderstanding.org/news/google-deepmind-and-mit-publish-large-scale-study-of-how-scientists-use-ai",
+      "t": "Avride (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Avride",
+      "k": "wiki"
+     },
+     {
+      "t": "The Growing Proof That Autonomous Cars Save Lives (IEEE Spectrum)",
+      "u": "https://spectrum.ieee.org/are-self-driving-cars-safe",
       "k": "sci"
      },
      {
-      "t": "Machine learning - Latest research and news (Nature)",
-      "u": "https://www.nature.com/subjects/machine-learning",
-      "k": "sci"
-     },
-     {
-      "t": "AI may not work like the human brain after all, scientists discover (ScienceDaily)",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
+      "t": "The next generation of driverless cars will have to think about what's on the road, not just see it (The Conversation via Tech Xplore)",
+      "u": "https://techxplore.com/news/2026-01-generation-driverless-cars-road.html",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Chilean President Jos\u00e9 Antonio Kast opened the Vera C. Rubin Observatory on Cerro Pach\u00f3n, home to an 8.4-meter telescope and the world's largest digital camera, a 3.2-gigapixel machine that will film the southern sky for 10 years",
-    "outlet": "Click Petr\u00f3leo e G\u00e1s",
-    "url": "https://en.clickpetroleoegas.com.br/vera-c-rubin-observatory-inauguration-kast-davila",
+    "title": "Global Alerts Rise as Connected Cars Security Tightens",
+    "outlet": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/connected-cars-security",
     "year": 2026,
-    "published": "2026-12-13",
-    "summary": "Chile formally opened the Vera C. Rubin Observatory on a mountaintop in the Andes. It will film the southern sky for ten years with a 3.2-gigapixel camera. The piece highlights ALeRCE, a platform built by Chilean scientists that uses AI to sort the flood of astronomical alerts. It also describes Chile's role in the project, which builds on more than six decades of US\u2013Chile collaboration in astronomy.",
+    "published": "2026-11-25",
+    "summary": "Modern cars are computers on wheels, and this feature looks at engineers trying to close their security holes in a new AI-powered threat environment. One approach is lightweight data monitoring and firewalls that can watch for attacks without using up a car's limited computing power and energy. Researchers have built a compact deep-learning model, ThinkingViT, that cuts the computing needed for image recognition. A Northeastern cybersecurity researcher also warns that connected-car privacy agreements are hard to read and that few people check what goes into these vehicles.",
     "facts": [
-     "The observatory's camera is described as the world's largest digital camera, at 3.2 gigapixels.",
-     "Its 10-year survey began in June 2026 and has already found almost 50,000 new asteroids.",
-     "The survey is expected to send millions of alerts to astronomers each night, which is why AI sorting tools matter.",
-     "ALeRCE, built by Chilean scientists, uses artificial intelligence to classify those astronomical alerts."
+     "Cars have limited onboard computing power and energy, which makes constant security monitoring hard.",
+     "A deep-learning model called ThinkingViT uses nested, step-by-step inference to reduce the computing needed for image recognition.",
+     "A Northeastern researcher says connected-car privacy agreements are opaque, so owners struggle to know how their data is shared.",
+     "The researcher says these systems get little scrutiny because they are so hard to study."
     ],
     "questions": [
-     "Why does a telescope that sends millions of alerts a night need AI to help humans?",
-     "What does Chile gain from hosting giant observatories, and what does it give up?",
-     "How could a decade-long 'movie' of the sky change what astronomers can discover?"
+     "Who should be responsible for keeping a connected or self-driving car safe from hackers: the carmaker, the owner or regulators?",
+     "How much of your driving data would you be willing to share, and what would you want in return?",
+     "Could making AI models smaller and more efficient help in other places where computing power is limited?"
     ],
     "related": [
      {
-      "t": "NOIRLab",
-      "u": "https://en.wikipedia.org/wiki/NOIRLab",
+      "t": "Tesla Autopilot (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Tesla_Autopilot",
       "k": "wiki"
      },
      {
-      "t": "DOE and NSF mark inauguration of Vera C. Rubin Observatory in Chile (NSF)",
-      "u": "https://www.nsf.gov/news/doe-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+      "t": "Waymo (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Waymo",
+      "k": "wiki"
+     },
+     {
+      "t": "Smart Car Researcher Wants to Eliminate Stoplights (IEEE Spectrum)",
+      "u": "https://spectrum.ieee.org/smart-car-researcher-eliminate-stoplights",
       "k": "sci"
      },
      {
-      "t": "DOE and NSF mark inauguration of Vera C. Rubin Observatory in Chile (SLAC)",
-      "u": "https://www6.slac.stanford.edu/news/2026-12-11-doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
-      "k": "sci"
-     },
-     {
-      "t": "First AI-driven Telescope Goes Stargazing (NOIRLab)",
-      "u": "https://noirlab.edu/public/announcements/ann26016/",
+      "t": "Self-Driving Cars Could Someday Take Requests (IEEE Spectrum)",
+      "u": "https://spectrum.ieee.org/autonomous-vehicles-motion-planner-llm",
       "k": "sci"
      }
     ]

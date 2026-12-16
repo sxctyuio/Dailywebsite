@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-17",
+ "topics": [
+  {
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
+   "article": {
+    "title": "Patients have little say in how brain implant trials are done. Ian Burkhart wants to change that",
+    "outlet": "STAT",
+    "url": "https://www.statnews.com/2026/11/20/ian-burkhart-how-brain-implant-trials-can-serve-patients-better/",
+    "year": 2026,
+    "published": "2026-11-21",
+    "summary": "Ian Burkhart lives with tetraplegia and was a pioneering volunteer in an experimental brain-computer interface trial. He now leads a coalition of people who have taken part in brain-implant studies. He argues that device developers should give participants a real voice in how research is designed and run. The recommendations arrive as the field grows from a niche proof-of-concept area into a startup-driven industry with many trials of implanted devices.",
+    "facts": [
+     "In 2014, Burkhart's trial was the first time a paralysed person regained movement of their own arm using only their thoughts, with an implanted device helping.",
+     "He founded a coalition made up of people who have taken part in brain-implant trials.",
+     "Burkhart is a former BCI user who is now shopping around for his next device.",
+     "One of the questions raised is what happens to the data collected from your brain once a study ends."
+    ],
+    "questions": [
+     "What rights should volunteers have over brain data recorded during a clinical trial, and for how long?",
+     "How could participants be involved in designing a trial, and what might researchers gain from their input?",
+     "If a device helps you but the study is temporary, what do companies owe their participants when it ends?"
+    ],
+    "related": [
+     {
+      "t": "Neuralink",
+      "u": "https://en.wikipedia.org/wiki/Neuralink",
+      "k": "wiki"
+     },
+     {
+      "t": "A Brain-Computer Interface May Give Unresponsive ICU Patients a Voice (Columbia University Irving Medical Center)",
+      "u": "https://www.cuimc.columbia.edu/news/brain-computer-interface-may-give-unresponsive-icu-patients-voice",
+      "k": "sci"
+     },
+     {
+      "t": "Single brain implant lets paralyzed people both talk and gesture via an avatar (Science)",
+      "u": "https://www.science.org/content/article/single-brain-implant-lets-paralyzed-people-both-talk-and-gesture-avatar",
+      "k": "sci"
+     },
+     {
+      "t": "Noland Arbaugh",
+      "u": "https://en.wikipedia.org/wiki/Noland_Arbaugh",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "FDA Approves Pivotal Clinical Trial for Neuralink's Brain-Computer Interface",
+    "outlet": "Singularity Hub",
+    "url": "https://singularityhub.com/2026/12/07/fda-approves-pivotal-clinical-trial-for-neuralinks-brain-computer-interface/",
+    "year": 2026,
+    "published": "2026-12-09",
+    "summary": "Brain-computer interfaces could help people with severe paralysis regain independence, but they first have to prove they are safe and effective in larger studies. Neuralink has now received FDA approval to start the first pivotal trial of a neural implant in the US. The article places the company at the head of a crowded field. It notes that its closest rival, Synchron, recently paused its own trials to redesign a device that had performance problems.",
+    "facts": [
+     "Scientists have used electrodes to capture the brain's electrical activity and turn it into computer commands for decades.",
+     "According to a post by Neuralink's president, the pivotal trial will enroll 20 participants and follow each for three months.",
+     "Synchron's 'stentrode' reaches the brain by being threaded up through blood vessels.",
+     "Synchron paused its clinical trials while it redesigns its latest device."
+    ],
+    "questions": [
+     "What should count as enough evidence that a brain implant is safe and effective before it is sold widely?",
+     "Is a less invasive device with weaker signals better than a more powerful one that needs more surgery?",
+     "How might the technology change daily life for people with severe disabilities if implants become a mainstream treatment?"
+    ],
+    "related": [
+     {
+      "t": "Precision Neuroscience",
+      "u": "https://en.wikipedia.org/wiki/Precision_Neuroscience",
+      "k": "wiki"
+     },
+     {
+      "t": "Paradromics",
+      "u": "https://en.wikipedia.org/wiki/Paradromics",
+      "k": "wiki"
+     },
+     {
+      "t": "New Wearable Brain-Computer Interface (Georgia Tech)",
+      "u": "https://neuro.gatech.edu/new-wearable-brain-computer-interface",
+      "k": "sci"
+     },
+     {
+      "t": "AI Co-Pilot Boosts Noninvasive Brain-Computer Interface by Interpreting User Intent (UCLA Samueli)",
+      "u": "https://samueli.ucla.edu/ai-co-pilot-boosts-noninvasive-brain-computer-interface-by-interpreting-user-intent/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
+   "article": {
+    "title": "Boiling springs, acid lakes and deep-sea vents all host life. Meet the extremophiles and learn why they matter in the search for alien life.",
+    "outlet": "Nature World News",
+    "url": "https://www.natureworldnews.com/articles/74417/20261211/extremophiles-life-earths-harshest-places.htm",
+    "year": 2026,
+    "published": "2026-12-13",
+    "summary": "This explainer introduces extremophiles, the organisms that live in places like boiling springs, acidic lakes and deep-sea vents. Most are microbes, either bacteria or archaea, and many need these harsh conditions to grow rather than just putting up with them. The piece explains how scientists group them by the conditions they prefer. It also covers why they matter for medicine and for the hunt for life on other worlds.",
+    "facts": [
+     "The word extremophile comes from Latin and means 'lovers of extremes'.",
+     "Microbes have been found living in rock and sediment several kilometres below Earth's surface.",
+     "Some of those deep-living microbes live so slowly that they may divide only rarely.",
+     "Many extremophiles don't just survive harsh conditions; they need them in order to grow."
+    ],
+    "questions": [
+     "If an organism needs extreme conditions to grow, should we still call that environment 'extreme'?",
+     "How might studying life in Earth's harshest places change where and how we search for life on other worlds?",
+     "What practical benefits could we gain from microbes that thrive in conditions that would destroy most life?"
+    ],
+    "related": [
+     {
+      "t": "Extremophile (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Extremophile",
+      "k": "wiki"
+     },
+     {
+      "t": "Extremophiles in biotechnology (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Extremophiles_in_biotechnology",
+      "k": "wiki"
+     },
+     {
+      "t": "Some liked it hot (University of Auckland)",
+      "u": "https://www.auckland.ac.nz/en/news/2019/12/09/some-liked-it-hot.html",
+      "k": "sci"
+     },
+     {
+      "t": "Ancient Antarctic microorganisms are aggressive predators (UTS)",
+      "u": "https://www.uts.edu.au/news/2024/08/ancient-antarctic-microorganisms-are-aggressive-predators",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "The Molecular Secrets of the Water Bear's Remarkable Resilience",
+    "outlet": "Nautilus",
+    "url": "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "This article looks at how tardigrades, or water bears, survive drying out completely. A new Nature study led by researchers at the Medical University of Vienna punctured tardigrades and examined their free-floating storage cells. About half of these cells survived drying and rehydration on their own, and cells from animals that had already dried out did better. The study suggests the animals aren't ramping up protective proteins when they dry out. They seem to be always ready to dry out.",
+    "facts": [
+     "In 2007 a Russian satellite carried 30 tardigrades into orbit, and they were exposed to the vacuum of space for 10 days.",
+     "Many of those tardigrades were still alive after returning to Earth.",
+     "Tardigrades can dry out like a curled-up tumbleweed, stay suspended, and revive when conditions improve.",
+     "The researchers saw no big changes in protein levels during drying, which suggests the animals are permanently prepared for it."
+    ],
+    "questions": [
+     "If tardigrades are always 'ready' to dry out, what does that say about how evolution prepares organisms for extremes?",
+     "Could lessons from tardigrade cells help us store medicines, food or even human cells without water?",
+     "Is a tardigrade truly an extremophile if it only withstands extremes while dried out?"
+    ],
+    "related": [
+     {
+      "t": "Extremophile (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Extremophile",
+      "k": "wiki"
+     },
+     {
+      "t": "Tardigrade cells reveal new clues to surviving extreme dehydration (Phys.org)",
+      "u": "https://phys.org/news/2026-12-tardigrade-cells-reveal-clues-surviving.html",
+      "k": "sci"
+     },
+     {
+      "t": "The hack that super-tough tardigrades use to survive total dehydration (Nature news)",
+      "u": "https://www.nature.com/articles/d41586-026-03916-0",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "A good shake makes bubbles unpoppable, engineers discover",
+    "outlet": "Science (AAAS)",
+    "url": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "Bubbles on a surface normally burst within seconds, because gravity drains liquid down the sides and the top thins until it ruptures. Engineers who were studying how to harvest energy from rainfall wanted to shake unwanted bubbles out of their droplets. The shaking made the bubbles sturdier instead. A bubble on a surface that vibrates up and down can last for days, even when poked with a needle, and could serve as a tiny protective dome for experiments.",
+    "facts": [
+     "The discovery was an accident. The team was trying to get rid of bubbles that were spoiling a rain-energy experiment.",
+     "With the surface vibrating, the engineers could use a syringe to inflate a bubble to a much larger size.",
+     "One bubble lasted 72 hours under continuous vibration. It popped soon after the shaking stopped and gravity's drainage took over again.",
+     "Ordinary soap-style tricks, such as adding chemicals or thicker liquids, only slow a bubble's death. Vibration appears to actively hold off the thinning."
+    ],
+    "questions": [
+     "What other everyday fragile things might become more stable if you kept them gently shaking?",
+     "Why do you think a scientist's failed attempt to remove something can lead to a better discovery than the original plan?",
+     "If bubbles can be kept alive on demand, what practical uses, such as delivering medicine or protecting experiments, would you find most promising?"
+    ],
+    "related": [
+     {
+      "t": "Soap bubble",
+      "u": "https://en.wikipedia.org/wiki/Soap_bubble",
+      "k": "wiki"
+     },
+     {
+      "t": "Scientists Accidentally Created 'Unpoppable' Bubbles That Even Survive Being Pierced by a Needle",
+      "u": "https://www.sciencealert.com/scientists-accidentally-created-unpoppable-bubbles-that-even-survive-being-pierced-by-a-needle",
+      "k": "sci"
+     },
+     {
+      "t": "How soap bubbles freeze",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6582157/",
+      "k": "sci"
+     },
+     {
+      "t": "Why ice is so slippery\u2014just a millimeter of sliding can make it slicker",
+      "u": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Cracked: researchers solve the paradox of eggshells' strength",
+    "outlet": "Nature (Nature Podcast)",
+    "url": "https://www.nature.com/articles/d41586-026-03931-1",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "A new study explains how a bird's eggshell can be tough enough to survive the outside world yet weak enough for a chick to break out from within. Researchers used emu eggs, plus tests on chicken eggs and computer models, to study how the hard shell and the stretchy inner membrane work together. The design relies on tiny built-in weak points that matter most when stress comes from the inside. The work could inspire new materials that resist impact in one direction but break easily in another.",
+    "facts": [
+     "Eggshells are strong enough to bear the weight of an incubating parent bird, yet they hold microscopic 'planned defects'.",
+     "Tiny cone-shaped structures on the inner surface of the shell concentrate stress and help cracks start.",
+     "As an egg develops, calcium is removed from the shell and the link between the shell and membrane weakens, so the egg grows more fragile from inside.",
+     "Once a chick pokes a small hole in the membrane, the membrane's strength reportedly drops by about 60%."
+    ],
+    "questions": [
+     "What everyday objects, such as packaging, car glass or medicine capsules, would benefit from being strong in one direction and weak in another?",
+     "Why might evolution favor a 'sloppy-looking' inner shell structure over a perfectly precise one?",
+     "How does thinking of an egg as a system of layers, not a single hard shell, change how you think about strength?"
+    ],
+    "related": [
+     {
+      "t": "Soap bubble",
+      "u": "https://en.wikipedia.org/wiki/Soap_bubble",
+      "k": "wiki"
+     },
+     {
+      "t": "Cracking the code: How eggshells balance being protective yet breakable",
+      "u": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable",
+      "k": "sci"
+     },
+     {
+      "t": "Cracking the code: How eggshells balance protection and breakability",
+      "u": "https://phys.org/news/2026-12-code-eggshells-breakability.html",
+      "k": "sci"
+     },
+     {
+      "t": "Physics: Cracking the secret strengths of the eggshell (Nature)",
+      "u": "https://www.natureasia.com/en/info/press-releases/detail/9492",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Qualcomm buys aiMotive as Stellantis hands off its self-driving tech",
+    "outlet": "The Next Web",
+    "url": "https://thenextweb.com/news/qualcomm-completes-aimotive-acquisition-stellantis",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Qualcomm has finished buying aiMotive, a Budapest self-driving software firm that Stellantis acquired in 2022 to build its own driving tech. Stellantis is now handing that work to a chip supplier and will run Wayve's AI Driver on its automated driving platform, with hands-free driving planned for North America from 2028. The story shows carmakers choosing to partner for self-driving software instead of building it alone. Qualcomm also says aiMotive's simulation tools could be used in robotics and other autonomous machines, which hints at uses beyond cars.",
+    "facts": [
+     "Stellantis bought aiMotive in 2022 and has now sold it to Qualcomm, four years later.",
+     "Aimotive's engineers will join Qualcomm's Snapdragon Ride, the chips and software it sells to carmakers for driver assistance.",
+     "BMW named Qualcomm its lead compute supplier in July, and Qualcomm has invested in Wayve.",
+     "Qualcomm says aiMotive's simulation tools could also be used in robotics and other autonomous systems."
+    ],
+    "questions": [
+     "Why might a carmaker prefer to buy self-driving software from a supplier rather than build it in-house?",
+     "If driving simulation tools can also train robots, what other machines could learn to move through the world this way?",
+     "What do you gain and lose when a few chip and software companies supply the 'brains' for many different car brands?"
+    ],
+    "related": [
+     {
+      "t": "Self-driving car (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
+      "k": "wiki"
+     },
+     {
+      "t": "Avride (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Avride",
+      "k": "wiki"
+     },
+     {
+      "t": "The Growing Proof That Autonomous Cars Save Lives (IEEE Spectrum)",
+      "u": "https://spectrum.ieee.org/are-self-driving-cars-safe",
+      "k": "sci"
+     },
+     {
+      "t": "The next generation of driverless cars will have to think about what's on the road, not just see it (The Conversation via Tech Xplore)",
+      "u": "https://techxplore.com/news/2026-01-generation-driverless-cars-road.html",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Global Alerts Rise as Connected Cars Security Tightens",
+    "outlet": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/connected-cars-security",
+    "year": 2026,
+    "published": "2026-11-25",
+    "summary": "Modern cars are computers on wheels, and this feature looks at engineers trying to close their security holes in a new AI-powered threat environment. One approach is lightweight data monitoring and firewalls that can watch for attacks without using up a car's limited computing power and energy. Researchers have built a compact deep-learning model, ThinkingViT, that cuts the computing needed for image recognition. A Northeastern cybersecurity researcher also warns that connected-car privacy agreements are hard to read and that few people check what goes into these vehicles.",
+    "facts": [
+     "Cars have limited onboard computing power and energy, which makes constant security monitoring hard.",
+     "A deep-learning model called ThinkingViT uses nested, step-by-step inference to reduce the computing needed for image recognition.",
+     "A Northeastern researcher says connected-car privacy agreements are opaque, so owners struggle to know how their data is shared.",
+     "The researcher says these systems get little scrutiny because they are so hard to study."
+    ],
+    "questions": [
+     "Who should be responsible for keeping a connected or self-driving car safe from hackers: the carmaker, the owner or regulators?",
+     "How much of your driving data would you be willing to share, and what would you want in return?",
+     "Could making AI models smaller and more efficient help in other places where computing power is limited?"
+    ],
+    "related": [
+     {
+      "t": "Tesla Autopilot (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Tesla_Autopilot",
+      "k": "wiki"
+     },
+     {
+      "t": "Waymo (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Waymo",
+      "k": "wiki"
+     },
+     {
+      "t": "Smart Car Researcher Wants to Eliminate Stoplights (IEEE Spectrum)",
+      "u": "https://spectrum.ieee.org/smart-car-researcher-eliminate-stoplights",
+      "k": "sci"
+     },
+     {
+      "t": "Self-Driving Cars Could Someday Take Requests (IEEE Spectrum)",
+      "u": "https://spectrum.ieee.org/autonomous-vehicles-motion-planner-llm",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}
