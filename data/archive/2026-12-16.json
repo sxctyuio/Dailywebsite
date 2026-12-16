@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-16",
+ "topics": [
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
+   "article": {
+    "title": "Google DeepMind veteran's Latent Labs unveils new drug design model, signs AbbVie partnership",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/10/deepmind-veterans-latent-labs-unveils-x3-for-more-selective-antibody-design-signs-abbvie-partnership/",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "Latent Labs is a London and San Francisco startup founded by a former Google DeepMind scientist. It has unveiled Latent-X3, an AI model for designing custom antibodies. The company says the model gives drugmakers finer control, so they can target proteins that were hard to hit before and possibly cut side effects. Latent Labs also signed a partnership with AbbVie. Its founder admits that designed molecules may still need more engineering before they work as real drugs.",
+    "facts": [
+     "The founder helped set up and lead DeepMind's protein design team before starting Latent Labs.",
+     "One antibody made by Latent-X3 recognized a fragment linked to cancer.",
+     "Researchers built that antibody into a larger molecule with a second binding part that recruits a T cell.",
+     "The stated goal is for scientists to say what a new molecule should attach to and what it should do once it gets there."
+    ],
+    "questions": [
+     "If an AI can design a molecule to order, what steps still separate a design on a screen from a medicine people can take?",
+     "Why might it be useful to design drugs that avoid the side effects of older antibody treatments?",
+     "How could amateurs or citizen scientists contribute to molecule design as AI tools become more common?"
+    ],
+    "related": [
+     {
+      "t": "A better way to identify unknown molecules (MIT News)",
+      "u": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+      "k": "sci"
+     },
+     {
+      "t": "Drugit: crowd-sourcing molecular design of non-peptidic VHL binders (Nature Communications)",
+      "u": "https://www.nature.com/articles/s41467-025-58406-0",
+      "k": "sci"
+     },
+     {
+      "t": "Open-source competition finds potential coronavirus drugs (C&EN)",
+      "u": "https://cen.acs.org/pharmaceuticals/drug-discovery/Open-source-competition-finds-potential/102/web/2024/09",
+      "k": "sci"
+     },
+     {
+      "t": "Jeannette Garcia",
+      "u": "https://en.wikipedia.org/wiki/Jeannette_Garcia",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Once hard to make, a mold compound can now be produced in grams for cancer research",
+    "outlet": "Phys.org (Lund University)",
+    "url": "https://phys.org/news/2026-12-hard-mold-compound-grams-cancer.html",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "Chetomin is a molecule made by black mold. It has shown promise against cancer cells, but chemists have struggled to make it for decades. Researchers have now synthesized it in large enough amounts to study its properties in detail. They also plan to build new variants with even greater potential. The key step is a reaction that forms the carbon-sulfur bonds with the correct three-dimensional orientation in both halves of the molecule. The work was published in Science.",
+    "facts": [
+     "Chetomin is made naturally by black mold.",
+     "Chemists had been unable to make it in useful amounts for decades.",
+     "The reaction sets the 3D orientation of the carbon-sulfur bonds correctly in both parts of the molecule.",
+     "Compounds in this broad group range from the antibiotic penicillin to the hormone oxytocin."
+    ],
+    "questions": [
+     "Why does it matter that a molecule can be made in the lab instead of being harvested from nature?",
+     "Why might the 3D shape of a molecule decide whether it works as a drug?",
+     "What other natural compounds from molds or fungi might be worth a second look?"
+    ],
+    "related": [
+     {
+      "t": "Like lab-grown diamonds: McMaster chemists develop new tech to reproduce rare medicinal molecules (McMaster University)",
+      "u": "https://healthsci.mcmaster.ca/like-lab-grown-diamonds-mcmaster-chemists-develop-new-tech-that-allows-them-to-reproduce-rare-medicinal-molecules-found-in-nature/",
+      "k": "sci"
+     },
+     {
+      "t": "Chemists develop method for the synthesis of natural compounds with potential in medicine (Phys.org)",
+      "u": "https://phys.org/news/2026-08-chemists-method-synthesis-natural-compounds.html",
+      "k": "sci"
+     },
+     {
+      "t": "Heike Br\u00f6tz-Oesterhelt",
+      "u": "https://en.wikipedia.org/wiki/Heike_Br%C3%B6tz-Oesterhelt",
+      "k": "wiki"
+     },
+     {
+      "t": "Karl O. Christe",
+      "u": "https://en.wikipedia.org/wiki/Karl_O._Christe",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "Chronic loneliness linked to higher dementia risks in new study",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/11/21/chronic-loneliness-linked-to-higher-dementia-risks-in-new-study",
+    "year": 2026,
+    "published": "2026-11-22",
+    "summary": "A French team at the Bordeaux Population Health Centre followed ageing adults for about three decades. They found that people who were almost always lonely had a higher chance of developing dementia. Occasional loneliness did not raise the risk in any meaningful way. The researchers suggest health workers should screen for loneliness and encourage more social activity.",
+    "facts": [
+     "The Bordeaux study tracked people's loneliness and dementia risk over roughly 30 years.",
+     "Loneliness that comes and goes was not significantly tied to dementia, but chronic loneliness was.",
+     "The lead author says the vulnerability could come from unsatisfying relationships, caregiving burdens or a lack of meaningful activities.",
+     "An expert group convened by the Lancet counts social isolation as another dementia risk factor, and loneliness and isolation are not exactly the same thing."
+    ],
+    "questions": [
+     "Why might occasional loneliness be harmless while chronic loneliness is harmful to the brain?",
+     "Should doctors routinely screen patients for loneliness, the way they check blood pressure?",
+     "What could communities in Europe do to reach people who are lonely for years at a time?"
+    ],
+    "related": [
+     {
+      "t": "Loneliness epidemic",
+      "u": "https://en.wikipedia.org/wiki/Loneliness_epidemic",
+      "k": "wiki"
+     },
+     {
+      "t": "Loneliness in old age",
+      "u": "https://en.wikipedia.org/wiki/Loneliness_in_old_age",
+      "k": "wiki"
+     },
+     {
+      "t": "Every hour, 100 people die of loneliness-related causes, UN health agency reports",
+      "u": "https://news.un.org/en/story/2025/06/1165101",
+      "k": "sci"
+     },
+     {
+      "t": "Friendship research is getting an update",
+      "u": "https://theconversation.com/friendship-research-is-getting-an-update-and-thats-key-for-dealing-with-the-loneliness-epidemic-213199",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Loneliness may be linked to how the brain makes sense of unfolding experiences, video experiment suggests",
+    "outlet": "Medical Xpress",
+    "url": "https://medicalxpress.com/news/2026-12-loneliness-linked-brain-unfolding-video.html",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Researchers looked at brain scans from two groups of people watching the same videos. Those who reported more loneliness showed brain activity that was less similar to other viewers. The differences appeared mainly in higher-level regions that interpret events. This hints that lonelier people may split ongoing experience into separate events differently, which could help explain feeling out of sync with others. The study cannot show cause and effect.",
+    "facts": [
+     "The study used fMRI data from two separate datasets of viewers watching videos.",
+     "Event segmentation is the brain's way of dividing a continuous stream of experience into separate events.",
+     "The differences were mostly found in higher-order regions, including the default mode network.",
+     "The researchers say it is still unknown whether loneliness causes these processing differences or results from them."
+    ],
+    "questions": [
+     "If lonely people carve up experiences differently, how might that affect conversations with others?",
+     "Do you think feeling out of sync is a cause of loneliness or a result of it?",
+     "How could researchers test whether these brain patterns change when someone becomes less lonely?"
+    ],
+    "related": [
+     {
+      "t": "Loneliness",
+      "u": "https://en.wikipedia.org/wiki/Loneliness",
+      "k": "wiki"
+     },
+     {
+      "t": "Brain scans reveal that lonely people process the world in unique ways",
+      "u": "https://www.sciencedaily.com/releases/2023/06/230628201300.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Your brain shows if you are lonely or not",
+      "u": "https://medicalxpress.com/news/2020-06-loneliness-brain-social-network.html",
+      "k": "sci"
+     },
+     {
+      "t": "Loneliness epidemic",
+      "u": "https://en.wikipedia.org/wiki/Loneliness_epidemic",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
+   "article": {
+    "title": "AI taught robots to think. Now they need to learn to move.",
+    "outlet": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Today's frontier AI models can break a big job into steps and tell a robot what to do. Actually carrying out those steps quickly, without breaking anything, is a skill the software has to learn on the robot's own body. The author argues that today's main approach, collecting human teleoperation data, won't be enough. He makes the case for training control software in simulation, where an arm can attempt a task millions of times under varied conditions.",
+    "facts": [
+     "Teleoperation training can mean a person steering a robot through one task for hundreds or even thousands of hours so the machine can imitate them.",
+     "Some robots learn from videos of people working, or from people wearing gloves with force sensors.",
+     "In simulation, engineers can add disturbances and failures on purpose so the controller learns to recover.",
+     "The simulation-first approach also makes controllers tolerant of cheaper hardware with sloppier calibration."
+    ],
+    "questions": [
+     "If robots mostly learn by copying human demonstrations, what might they miss that a simulator could teach them?",
+     "No simulator gets contact physics exactly right. Why might randomizing things like friction and weight still produce software that works in the real world?",
+     "Would cheaper, less precise robot hardware change who gets to build and program robots, including hobbyists?"
+    ],
+    "related": [
+     {
+      "t": "Robot Operating System",
+      "u": "https://en.wikipedia.org/wiki/Robot_Operating_System",
+      "k": "wiki"
+     },
+     {
+      "t": "Teaching Robots to Be Taught (UT Austin Computer Science)",
+      "u": "https://www.cs.utexas.edu/news/2026/teaching-robots-be-taught",
+      "k": "sci"
+     },
+     {
+      "t": "Making Robots Learn Smarter, Not Harder (Princeton Robotics)",
+      "u": "https://robotics.princeton.edu/events/2026/making-robots-learn-smarter-not-harder-aligning-interaction-and-uncertainty-targeted",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Video Friday: The Robot You'll Want to Hug",
+    "outlet": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "IEEE Spectrum's weekly robot-video roundup, from robotics editor Evan Ackerman, covers new machines and the software and design work behind them. Verne Robotics shows off Ardan, a general-purpose robot meant to make automation practical for everyday businesses without looking intimidating. A University of Tokyo team presents an anatomically inspired face robot headed for the Humanoids 2026 conference. The roundup also features Diligent Robotics' hospital-hallway robot Moxi and a Waymo podcast with AI experts.",
+    "facts": [
+     "The Tokyo face robot copies human facial structure, with bones, 65 artificial muscles and silicone skin, all based on 3D anatomical data.",
+     "Verne Robotics designed Ardan with an industrial design firm to be approachable rather than scary.",
+     "Moxi, from Diligent Robotics, is built to roam crowded hospital hallways and handle routine logistics so clinical staff have more time for patients.",
+     "The Humanoids 2026 conference was scheduled for 6\u20139 December in Santa Clara, California."
+    ],
+    "questions": [
+     "Does a robot's friendly appearance change how much we trust the software running it?",
+     "What would an everyday business need a general-purpose robot's software to do reliably before adopting it?",
+     "Why might a face robot built from real anatomical data be harder to program than one with a simple screen face?"
+    ],
+    "related": [
+     {
+      "t": "Webots",
+      "u": "https://en.wikipedia.org/wiki/Webots",
+      "k": "wiki"
+     },
+     {
+      "t": "Open Robotics",
+      "u": "https://en.wikipedia.org/wiki/Open_Robotics",
+      "k": "wiki"
+     },
+     {
+      "t": "Teaching Robots to Be Taught (UT Austin Computer Science)",
+      "u": "https://www.cs.utexas.edu/news/2026/teaching-robots-be-taught",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Google and MIT FutureTech Map How Scientists Use AI",
+    "outlet": "Let's Data Science",
+    "url": "https://letsdatascience.com/news/google-and-mit-futuretech-map-how-scientists-use-ai-df4b1037",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Google, Google DeepMind and MIT FutureTech released a study of how working scientists use AI in their research. Researchers who use AI say it saves them about eight hours a week. Many of them also say the slow part of science has moved to physical experiments, checking results and writing. The article warns that different versions of the study report different numbers, so they shouldn't be compared directly.",
+    "facts": [
+     "Scientists who use AI report saving an average of 8 hours a week.",
+     "36% of them say their main bottleneck is now physical experiments, validation and writing, not analysis.",
+     "An earlier MIT FutureTech page for the same paper reported about 7 hours saved per week, so the figures differ between versions.",
+     "The study's abstract says AI's long-term impact depends on how tasks depend on one another and on investment in clearing new bottlenecks."
+    ],
+    "questions": [
+     "If AI speeds up analysis but experiments stay slow, where should science invest next?",
+     "How much should we trust a study of AI's usefulness that is run by companies that build AI?",
+     "What would you do with eight extra hours a week if your job were research?"
+    ],
+    "related": [
+     {
+      "t": "NOIRLab",
+      "u": "https://en.wikipedia.org/wiki/NOIRLab",
+      "k": "wiki"
+     },
+     {
+      "t": "Google, DeepMind and MIT publish large-scale study of how scientists use AI",
+      "u": "https://aiunderstanding.org/news/google-deepmind-and-mit-publish-large-scale-study-of-how-scientists-use-ai",
+      "k": "sci"
+     },
+     {
+      "t": "Machine learning - Latest research and news (Nature)",
+      "u": "https://www.nature.com/subjects/machine-learning",
+      "k": "sci"
+     },
+     {
+      "t": "AI may not work like the human brain after all, scientists discover (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Chilean President Jos\u00e9 Antonio Kast opened the Vera C. Rubin Observatory on Cerro Pach\u00f3n, home to an 8.4-meter telescope and the world's largest digital camera, a 3.2-gigapixel machine that will film the southern sky for 10 years",
+    "outlet": "Click Petr\u00f3leo e G\u00e1s",
+    "url": "https://en.clickpetroleoegas.com.br/vera-c-rubin-observatory-inauguration-kast-davila",
+    "year": 2026,
+    "published": "2026-12-13",
+    "summary": "Chile formally opened the Vera C. Rubin Observatory on a mountaintop in the Andes. It will film the southern sky for ten years with a 3.2-gigapixel camera. The piece highlights ALeRCE, a platform built by Chilean scientists that uses AI to sort the flood of astronomical alerts. It also describes Chile's role in the project, which builds on more than six decades of US\u2013Chile collaboration in astronomy.",
+    "facts": [
+     "The observatory's camera is described as the world's largest digital camera, at 3.2 gigapixels.",
+     "Its 10-year survey began in June 2026 and has already found almost 50,000 new asteroids.",
+     "The survey is expected to send millions of alerts to astronomers each night, which is why AI sorting tools matter.",
+     "ALeRCE, built by Chilean scientists, uses artificial intelligence to classify those astronomical alerts."
+    ],
+    "questions": [
+     "Why does a telescope that sends millions of alerts a night need AI to help humans?",
+     "What does Chile gain from hosting giant observatories, and what does it give up?",
+     "How could a decade-long 'movie' of the sky change what astronomers can discover?"
+    ],
+    "related": [
+     {
+      "t": "NOIRLab",
+      "u": "https://en.wikipedia.org/wiki/NOIRLab",
+      "k": "wiki"
+     },
+     {
+      "t": "DOE and NSF mark inauguration of Vera C. Rubin Observatory in Chile (NSF)",
+      "u": "https://www.nsf.gov/news/doe-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+      "k": "sci"
+     },
+     {
+      "t": "DOE and NSF mark inauguration of Vera C. Rubin Observatory in Chile (SLAC)",
+      "u": "https://www6.slac.stanford.edu/news/2026-12-11-doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile",
+      "k": "sci"
+     },
+     {
+      "t": "First AI-driven Telescope Goes Stargazing (NOIRLab)",
+      "u": "https://noirlab.edu/public/announcements/ann26016/",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}
