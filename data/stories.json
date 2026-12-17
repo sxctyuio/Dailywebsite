@@ -1,261 +1,266 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "topics": [
   {
-   "id": "neuroscience",
-   "name": "Neuroscience",
-   "desc": "The brain and nervous system",
-   "color": "#c084fc",
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
    "article": {
-    "title": "Patients have little say in how brain implant trials are done. Ian Burkhart wants to change that",
-    "outlet": "STAT",
-    "url": "https://www.statnews.com/2026/11/20/ian-burkhart-how-brain-implant-trials-can-serve-patients-better/",
-    "year": 2026,
-    "published": "2026-11-21",
-    "summary": "Ian Burkhart lives with tetraplegia and was a pioneering volunteer in an experimental brain-computer interface trial. He now leads a coalition of people who have taken part in brain-implant studies. He argues that device developers should give participants a real voice in how research is designed and run. The recommendations arrive as the field grows from a niche proof-of-concept area into a startup-driven industry with many trials of implanted devices.",
-    "facts": [
-     "In 2014, Burkhart's trial was the first time a paralysed person regained movement of their own arm using only their thoughts, with an implanted device helping.",
-     "He founded a coalition made up of people who have taken part in brain-implant trials.",
-     "Burkhart is a former BCI user who is now shopping around for his next device.",
-     "One of the questions raised is what happens to the data collected from your brain once a study ends."
-    ],
-    "questions": [
-     "What rights should volunteers have over brain data recorded during a clinical trial, and for how long?",
-     "How could participants be involved in designing a trial, and what might researchers gain from their input?",
-     "If a device helps you but the study is temporary, what do companies owe their participants when it ends?"
-    ],
-    "related": [
-     {
-      "t": "Neuralink",
-      "u": "https://en.wikipedia.org/wiki/Neuralink",
-      "k": "wiki"
-     },
-     {
-      "t": "A Brain-Computer Interface May Give Unresponsive ICU Patients a Voice (Columbia University Irving Medical Center)",
-      "u": "https://www.cuimc.columbia.edu/news/brain-computer-interface-may-give-unresponsive-icu-patients-voice",
-      "k": "sci"
-     },
-     {
-      "t": "Single brain implant lets paralyzed people both talk and gesture via an avatar (Science)",
-      "u": "https://www.science.org/content/article/single-brain-implant-lets-paralyzed-people-both-talk-and-gesture-avatar",
-      "k": "sci"
-     },
-     {
-      "t": "Noland Arbaugh",
-      "u": "https://en.wikipedia.org/wiki/Noland_Arbaugh",
-      "k": "wiki"
-     }
-    ]
-   },
-   "alt": {
-    "title": "FDA Approves Pivotal Clinical Trial for Neuralink's Brain-Computer Interface",
-    "outlet": "Singularity Hub",
-    "url": "https://singularityhub.com/2026/12/07/fda-approves-pivotal-clinical-trial-for-neuralinks-brain-computer-interface/",
-    "year": 2026,
-    "published": "2026-12-09",
-    "summary": "Brain-computer interfaces could help people with severe paralysis regain independence, but they first have to prove they are safe and effective in larger studies. Neuralink has now received FDA approval to start the first pivotal trial of a neural implant in the US. The article places the company at the head of a crowded field. It notes that its closest rival, Synchron, recently paused its own trials to redesign a device that had performance problems.",
-    "facts": [
-     "Scientists have used electrodes to capture the brain's electrical activity and turn it into computer commands for decades.",
-     "According to a post by Neuralink's president, the pivotal trial will enroll 20 participants and follow each for three months.",
-     "Synchron's 'stentrode' reaches the brain by being threaded up through blood vessels.",
-     "Synchron paused its clinical trials while it redesigns its latest device."
-    ],
-    "questions": [
-     "What should count as enough evidence that a brain implant is safe and effective before it is sold widely?",
-     "Is a less invasive device with weaker signals better than a more powerful one that needs more surgery?",
-     "How might the technology change daily life for people with severe disabilities if implants become a mainstream treatment?"
-    ],
-    "related": [
-     {
-      "t": "Precision Neuroscience",
-      "u": "https://en.wikipedia.org/wiki/Precision_Neuroscience",
-      "k": "wiki"
-     },
-     {
-      "t": "Paradromics",
-      "u": "https://en.wikipedia.org/wiki/Paradromics",
-      "k": "wiki"
-     },
-     {
-      "t": "New Wearable Brain-Computer Interface (Georgia Tech)",
-      "u": "https://neuro.gatech.edu/new-wearable-brain-computer-interface",
-      "k": "sci"
-     },
-     {
-      "t": "AI Co-Pilot Boosts Noninvasive Brain-Computer Interface by Interpreting User Intent (UCLA Samueli)",
-      "u": "https://samueli.ucla.edu/ai-co-pilot-boosts-noninvasive-brain-computer-interface-by-interpreting-user-intent/",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "biology",
-   "name": "Biology",
-   "desc": "Living organisms and life processes",
-   "color": "#22c55e",
-   "article": {
-    "title": "Boiling springs, acid lakes and deep-sea vents all host life. Meet the extremophiles and learn why they matter in the search for alien life.",
-    "outlet": "Nature World News",
-    "url": "https://www.natureworldnews.com/articles/74417/20261211/extremophiles-life-earths-harshest-places.htm",
-    "year": 2026,
-    "published": "2026-12-13",
-    "summary": "This explainer introduces extremophiles, the organisms that live in places like boiling springs, acidic lakes and deep-sea vents. Most are microbes, either bacteria or archaea, and many need these harsh conditions to grow rather than just putting up with them. The piece explains how scientists group them by the conditions they prefer. It also covers why they matter for medicine and for the hunt for life on other worlds.",
-    "facts": [
-     "The word extremophile comes from Latin and means 'lovers of extremes'.",
-     "Microbes have been found living in rock and sediment several kilometres below Earth's surface.",
-     "Some of those deep-living microbes live so slowly that they may divide only rarely.",
-     "Many extremophiles don't just survive harsh conditions; they need them in order to grow."
-    ],
-    "questions": [
-     "If an organism needs extreme conditions to grow, should we still call that environment 'extreme'?",
-     "How might studying life in Earth's harshest places change where and how we search for life on other worlds?",
-     "What practical benefits could we gain from microbes that thrive in conditions that would destroy most life?"
-    ],
-    "related": [
-     {
-      "t": "Extremophile (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Extremophile",
-      "k": "wiki"
-     },
-     {
-      "t": "Extremophiles in biotechnology (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Extremophiles_in_biotechnology",
-      "k": "wiki"
-     },
-     {
-      "t": "Some liked it hot (University of Auckland)",
-      "u": "https://www.auckland.ac.nz/en/news/2019/12/09/some-liked-it-hot.html",
-      "k": "sci"
-     },
-     {
-      "t": "Ancient Antarctic microorganisms are aggressive predators (UTS)",
-      "u": "https://www.uts.edu.au/news/2024/08/ancient-antarctic-microorganisms-are-aggressive-predators",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "The Molecular Secrets of the Water Bear's Remarkable Resilience",
-    "outlet": "Nautilus",
-    "url": "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313",
+    "title": "Chemists Discovered a Way to Turn Wood Into a Potential Plastic Substitute\u2014and It's Stronger Than Nylon",
+    "outlet": "Gizmodo",
+    "url": "https://gizmodo.com/chemists-discovered-a-way-to-turn-wood-into-a-potential-plastic-substitute-and-its-stronger-than-nylon-2000848736",
     "year": 2026,
     "published": "2026-12-05",
-    "summary": "This article looks at how tardigrades, or water bears, survive drying out completely. A new Nature study led by researchers at the Medical University of Vienna punctured tardigrades and examined their free-floating storage cells. About half of these cells survived drying and rehydration on their own, and cells from animals that had already dried out did better. The study suggests the animals aren't ramping up protective proteins when they dry out. They seem to be always ready to dry out.",
+    "summary": "A green-polymer group at Sweden's Link\u00f6ping University found a chemical route that turns ordinary balsa wood into a see-through, bendy, plastic-like film. The treatment strips out some of the wood's structural components and chemically modifies the cellulose that remains. The result resists pulling about as well as aluminum does, relative to its weight, and beats strong plastics such as nylon. The team warns that the process still has to be simplified and scaled up before it can replace anything in the real world.",
     "facts": [
-     "In 2007 a Russian satellite carried 30 tardigrades into orbit, and they were exposed to the vacuum of space for 10 days.",
-     "Many of those tardigrades were still alive after returning to Earth.",
-     "Tardigrades can dry out like a curled-up tumbleweed, stay suspended, and revive when conditions improve.",
-     "The researchers saw no big changes in protein levels during drying, which suggests the animals are permanently prepared for it."
+     "Balsa wood is mostly empty space, so squeezing out that space makes it much stronger.",
+     "The treated wood resisted pulling forces of roughly 300 to 410 megapascals, several times what many strength-focused plastics manage.",
+     "The wood becomes dense on its own as it dries, so the process needs no mechanical pressing.",
+     "Cellulose is far more abundant on Earth than fossil-based raw materials, which is why the researchers see it as a way to a bio-based future."
     ],
     "questions": [
-     "If tardigrades are always 'ready' to dry out, what does that say about how evolution prepares organisms for extremes?",
-     "Could lessons from tardigrade cells help us store medicines, food or even human cells without water?",
-     "Is a tardigrade truly an extremophile if it only withstands extremes while dried out?"
+     "If wood can be chemically reworked into a clear, flexible film, which everyday plastic items would you most want it to replace?",
+     "What hurdles besides cost might stop a lab-made material from becoming a real-world product?",
+     "How does the idea of 'densifying' a material change the way you think about what wood is made of?"
     ],
     "related": [
      {
-      "t": "Extremophile (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Extremophile",
-      "k": "wiki"
-     },
-     {
-      "t": "Tardigrade cells reveal new clues to surviving extreme dehydration (Phys.org)",
-      "u": "https://phys.org/news/2026-12-tardigrade-cells-reveal-clues-surviving.html",
+      "t": "Wood becomes strong, flexible and transparent with a new chemical method (Phys.org)",
+      "u": "https://phys.org/news/2026-12-wood-strong-flexible-transparent-chemical.html",
       "k": "sci"
      },
      {
-      "t": "The hack that super-tough tardigrades use to survive total dehydration (Nature news)",
-      "u": "https://www.nature.com/articles/d41586-026-03916-0",
+      "t": "New Materials Innovation Center to spark discovery through cross-discipline research (UC Santa Cruz)",
+      "u": "https://news.ucsc.edu/2026/12/materials-innovation-center",
+      "k": "sci"
+     },
+     {
+      "t": "A clever molecular trick unlocks previously impossible properties in glass (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261103003202.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Marc A. Meyers (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Marc_A._Meyers",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Silver briefly forms a rare crystal structure seen in radioactive polonium",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-11-silver-briefly-rare-crystal-radioactive.html",
+    "year": 2026,
+    "published": "2026-11-24",
+    "summary": "Researchers at Hokkaido University saw silver atoms arrange themselves into a simple cubic pattern, with atoms only at the corners of a repeating cube. This is a structure normally associated with radioactive polonium, not silver. The new form of silver was unusually chemically reactive, behaving differently from ordinary silver under high vacuum. The team could watch the new structure appear in real time by combining chemical change with atomic-scale imaging, which may point toward new materials with useful properties.",
+    "facts": [
+     "Silver normally packs its atoms far more tightly than a simple cube arrangement.",
+     "The unusual structure is one seen in radioactive polonium.",
+     "The new silver form showed unusually high chemical reactivity in high-vacuum tests.",
+     "How a material's atoms are arranged shapes many of its properties, so a new arrangement of a familiar metal can act like a new material."
+    ],
+    "questions": [
+     "Why might the same element behave so differently when its atoms are arranged in a different pattern?",
+     "What would you want to know before trusting a structure that only exists briefly?",
+     "Which familiar materials might still hide undiscovered crystal forms?"
+    ],
+    "related": [
+     {
+      "t": "Artem Oganov (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Artem_Oganov",
+      "k": "wiki"
+     },
+     {
+      "t": "MIT scientists break a 20-year rule and unlock never-before-seen crystal structures (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261104012248.htm",
+      "k": "sci"
+     },
+     {
+      "t": "A material just one atom thick reveals a strange quantum secret (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261115085554.htm",
+      "k": "sci"
+     },
+     {
+      "t": "New Materials Innovation Center to spark discovery through cross-discipline research (UC Santa Cruz)",
+      "u": "https://news.ucsc.edu/2026/12/materials-innovation-center",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "physics",
-   "name": "Physics",
-   "desc": "Matter, energy, motion and force",
-   "color": "#f59e0b",
+   "id": "quantum",
+   "name": "Quantum Physics",
+   "desc": "The rules of the very small",
+   "color": "#06b6d4",
    "article": {
-    "title": "A good shake makes bubbles unpoppable, engineers discover",
-    "outlet": "Science (AAAS)",
-    "url": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
+    "title": "Scientists Show Earth's Magnetic Field Helps Guide Moths in Massive Australian Migration",
+    "outlet": "Yahoo News (Science)",
+    "url": "https://www.yahoo.com/news/science/articles/scientists-show-earths-magnetic-field-160000747.html",
     "year": 2026,
-    "published": "2026-12-06",
-    "summary": "Bubbles on a surface normally burst within seconds, because gravity drains liquid down the sides and the top thins until it ruptures. Engineers who were studying how to harvest energy from rainfall wanted to shake unwanted bubbles out of their droplets. The shaking made the bubbles sturdier instead. A bubble on a surface that vibrates up and down can last for days, even when poked with a needle, and could serve as a tiny protective dome for experiments.",
+    "published": "2026-11-20",
+    "summary": "A team led by Eric Warrant at Lund University has shown that Australia's Bogong moths use Earth's magnetic field to steer on their long night migration. This works alongside the star-based compass already known for them. It matters because the moths still head the right way when clouds hide the stars. The researchers say the moths have a light-dependent magnetic sense based on a radical-pair mechanism, a quantum process thought to work in some migratory birds.",
     "facts": [
-     "The discovery was an accident. The team was trying to get rid of bubbles that were spoiling a rain-energy experiment.",
-     "With the surface vibrating, the engineers could use a syringe to inflate a bubble to a much larger size.",
-     "One bubble lasted 72 hours under continuous vibration. It popped soon after the shaking stopped and gravity's drainage took over again.",
-     "Ordinary soap-style tricks, such as adding chemicals or thicker liquids, only slow a bubble's death. Vibration appears to actively hold off the thinning."
+     "Bogong moths can keep their inherited migration direction even when clouds hide the stars.",
+     "Their magnetic sense reads the tilt (inclination) of Earth's field, not its polarity like a regular compass needle.",
+     "The researchers describe a light-dependent, radical-pair-based magnetic sense, which is a quantum-chemistry idea also proposed for songbirds.",
+     "The team suggests the dual compass could help when a magnetic storm or overcast sky disrupts one of the cues."
     ],
     "questions": [
-     "What other everyday fragile things might become more stable if you kept them gently shaking?",
-     "Why do you think a scientist's failed attempt to remove something can lead to a better discovery than the original plan?",
-     "If bubbles can be kept alive on demand, what practical uses, such as delivering medicine or protecting experiments, would you find most promising?"
+     "If an animal has two independent compasses, what do you think it gains compared with having just one?",
+     "How much evidence would you want before calling a biological process 'quantum'?",
+     "What other long-distance migrants might have a hidden magnetic sense we haven't tested yet?"
     ],
     "related": [
      {
-      "t": "Soap bubble",
-      "u": "https://en.wikipedia.org/wiki/Soap_bubble",
+      "t": "Christiane Timmel",
+      "u": "https://en.wikipedia.org/wiki/Christiane_Timmel",
       "k": "wiki"
      },
      {
-      "t": "Scientists Accidentally Created 'Unpoppable' Bubbles That Even Survive Being Pierced by a Needle",
-      "u": "https://www.sciencealert.com/scientists-accidentally-created-unpoppable-bubbles-that-even-survive-being-pierced-by-a-needle",
+      "t": "Bogong moths can migrate using an internal geomagnetic compass (Nature research briefing)",
+      "u": "https://www.nature.com/articles/d41586-026-03693-w",
       "k": "sci"
      },
      {
-      "t": "How soap bubbles freeze",
-      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6582157/",
+      "t": "Collaboration provides computational support for cryptochrome-based magnetoreception in birds (Princeton)",
+      "u": "https://dof.princeton.edu/news/2026/collaboration-provides-computational-support-cryptochrome-based-magnetoreception-birds",
       "k": "sci"
      },
      {
-      "t": "Why ice is so slippery\u2014just a millimeter of sliding can make it slicker",
-      "u": "https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html",
+      "t": "Bogong moths use a stellar compass for long-distance navigation at night (Nature, 2025)",
+      "u": "https://www.nature.com/articles/s41586-025-09135-3",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Cracked: researchers solve the paradox of eggshells' strength",
-    "outlet": "Nature (Nature Podcast)",
-    "url": "https://www.nature.com/articles/d41586-026-03931-1",
+    "title": "Bogong Moths Use Earth's Magnetic Field as Compass, Study Finds",
+    "outlet": "Time News",
+    "url": "https://time.news/bogong-moths-use-earths-magnetic-field-as-compass-study-finds/",
     "year": 2026,
-    "published": "2026-12-03",
-    "summary": "A new study explains how a bird's eggshell can be tough enough to survive the outside world yet weak enough for a chick to break out from within. Researchers used emu eggs, plus tests on chicken eggs and computer models, to study how the hard shell and the stretchy inner membrane work together. The design relies on tiny built-in weak points that matter most when stress comes from the inside. The work could inspire new materials that resist impact in one direction but break easily in another.",
+    "published": "2026-11-21",
+    "summary": "This report covers the same Nature study. Scientists tethered migrating Bogong moths in a flight simulator under a randomized starry sky and manipulated the magnetic field around them. The moths' magnetic sense depends on violet-blue light, and weak radio-frequency noise knocks it out, which fits a quantum radical-pair mechanism. A sea-turtle navigation researcher who wasn't part of the study called the result fascinating and noted parallels with his own work.",
     "facts": [
-     "Eggshells are strong enough to bear the weight of an incubating parent bird, yet they hold microscopic 'planned defects'.",
-     "Tiny cone-shaped structures on the inner surface of the shell concentrate stress and help cracks start.",
-     "As an egg develops, calcium is removed from the shell and the link between the shell and membrane weakens, so the egg grows more fragile from inside.",
-     "Once a chick pokes a small hole in the membrane, the membrane's strength reportedly drops by about 60%."
+     "The moths cross up to 1,000 kilometres of Australia using an inclination compass.",
+     "Their magnetic orientation depends on light in the 380\u2013500 nm violet-blue range.",
+     "Weak broadband radio-frequency fields, from 150 kHz to 60 MHz, disrupted the magnetic sense.",
+     "With the magnetic cue disabled, the moths still found their way by the stars."
     ],
     "questions": [
-     "What everyday objects, such as packaging, car glass or medicine capsules, would benefit from being strong in one direction and weak in another?",
-     "Why might evolution favor a 'sloppy-looking' inner shell structure over a perfectly precise one?",
-     "How does thinking of an egg as a system of layers, not a single hard shell, change how you think about strength?"
+     "Why might a magnetic compass that needs light still be useful for a night-flying insect?",
+     "What does it mean for a quantum effect to be 'useful' to an animal rather than just present?",
+     "How could a migration scientist test whether human-made radio noise affects wildlife navigation?"
     ],
     "related": [
      {
-      "t": "Soap bubble",
-      "u": "https://en.wikipedia.org/wiki/Soap_bubble",
+      "t": "Christiane Timmel",
+      "u": "https://en.wikipedia.org/wiki/Christiane_Timmel",
       "k": "wiki"
      },
      {
-      "t": "Cracking the code: How eggshells balance being protective yet breakable",
-      "u": "https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable",
+      "t": "Bogong moths use stars and magnetic fields to find their way (Scimex)",
+      "u": "https://www.scimex.org/newsfeed/bogong-moths-use-stars-and-magnetic-fields-to-find-their-way",
       "k": "sci"
      },
      {
-      "t": "Cracking the code: How eggshells balance protection and breakability",
-      "u": "https://phys.org/news/2026-12-code-eggshells-breakability.html",
+      "t": "Bogong moths can migrate using an internal geomagnetic compass (Nature research briefing)",
+      "u": "https://www.nature.com/articles/d41586-026-03693-w",
       "k": "sci"
      },
      {
-      "t": "Physics: Cracking the secret strengths of the eggshell (Nature)",
-      "u": "https://www.natureasia.com/en/info/press-releases/detail/9492",
+      "t": "Quantum Biology Review Suggests Protein Networks And Quantum Sensing Open New Paths For Biology",
+      "u": "https://thequantuminsider.com/2026/11/09/quantum-biology-review-suggests-protein-networks-and-quantum-sensing-open-new-paths-for-biology/",
       "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
+   "article": {
+    "title": "Making mRNA vaccines look 'young' can trick older immune systems into working better",
+    "outlet": "Live Science",
+    "url": "https://www.livescience.com/health/medicine-drugs/making-mrna-vaccines-look-young-can-trick-older-immune-systems-into-working-better",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "Immune systems weaken with age, so vaccines often work less well in older people. Bioengineers at the University of Pennsylvania found a possible fix. They add tiny particles released by young immune cells to the fatty bubbles that carry mRNA vaccines, and these particles temporarily revive older immune cells. The work is early proof-of-concept. It used lab mice and human cells in dishes, so it will be a while before anyone tests it in people.",
+    "facts": [
+     "The helper particles are extracellular vesicles, tiny bubbles that young immune cells release naturally.",
+     "Combined with an experimental mRNA melanoma vaccine, the particles cleared tumors completely in 7 of 12 aged mice.",
+     "The approach also improved vaccine-related functions in immune cells grown from blood donated by adults in their 80s and 90s.",
+     "The researchers found no lasting changes in markers of cellular aging, which suggests the boost is temporary."
+    ],
+    "questions": [
+     "If a vaccine could be tailored to a person's age, how might that change the way we schedule shots across a lifetime?",
+     "Why do you think results in mice often fail to carry over to people, and how should we read early lab findings like this one?",
+     "What trade-offs might come with temporarily making old immune cells act young?"
+    ],
+    "related": [
+     {
+      "t": "MRNA vaccine (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/MRNA_vaccine",
+      "k": "wiki"
+     },
+     {
+      "t": "Penn Engineers discover promising approach to help aging people better respond to vaccines",
+      "u": "https://www.eurekalert.org/news-releases/1154475",
+      "k": "sci"
+     },
+     {
+      "t": "Discoveries: Chronic Pain, Cocoa Shortages, and Making Old Lungs Young (Harvard Magazine)",
+      "u": "https://www.harvardmagazine.com/research/harvard-research-roundup-november-december-2026",
+      "k": "sci"
+     },
+     {
+      "t": "A selection of the year's scientific hits at Stanford Medicine",
+      "u": "https://med.stanford.edu/news/all-news/2026/12/a-selection-of-the-year-s-scientific-hits-at-stanford-medicine.html",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds",
+    "outlet": "CIDRAP",
+    "url": "https://www.cidrap.umn.edu/covid-19/covid-vaccine-protects-against-new-heart-related-conditions-lingering-symptoms-study-finds",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "A multinational study in the journal Global Heart looked at people who were hospitalized with COVID-19. It found that those who had been vaccinated were less likely to have severe illness, heart complications and long COVID. Vaccinated participants reported a lower burden of several lingering symptoms, such as fatigue, brain fog and chest pain. The effect looked stronger in people who had more doses, which fits a dose-response pattern seen in earlier reviews.",
+    "facts": [
+     "The study included 2,535 participants, and about two-thirds of them (66.9%) had received at least one COVID vaccine dose before they were hospitalized.",
+     "Among the vaccinated participants, 53.9% had two doses and 33.8% had three.",
+     "Only a little over 5% of the vaccinated group had received just one dose.",
+     "The symptom list the researchers asked about included brain fog, heart palpitations, chest pain, and changes in smell and taste."
+    ],
+    "questions": [
+     "What does a dose-response pattern tell us about whether vaccines really cause a benefit, as opposed to merely being linked to one?",
+     "How should we weigh a study of hospitalized patients against studies of the general population?",
+     "Why might vaccination reduce long-term effects like long COVID, and not just short-term severity?"
+    ],
+    "related": [
+     {
+      "t": "Moderna COVID-19 vaccine (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Elasomeran",
+      "k": "wiki"
+     },
+     {
+      "t": "UCLA Health to co-lead $10.8 million national study on improving childhood flu vaccination rates",
+      "u": "https://www.uclahealth.org/news/release/ucla-health-co-lead-108-million-national-study-improving",
+      "k": "sci"
+     },
+     {
+      "t": "World's first AI-designed vaccine explained (Gavi VaccinesWork)",
+      "u": "https://www.gavi.org/vaccineswork/worlds-first-ai-designed-vaccine-explained",
+      "k": "sci"
+     },
+     {
+      "t": "Universal coronavirus vaccine (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Universal_coronavirus_vaccine",
+      "k": "wiki"
      }
     ]
    }
@@ -266,83 +271,78 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Qualcomm buys aiMotive as Stellantis hands off its self-driving tech",
-    "outlet": "The Next Web",
-    "url": "https://thenextweb.com/news/qualcomm-completes-aimotive-acquisition-stellantis",
+    "title": "AI discovers possible errors or fraud in hundreds of science papers",
+    "outlet": "The Philadelphia Inquirer",
+    "url": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html",
     "year": 2026,
-    "published": "2026-12-16",
-    "summary": "Qualcomm has finished buying aiMotive, a Budapest self-driving software firm that Stellantis acquired in 2022 to build its own driving tech. Stellantis is now handing that work to a chip supplier and will run Wayve's AI Driver on its automated driving platform, with hands-free driving planned for North America from 2028. The story shows carmakers choosing to partner for self-driving software instead of building it alone. Qualcomm also says aiMotive's simulation tools could be used in robotics and other autonomous machines, which hints at uses beyond cars.",
+    "published": "2026-12-17",
+    "summary": "A tech startup called Blacklight Science used AI to scan more than a million papers. It released a list of 500 papers whose published numbers appear to come from a computer's random number generator instead of real measurements. The list includes work by a Nobel Prize winner, who has begun investigating. The flags don't prove fraud: some scientists suspect a chatbot quietly filled in fake numbers when asked to draw a graph, while others fear deliberate fabrication. Critics also note the startup has said little about how much humans checked the AI's output.",
     "facts": [
-     "Stellantis bought aiMotive in 2022 and has now sold it to Qualcomm, four years later.",
-     "Aimotive's engineers will join Qualcomm's Snapdragon Ride, the chips and software it sells to carmakers for driver assistance.",
-     "BMW named Qualcomm its lead compute supplier in July, and Qualcomm has invested in Wayve.",
-     "Qualcomm says aiMotive's simulation tools could also be used in robotics and other autonomous systems."
+     "One flagged graphic claimed to show electron microscope measurements, but its digits matched the output of a pseudorandom number generator.",
+     "Blacklight says it reproduced some of the supposed measurements to 14 decimal places using a common coding default (the seed value 42).",
+     "The startup estimates that more than 1% of empirical studies may be affected, and says the rate among papers it scanned doubled in a year.",
+     "A second, independent AI screen of about eight million records flagged roughly 389 papers, with about 150 overlapping the first list."
     ],
     "questions": [
-     "Why might a carmaker prefer to buy self-driving software from a supplier rather than build it in-house?",
-     "If driving simulation tools can also train robots, what other machines could learn to move through the world this way?",
-     "What do you gain and lose when a few chip and software companies supply the 'brains' for many different car brands?"
+     "If a chatbot accidentally inserts fake numbers into a graph, who is responsible: the scientist, the tool or the journal?",
+     "Should journals use AI to screen for suspicious data before publication, and how much human review should be required?",
+     "How can we tell the difference between an honest coding mistake and deliberate fraud, and does the distinction matter for trust in science?"
     ],
     "related": [
      {
-      "t": "Self-driving car (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Self-driving_car",
+      "t": "Pseudorandom number generator",
+      "u": "https://en.wikipedia.org/wiki/Pseudorandom_number_generator",
       "k": "wiki"
      },
      {
-      "t": "Avride (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Avride",
-      "k": "wiki"
-     },
-     {
-      "t": "The Growing Proof That Autonomous Cars Save Lives (IEEE Spectrum)",
-      "u": "https://spectrum.ieee.org/are-self-driving-cars-safe",
+      "t": "Sleuths sicced AI on a million papers. Now, a Nobel laureate's work is in question",
+      "u": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
       "k": "sci"
      },
      {
-      "t": "The next generation of driverless cars will have to think about what's on the road, not just see it (The Conversation via Tech Xplore)",
-      "u": "https://techxplore.com/news/2026-01-generation-driverless-cars-road.html",
+      "t": "Research from UW Nobel laureate David Baker among publications flagged by AI for errors",
+      "u": "https://www.geekwire.com/2026/research-from-uw-nobel-laureate-david-baker-among-publications-flagged-by-ai-for-errors/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Global Alerts Rise as Connected Cars Security Tightens",
-    "outlet": "IEEE Spectrum",
-    "url": "https://spectrum.ieee.org/connected-cars-security",
+    "title": "AISLE study finds AI models that ace simulated experiments often fail in real labs",
+    "outlet": "Cryptobriefing",
+    "url": "https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/",
     "year": 2026,
-    "published": "2026-11-25",
-    "summary": "Modern cars are computers on wheels, and this feature looks at engineers trying to close their security holes in a new AI-powered threat environment. One approach is lightweight data monitoring and firewalls that can watch for attacks without using up a car's limited computing power and energy. Researchers have built a compact deep-learning model, ThinkingViT, that cuts the computing needed for image recognition. A Northeastern cybersecurity researcher also warns that connected-car privacy agreements are hard to read and that few people check what goes into these vehicles.",
+    "published": "2026-12-14",
+    "summary": "Researchers built AISLE, a network of automated wet labs that run experiments proposed by AI. They tested nine language models on thousands of real experiments and compared the results with simulations. Success at an optimization task fell from 87% in simulation to just 7% on physical hardware. None of the models correctly diagnosed an instrument fault. The authors argue that real-world lab results should be the final test of any AI meant to do science.",
     "facts": [
-     "Cars have limited onboard computing power and energy, which makes constant security monitoring hard.",
-     "A deep-learning model called ThinkingViT uses nested, step-by-step inference to reduce the computing needed for image recognition.",
-     "A Northeastern researcher says connected-car privacy agreements are opaque, so owners struggle to know how their data is shared.",
-     "The researcher says these systems get little scrutiny because they are so hard to study."
+     "The study ran 4,303 real experiments over 49,033 minutes of hardware time at multiple lab sites.",
+     "On an optimization task, the models hit the target in 87% of simulated trials but only 7% of physical ones.",
+     "Seven models reached their target in 55 of 63 simulated colour-matching runs, a gap that shrank sharply on real instruments.",
+     "The paper calls nature 'the last verifier', meaning a physical experiment is the real test of an AI-proposed idea."
     ],
     "questions": [
-     "Who should be responsible for keeping a connected or self-driving car safe from hackers: the carmaker, the owner or regulators?",
-     "How much of your driving data would you be willing to share, and what would you want in return?",
-     "Could making AI models smaller and more efficient help in other places where computing power is limited?"
+     "Why might a simulation be so much easier for an AI than a real instrument with noise and faults?",
+     "What kind of testing should be required before a lab trusts an AI to run experiments on its own?",
+     "If an AI can't recognise a broken instrument, how much human oversight should remain in automated labs?"
     ],
     "related": [
      {
-      "t": "Tesla Autopilot (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Tesla_Autopilot",
+      "t": "Random number generation",
+      "u": "https://en.wikipedia.org/wiki/Random_number_generation",
       "k": "wiki"
      },
      {
-      "t": "Waymo (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Waymo",
-      "k": "wiki"
-     },
-     {
-      "t": "Smart Car Researcher Wants to Eliminate Stoplights (IEEE Spectrum)",
-      "u": "https://spectrum.ieee.org/smart-car-researcher-eliminate-stoplights",
+      "t": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery (arXiv)",
+      "u": "https://arxiv.org/pdf/2612.09490",
       "k": "sci"
      },
      {
-      "t": "Self-Driving Cars Could Someday Take Requests (IEEE Spectrum)",
-      "u": "https://spectrum.ieee.org/autonomous-vehicles-motion-planner-llm",
+      "t": "AI Models Hit 87% in Simulated Labs, 7% on Real Hardware",
+      "u": "https://fourweekmba.com/ai-models-hit-87-in-simulated-labs-7-on-real-hardware/",
+      "k": "sci"
+     },
+     {
+      "t": "AI Models' Lab Performance Falls Far Below Simulation Results",
+      "u": "https://www.tokenpost.com/news/technology/74073",
       "k": "sci"
      }
     ]

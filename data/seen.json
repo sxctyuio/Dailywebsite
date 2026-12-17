@@ -1330,5 +1330,53 @@
   "u": "https://spectrum.ieee.org/connected-cars-security",
   "c": "ai",
   "d": "2026-12-17"
+ },
+ "4e76c0f83e5c6f2c": {
+  "t": "Chemists Discovered a Way to Turn Wood Into a Potential Plastic Substitute\u2014and It's Stronger Than Nylon",
+  "u": "https://gizmodo.com/chemists-discovered-a-way-to-turn-wood-into-a-potential-plastic-substitute-and-its-stronger-than-nylon-2000848736",
+  "c": "chemistry",
+  "d": "2026-12-18"
+ },
+ "2e625f9af16a7d09": {
+  "t": "Silver briefly forms a rare crystal structure seen in radioactive polonium",
+  "u": "https://phys.org/news/2026-11-silver-briefly-rare-crystal-radioactive.html",
+  "c": "chemistry",
+  "d": "2026-12-18"
+ },
+ "dda11123b7e8804a": {
+  "t": "Scientists Show Earth's Magnetic Field Helps Guide Moths in Massive Australian Migration",
+  "u": "https://www.yahoo.com/news/science/articles/scientists-show-earths-magnetic-field-160000747.html",
+  "c": "quantum",
+  "d": "2026-12-18"
+ },
+ "5a50a5db6fd720a5": {
+  "t": "Bogong Moths Use Earth's Magnetic Field as Compass, Study Finds",
+  "u": "https://time.news/bogong-moths-use-earths-magnetic-field-as-compass-study-finds/",
+  "c": "quantum",
+  "d": "2026-12-18"
+ },
+ "6692c47905cbd379": {
+  "t": "Making mRNA vaccines look 'young' can trick older immune systems into working better",
+  "u": "https://www.livescience.com/health/medicine-drugs/making-mrna-vaccines-look-young-can-trick-older-immune-systems-into-working-better",
+  "c": "medicine",
+  "d": "2026-12-18"
+ },
+ "8a4ab425fe91fc34": {
+  "t": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds",
+  "u": "https://www.cidrap.umn.edu/covid-19/covid-vaccine-protects-against-new-heart-related-conditions-lingering-symptoms-study-finds",
+  "c": "medicine",
+  "d": "2026-12-18"
+ },
+ "090f4712e57c1ee5": {
+  "t": "AI discovers possible errors or fraud in hundreds of science papers",
+  "u": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html",
+  "c": "ai",
+  "d": "2026-12-18"
+ },
+ "00efe84b5233d634": {
+  "t": "AISLE study finds AI models that ace simulated experiments often fail in real labs",
+  "u": "https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/",
+  "c": "ai",
+  "d": "2026-12-18"
  }
 }
