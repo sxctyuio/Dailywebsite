@@ -33,6 +33,11 @@ h1{font-family:"Space Grotesk",sans-serif;font-size:24px;margin:0;letter-spacing
 .hero h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(34px,5.5vw,54px);line-height:1.05;margin:0 0 12px;letter-spacing:-.03em}
 .hero h2 span{background:linear-gradient(90deg,#a78bfa,#38bdf8 50%,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{color:var(--muted);margin:0}
+.tabs{display:inline-flex;gap:4px;padding:4px;margin:0 0 18px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.tab{font:600 14px Inter,sans-serif;color:var(--muted);background:none;border:0;padding:9px 16px;border-radius:10px;cursor:pointer}
+.tab:hover{color:var(--text)}
+.tab.on{background:linear-gradient(135deg,rgba(196,181,253,.25),rgba(125,211,252,.25));color:var(--text)}
+.tag.ref{color:#fbbf24}
 .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 @media(max-width:900px){.tiles{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:480px){.tiles{grid-template-columns:1fr}}
@@ -40,7 +45,8 @@ h1{font-family:"Space Grotesk",sans-serif;font-size:24px;margin:0;letter-spacing
   background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,transparent),rgba(255,255,255,.02) 60%);display:flex;flex-direction:column;justify-content:space-between;transition:transform .18s,border-color .18s,box-shadow .18s}
 .tile:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--c) 70%,transparent);box-shadow:0 14px 40px -12px color-mix(in srgb,var(--c) 60%,transparent)}
 .tile.active{border-color:var(--c);box-shadow:0 0 0 1px var(--c),0 14px 40px -12px color-mix(in srgb,var(--c) 60%,transparent)}
-.tile .k{padding-right:62px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--c) 80%,white)}
+.tile.badged .k{padding-right:62px}
+.tile .k{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--c) 80%,white)}
 .tile .name{font:700 24px/1.1 "Space Grotesk",sans-serif;margin-top:6px;letter-spacing:-.02em}
 .tile .desc{font-size:13px;color:var(--muted);margin-top:4px}
 .tile .state{font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px}
@@ -85,9 +91,13 @@ h1{font-family:"Space Grotesk",sans-serif;font-size:24px;margin:0;letter-spacing
     <div class="right"><div class="stat" id="stat"></div></div>
   </div>
   <section class="hero">
-    <h2>Today's four<br><span>rabbit holes.</span></h2>
-    <p>New topics every day. Each one leads to a real, lesser-known story, found the night before with a live web search.</p>
+    <h2 id="heroTitle">Today's four<br><span>rabbit holes.</span></h2>
+    <p id="heroText">New topics every day. Each one leads to a real, lesser-known story, found the night before with a live web search.</p>
   </section>
+  <div class="tabs" role="tablist">
+    <button class="tab on" data-tab="science" role="tab">Science &amp; Tech</button>
+    <button class="tab" data-tab="world" role="tab">World</button>
+  </div>
   <div class="tiles" id="tiles"></div>
   <section id="result"><div class="empty">Pick a topic above to get today's story.</div></section>
 </div>
@@ -115,16 +125,37 @@ mem.seen = mem.seen || {}; mem.swapped = mem.swapped || {};
 const save = () => { try{ localStorage.setItem(LS, JSON.stringify(mem)); }catch(e){} };
 
 let day = null, selected = null;
-const topicById = id => day.topics.find(t => t.id === id);
-const articleFor = t => (mem.swapped[day.date + ":" + t.id] && t.alt) ? t.alt : t.article;
+let tab = mem.tab === "world" ? "world" : "science";
+const HERO = {
+  science: ["Today's four<br><span>rabbit holes.</span>", "New topics every day. Each one leads to a real, recent story, found the night before with a live web search."],
+  world: ["The world,<br><span>four ways.</span>", "Economies, jobs, cities, migration and more: four recent stories from four different regions, reported straight, not as opinion."]
+};
+const section = () => (tab === "world" ? day.world : day.topics) || [];
+const swapKey = t => day.date + ":" + tab + ":" + t.id;
+const topicById = id => section().find(t => t.id === id);
+const articleFor = t => (mem.swapped[swapKey(t)] && t.alt) ? t.alt : t.article;
+function setTab(name){
+  tab = name; mem.tab = name; save(); selected = null;
+  document.querySelectorAll(".tab").forEach(b => b.classList.toggle("on", b.dataset.tab === name));
+  $("heroTitle").innerHTML = HERO[name][0]; $("heroText").textContent = HERO[name][1];
+  $("result").innerHTML = `<div class="empty">Pick a topic above to get today's story.</div>`;
+  if (day) renderTiles();
+}
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => setTab(b.dataset.tab));
 
 function renderStat(){ const n = Object.keys(mem.seen).length; $("stat").textContent = `${n} ${n===1?"story":"stories"} discovered`; }
 function renderTiles(){
-  $("tiles").innerHTML = day.topics.map(t => {
+  const list = section();
+  if (!list.length){
+    $("tiles").innerHTML = "";
+    $("result").innerHTML = `<div class="empty">${tab === "world" ? "World stories start with the next nightly run." : "No stories for today yet."}</div>`;
+    renderStat(); return;
+  }
+  $("tiles").innerHTML = list.map(t => {
     const a = articleFor(t), opened = mem.seen[a.url];
-    return `<button class="tile ${selected===t.id?'active':''}" style="--c:${esc(t.color)}" data-id="${esc(t.id)}">
+    return `<button class="tile ${selected===t.id?'active':''} ${t.id==="ai"?'badged':''}" style="--c:${esc(t.color)}" data-id="${esc(t.id)}">
       ${t.id==="ai" ? `<span class="badge">DAILY</span>` : ""}
-      <div><div class="k">${opened ? esc(a.outlet) : "Today's topic"}</div><div class="name">${esc(t.name)}</div><div class="desc">${esc(t.desc)}</div></div>
+      <div><div class="k">${opened ? esc(a.outlet) : t.region ? esc(t.region) : "Today's topic"}</div><div class="name">${esc(t.name)}</div><div class="desc">${esc(t.desc)}</div></div>
       ${opened ? `<div class="peek">${esc(a.title)}</div>` : `<div class="state">Open story →</div>`}</button>`;
   }).join("");
   document.querySelectorAll(".tile").forEach(b => b.onclick = () => openTopic(b.dataset.id));
@@ -137,9 +168,9 @@ function openTopic(id){
   $("result").scrollIntoView({behavior:"smooth", block:"start"});
 }
 function renderArticle(t){
-  const a = articleFor(t), canSwap = t.alt && !mem.swapped[day.date + ":" + t.id];
+  const a = articleFor(t), canSwap = t.alt && !mem.swapped[swapKey(t)];
   $("result").innerHTML = `<div class="card" style="--c:${esc(t.color)}">
-    <div class="meta"><span class="pill cat">${esc(t.name)}</span><span class="pill">${esc(a.outlet)}${a.year?` · ${esc(a.year)}`:""}</span></div>
+    <div class="meta"><span class="pill cat">${esc(t.name)}</span>${t.region?`<span class="pill">${esc(t.region)}</span>`:""}<span class="pill">${esc(a.outlet)}${a.published?` · ${esc(a.published)}`:a.year?` · ${esc(a.year)}`:""}</span></div>
     <h3>${esc(a.title)}</h3>
     <div class="row">
       <a class="btn primary" href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">Read the full article ↗</a>
@@ -151,12 +182,12 @@ function renderArticle(t){
       <div class="box"><h4>Starting questions</h4><ol>${(a.questions||[]).map(q=>`<li>${esc(q)}</li>`).join("")}</ol></div>
     </div>
     ${(a.related||[]).length ? `<div class="box" style="margin-top:16px"><h4>Go deeper</h4><div class="related">
-      ${a.related.map(r=>`<a href="${esc(safeUrl(r.u))}" target="_blank" rel="noopener"><span class="tag ${r.k==='wiki'?'wiki':'sci'}">${r.k==='wiki'?'Wikipedia':'Science · Reference'}</span>${esc(r.t)}</a>`).join("")}
+      ${a.related.map(r=>`<a href="${esc(safeUrl(r.u))}" target="_blank" rel="noopener"><span class="tag ${r.k==='wiki'?'wiki':r.k==='ref'?'ref':'sci'}">${r.k==='wiki'?'Wikipedia':r.k==='ref'?'Data · Reference':'Science · Reference'}</span>${esc(r.t)}</a>`).join("")}
     </div></div>` : ""}
     <p class="foot">Found by Claude with a live web search the night before. Links come from the actual search results. The summary, facts and questions were written by Claude, so read the article for the full story.</p>
   </div>`;
   const an = $("another");
-  if (an) an.onclick = () => { mem.swapped[day.date + ":" + t.id] = true; save(); openTopic(t.id); };
+  if (an) an.onclick = () => { mem.swapped[swapKey(t)] = true; save(); openTopic(t.id); };
 }
 
 (async function boot(){
@@ -166,10 +197,11 @@ function renderArticle(t){
     if (!r.ok) r = await fetch("data/stories.json?d=" + todayKey, {cache: "no-store"});  // else the latest day
     if (!r.ok) throw new Error(r.status);
     day = await r.json();
-    if (!day || !Array.isArray(day.topics) || !day.topics.length) throw new Error("empty");
+    if (!day || !Array.isArray(day.topics)) throw new Error("empty");
     day.topics = day.topics.filter(t => t && t.article && t.article.url);
+    day.world = (Array.isArray(day.world) ? day.world : []).filter(t => t && t.article && t.article.url);
     if (day.date !== todayKey) $("today").textContent += ` · stories from ${day.date}`;
-    renderTiles();
+    setTab(tab);
   } catch(e){
     $("tiles").innerHTML = "";
     $("result").innerHTML = `<div class="empty">No stories yet. Run the "Daily Spin stories" workflow from the repo's Actions tab, then refresh.</div>`;
