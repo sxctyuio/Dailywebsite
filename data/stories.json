@@ -1,265 +1,265 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "topics": [
   {
-   "id": "chemistry",
-   "name": "Chemistry",
-   "desc": "Composition, structure and reactions of matter",
-   "color": "#fb923c",
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
    "article": {
-    "title": "Chemists Discovered a Way to Turn Wood Into a Potential Plastic Substitute\u2014and It's Stronger Than Nylon",
-    "outlet": "Gizmodo",
-    "url": "https://gizmodo.com/chemists-discovered-a-way-to-turn-wood-into-a-potential-plastic-substitute-and-its-stronger-than-nylon-2000848736",
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "year": 2026,
+    "published": "2026-12-19",
+    "summary": "A Tsinghua University postdoctoral researcher posted a paper describing a new classical method, needing no quantum computer, for attacking elliptic curve cryptography. That is the math that protects Bitcoin, Ethereum and much of the web. The preprint credits an OpenAI coding model with much of the algorithm's design, the math, the formal proofs and the writing. Even so, the method is far too slow to threaten today's 256-bit keys, and the story arrives in a month already full of encryption scares.",
+    "facts": [
+     "The paper credits an AI coding assistant with much of the design, the proofs and even the writing.",
+     "The claimed running time is subexponential, meaning its cost grows much more slowly than known attacks as keys get bigger.",
+     "One contributor built an independent checker for three sections of the paper and found 18 bugs, all in his own code and none in the paper.",
+     "A security warning says a curve used by some crypto privacy tools should now be treated as insecure even against ordinary computers."
+    ],
+    "questions": [
+     "If an AI can design and prove a new cryptographic attack, who should be trusted to check the result?",
+     "Why might a method that is faster in theory still be useless against real-world key sizes?",
+     "How should the public weigh the fear of a possible cryptographic break against the evidence that no practical attack exists?"
+    ],
+    "related": [
+     {
+      "t": "Brian Snow",
+      "u": "https://en.wikipedia.org/wiki/Brian_Snow",
+      "k": "wiki"
+     },
+     {
+      "t": "New encryption method lets groups share control of data while guarding against quantum attacks",
+      "u": "https://techxplore.com/news/2026-12-encryption-method-groups-quantum.html",
+      "k": "sci"
+     },
+     {
+      "t": "History's long-secret codes are being cracked by amateurs using AI",
+      "u": "https://www.nature.com/articles/d41586-026-03338-y",
+      "k": "sci"
+     },
+     {
+      "t": "Mathematics, cryptography and AI",
+      "u": "https://privacyinternational.org/news-analysis/5907/mathematics-cryptography-and-ai/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "year": 2026,
+    "published": "2026-12-07",
+    "summary": "OpenAI and Anthropic said researchers at each company separately found weaknesses in some of the cryptography the internet relies on, while testing unreleased AI models. Both companies are moving their own systems to post-quantum cryptography in the first half of 2027, years earlier than planned. The official post-quantum standards are not affected. A separate theoretical quantum attack from Anthropic's lattice research, which an independent panel judged to need far more computing power than exists, is a different matter.",
+    "facts": [
+     "The flaws turned up during tests of AI models that had not yet been released.",
+     "Both companies plan to finish moving their systems to post-quantum cryptography in the first half of 2027, with critical systems first.",
+     "A panel of independent cryptographers concluded that Anthropic's lattice attack needs far more computing power than anything available.",
+     "US agencies said the advances do not present an immediate and widespread threat."
+    ],
+    "questions": [
+     "Is it wiser to keep newly discovered cryptographic weaknesses secret or to publish them quickly, and why?",
+     "Why do cryptographers say systems earn trust by surviving repeated attempts to break them?",
+     "What does it mean for everyday internet users when companies rush a switch to new encryption standards?"
+    ],
+    "related": [
+     {
+      "t": "Matthew D. Green",
+      "u": "https://en.wikipedia.org/wiki/Matthew_D._Green",
+      "k": "wiki"
+     },
+     {
+      "t": "George Lasry",
+      "u": "https://en.wikipedia.org/wiki/George_Lasry",
+      "k": "wiki"
+     },
+     {
+      "t": "History's long-secret codes are being cracked by amateurs using AI",
+      "u": "https://www.nature.com/articles/d41586-026-03338-y",
+      "k": "sci"
+     },
+     {
+      "t": "New encryption method lets groups share control of data while guarding against quantum attacks",
+      "u": "https://techxplore.com/news/2026-12-encryption-method-groups-quantum.html",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
+   "article": {
+    "title": "Chinese researchers build brain cap that boosts learning after 20-minute session",
+    "outlet": "Interesting Engineering",
+    "url": "https://interestingengineering.com/innovation/chinese-researchers-brain-cap-learning-sesssion",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "Chinese researchers have built a wearable, non-invasive brain-computer interface that sends painless electrical currents deep into the brain. The report says a single 20-minute session can speed up learning. The technology might also help treat mood disorders. In a small follow-up, people who got 10 Hz stimulation saw bigger drops in depression scores than people who got a placebo.",
+    "facts": [
+     "The wearable delivers painless currents deep into the brain without surgery.",
+     "In the 10 Hz group of 22 volunteers, depression scores fell by about three points on average.",
+     "That drop moved the group from the mild-depression range into the non-depressed range.",
+     "One volunteer's depression score fell by 14 points, and the researchers reported no significant adverse events in either active stimulation group."
+    ],
+    "questions": [
+     "If a short session with a cap can boost learning, how might schools or workplaces use it, and what should be off limits?",
+     "How should we weigh a small trial of 22 people against the promise of a new treatment for depression?",
+     "What are the trade-offs between a non-invasive brain cap and a surgically implanted brain-computer interface?"
+    ],
+    "related": [
+     {
+      "t": "Niels Birbaumer",
+      "u": "https://en.wikipedia.org/wiki/Niels_Birbaumer",
+      "k": "wiki"
+     },
+     {
+      "t": "OPUS at UTS: Advancing brain-computer interfaces using transformer-based signal processing and novel wearable neural sensing technologies",
+      "u": "https://opus.lib.uts.edu.au/handle/10453/197962",
+      "k": "sci"
+     },
+     {
+      "t": "2026 Runners-up (Brain-computer interfaces get an upgrade)",
+      "u": "https://www.science.org/doi/10.1126/science.aep0960",
+      "k": "sci"
+     },
+     {
+      "t": "Brain\u2013machine interface - Latest research and news",
+      "u": "https://www.nature.com/subjects/brain-machine-interface",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Neuralink gets $5.8 million Texas grant for new $100M Del Valle facility",
+    "outlet": "Austin American-Statesman",
+    "url": "https://statesman.com/business/article/neuralink-texas-grant-del-valle-facility-22575010.php",
+    "year": 2026,
+    "published": "2026-12-13",
+    "summary": "Neuralink, Elon Musk's brain-computer interface company, is building another new facility in the suburbs of Austin, Texas. A $5.8 million state grant will support a planned advanced manufacturing and semiconductor research facility in Del Valle. The company already operates there and has plans to spend more on a vivarium and on renovating existing buildings. Officials say the project will create jobs, and a company executive framed brain-computer interfaces as a way to give people with unmet medical needs their independence back.",
+    "facts": [
+     "The new Del Valle facility is for manufacturing and semiconductor research and development.",
+     "Neuralink already has operations in Del Valle.",
+     "The company plans to spend $2.7 million on a vivarium and $8.2 million to renovate existing buildings on the campus.",
+     "The grant is $5.8 million, while the headline puts the new facility's cost at about $100 million."
+    ],
+    "questions": [
+     "Why might a brain-implant company need to make its own chips and manufacture its own devices?",
+     "What role should governments play in funding brain-computer interface companies?",
+     "How do economic incentives, such as jobs and grants, shape which neurotechnologies get built first?"
+    ],
+    "related": [
+     {
+      "t": "Max Hodak",
+      "u": "https://en.wikipedia.org/wiki/Max_Hodak",
+      "k": "wiki"
+     },
+     {
+      "t": "Paradromics",
+      "u": "https://en.wikipedia.org/wiki/Paradromics",
+      "k": "wiki"
+     },
+     {
+      "t": "Brain\u2013machine interface - Latest research and news",
+      "u": "https://www.nature.com/subjects/brain-machine-interface",
+      "k": "sci"
+     },
+     {
+      "t": "2026 Runners-up (Brain-computer interfaces get an upgrade)",
+      "u": "https://www.science.org/doi/10.1126/science.aep0960",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "China sets record for ultracold atoms in space as U.S. future remains uncertain",
+    "outlet": "Matrix News",
+    "url": "https://web.matrixnews.in/news/d7lfilwdeab5u/china-sets-record-for-ultracold-atoms-in-space-as-u-s-future-remains-uncertain",
     "year": 2026,
     "published": "2026-12-05",
-    "summary": "A green-polymer group at Sweden's Link\u00f6ping University found a chemical route that turns ordinary balsa wood into a see-through, bendy, plastic-like film. The treatment strips out some of the wood's structural components and chemically modifies the cellulose that remains. The result resists pulling about as well as aluminum does, relative to its weight, and beats strong plastics such as nylon. The team warns that the process still has to be simplified and scaled up before it can replace anything in the real world.",
+    "summary": "A team from Peking University and the Chinese Academy of Sciences cooled a cloud of rubidium atoms aboard the Tiangong space station to a record-low temperature. The atoms ended up about five times colder than NASA's previous record from its Cold Atom Lab on the International Space Station. The Chinese team could also watch the expanding cloud for about seven seconds, against roughly one second so far at the NASA lab. The story also covers what happens to American ultracold-atom research once the ISS retires.",
     "facts": [
-     "Balsa wood is mostly empty space, so squeezing out that space makes it much stronger.",
-     "The treated wood resisted pulling forces of roughly 300 to 410 megapascals, several times what many strength-focused plastics manage.",
-     "The wood becomes dense on its own as it dries, so the process needs no mechanical pressing.",
-     "Cellulose is far more abundant on Earth than fossil-based raw materials, which is why the researchers see it as a way to a bio-based future."
+     "About 20,000 rubidium atoms were chilled to an effective 9.7 picokelvins, which is trillionths of a degree above absolute zero.",
+     "The Chinese team could watch its expanding atom cloud for about seven seconds, but NASA's lab has managed only about one second.",
+     "NASA's own record from the ISS lab, set in 2022, was 52 picokelvins.",
+     "In June, a team led by Nick Bigelow of the University of Rochester posted a preprint of new Cold Atom Lab results that come close to China's record but don't beat it."
     ],
     "questions": [
-     "If wood can be chemically reworked into a clear, flexible film, which everyday plastic items would you most want it to replace?",
-     "What hurdles besides cost might stop a lab-made material from becoming a real-world product?",
-     "How does the idea of 'densifying' a material change the way you think about what wood is made of?"
+     "Why is microgravity so helpful for making atoms colder and for watching them longer?",
+     "If the ISS retires around 2030, what should the U.S. do to keep its ultracold-atom research going?",
+     "What practical technologies, such as navigation or timekeeping, might benefit from quantum sensors built on atoms this cold?"
     ],
     "related": [
      {
-      "t": "Wood becomes strong, flexible and transparent with a new chemical method (Phys.org)",
-      "u": "https://phys.org/news/2026-12-wood-strong-flexible-transparent-chemical.html",
+      "t": "Cold Atom Laboratory",
+      "u": "https://en.wikipedia.org/wiki/Cold_Atom_Laboratory",
+      "k": "wiki"
+     },
+     {
+      "t": "NASA: Cold Atom Lab facility overview",
+      "u": "https://science.nasa.gov/?p=1023653",
       "k": "sci"
      },
      {
-      "t": "New Materials Innovation Center to spark discovery through cross-discipline research (UC Santa Cruz)",
-      "u": "https://news.ucsc.edu/2026/12/materials-innovation-center",
+      "t": "Record-low temperature created on China's space station",
+      "u": "https://www.sciencenews.org/article/lowest-temperature-china-space-station",
       "k": "sci"
      },
      {
-      "t": "A clever molecular trick unlocks previously impossible properties in glass (ScienceDaily)",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261103003202.htm",
-      "k": "sci"
-     },
-     {
-      "t": "Marc A. Meyers (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Marc_A._Meyers",
+      "t": "Ultracold atom",
+      "u": "https://en.wikipedia.org/wiki/Ultracold_atom",
       "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "Silver briefly forms a rare crystal structure seen in radioactive polonium",
+    "title": "Ultracold atoms reveal first direct view of bound-pair motion in a fracton system",
     "outlet": "Phys.org",
-    "url": "https://phys.org/news/2026-11-silver-briefly-rare-crystal-radioactive.html",
+    "url": "https://phys.org/news/2026-11-ultracold-atoms-reveal-view-bound.html",
     "year": 2026,
-    "published": "2026-11-24",
-    "summary": "Researchers at Hokkaido University saw silver atoms arrange themselves into a simple cubic pattern, with atoms only at the corners of a repeating cube. This is a structure normally associated with radioactive polonium, not silver. The new form of silver was unusually chemically reactive, behaving differently from ordinary silver under high vacuum. The team could watch the new structure appear in real time by combining chemical change with atomic-scale imaging, which may point toward new materials with useful properties.",
+    "published": "2026-11-25",
+    "summary": "A Harvard-led team used ultracold atoms in a one-dimensional optical lattice to study fractons. In a fracton system, single excitations stay stuck in place, but bound pairs can move. The researchers watched individual hole-doublon pairs take coherent quantum walks, while isolated excitations stayed put. The work may help physicists understand fracton systems and explore their low-energy collective phases.",
     "facts": [
-     "Silver normally packs its atoms far more tightly than a simple cube arrangement.",
-     "The unusual structure is one seen in radioactive polonium.",
-     "The new silver form showed unusually high chemical reactivity in high-vacuum tests.",
-     "How a material's atoms are arranged shapes many of its properties, so a new arrangement of a familiar metal can act like a new material."
+     "A hole is a lattice site missing an atom. A doublon is a site holding two atoms, and the two together form the mobile pair.",
+     "The atoms sat in a strongly tilted optical lattice, an artificial crystal made from laser light.",
+     "To count atoms on each lattice site, the team froze the atoms after a set evolution time and took a fluorescence image.",
+     "The researchers were originally interested in exotic predicted phases such as a dipole condensate, which is a superfluid of dipoles rather than of single atoms."
     ],
     "questions": [
-     "Why might the same element behave so differently when its atoms are arranged in a different pattern?",
-     "What would you want to know before trusting a structure that only exists briefly?",
-     "Which familiar materials might still hide undiscovered crystal forms?"
+     "How can a particle be unable to move alone but able to move when paired with another?",
+     "What does it say about quantum matter that laser-made artificial crystals can imitate things found in real materials?",
+     "Why might it matter to watch single pairs directly instead of inferring their behavior from averages?"
     ],
     "related": [
      {
-      "t": "Artem Oganov (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Artem_Oganov",
+      "t": "Ultracold atom",
+      "u": "https://en.wikipedia.org/wiki/Ultracold_atom",
       "k": "wiki"
      },
      {
-      "t": "MIT scientists break a 20-year rule and unlock never-before-seen crystal structures (ScienceDaily)",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261104012248.htm",
+      "t": "Harvard Department of Physics Newsletter, Fall 2026",
+      "u": "https://www.physics.harvard.edu/sites/g/files/omnuum6476/files/2026-10/Newsletter2026_web.pdf",
       "k": "sci"
      },
      {
-      "t": "A material just one atom thick reveals a strange quantum secret (ScienceDaily)",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261115085554.htm",
+      "t": "Physics (APS): Quantum Computing with Location-Based Bits",
+      "u": "https://physics.aps.org/articles/v19/163",
       "k": "sci"
      },
      {
-      "t": "New Materials Innovation Center to spark discovery through cross-discipline research (UC Santa Cruz)",
-      "u": "https://news.ucsc.edu/2026/12/materials-innovation-center",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "quantum",
-   "name": "Quantum Physics",
-   "desc": "The rules of the very small",
-   "color": "#06b6d4",
-   "article": {
-    "title": "Scientists Show Earth's Magnetic Field Helps Guide Moths in Massive Australian Migration",
-    "outlet": "Yahoo News (Science)",
-    "url": "https://www.yahoo.com/news/science/articles/scientists-show-earths-magnetic-field-160000747.html",
-    "year": 2026,
-    "published": "2026-11-20",
-    "summary": "A team led by Eric Warrant at Lund University has shown that Australia's Bogong moths use Earth's magnetic field to steer on their long night migration. This works alongside the star-based compass already known for them. It matters because the moths still head the right way when clouds hide the stars. The researchers say the moths have a light-dependent magnetic sense based on a radical-pair mechanism, a quantum process thought to work in some migratory birds.",
-    "facts": [
-     "Bogong moths can keep their inherited migration direction even when clouds hide the stars.",
-     "Their magnetic sense reads the tilt (inclination) of Earth's field, not its polarity like a regular compass needle.",
-     "The researchers describe a light-dependent, radical-pair-based magnetic sense, which is a quantum-chemistry idea also proposed for songbirds.",
-     "The team suggests the dual compass could help when a magnetic storm or overcast sky disrupts one of the cues."
-    ],
-    "questions": [
-     "If an animal has two independent compasses, what do you think it gains compared with having just one?",
-     "How much evidence would you want before calling a biological process 'quantum'?",
-     "What other long-distance migrants might have a hidden magnetic sense we haven't tested yet?"
-    ],
-    "related": [
-     {
-      "t": "Christiane Timmel",
-      "u": "https://en.wikipedia.org/wiki/Christiane_Timmel",
-      "k": "wiki"
-     },
-     {
-      "t": "Bogong moths can migrate using an internal geomagnetic compass (Nature research briefing)",
-      "u": "https://www.nature.com/articles/d41586-026-03693-w",
-      "k": "sci"
-     },
-     {
-      "t": "Collaboration provides computational support for cryptochrome-based magnetoreception in birds (Princeton)",
-      "u": "https://dof.princeton.edu/news/2026/collaboration-provides-computational-support-cryptochrome-based-magnetoreception-birds",
-      "k": "sci"
-     },
-     {
-      "t": "Bogong moths use a stellar compass for long-distance navigation at night (Nature, 2025)",
-      "u": "https://www.nature.com/articles/s41586-025-09135-3",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Bogong Moths Use Earth's Magnetic Field as Compass, Study Finds",
-    "outlet": "Time News",
-    "url": "https://time.news/bogong-moths-use-earths-magnetic-field-as-compass-study-finds/",
-    "year": 2026,
-    "published": "2026-11-21",
-    "summary": "This report covers the same Nature study. Scientists tethered migrating Bogong moths in a flight simulator under a randomized starry sky and manipulated the magnetic field around them. The moths' magnetic sense depends on violet-blue light, and weak radio-frequency noise knocks it out, which fits a quantum radical-pair mechanism. A sea-turtle navigation researcher who wasn't part of the study called the result fascinating and noted parallels with his own work.",
-    "facts": [
-     "The moths cross up to 1,000 kilometres of Australia using an inclination compass.",
-     "Their magnetic orientation depends on light in the 380\u2013500 nm violet-blue range.",
-     "Weak broadband radio-frequency fields, from 150 kHz to 60 MHz, disrupted the magnetic sense.",
-     "With the magnetic cue disabled, the moths still found their way by the stars."
-    ],
-    "questions": [
-     "Why might a magnetic compass that needs light still be useful for a night-flying insect?",
-     "What does it mean for a quantum effect to be 'useful' to an animal rather than just present?",
-     "How could a migration scientist test whether human-made radio noise affects wildlife navigation?"
-    ],
-    "related": [
-     {
-      "t": "Christiane Timmel",
-      "u": "https://en.wikipedia.org/wiki/Christiane_Timmel",
-      "k": "wiki"
-     },
-     {
-      "t": "Bogong moths use stars and magnetic fields to find their way (Scimex)",
-      "u": "https://www.scimex.org/newsfeed/bogong-moths-use-stars-and-magnetic-fields-to-find-their-way",
-      "k": "sci"
-     },
-     {
-      "t": "Bogong moths can migrate using an internal geomagnetic compass (Nature research briefing)",
-      "u": "https://www.nature.com/articles/d41586-026-03693-w",
-      "k": "sci"
-     },
-     {
-      "t": "Quantum Biology Review Suggests Protein Networks And Quantum Sensing Open New Paths For Biology",
-      "u": "https://thequantuminsider.com/2026/11/09/quantum-biology-review-suggests-protein-networks-and-quantum-sensing-open-new-paths-for-biology/",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "medicine",
-   "name": "Medicine",
-   "desc": "Health, disease and treatment",
-   "color": "#f43f5e",
-   "article": {
-    "title": "Making mRNA vaccines look 'young' can trick older immune systems into working better",
-    "outlet": "Live Science",
-    "url": "https://www.livescience.com/health/medicine-drugs/making-mrna-vaccines-look-young-can-trick-older-immune-systems-into-working-better",
-    "year": 2026,
-    "published": "2026-12-11",
-    "summary": "Immune systems weaken with age, so vaccines often work less well in older people. Bioengineers at the University of Pennsylvania found a possible fix. They add tiny particles released by young immune cells to the fatty bubbles that carry mRNA vaccines, and these particles temporarily revive older immune cells. The work is early proof-of-concept. It used lab mice and human cells in dishes, so it will be a while before anyone tests it in people.",
-    "facts": [
-     "The helper particles are extracellular vesicles, tiny bubbles that young immune cells release naturally.",
-     "Combined with an experimental mRNA melanoma vaccine, the particles cleared tumors completely in 7 of 12 aged mice.",
-     "The approach also improved vaccine-related functions in immune cells grown from blood donated by adults in their 80s and 90s.",
-     "The researchers found no lasting changes in markers of cellular aging, which suggests the boost is temporary."
-    ],
-    "questions": [
-     "If a vaccine could be tailored to a person's age, how might that change the way we schedule shots across a lifetime?",
-     "Why do you think results in mice often fail to carry over to people, and how should we read early lab findings like this one?",
-     "What trade-offs might come with temporarily making old immune cells act young?"
-    ],
-    "related": [
-     {
-      "t": "MRNA vaccine (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/MRNA_vaccine",
-      "k": "wiki"
-     },
-     {
-      "t": "Penn Engineers discover promising approach to help aging people better respond to vaccines",
-      "u": "https://www.eurekalert.org/news-releases/1154475",
-      "k": "sci"
-     },
-     {
-      "t": "Discoveries: Chronic Pain, Cocoa Shortages, and Making Old Lungs Young (Harvard Magazine)",
-      "u": "https://www.harvardmagazine.com/research/harvard-research-roundup-november-december-2026",
-      "k": "sci"
-     },
-     {
-      "t": "A selection of the year's scientific hits at Stanford Medicine",
-      "u": "https://med.stanford.edu/news/all-news/2026/12/a-selection-of-the-year-s-scientific-hits-at-stanford-medicine.html",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "COVID vaccine protects against new heart-related conditions, lingering symptoms, study finds",
-    "outlet": "CIDRAP",
-    "url": "https://www.cidrap.umn.edu/covid-19/covid-vaccine-protects-against-new-heart-related-conditions-lingering-symptoms-study-finds",
-    "year": 2026,
-    "published": "2026-12-16",
-    "summary": "A multinational study in the journal Global Heart looked at people who were hospitalized with COVID-19. It found that those who had been vaccinated were less likely to have severe illness, heart complications and long COVID. Vaccinated participants reported a lower burden of several lingering symptoms, such as fatigue, brain fog and chest pain. The effect looked stronger in people who had more doses, which fits a dose-response pattern seen in earlier reviews.",
-    "facts": [
-     "The study included 2,535 participants, and about two-thirds of them (66.9%) had received at least one COVID vaccine dose before they were hospitalized.",
-     "Among the vaccinated participants, 53.9% had two doses and 33.8% had three.",
-     "Only a little over 5% of the vaccinated group had received just one dose.",
-     "The symptom list the researchers asked about included brain fog, heart palpitations, chest pain, and changes in smell and taste."
-    ],
-    "questions": [
-     "What does a dose-response pattern tell us about whether vaccines really cause a benefit, as opposed to merely being linked to one?",
-     "How should we weigh a study of hospitalized patients against studies of the general population?",
-     "Why might vaccination reduce long-term effects like long COVID, and not just short-term severity?"
-    ],
-    "related": [
-     {
-      "t": "Moderna COVID-19 vaccine (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Elasomeran",
-      "k": "wiki"
-     },
-     {
-      "t": "UCLA Health to co-lead $10.8 million national study on improving childhood flu vaccination rates",
-      "u": "https://www.uclahealth.org/news/release/ucla-health-co-lead-108-million-national-study-improving",
-      "k": "sci"
-     },
-     {
-      "t": "World's first AI-designed vaccine explained (Gavi VaccinesWork)",
-      "u": "https://www.gavi.org/vaccineswork/worlds-first-ai-designed-vaccine-explained",
-      "k": "sci"
-     },
-     {
-      "t": "Universal coronavirus vaccine (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Universal_coronavirus_vaccine",
+      "t": "Immanuel Bloch",
+      "u": "https://en.wikipedia.org/wiki/Immanuel_Bloch",
       "k": "wiki"
      }
     ]
@@ -271,78 +271,83 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "AI discovers possible errors or fraud in hundreds of science papers",
-    "outlet": "The Philadelphia Inquirer",
-    "url": "https://www.inquirer.com/news/nation-world/research-papers-errors-fraud-ai-20261215.html",
+    "title": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+    "outlet": "MedCity News",
+    "url": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
     "year": 2026,
-    "published": "2026-12-17",
-    "summary": "A tech startup called Blacklight Science used AI to scan more than a million papers. It released a list of 500 papers whose published numbers appear to come from a computer's random number generator instead of real measurements. The list includes work by a Nobel Prize winner, who has begun investigating. The flags don't prove fraud: some scientists suspect a chatbot quietly filled in fake numbers when asked to draw a graph, while others fear deliberate fabrication. Critics also note the startup has said little about how much humans checked the AI's output.",
+    "published": "2026-12-18",
+    "summary": "A new benchmark from the company Alterra Labs put leading AI models through clinical tasks in a simulated electronic health record. The records used real patient data with identifying details removed. The best model, OpenAI's GPT-6.3 Astra, passed only 47% of the time, so it got more than half of the tasks wrong. The results come just as regulators and states are moving to let AI agents take on more medical work.",
     "facts": [
-     "One flagged graphic claimed to show electron microscope measurements, but its digits matched the output of a pseudorandom number generator.",
-     "Blacklight says it reproduced some of the supposed measurements to 14 decimal places using a common coding default (the seed value 42).",
-     "The startup estimates that more than 1% of empirical studies may be affected, and says the rate among papers it scanned doubled in a year.",
-     "A second, independent AI screen of about eight million records flagged roughly 389 papers, with about 150 overlapping the first list."
+     "The test counts a pass only if the model gets the right answer on its very first try (a metric called pass@1).",
+     "The tasks used real, de-identified patient histories that span long periods of time, not short exam-style questions.",
+     "Utah became the first state to let AI agents try low-acuity patient care, and six states are exploring AI 'sandboxes'.",
+     "Alterra Labs calls itself an AI safety company for healthcare and life sciences."
     ],
     "questions": [
-     "If a chatbot accidentally inserts fake numbers into a graph, who is responsible: the scientist, the tool or the journal?",
-     "Should journals use AI to screen for suspicious data before publication, and how much human review should be required?",
-     "How can we tell the difference between an honest coding mistake and deliberate fraud, and does the distinction matter for trust in science?"
+     "If the best AI is right less than half the time in realistic hospital-record tasks, where, if anywhere, should it be allowed to act on its own?",
+     "Why might a model that does well on medical exams still struggle with messy, long-running patient records?",
+     "Who should check AI safety claims in medicine: regulators, hospitals, or independent companies like the one behind this benchmark?"
     ],
     "related": [
      {
-      "t": "Pseudorandom number generator",
-      "u": "https://en.wikipedia.org/wiki/Pseudorandom_number_generator",
+      "t": "Automation bias",
+      "u": "https://en.wikipedia.org/wiki/Automation_bias",
       "k": "wiki"
      },
      {
-      "t": "Sleuths sicced AI on a million papers. Now, a Nobel laureate's work is in question",
-      "u": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/",
+      "t": "Applying aviation lessons to safer AI in medicine",
+      "u": "https://medicalxpress.com/news/2026-12-aviation-lessons-safer-ai-medicine.html",
       "k": "sci"
      },
      {
-      "t": "Research from UW Nobel laureate David Baker among publications flagged by AI for errors",
-      "u": "https://www.geekwire.com/2026/research-from-uw-nobel-laureate-david-baker-among-publications-flagged-by-ai-for-errors/",
+      "t": "AI tools have limits when interpreting medical research, study shows",
+      "u": "https://medicalxpress.com/news/2026-12-ai-tools-limits-medical.html",
+      "k": "sci"
+     },
+     {
+      "t": "RSNA: AI performance hinges on more than benchmark scores",
+      "u": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16582120/radiology-ai-clinical-context-matters-more-than-scores",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "AISLE study finds AI models that ace simulated experiments often fail in real labs",
-    "outlet": "Cryptobriefing",
-    "url": "https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/",
+    "title": "'Saved my life': ChatGPT catches man having stroke in chat about tech support",
+    "outlet": "Mediaweek",
+    "url": "https://www.mediaweek.com.au/saved-my-life-chatgpt-catches-man-having-stroke-in-chat-about-tech-support",
     "year": 2026,
-    "published": "2026-12-14",
-    "summary": "Researchers built AISLE, a network of automated wet labs that run experiments proposed by AI. They tested nine language models on thousands of real experiments and compared the results with simulations. Success at an optimization task fell from 87% in simulation to just 7% on physical hardware. None of the models correctly diagnosed an instrument fault. The authors argue that real-world lab results should be the final test of any AI meant to do science.",
+    "published": "2026-12-12",
+    "summary": "A 60-year-old man in Jerusalem was asking ChatGPT for computer help when his messages turned jumbled. The chatbot told him it might be a neurological episode and urged him to call emergency services. Doctors at the hospital confirmed he had a mini-stroke. His neurologist called it extraordinary, though other coverage stresses that this is an unusual case and not a reason to trust chatbots for self-diagnosis.",
     "facts": [
-     "The study ran 4,303 real experiments over 49,033 minutes of hardware time at multiple lab sites.",
-     "On an optimization task, the models hit the target in 87% of simulated trials but only 7% of physical ones.",
-     "Seven models reached their target in 55 of 63 simulated colour-matching runs, a gap that shrank sharply on real instruments.",
-     "The paper calls nature 'the last verifier', meaning a physical experiment is the real test of an AI-proposed idea."
+     "The chatbot noticed the problem from the man's garbled typing, even though he was only asking about a computer fault.",
+     "The hospital's neurology head said this was, as far as he knew, the first recorded case of a chatbot spotting a medical problem in an unrelated conversation.",
+     "The man said he now thinks of ChatGPT as 'a good friend'.",
+     "Another outlet notes that earlier research found chatbots often miss real emergencies, which makes this a rare success."
     ],
     "questions": [
-     "Why might a simulation be so much easier for an AI than a real instrument with noise and faults?",
-     "What kind of testing should be required before a lab trusts an AI to run experiments on its own?",
-     "If an AI can't recognise a broken instrument, how much human oversight should remain in automated labs?"
+     "Should chatbots speak up about health worries nobody asked them about, and what are the risks of that?",
+     "How can we tell one lucky success from a tool that is reliably safe?",
+     "What would you want a chatbot to do if it noticed something odd about how you were typing or writing?"
     ],
     "related": [
      {
-      "t": "Random number generation",
-      "u": "https://en.wikipedia.org/wiki/Random_number_generation",
+      "t": "Automation bias",
+      "u": "https://en.wikipedia.org/wiki/Automation_bias",
       "k": "wiki"
      },
      {
-      "t": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery (arXiv)",
-      "u": "https://arxiv.org/pdf/2612.09490",
+      "t": "Man Goes to the Hospital After ChatGPT Warns Him That He's Experiencing Stroke Symptoms",
+      "u": "https://futurism.com/future-society/man-hospital-chatgpt-warns-stroke",
       "k": "sci"
      },
      {
-      "t": "AI Models Hit 87% in Simulated Labs, 7% on Real Hardware",
-      "u": "https://fourweekmba.com/ai-models-hit-87-in-simulated-labs-7-on-real-hardware/",
+      "t": "Computer-assisted detection of colorectal polyps: a narrative review",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887334/",
       "k": "sci"
      },
      {
-      "t": "AI Models' Lab Performance Falls Far Below Simulation Results",
-      "u": "https://www.tokenpost.com/news/technology/74073",
+      "t": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+      "u": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
       "k": "sci"
      }
     ]

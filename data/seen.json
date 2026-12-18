@@ -1378,5 +1378,53 @@
   "u": "https://cryptobriefing.com/aisle-ai-models-fail-real-lab-experiments/",
   "c": "ai",
   "d": "2026-12-18"
+ },
+ "f585c5791cb60ecd": {
+  "t": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+  "u": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+  "c": "cs",
+  "d": "2026-12-19"
+ },
+ "50afcaf81d82fd0a": {
+  "t": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+  "u": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+  "c": "cs",
+  "d": "2026-12-19"
+ },
+ "256132d28cfc2574": {
+  "t": "Chinese researchers build brain cap that boosts learning after 20-minute session",
+  "u": "https://interestingengineering.com/innovation/chinese-researchers-brain-cap-learning-sesssion",
+  "c": "neuroscience",
+  "d": "2026-12-19"
+ },
+ "028249be6060ea84": {
+  "t": "Neuralink gets $5.8 million Texas grant for new $100M Del Valle facility",
+  "u": "https://statesman.com/business/article/neuralink-texas-grant-del-valle-facility-22575010.php",
+  "c": "neuroscience",
+  "d": "2026-12-19"
+ },
+ "f5825589f5e6795b": {
+  "t": "China sets record for ultracold atoms in space as U.S. future remains uncertain",
+  "u": "https://web.matrixnews.in/news/d7lfilwdeab5u/china-sets-record-for-ultracold-atoms-in-space-as-u-s-future-remains-uncertain",
+  "c": "physics",
+  "d": "2026-12-19"
+ },
+ "0289a6ad807ad85b": {
+  "t": "Ultracold atoms reveal first direct view of bound-pair motion in a fracton system",
+  "u": "https://phys.org/news/2026-11-ultracold-atoms-reveal-view-bound.html",
+  "c": "physics",
+  "d": "2026-12-19"
+ },
+ "38e63634e145b90b": {
+  "t": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+  "u": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
+  "c": "ai",
+  "d": "2026-12-19"
+ },
+ "5b1666bbb8d87e50": {
+  "t": "'Saved my life': ChatGPT catches man having stroke in chat about tech support",
+  "u": "https://www.mediaweek.com.au/saved-my-life-chatgpt-catches-man-having-stroke-in-chat-about-tech-support",
+  "c": "ai",
+  "d": "2026-12-19"
  }
 }

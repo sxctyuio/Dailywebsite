@@ -1,0 +1,357 @@
+{
+ "date": "2026-12-19",
+ "topics": [
+  {
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
+   "article": {
+    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "year": 2026,
+    "published": "2026-12-19",
+    "summary": "A Tsinghua University postdoctoral researcher posted a paper describing a new classical method, needing no quantum computer, for attacking elliptic curve cryptography. That is the math that protects Bitcoin, Ethereum and much of the web. The preprint credits an OpenAI coding model with much of the algorithm's design, the math, the formal proofs and the writing. Even so, the method is far too slow to threaten today's 256-bit keys, and the story arrives in a month already full of encryption scares.",
+    "facts": [
+     "The paper credits an AI coding assistant with much of the design, the proofs and even the writing.",
+     "The claimed running time is subexponential, meaning its cost grows much more slowly than known attacks as keys get bigger.",
+     "One contributor built an independent checker for three sections of the paper and found 18 bugs, all in his own code and none in the paper.",
+     "A security warning says a curve used by some crypto privacy tools should now be treated as insecure even against ordinary computers."
+    ],
+    "questions": [
+     "If an AI can design and prove a new cryptographic attack, who should be trusted to check the result?",
+     "Why might a method that is faster in theory still be useless against real-world key sizes?",
+     "How should the public weigh the fear of a possible cryptographic break against the evidence that no practical attack exists?"
+    ],
+    "related": [
+     {
+      "t": "Brian Snow",
+      "u": "https://en.wikipedia.org/wiki/Brian_Snow",
+      "k": "wiki"
+     },
+     {
+      "t": "New encryption method lets groups share control of data while guarding against quantum attacks",
+      "u": "https://techxplore.com/news/2026-12-encryption-method-groups-quantum.html",
+      "k": "sci"
+     },
+     {
+      "t": "History's long-secret codes are being cracked by amateurs using AI",
+      "u": "https://www.nature.com/articles/d41586-026-03338-y",
+      "k": "sci"
+     },
+     {
+      "t": "Mathematics, cryptography and AI",
+      "u": "https://privacyinternational.org/news-analysis/5907/mathematics-cryptography-and-ai/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "year": 2026,
+    "published": "2026-12-07",
+    "summary": "OpenAI and Anthropic said researchers at each company separately found weaknesses in some of the cryptography the internet relies on, while testing unreleased AI models. Both companies are moving their own systems to post-quantum cryptography in the first half of 2027, years earlier than planned. The official post-quantum standards are not affected. A separate theoretical quantum attack from Anthropic's lattice research, which an independent panel judged to need far more computing power than exists, is a different matter.",
+    "facts": [
+     "The flaws turned up during tests of AI models that had not yet been released.",
+     "Both companies plan to finish moving their systems to post-quantum cryptography in the first half of 2027, with critical systems first.",
+     "A panel of independent cryptographers concluded that Anthropic's lattice attack needs far more computing power than anything available.",
+     "US agencies said the advances do not present an immediate and widespread threat."
+    ],
+    "questions": [
+     "Is it wiser to keep newly discovered cryptographic weaknesses secret or to publish them quickly, and why?",
+     "Why do cryptographers say systems earn trust by surviving repeated attempts to break them?",
+     "What does it mean for everyday internet users when companies rush a switch to new encryption standards?"
+    ],
+    "related": [
+     {
+      "t": "Matthew D. Green",
+      "u": "https://en.wikipedia.org/wiki/Matthew_D._Green",
+      "k": "wiki"
+     },
+     {
+      "t": "George Lasry",
+      "u": "https://en.wikipedia.org/wiki/George_Lasry",
+      "k": "wiki"
+     },
+     {
+      "t": "History's long-secret codes are being cracked by amateurs using AI",
+      "u": "https://www.nature.com/articles/d41586-026-03338-y",
+      "k": "sci"
+     },
+     {
+      "t": "New encryption method lets groups share control of data while guarding against quantum attacks",
+      "u": "https://techxplore.com/news/2026-12-encryption-method-groups-quantum.html",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
+   "article": {
+    "title": "Chinese researchers build brain cap that boosts learning after 20-minute session",
+    "outlet": "Interesting Engineering",
+    "url": "https://interestingengineering.com/innovation/chinese-researchers-brain-cap-learning-sesssion",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "Chinese researchers have built a wearable, non-invasive brain-computer interface that sends painless electrical currents deep into the brain. The report says a single 20-minute session can speed up learning. The technology might also help treat mood disorders. In a small follow-up, people who got 10 Hz stimulation saw bigger drops in depression scores than people who got a placebo.",
+    "facts": [
+     "The wearable delivers painless currents deep into the brain without surgery.",
+     "In the 10 Hz group of 22 volunteers, depression scores fell by about three points on average.",
+     "That drop moved the group from the mild-depression range into the non-depressed range.",
+     "One volunteer's depression score fell by 14 points, and the researchers reported no significant adverse events in either active stimulation group."
+    ],
+    "questions": [
+     "If a short session with a cap can boost learning, how might schools or workplaces use it, and what should be off limits?",
+     "How should we weigh a small trial of 22 people against the promise of a new treatment for depression?",
+     "What are the trade-offs between a non-invasive brain cap and a surgically implanted brain-computer interface?"
+    ],
+    "related": [
+     {
+      "t": "Niels Birbaumer",
+      "u": "https://en.wikipedia.org/wiki/Niels_Birbaumer",
+      "k": "wiki"
+     },
+     {
+      "t": "OPUS at UTS: Advancing brain-computer interfaces using transformer-based signal processing and novel wearable neural sensing technologies",
+      "u": "https://opus.lib.uts.edu.au/handle/10453/197962",
+      "k": "sci"
+     },
+     {
+      "t": "2026 Runners-up (Brain-computer interfaces get an upgrade)",
+      "u": "https://www.science.org/doi/10.1126/science.aep0960",
+      "k": "sci"
+     },
+     {
+      "t": "Brain\u2013machine interface - Latest research and news",
+      "u": "https://www.nature.com/subjects/brain-machine-interface",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Neuralink gets $5.8 million Texas grant for new $100M Del Valle facility",
+    "outlet": "Austin American-Statesman",
+    "url": "https://statesman.com/business/article/neuralink-texas-grant-del-valle-facility-22575010.php",
+    "year": 2026,
+    "published": "2026-12-13",
+    "summary": "Neuralink, Elon Musk's brain-computer interface company, is building another new facility in the suburbs of Austin, Texas. A $5.8 million state grant will support a planned advanced manufacturing and semiconductor research facility in Del Valle. The company already operates there and has plans to spend more on a vivarium and on renovating existing buildings. Officials say the project will create jobs, and a company executive framed brain-computer interfaces as a way to give people with unmet medical needs their independence back.",
+    "facts": [
+     "The new Del Valle facility is for manufacturing and semiconductor research and development.",
+     "Neuralink already has operations in Del Valle.",
+     "The company plans to spend $2.7 million on a vivarium and $8.2 million to renovate existing buildings on the campus.",
+     "The grant is $5.8 million, while the headline puts the new facility's cost at about $100 million."
+    ],
+    "questions": [
+     "Why might a brain-implant company need to make its own chips and manufacture its own devices?",
+     "What role should governments play in funding brain-computer interface companies?",
+     "How do economic incentives, such as jobs and grants, shape which neurotechnologies get built first?"
+    ],
+    "related": [
+     {
+      "t": "Max Hodak",
+      "u": "https://en.wikipedia.org/wiki/Max_Hodak",
+      "k": "wiki"
+     },
+     {
+      "t": "Paradromics",
+      "u": "https://en.wikipedia.org/wiki/Paradromics",
+      "k": "wiki"
+     },
+     {
+      "t": "Brain\u2013machine interface - Latest research and news",
+      "u": "https://www.nature.com/subjects/brain-machine-interface",
+      "k": "sci"
+     },
+     {
+      "t": "2026 Runners-up (Brain-computer interfaces get an upgrade)",
+      "u": "https://www.science.org/doi/10.1126/science.aep0960",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "China sets record for ultracold atoms in space as U.S. future remains uncertain",
+    "outlet": "Matrix News",
+    "url": "https://web.matrixnews.in/news/d7lfilwdeab5u/china-sets-record-for-ultracold-atoms-in-space-as-u-s-future-remains-uncertain",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "A team from Peking University and the Chinese Academy of Sciences cooled a cloud of rubidium atoms aboard the Tiangong space station to a record-low temperature. The atoms ended up about five times colder than NASA's previous record from its Cold Atom Lab on the International Space Station. The Chinese team could also watch the expanding cloud for about seven seconds, against roughly one second so far at the NASA lab. The story also covers what happens to American ultracold-atom research once the ISS retires.",
+    "facts": [
+     "About 20,000 rubidium atoms were chilled to an effective 9.7 picokelvins, which is trillionths of a degree above absolute zero.",
+     "The Chinese team could watch its expanding atom cloud for about seven seconds, but NASA's lab has managed only about one second.",
+     "NASA's own record from the ISS lab, set in 2022, was 52 picokelvins.",
+     "In June, a team led by Nick Bigelow of the University of Rochester posted a preprint of new Cold Atom Lab results that come close to China's record but don't beat it."
+    ],
+    "questions": [
+     "Why is microgravity so helpful for making atoms colder and for watching them longer?",
+     "If the ISS retires around 2030, what should the U.S. do to keep its ultracold-atom research going?",
+     "What practical technologies, such as navigation or timekeeping, might benefit from quantum sensors built on atoms this cold?"
+    ],
+    "related": [
+     {
+      "t": "Cold Atom Laboratory",
+      "u": "https://en.wikipedia.org/wiki/Cold_Atom_Laboratory",
+      "k": "wiki"
+     },
+     {
+      "t": "NASA: Cold Atom Lab facility overview",
+      "u": "https://science.nasa.gov/?p=1023653",
+      "k": "sci"
+     },
+     {
+      "t": "Record-low temperature created on China's space station",
+      "u": "https://www.sciencenews.org/article/lowest-temperature-china-space-station",
+      "k": "sci"
+     },
+     {
+      "t": "Ultracold atom",
+      "u": "https://en.wikipedia.org/wiki/Ultracold_atom",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Ultracold atoms reveal first direct view of bound-pair motion in a fracton system",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-11-ultracold-atoms-reveal-view-bound.html",
+    "year": 2026,
+    "published": "2026-11-25",
+    "summary": "A Harvard-led team used ultracold atoms in a one-dimensional optical lattice to study fractons. In a fracton system, single excitations stay stuck in place, but bound pairs can move. The researchers watched individual hole-doublon pairs take coherent quantum walks, while isolated excitations stayed put. The work may help physicists understand fracton systems and explore their low-energy collective phases.",
+    "facts": [
+     "A hole is a lattice site missing an atom. A doublon is a site holding two atoms, and the two together form the mobile pair.",
+     "The atoms sat in a strongly tilted optical lattice, an artificial crystal made from laser light.",
+     "To count atoms on each lattice site, the team froze the atoms after a set evolution time and took a fluorescence image.",
+     "The researchers were originally interested in exotic predicted phases such as a dipole condensate, which is a superfluid of dipoles rather than of single atoms."
+    ],
+    "questions": [
+     "How can a particle be unable to move alone but able to move when paired with another?",
+     "What does it say about quantum matter that laser-made artificial crystals can imitate things found in real materials?",
+     "Why might it matter to watch single pairs directly instead of inferring their behavior from averages?"
+    ],
+    "related": [
+     {
+      "t": "Ultracold atom",
+      "u": "https://en.wikipedia.org/wiki/Ultracold_atom",
+      "k": "wiki"
+     },
+     {
+      "t": "Harvard Department of Physics Newsletter, Fall 2026",
+      "u": "https://www.physics.harvard.edu/sites/g/files/omnuum6476/files/2026-10/Newsletter2026_web.pdf",
+      "k": "sci"
+     },
+     {
+      "t": "Physics (APS): Quantum Computing with Location-Based Bits",
+      "u": "https://physics.aps.org/articles/v19/163",
+      "k": "sci"
+     },
+     {
+      "t": "Immanuel Bloch",
+      "u": "https://en.wikipedia.org/wiki/Immanuel_Bloch",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+    "outlet": "MedCity News",
+    "url": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
+    "year": 2026,
+    "published": "2026-12-18",
+    "summary": "A new benchmark from the company Alterra Labs put leading AI models through clinical tasks in a simulated electronic health record. The records used real patient data with identifying details removed. The best model, OpenAI's GPT-6.3 Astra, passed only 47% of the time, so it got more than half of the tasks wrong. The results come just as regulators and states are moving to let AI agents take on more medical work.",
+    "facts": [
+     "The test counts a pass only if the model gets the right answer on its very first try (a metric called pass@1).",
+     "The tasks used real, de-identified patient histories that span long periods of time, not short exam-style questions.",
+     "Utah became the first state to let AI agents try low-acuity patient care, and six states are exploring AI 'sandboxes'.",
+     "Alterra Labs calls itself an AI safety company for healthcare and life sciences."
+    ],
+    "questions": [
+     "If the best AI is right less than half the time in realistic hospital-record tasks, where, if anywhere, should it be allowed to act on its own?",
+     "Why might a model that does well on medical exams still struggle with messy, long-running patient records?",
+     "Who should check AI safety claims in medicine: regulators, hospitals, or independent companies like the one behind this benchmark?"
+    ],
+    "related": [
+     {
+      "t": "Automation bias",
+      "u": "https://en.wikipedia.org/wiki/Automation_bias",
+      "k": "wiki"
+     },
+     {
+      "t": "Applying aviation lessons to safer AI in medicine",
+      "u": "https://medicalxpress.com/news/2026-12-aviation-lessons-safer-ai-medicine.html",
+      "k": "sci"
+     },
+     {
+      "t": "AI tools have limits when interpreting medical research, study shows",
+      "u": "https://medicalxpress.com/news/2026-12-ai-tools-limits-medical.html",
+      "k": "sci"
+     },
+     {
+      "t": "RSNA: AI performance hinges on more than benchmark scores",
+      "u": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16582120/radiology-ai-clinical-context-matters-more-than-scores",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "'Saved my life': ChatGPT catches man having stroke in chat about tech support",
+    "outlet": "Mediaweek",
+    "url": "https://www.mediaweek.com.au/saved-my-life-chatgpt-catches-man-having-stroke-in-chat-about-tech-support",
+    "year": 2026,
+    "published": "2026-12-12",
+    "summary": "A 60-year-old man in Jerusalem was asking ChatGPT for computer help when his messages turned jumbled. The chatbot told him it might be a neurological episode and urged him to call emergency services. Doctors at the hospital confirmed he had a mini-stroke. His neurologist called it extraordinary, though other coverage stresses that this is an unusual case and not a reason to trust chatbots for self-diagnosis.",
+    "facts": [
+     "The chatbot noticed the problem from the man's garbled typing, even though he was only asking about a computer fault.",
+     "The hospital's neurology head said this was, as far as he knew, the first recorded case of a chatbot spotting a medical problem in an unrelated conversation.",
+     "The man said he now thinks of ChatGPT as 'a good friend'.",
+     "Another outlet notes that earlier research found chatbots often miss real emergencies, which makes this a rare success."
+    ],
+    "questions": [
+     "Should chatbots speak up about health worries nobody asked them about, and what are the risks of that?",
+     "How can we tell one lucky success from a tool that is reliably safe?",
+     "What would you want a chatbot to do if it noticed something odd about how you were typing or writing?"
+    ],
+    "related": [
+     {
+      "t": "Automation bias",
+      "u": "https://en.wikipedia.org/wiki/Automation_bias",
+      "k": "wiki"
+     },
+     {
+      "t": "Man Goes to the Hospital After ChatGPT Warns Him That He's Experiencing Stroke Symptoms",
+      "u": "https://futurism.com/future-society/man-hospital-chatgpt-warns-stroke",
+      "k": "sci"
+     },
+     {
+      "t": "Computer-assisted detection of colorectal polyps: a narrative review",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887334/",
+      "k": "sci"
+     },
+     {
+      "t": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+      "u": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ]
+}
