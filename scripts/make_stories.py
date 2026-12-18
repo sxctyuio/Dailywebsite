@@ -2,8 +2,8 @@
 """
 The Daily Spin — nightly story builder (runs in GitHub Actions).
 
-Picks 3 random topics + AI for tomorrow, asks Claude (with live web search) to find a real,
-lesser-known news/feature article for each, plus a backup, and writes:
+Picks 3 random science topics + AI, and 4 "World" socioeconomic topics (each in a different region),
+asks Claude (with live web search) to find a recent news/feature article for each, plus a backup, and writes:
   data/stories.json      - the day the page shows
   data/archive/DATE.json - a copy for history
   data/seen.json         - hash map of every article URL already used, so nothing repeats
@@ -39,6 +39,24 @@ TOPICS = {
 AI = T("Artificial Intelligence", "Machines that learn and reason", "#a78bfa", ["AI in science", "AI research results", "robots", "AI mistakes and failures", "AI and games", "AI safety and ethics", "AI in medicine", "self-driving vehicles", "AI hardware", "AI and education", "AI in art and music", "AI and language"])
 TWISTS = ["Asia", "Africa", "South America", "Oceania", "Europe", "North America", "a university lab", "a small startup", "a surprising failure", "an unexpected application", "a young researcher", "an amateur or citizen scientist"]
 MAX_AGE_DAYS = 30
+
+# ---- "World" tab: socioeconomic news for a broader view. 4 per day, each from a different region. ----
+WORLD = {
+    "economy": T("Economy & Markets", "Growth, prices, money and markets", "#10b981", ["inflation and cost of living", "currencies and central banks", "a country's economic turnaround or crisis", "commodity prices and who they hit", "small business and informal economies", "debt and public finances"]),
+    "work": T("Work & Jobs", "Labor, wages and how people earn a living", "#f59e0b", ["wages and labor shortages", "unions and strikes", "automation and jobs", "gig and informal work", "youth unemployment", "remote work and migration for work"]),
+    "development": T("Global Development", "Poverty, aid and living standards", "#22c55e", ["poverty reduction programs", "cash transfers", "access to electricity or clean water", "foreign aid changes", "microfinance and mobile money", "food security"]),
+    "cities": T("Cities & Housing", "Where and how people live", "#38bdf8", ["housing affordability", "rapid urbanization", "public transport", "informal settlements", "city planning experiments", "rent and homelessness policy"]),
+    "education": T("Education", "Schools, skills and learning", "#a78bfa", ["school access and dropout", "education reform", "universities and student debt", "literacy campaigns", "edtech in classrooms", "teacher shortages"]),
+    "health": T("Public Health & Society", "Health systems and wellbeing", "#f43f5e", ["health system reforms", "aging populations", "access to medicines", "mental health policy", "life expectancy trends", "disease outbreaks and response"]),
+    "demographics": T("Population & Migration", "Births, aging and movement of people", "#f472b6", ["falling birth rates", "aging societies", "migration routes and policy", "refugees and displacement", "diaspora and remittances", "census and population shifts"]),
+    "trade": T("Trade & Supply Chains", "How goods move around the world", "#fb923c", ["tariffs and trade deals", "shipping routes and chokepoints", "critical minerals", "manufacturing moving countries", "food and fertilizer trade", "sanctions and their effects"]),
+    "energy": T("Energy & Climate Policy", "Power, resources and the energy transition", "#84cc16", ["electricity prices", "renewables build-out", "oil and gas producers", "climate adaptation spending", "energy poverty", "carbon pricing"]),
+    "inequality": T("Inequality & Opportunity", "Who gets ahead and who doesn't", "#eab308", ["wealth and income gaps", "social mobility", "gender gaps at work", "rural vs urban divides", "access to banking", "land rights"]),
+    "techsociety": T("Technology & Society", "How tech is changing daily life", "#06b6d4", ["digital payments", "internet access and shutdowns", "platform regulation", "tech and elections", "digital ID systems", "online misinformation"]),
+    "geopolitics": T("Geopolitics & Governance", "Countries, alliances and how they're run", "#94a3b8", ["elections and how they work", "regional alliances and summits", "conflicts and peace talks explained", "corruption and reform", "new laws with big social effects", "diplomacy and international institutions"]),
+}
+REGIONS = ["Sub-Saharan Africa", "Middle East & North Africa", "South Asia", "East Asia", "Southeast Asia", "Latin America", "Europe", "North America", "Central Asia", "Oceania & Pacific"]
+WORLD_OUTLETS = "AP, Reuters, BBC, NPR, The Economist, Financial Times, Bloomberg, Nikkei Asia, Al Jazeera, Rest of World, The Conversation, Devex, Mongabay, Christian Science Monitor, DW, France 24, South China Morning Post, The Hindu, Mail & Guardian, Americas Quarterly, Our World in Data, Pew Research Center"
 
 
 def norm_url(u):
@@ -102,10 +120,12 @@ def call_claude(messages):
             sys.exit(f"Claude API error {e.code}: {body}")
 
 
-def prompt_for(topic, seen_urls, target):
+def prompt_for(topic, seen_urls, target, kind="science", region=None):
     seen = "\n".join(seen_urls[-150:]) or "(none)"
     politics = "\n- Keep it neutral: civics, history or how systems work, not partisan opinion." if topic["name"].startswith("Politics") else ""
     oldest = (datetime.date.fromisoformat(target) - datetime.timedelta(days=MAX_AGE_DAYS)).isoformat()
+    if kind == "world":
+        return world_prompt(topic, seen, target, oldest, region)
     return f"""You are picking articles for a curious reader's daily learning page. Today is {target}.
 
 Topic: {topic['name']} ({topic['desc']}). Search angle: "{random.choice(topic['seeds'])}". Optional twist if it fits naturally: {random.choice(TWISTS)}.
@@ -126,9 +146,31 @@ where ARTICLE = {{"title":"headline as published","outlet":"publication","url":"
 "related":[{{"t":"title","u":"exact URL from the search results","k":"wiki or sci"}}]}}"""
 
 
-def find_articles(topic, seen_urls, target):
+def world_prompt(topic, seen, target, oldest, region):
+    return f"""You are picking news for a reader who wants a broader view of the world. Today is {target}.
+
+Topic: {topic['name']} ({topic['desc']}). Angle: "{random.choice(topic['seeds'])}". Region: {region}.
+
+Find TWO different articles (a main one and a backup) about this topic in {region}:
+- RECENT ONLY: both must be published on or after {oldest} (within the last {MAX_AGE_DAYS} days). Search for recent news and ignore any result whose date is older or unknown.
+- Prefer stories about how people actually live and how economies and societies are changing, not just the biggest headline of the week.
+- Use straight news reporting, explainers or data journalism, not opinion columns or editorials. Prefer outlets such as: {WORLD_OUTLETS}; local reputable outlets from the region are welcome.
+- For each, take the FIRST search result that fits. Skip Wikipedia, academic papers, press releases, partisan or advocacy sites, and these already-used URLs:
+{seen}
+- Be neutral and even-handed: where a story involves a political or policy debate, the summary should say what the different sides argue, without taking a side.
+- For each article, pick 3-4 "related" links from the OTHER search results: at least 1 Wikipedia article and at least 1 data or reference source (World Bank, IMF, OECD, UN agencies, Our World in Data, Pew, a national statistics office, a university or think-tank explainer).
+- Write summaries, facts and questions in your own words, based only on what the search results say. Never copy sentences. Facts should include concrete numbers where the sources give them.
+
+Finish with ONLY this JSON (nothing after it):
+{{"main": ARTICLE, "alt": ARTICLE}}
+where ARTICLE = {{"title":"headline as published","outlet":"publication","url":"exact URL from the search results","published":"YYYY-MM-DD","year":2026,
+"summary":"3-4 plain-language sentences","facts":["4 short facts, with numbers where possible"],"questions":["3 open-ended discussion questions"],
+"related":[{{"t":"title","u":"exact URL from the search results","k":"wiki or ref"}}]}}"""
+
+
+def find_articles(topic, seen_urls, target, kind="science", region=None):
     today = datetime.date.fromisoformat(target)
-    messages = [{"role": "user", "content": prompt_for(topic, seen_urls, target)}]
+    messages = [{"role": "user", "content": prompt_for(topic, seen_urls, target, kind, region)}]
     content = []
     for _ in range(5):
         resp = call_claude(messages)
@@ -161,7 +203,7 @@ def find_articles(topic, seen_urls, target):
             print(f"   rejected (date {pub}): {a.get('title')}")
             return None
         strs = lambda x, n: [s for s in (x or []) if isinstance(s, str) and s.strip()][:n]
-        related = [{"t": str(r["t"]), "u": str(r["u"]), "k": "wiki" if "wikipedia.org" in str(r["u"]) else "sci"}
+        related = [{"t": str(r["t"]), "u": str(r["u"]), "k": "wiki" if "wikipedia.org" in str(r["u"]) else ("ref" if kind == "world" else "sci")}
                    for r in (a.get("related") or []) if isinstance(r, dict) and r.get("t") and norm_url(r.get("u")) in found][:4]
         return {"title": str(a["title"]), "outlet": str(a.get("outlet", "")), "url": str(a["url"]), "year": pub.year, "published": pub.isoformat(),
                 "summary": str(a["summary"]), "facts": strs(a.get("facts"), 5), "questions": strs(a.get("questions"), 4), "related": related}
@@ -216,15 +258,33 @@ def main():
         print(f"No views: carrying the unviewed stories from {carried['carried_from']} over to {target}.")
         return
     pool = [k for k in TOPICS if k not in prev_ids]
-    ids = random.sample(pool if len(pool) >= 3 else list(TOPICS), 3) + ["ai"]
+    sci_ids = random.sample(pool if len(pool) >= 3 else list(TOPICS), 3) + ["ai"]
+    prev_world = {t["id"] for t in prev_day.get("world", [])}
+    wpool = [k for k in WORLD if k not in prev_world]
+    world_ids = random.sample(wpool if len(wpool) >= 4 else list(WORLD), 4)
+    regions = random.sample(REGIONS, 4)
 
-    topics_out = []
-    for tid in ids:
-        topic = AI if tid == "ai" else TOPICS[tid]
+    print("== Science & Tech")
+    topics_out = build_section([(tid, AI if tid == "ai" else TOPICS[tid], None) for tid in sci_ids], "science", seen, target)
+    print("== World")
+    world_out = build_section([(wid, WORLD[wid], reg) for wid, reg in zip(world_ids, regions)], "world", seen, target)
+
+    if not topics_out and not world_out:
+        sys.exit("No stories found.")
+    day = {"date": target, "topics": topics_out, "world": world_out}
+    (DATA / "stories.json").write_text(json.dumps(day, indent=1))
+    (DATA / "archive" / f"{target}.json").write_text(json.dumps(day, indent=1))
+    (DATA / "seen.json").write_text(json.dumps(seen, indent=1))
+
+
+def build_section(items, kind, seen, target):
+    """items = [(id, topic, region or None)]. Finds a main + backup article for each; updates `seen` in place."""
+    out = []
+    for tid, topic, region in items:
         seen_urls = [v["u"] for v in seen.values()]
         main_a, alt_a = None, None
         for _ in range(3):                       # retry if nothing recent and valid came back
-            main_a, alt_a = find_articles(topic, seen_urls, target)
+            main_a, alt_a = find_articles(topic, seen_urls, target, kind, region)
             if main_a:
                 break
         if not main_a:
@@ -232,17 +292,12 @@ def main():
         for a in (main_a, alt_a):
             if a:
                 seen[url_key(a["url"])] = {"t": a["title"], "u": a["url"], "c": tid, "d": target}
-        topics_out.append({"id": tid, "name": topic["name"], "desc": topic["desc"], "color": topic["color"],
-                           "article": main_a, "alt": alt_a})
-        print(f"{tid}: {main_a['title']} ({main_a['outlet']})")
-
-    if not topics_out:
-        sys.exit("No stories found.")
-    day = {"date": target, "topics": topics_out}
-    (DATA / "stories.json").write_text(json.dumps(day, indent=1))
-    (DATA / "archive" / f"{target}.json").write_text(json.dumps(day, indent=1))
-    (DATA / "seen.json").write_text(json.dumps(seen, indent=1))
-
+        entry = {"id": tid, "name": topic["name"], "desc": topic["desc"], "color": topic["color"], "article": main_a, "alt": alt_a}
+        if region:
+            entry["region"] = region
+        out.append(entry)
+        print(f"{tid}{' / ' + region if region else ''}: {main_a['title']} ({main_a['outlet']})")
+    return out
 
 if __name__ == "__main__":
     main()
