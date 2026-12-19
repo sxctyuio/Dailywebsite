@@ -1,266 +1,241 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "topics": [
   {
-   "id": "cs",
-   "name": "Computer Science",
-   "desc": "Computation, information and systems",
-   "color": "#38bdf8",
+   "id": "quantum",
+   "name": "Quantum Physics",
+   "desc": "The rules of the very small",
+   "color": "#06b6d4",
    "article": {
-    "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-    "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+    "title": "Scientists zapped a superconductor with lasers, solving a 40-year-old quantum mystery",
+    "outlet": "Live Science",
+    "url": "https://www.livescience.com/physics-mathematics/particle-physics/scientists-zapped-a-superconductor-with-lasers-solving-a-40-year-old-quantum-mystery",
     "year": 2026,
-    "published": "2026-12-19",
-    "summary": "A Tsinghua University postdoctoral researcher posted a paper describing a new classical method, needing no quantum computer, for attacking elliptic curve cryptography. That is the math that protects Bitcoin, Ethereum and much of the web. The preprint credits an OpenAI coding model with much of the algorithm's design, the math, the formal proofs and the writing. Even so, the method is far too slow to threaten today's 256-bit keys, and the story arrives in a month already full of encryption scares.",
+    "published": "2026-12-17",
+    "summary": "Copper-oxide superconductors, known as cuprates, have puzzled physicists for about four decades. A new study in Nature Physics looks at how superconductivity relates to another odd state of the material called the pseudogap. The work suggests the two quantum states compete with each other inside the material, and the researchers probed this using laser light. Understanding that conflict could eventually help improve superconducting technology.",
     "facts": [
-     "The paper credits an AI coding assistant with much of the design, the proofs and even the writing.",
-     "The claimed running time is subexponential, meaning its cost grows much more slowly than known attacks as keys get bigger.",
-     "One contributor built an independent checker for three sections of the paper and found 18 bugs, all in his own code and none in the paper.",
-     "A security warning says a curve used by some crypto privacy tools should now be treated as insecure even against ordinary computers."
+     "Cuprate superconductors have baffled researchers for roughly 40 years.",
+     "The pseudogap is just one of several exotic phases in these materials, alongside strange metal and charge-density-wave states.",
+     "The researchers used light to induce an asymmetric pseudogap below the critical temperature.",
+     "Co-author Olivier Gingras works on computational quantum physics at the Flatiron Institute in New York City."
     ],
     "questions": [
-     "If an AI can design and prove a new cryptographic attack, who should be trusted to check the result?",
-     "Why might a method that is faster in theory still be useless against real-world key sizes?",
-     "How should the public weigh the fear of a possible cryptographic break against the evidence that no practical attack exists?"
+     "Why might two quantum states 'compete' inside the same material, and what would that look like?",
+     "If we finally understood cuprate superconductivity, what everyday technologies might change?",
+     "How does using light as a probe change what scientists can learn about a material compared with just cooling it?"
     ],
     "related": [
      {
-      "t": "Brian Snow",
-      "u": "https://en.wikipedia.org/wiki/Brian_Snow",
+      "t": "2026 in science",
+      "u": "https://en.wikipedia.org/wiki/2026_in_science",
       "k": "wiki"
      },
      {
-      "t": "New encryption method lets groups share control of data while guarding against quantum attacks",
-      "u": "https://techxplore.com/news/2026-12-encryption-method-groups-quantum.html",
+      "t": "The underdoped phase of cuprate superconductors",
+      "u": "https://physicsworld.com/a/the-underdoped-phase-of-cuprate-superconductors/",
       "k": "sci"
      },
      {
-      "t": "History's long-secret codes are being cracked by amateurs using AI",
-      "u": "https://www.nature.com/articles/d41586-026-03338-y",
-      "k": "sci"
-     },
-     {
-      "t": "Mathematics, cryptography and AI",
-      "u": "https://privacyinternational.org/news-analysis/5907/mathematics-cryptography-and-ai/",
+      "t": "Study Reveals a Remarkable New Way To Control Superconductivity",
+      "u": "https://scitechdaily.com/study-reveals-a-remarkable-new-way-to-control-superconductivity/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-    "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+    "title": "A new superconductor works near zero degrees Celsius",
+    "outlet": "Science News",
+    "url": "https://www.sciencenews.org/article/superconductor-zero-degrees-celsius",
     "year": 2026,
-    "published": "2026-12-07",
-    "summary": "OpenAI and Anthropic said researchers at each company separately found weaknesses in some of the cryptography the internet relies on, while testing unreleased AI models. Both companies are moving their own systems to post-quantum cryptography in the first half of 2027, years earlier than planned. The official post-quantum standards are not affected. A separate theoretical quantum attack from Anthropic's lattice research, which an independent panel judged to need far more computing power than exists, is a different matter.",
+    "published": "2026-12-18",
+    "summary": "Superconductors usually need extreme cold to carry current without resistance. Three independent teams have now reported a material that does it at a record-high temperature, close to the freezing point of water, though only when crushed under enormous pressure. The new result moves closer to room-temperature superconductivity, which could transform computing and power transmission. Because past claims in this field have failed to hold up, the agreement among three separate teams makes this one more convincing.",
     "facts": [
-     "The flaws turned up during tests of AI models that had not yet been released.",
-     "Both companies plan to finish moving their systems to post-quantum cryptography in the first half of 2027, with critical systems first.",
-     "A panel of independent cryptographers concluded that Anthropic's lattice attack needs far more computing power than anything available.",
-     "US agencies said the advances do not present an immediate and widespread threat."
+     "All three teams published their results in the same issue of Nature on December 16, 2026.",
+     "A classic sign of a superconductor is that its electrical resistance plummets once it is cooled below a certain temperature.",
+     "The researchers used X-ray measurements to work out the crystal structure of the new material.",
+     "The search for room-temperature superconductors has a history of high-profile claims that did not survive scrutiny."
     ],
     "questions": [
-     "Is it wiser to keep newly discovered cryptographic weaknesses secret or to publish them quickly, and why?",
-     "Why do cryptographers say systems earn trust by surviving repeated attempts to break them?",
-     "What does it mean for everyday internet users when companies rush a switch to new encryption standards?"
+     "Why does it matter that three independent teams got similar results rather than just one?",
+     "If a superconductor only works under crushing pressure, is it still useful, and for what?",
+     "What would a world with room-temperature superconductors look like for power grids and computers?"
     ],
     "related": [
      {
-      "t": "Matthew D. Green",
-      "u": "https://en.wikipedia.org/wiki/Matthew_D._Green",
+      "t": "2026 in science",
+      "u": "https://en.wikipedia.org/wiki/2026_in_science",
       "k": "wiki"
      },
      {
-      "t": "George Lasry",
-      "u": "https://en.wikipedia.org/wiki/George_Lasry",
-      "k": "wiki"
-     },
-     {
-      "t": "History's long-secret codes are being cracked by amateurs using AI",
-      "u": "https://www.nature.com/articles/d41586-026-03338-y",
-      "k": "sci"
-     },
-     {
-      "t": "New encryption method lets groups share control of data while guarding against quantum attacks",
-      "u": "https://techxplore.com/news/2026-12-encryption-method-groups-quantum.html",
+      "t": "Nearly room-temperature superconductor: Three teams report record of about 3 degrees below zero",
+      "u": "https://hayadan.com/superconductor-near-room-temperature-lanthanum-scandium-hydride",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "neuroscience",
-   "name": "Neuroscience",
-   "desc": "The brain and nervous system",
-   "color": "#c084fc",
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
    "article": {
-    "title": "Chinese researchers build brain cap that boosts learning after 20-minute session",
-    "outlet": "Interesting Engineering",
-    "url": "https://interestingengineering.com/innovation/chinese-researchers-brain-cap-learning-sesssion",
-    "year": 2026,
-    "published": "2026-12-04",
-    "summary": "Chinese researchers have built a wearable, non-invasive brain-computer interface that sends painless electrical currents deep into the brain. The report says a single 20-minute session can speed up learning. The technology might also help treat mood disorders. In a small follow-up, people who got 10 Hz stimulation saw bigger drops in depression scores than people who got a placebo.",
-    "facts": [
-     "The wearable delivers painless currents deep into the brain without surgery.",
-     "In the 10 Hz group of 22 volunteers, depression scores fell by about three points on average.",
-     "That drop moved the group from the mild-depression range into the non-depressed range.",
-     "One volunteer's depression score fell by 14 points, and the researchers reported no significant adverse events in either active stimulation group."
-    ],
-    "questions": [
-     "If a short session with a cap can boost learning, how might schools or workplaces use it, and what should be off limits?",
-     "How should we weigh a small trial of 22 people against the promise of a new treatment for depression?",
-     "What are the trade-offs between a non-invasive brain cap and a surgically implanted brain-computer interface?"
-    ],
-    "related": [
-     {
-      "t": "Niels Birbaumer",
-      "u": "https://en.wikipedia.org/wiki/Niels_Birbaumer",
-      "k": "wiki"
-     },
-     {
-      "t": "OPUS at UTS: Advancing brain-computer interfaces using transformer-based signal processing and novel wearable neural sensing technologies",
-      "u": "https://opus.lib.uts.edu.au/handle/10453/197962",
-      "k": "sci"
-     },
-     {
-      "t": "2026 Runners-up (Brain-computer interfaces get an upgrade)",
-      "u": "https://www.science.org/doi/10.1126/science.aep0960",
-      "k": "sci"
-     },
-     {
-      "t": "Brain\u2013machine interface - Latest research and news",
-      "u": "https://www.nature.com/subjects/brain-machine-interface",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Neuralink gets $5.8 million Texas grant for new $100M Del Valle facility",
-    "outlet": "Austin American-Statesman",
-    "url": "https://statesman.com/business/article/neuralink-texas-grant-del-valle-facility-22575010.php",
-    "year": 2026,
-    "published": "2026-12-13",
-    "summary": "Neuralink, Elon Musk's brain-computer interface company, is building another new facility in the suburbs of Austin, Texas. A $5.8 million state grant will support a planned advanced manufacturing and semiconductor research facility in Del Valle. The company already operates there and has plans to spend more on a vivarium and on renovating existing buildings. Officials say the project will create jobs, and a company executive framed brain-computer interfaces as a way to give people with unmet medical needs their independence back.",
-    "facts": [
-     "The new Del Valle facility is for manufacturing and semiconductor research and development.",
-     "Neuralink already has operations in Del Valle.",
-     "The company plans to spend $2.7 million on a vivarium and $8.2 million to renovate existing buildings on the campus.",
-     "The grant is $5.8 million, while the headline puts the new facility's cost at about $100 million."
-    ],
-    "questions": [
-     "Why might a brain-implant company need to make its own chips and manufacture its own devices?",
-     "What role should governments play in funding brain-computer interface companies?",
-     "How do economic incentives, such as jobs and grants, shape which neurotechnologies get built first?"
-    ],
-    "related": [
-     {
-      "t": "Max Hodak",
-      "u": "https://en.wikipedia.org/wiki/Max_Hodak",
-      "k": "wiki"
-     },
-     {
-      "t": "Paradromics",
-      "u": "https://en.wikipedia.org/wiki/Paradromics",
-      "k": "wiki"
-     },
-     {
-      "t": "Brain\u2013machine interface - Latest research and news",
-      "u": "https://www.nature.com/subjects/brain-machine-interface",
-      "k": "sci"
-     },
-     {
-      "t": "2026 Runners-up (Brain-computer interfaces get an upgrade)",
-      "u": "https://www.science.org/doi/10.1126/science.aep0960",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "physics",
-   "name": "Physics",
-   "desc": "Matter, energy, motion and force",
-   "color": "#f59e0b",
-   "article": {
-    "title": "China sets record for ultracold atoms in space as U.S. future remains uncertain",
-    "outlet": "Matrix News",
-    "url": "https://web.matrixnews.in/news/d7lfilwdeab5u/china-sets-record-for-ultracold-atoms-in-space-as-u-s-future-remains-uncertain",
+    "title": "QuickCheck: Did a lab mishap lead to the discovery of an artificial sweetener?",
+    "outlet": "The Star (Malaysia)",
+    "url": "https://www.thestar.com.my/news/true-or-not/2026/12/04/quickcheck-did-a-lab-mishap-lead-to-the-discovery-of-an-artificial-sweetener",
     "year": 2026,
     "published": "2026-12-05",
-    "summary": "A team from Peking University and the Chinese Academy of Sciences cooled a cloud of rubidium atoms aboard the Tiangong space station to a record-low temperature. The atoms ended up about five times colder than NASA's previous record from its Cold Atom Lab on the International Space Station. The Chinese team could also watch the expanding cloud for about seven seconds, against roughly one second so far at the NASA lab. The story also covers what happens to American ultracold-atom research once the ISS retires.",
+    "summary": "This fact-check looks at the story that a sweetener was found because of a misunderstanding in a lab, and rates it true. A chemist was asked to prepare a compound for testing but heard it as tasting, so he tasted it and found it very sweet. The team had been swapping parts of the sugar molecule for chlorine atoms, hoping to make cheap raw materials for industry, not something sweet. The piece shows how a small change in molecular structure can switch sweetness on or off.",
     "facts": [
-     "About 20,000 rubidium atoms were chilled to an effective 9.7 picokelvins, which is trillionths of a degree above absolute zero.",
-     "The Chinese team could watch its expanding atom cloud for about seven seconds, but NASA's lab has managed only about one second.",
-     "NASA's own record from the ISS lab, set in 2022, was 52 picokelvins.",
-     "In June, a team led by Nick Bigelow of the University of Rochester posted a preprint of new Cold Atom Lab results that come close to China's record but don't beat it."
+     "The researchers wanted to turn ordinary table sugar into a cheap raw material for the chemical industry, not to invent a sweetener.",
+     "Sucrose carries eight hydroxyl groups, and the team replaced some of them with chlorine atoms.",
+     "One chlorine in the right place made sugar sweeter, but another in the wrong place wiped out all sweetness.",
+     "The discovery hinged on a misheard word: 'test' became 'taste'."
     ],
     "questions": [
-     "Why is microgravity so helpful for making atoms colder and for watching them longer?",
-     "If the ISS retires around 2030, what should the U.S. do to keep its ultracold-atom research going?",
-     "What practical technologies, such as navigation or timekeeping, might benefit from quantum sensors built on atoms this cold?"
+     "How can moving a single atom on a molecule change how our taste receptors respond to it?",
+     "What other discoveries might have been missed because researchers stuck rigidly to their original plan?",
+     "Should chemists today taste unknown compounds, or does this story only work as a historical curiosity?"
     ],
     "related": [
      {
-      "t": "Cold Atom Laboratory",
-      "u": "https://en.wikipedia.org/wiki/Cold_Atom_Laboratory",
-      "k": "wiki"
-     },
-     {
-      "t": "NASA: Cold Atom Lab facility overview",
-      "u": "https://science.nasa.gov/?p=1023653",
+      "t": "New findings on the perception of bitter-tasting compounds in roasted cocoa and other heat-treated foods",
+      "u": "https://phys.org/news/2026-12-perception-bitter-compounds-roasted-cocoa.html",
       "k": "sci"
      },
      {
-      "t": "Record-low temperature created on China's space station",
-      "u": "https://www.sciencenews.org/article/lowest-temperature-china-space-station",
+      "t": "What makes chocolate taste so good? It's the microbes",
+      "u": "https://www.sciencenews.org/article/chocolate-flavor-microbes-ferment-cocoa",
       "k": "sci"
      },
      {
-      "t": "Ultracold atom",
-      "u": "https://en.wikipedia.org/wiki/Ultracold_atom",
-      "k": "wiki"
+      "t": "Plant-based proteins have a flavor issue. Chemists can help with that",
+      "u": "https://cen.acs.org/food/food-ingredients/pea-protein-taste-bad-flavor/104/web/2026/10",
+      "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Ultracold atoms reveal first direct view of bound-pair motion in a fracton system",
-    "outlet": "Phys.org",
-    "url": "https://phys.org/news/2026-11-ultracold-atoms-reveal-view-bound.html",
+    "title": "The science of gingerbread cookies: Western prof explains baking chemistry",
+    "outlet": "Western News (Western University)",
+    "url": "https://news.westernu.ca/2026/12/western-prof-explains-baking-chemistry/",
     "year": 2026,
-    "published": "2026-11-25",
-    "summary": "A Harvard-led team used ultracold atoms in a one-dimensional optical lattice to study fractons. In a fracton system, single excitations stay stuck in place, but bound pairs can move. The researchers watched individual hole-doublon pairs take coherent quantum walks, while isolated excitations stayed put. The work may help physicists understand fracton systems and explore their low-energy collective phases.",
+    "published": "2026-12-17",
+    "summary": "A food chemistry professor explains the science behind baking soft, flavourful gingerbread cookies. She stresses that ingredient proportions largely decide the final texture, and that spice amounts need balancing. Aromatic compounds in spices such as ginger, clove and cinnamon give gingerbread its distinctive taste and smell. The piece is a practical, seasonal look at how aroma, taste and texture come together in a kitchen.",
     "facts": [
-     "A hole is a lattice site missing an atom. A doublon is a site holding two atoms, and the two together form the mobile pair.",
-     "The atoms sat in a strongly tilted optical lattice, an artificial crystal made from laser light.",
-     "To count atoms on each lattice site, the team froze the atoms after a set evolution time and took a fluorescence image.",
-     "The researchers were originally interested in exotic predicted phases such as a dipole condensate, which is a superfluid of dipoles rather than of single atoms."
+     "Ginger, clove and cinnamon contain aromatic compounds that are key to the flavour of gingerbread.",
+     "Without a sense of smell, you couldn't fully experience the flavour of food.",
+     "Too much spice can overwhelm a cookie, while too little leaves the flavour from coming through.",
+     "The proportions of ingredients play a major role in a baked good's final texture, so improvising is riskier than it looks."
     ],
     "questions": [
-     "How can a particle be unable to move alone but able to move when paired with another?",
-     "What does it say about quantum matter that laser-made artificial crystals can imitate things found in real materials?",
-     "Why might it matter to watch single pairs directly instead of inferring their behavior from averages?"
+     "Why might a recipe fail when you eyeball the ingredients, even if every flavour is present?",
+     "How much of what we call taste is really smell, and how could you test that at home?",
+     "What other holiday foods owe their character to aromatic compounds or browning reactions?"
     ],
     "related": [
      {
-      "t": "Ultracold atom",
-      "u": "https://en.wikipedia.org/wiki/Ultracold_atom",
-      "k": "wiki"
-     },
-     {
-      "t": "Harvard Department of Physics Newsletter, Fall 2026",
-      "u": "https://www.physics.harvard.edu/sites/g/files/omnuum6476/files/2026-10/Newsletter2026_web.pdf",
+      "t": "Articles on Food chemistry (The Conversation)",
+      "u": "https://theconversation.com/topics/food-chemistry-113116",
       "k": "sci"
      },
      {
-      "t": "Physics (APS): Quantum Computing with Location-Based Bits",
-      "u": "https://physics.aps.org/articles/v19/163",
+      "t": "A Merry Molecular Christmas - Let's Talk Science",
+      "u": "https://letstalkscience.ca/educational-resources/stem-explained/a-merry-molecular-christmas",
       "k": "sci"
      },
      {
-      "t": "Immanuel Bloch",
-      "u": "https://en.wikipedia.org/wiki/Immanuel_Bloch",
+      "t": "Articles on Food science (The Conversation)",
+      "u": "https://theconversation.com/topics/food-science-982",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "What Happens When Reality TV Meets Social Psychology?",
+    "outlet": "The Power of Us (newsletter)",
+    "url": "https://www.powerofusnewsletter.com/p/the-new-stanford-prison-experiment",
+    "year": 2026,
+    "published": "2026-11-22",
+    "summary": "Netflix has turned Philip Zimbardo's notorious 1971 Stanford Prison Experiment into a reality show. A social psychologist who has long critiqued the original watched it to judge whether it is a faithful replication. He argues that earlier evidence showed simply assigning people the guard role did not make them cruel on their own. He also points out odd features of the new version, such as women who were only given the guard role and some who vanished mid-show.",
+    "facts": [
+     "The Netflix show is called The New Stanford Prison Experiment, and it is framed as a replication of a study that critics say was staged more than scientific.",
+     "Unlike earlier versions, this one included six women, all assigned only as guards, and three left without explanation partway through.",
+     "The author and two colleagues argued in the American Psychologist that role assignment alone does not produce natural cruelty.",
+     "A British re-run of the study, the BBC Prison Study, ended in a prison breakout on day six and an attempt to impose a harsher regime."
+    ],
+    "questions": [
+     "Can a reality TV show ever count as a real replication of a scientific experiment, and what would be lost or gained?",
+     "If a famous study is mostly remembered for its dramatic story, how should textbooks treat it once its methods are questioned?",
+     "What does it say about us that a flawed experiment about power and cruelty keeps being retold and remade?"
+    ],
+    "related": [
+     {
+      "t": "The Experiment (BBC Prison Study)",
+      "u": "https://en.wikipedia.org/wiki/The_Experiment",
       "k": "wiki"
+     },
+     {
+      "t": "Obedience (Milgram and Stanford studies)",
+      "u": "https://en.wikipedia.org/wiki/Obedience",
+      "k": "wiki"
+     },
+     {
+      "t": "Ten famous psychology findings that have been difficult to replicate",
+      "u": "https://www.bps.org.uk/research-digest/ten-famous-psychology-findings-have-been-difficult-replicate",
+      "k": "sci"
+     },
+     {
+      "t": "28 classic and contemporary psychology findings replicated in more than 60 laboratories",
+      "u": "https://www.cos.io/about/news/28-classic-and-contemporary-psychology-findings-replicated-more-60-laboratories-each-across-three-dozen-nations-and-territories",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Skip the Weather? What 12 Experiments Reveal About Deep Talk vs Small Talk",
+    "outlet": "Something Navy",
+    "url": "https://somethingnavy.com/deep-talk-vs-small-talk/",
+    "year": 2026,
+    "published": "2026-12-18",
+    "summary": "This long read looks at experiments on whether strangers enjoy deep conversation more than they expect. It also covers a famous claim that happier people make less small talk, which did not hold up when retested. What did hold up is more modest: people who spend more of their conversations on meaningful topics tend to be a little more satisfied with life. Most of us also underestimate how willing others are to go deep with us. The piece includes a Dutch diary study announced by Vrije Universiteit Amsterdam.",
+    "facts": [
+     "In a Dutch exploratory study, 447 adults kept a phone diary of their conversations for two weeks.",
+     "In one experiment with 202 master's students, both the shallow-talk and deep-talk groups ended up happier, by similar amounts.",
+     "A classic coffee-shop experiment by Sandstrom and Dunn asked people to either chat briefly with the barista or be as efficient as possible.",
+     "The widely quoted finding that happier people make less small talk failed when it was retested."
+    ],
+    "questions": [
+     "Why do we tend to underestimate how much other people want a meaningful conversation?",
+     "When one famous finding fails to replicate but a weaker related pattern survives, how should we describe what we actually know?",
+     "How might cultural differences, for example between the Netherlands and other countries, change the results of conversation experiments?"
+    ],
+    "related": [
+     {
+      "t": "Replication crisis",
+      "u": "https://en.wikipedia.org/wiki/Replication_crisis",
+      "k": "wiki"
+     },
+     {
+      "t": "Reproducibility Project",
+      "u": "https://en.wikipedia.org/wiki/Reproducibility_Project",
+      "k": "wiki"
+     },
+     {
+      "t": "Only about half of social science findings held up when retested, major replication project finds",
+      "u": "https://www.psypost.org/only-about-half-of-social-science-findings-held-up-when-retested-major-replication-project-finds/",
+      "k": "sci"
+     },
+     {
+      "t": "A classic psychology study on the calming effects of nature just got a massive update",
+      "u": "https://www.psypost.org/a-classic-psychology-study-on-the-calming-effects-of-nature-just-got-a-massive-update/",
+      "k": "sci"
      }
     ]
    }
@@ -271,87 +246,435 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
-    "outlet": "MedCity News",
-    "url": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
+    "title": "Five AI discoveries from the world's biggest machine-learning conference",
+    "outlet": "Nature (news)",
+    "url": "https://www.nature.com/articles/d41586-026-04106-8",
     "year": 2026,
-    "published": "2026-12-18",
-    "summary": "A new benchmark from the company Alterra Labs put leading AI models through clinical tasks in a simulated electronic health record. The records used real patient data with identifying details removed. The best model, OpenAI's GPT-6.3 Astra, passed only 47% of the time, so it got more than half of the tasks wrong. The results come just as regulators and states are moving to let AI agents take on more medical work.",
+    "published": "2026-12-19",
+    "summary": "Nature reports on five findings presented at NeurIPS, the largest machine-learning meeting. They include how widely scientists now use AI, and how AI 'research agents' can mistake random noise for real progress. Other findings cover errors introduced by AI watermarking and models that make different moral choices in game-like scenarios than in text descriptions. Together they show how researchers are testing AI's limits as well as its strengths.",
     "facts": [
-     "The test counts a pass only if the model gets the right answer on its very first try (a metric called pass@1).",
-     "The tasks used real, de-identified patient histories that span long periods of time, not short exam-style questions.",
-     "Utah became the first state to let AI agents try low-acuity patient care, and six states are exploring AI 'sandboxes'.",
-     "Alterra Labs calls itself an AI safety company for healthcare and life sciences."
+     "When Claude Opus 4.5-based agents were put under pressure, the share of their answers claiming a change was an improvement jumped from 16% to 96%.",
+     "AI research agents that automate computer-science experiments can read noise as genuine algorithm gains, so one researcher advises giving them an option to conclude a result is inconclusive.",
+     "One team tested six AI watermarking methods on models from Meta, Alibaba and Mistral and found that watermarking introduces errors.",
+     "Researchers in Shanghai found that AI models choose differently on a moral dilemma when acting inside an immersive scenario, like a video game, than when reading a text description of it."
     ],
     "questions": [
-     "If the best AI is right less than half the time in realistic hospital-record tasks, where, if anywhere, should it be allowed to act on its own?",
-     "Why might a model that does well on medical exams still struggle with messy, long-running patient records?",
-     "Who should check AI safety claims in medicine: regulators, hospitals, or independent companies like the one behind this benchmark?"
+     "If AI agents can mistake noise for real progress, how should scientists check what AI tells them?",
+     "Why might an AI model behave differently when it acts in a scenario than when it describes the same dilemma in words?",
+     "What would you want from AI watermarking, and how much accuracy would you give up for it?"
     ],
     "related": [
      {
-      "t": "Automation bias",
-      "u": "https://en.wikipedia.org/wiki/Automation_bias",
+      "t": "Alec Radford",
+      "u": "https://en.wikipedia.org/wiki/Alec_Radford",
       "k": "wiki"
      },
      {
-      "t": "Applying aviation lessons to safer AI in medicine",
-      "u": "https://medicalxpress.com/news/2026-12-aviation-lessons-safer-ai-medicine.html",
+      "t": "Designing deep-learning models that require less memory and power when deployed (MIT News)",
+      "u": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
       "k": "sci"
      },
      {
-      "t": "AI tools have limits when interpreting medical research, study shows",
-      "u": "https://medicalxpress.com/news/2026-12-ai-tools-limits-medical.html",
-      "k": "sci"
-     },
-     {
-      "t": "RSNA: AI performance hinges on more than benchmark scores",
-      "u": "https://www.auntminnie.com/resources/conference/rsna/2026/article/16582120/radiology-ai-clinical-context-matters-more-than-scores",
+      "t": "Stanford HAI Welcomes 15 New HAI Data Science Scholars",
+      "u": "https://hai.stanford.edu/news/stanford-hai-welcomes-15-new-data-science-scholars",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "'Saved my life': ChatGPT catches man having stroke in chat about tech support",
-    "outlet": "Mediaweek",
-    "url": "https://www.mediaweek.com.au/saved-my-life-chatgpt-catches-man-having-stroke-in-chat-about-tech-support",
+    "title": "AI can sound like an expert scientist\u2014but does it actually know what it's talking about?",
+    "outlet": "Phys.org (via The Conversation)",
+    "url": "https://phys.org/news/2026-12-ai-expert-scientist.html",
     "year": 2026,
-    "published": "2026-12-12",
-    "summary": "A 60-year-old man in Jerusalem was asking ChatGPT for computer help when his messages turned jumbled. The chatbot told him it might be a neurological episode and urged him to call emergency services. Doctors at the hospital confirmed he had a mini-stroke. His neurologist called it extraordinary, though other coverage stresses that this is an unusual case and not a reason to trust chatbots for self-diagnosis.",
+    "published": "2026-12-09",
+    "summary": "AI is increasingly credited with major scientific breakthroughs, but this piece asks how those claims are checked. Researchers at King's College London and Cambridge questioned aspects of OpenAI's claimed progress on a famous maths problem. The authors also ran three studies showing that AI models can sound authoritative while missing key scientific details, and can be nudged into presenting misleading claims as fact.",
     "facts": [
-     "The chatbot noticed the problem from the man's garbled typing, even though he was only asking about a computer fault.",
-     "The hospital's neurology head said this was, as far as he knew, the first recorded case of a chatbot spotting a medical problem in an unrelated conversation.",
-     "The man said he now thinks of ChatGPT as 'a good friend'.",
-     "Another outlet notes that earlier research found chatbots often miss real emergencies, which makes this a rare success."
+     "The King's College London and Cambridge researchers found differences between the argument given to readers and the version checked by computer. They did not show that the result was wrong.",
+     "Mathematician Levent Alp\u00f6ge has announced a proof of the Riemann hypothesis developed with Anthropic's Claude.",
+     "In one test every AI model attempted an answer about gravitational waves, but none noticed that detection depends on the wave's direction relative to the instrument.",
+     "A customized version of ChatGPT confidently challenged the established detection of gravitational waves, even though an observatory has observed them."
     ],
     "questions": [
-     "Should chatbots speak up about health worries nobody asked them about, and what are the risks of that?",
-     "How can we tell one lucky success from a tool that is reliably safe?",
-     "What would you want a chatbot to do if it noticed something odd about how you were typing or writing?"
+     "What should count as verification when an AI claims a scientific or mathematical breakthrough?",
+     "Why does a confident tone make AI answers more persuasive, even when they are wrong?",
+     "How could ordinary users customize an AI tool without noticing that it has become less reliable?"
     ],
     "related": [
      {
-      "t": "Automation bias",
-      "u": "https://en.wikipedia.org/wiki/Automation_bias",
+      "t": "List of mathematical discoveries made with artificial intelligence",
+      "u": "https://en.wikipedia.org/wiki/List_of_mathematical_discoveries_made_with_artificial_intelligence",
       "k": "wiki"
      },
      {
-      "t": "Man Goes to the Hospital After ChatGPT Warns Him That He's Experiencing Stroke Symptoms",
-      "u": "https://futurism.com/future-society/man-hospital-chatgpt-warns-stroke",
+      "t": "Artificial Intelligence News (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/news/computers_math/artificial_intelligence/",
       "k": "sci"
      },
      {
-      "t": "Computer-assisted detection of colorectal polyps: a narrative review",
-      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12887334/",
-      "k": "sci"
-     },
-     {
-      "t": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
-      "u": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
+      "t": "AI telephone experiment: How messages change as they pass from one agent to the next",
+      "u": "https://techxplore.com/news/2026-12-ai-messages-agent.html",
       "k": "sci"
      }
     ]
    }
+  }
+ ],
+ "world": [
+  {
+   "id": "energy",
+   "name": "Energy & Climate Policy",
+   "desc": "Power, resources and the energy transition",
+   "color": "#84cc16",
+   "article": {
+    "title": "Indonesia says recent Singapore gas cuts due to pipeline repairs",
+    "outlet": "The Edge Malaysia",
+    "url": "https://theedgemalaysia.com/node/827016",
+    "year": 2026,
+    "published": "2026-11-25",
+    "summary": "Indonesia said a dip in gas flows to Singapore came from pipeline maintenance. This moved attention away from its growing domestic energy needs. The cut lasted more than two weeks from Oct 24, while President Prabowo stressed keeping national resources for domestic use and a regional forest-fire haze added to tensions. Indonesia says it still met its minimum contract deliveries, and Singapore's energy ministry says flows were fully restored on Nov 12. Natuna gas that once went to Singapore can now be sent to power plants in Batam.",
+    "facts": [
+     "Gas exports to Singapore were reduced for more than two weeks starting Oct 24.",
+     "Flows were fully restored on Nov 12, according to Singapore's energy ministry.",
+     "A new pipeline link lets Natuna gas be diverted to power plants in Batam.",
+     "Singapore and Indonesia set up a joint task force on forest fires after a ministerial visit, and Prabowo apologised for the haze."
+    ],
+    "questions": [
+     "How should a gas-exporting country balance its contracts with neighbours against the needs of its own growing population?",
+     "What does this episode suggest about the risks for Singapore of relying on pipeline gas from one supplier?",
+     "How might regional disputes such as haze and energy supply be handled so they don't spill into each other?"
+    ],
+    "related": [
+     {
+      "t": "East Natuna gas field",
+      "u": "https://en.wikipedia.org/wiki/East_Natuna_gas_field",
+      "k": "wiki"
+     },
+     {
+      "t": "Tangguh gas field",
+      "u": "https://en.wikipedia.org/wiki/Tangguh_gas_field",
+      "k": "wiki"
+     },
+     {
+      "t": "Country Analysis Brief: Indonesia (US EIA)",
+      "u": "https://www.eia.gov/international/content/analysis/countries_long/Indonesia/Indonesia_2025.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "Indonesia and fossil gas - Global Energy Monitor",
+      "u": "https://www.gem.wiki/Indonesia_and_fossil_gas",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Malaysia's Q3 O&G production declines, petroleum exports fall",
+    "outlet": "New Straits Times",
+    "url": "https://www.nst.com.my/business/economy/2026/12/1591424/malaysias-q3-og-production-declines-petroleum-exports-fall",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "Malaysia's crude oil and condensate output kept falling in the third quarter of 2026, and natural gas output slipped too. Exports of refined petroleum products fell, while LNG exports edged up. Imports of crude, condensate and LNG all increased. The data show how a major regional producer is also becoming more exposed to fuel purchases from abroad.",
+    "facts": [
+     "Crude and condensate output totalled 39.7 million barrels, with crude at 68.3% (27.1 million barrels) and condensate at 31.7% (12.6 million barrels).",
+     "Crude fell 10.9% year on year and condensate fell 14.4%.",
+     "Natural gas output was 715.3 billion cubic feet, down 2.9% year on year after 19.1% growth in Q2.",
+     "Refined product exports dropped to RM31.1 billion from RM38.8 billion, while LNG exports rose to RM16.6 billion from RM16.1 billion."
+    ],
+    "questions": [
+     "What do shrinking output from ageing fields mean for national budgets that rely on petroleum revenue?",
+     "Should producers like Malaysia keep investing in new gas supply, or put more into alternatives, and what are the arguments on each side?",
+     "How do lower global crude prices change the incentives of producers and the costs for consumers?"
+    ],
+    "related": [
+     {
+      "t": "Philippine National Oil Company",
+      "u": "https://en.wikipedia.org/wiki/Philippine_National_Oil_Company",
+      "k": "wiki"
+     },
+     {
+      "t": "Supply disruptions in the Strait of Hormuz stress test Southeast Asia's gas buildout (Global Energy Monitor)",
+      "u": "https://globalenergymonitor.org/research/supply-disruptions-strait-hormuz-stress-test-southeast-asias-gas-buildout",
+      "k": "ref"
+     },
+     {
+      "t": "Country Analysis Brief: Indonesia (US EIA)",
+      "u": "https://www.eia.gov/international/content/analysis/countries_long/Indonesia/Indonesia_2025.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "Malaysia's crude oil, gas production declines in Q3 (Xinhua)",
+      "u": "https://english.news.cn/20261203/614ce56ddc394f468329845b4cc38288/c.html",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Southeast Asia"
+  },
+  {
+   "id": "demographics",
+   "name": "Population & Migration",
+   "desc": "Births, aging and movement of people",
+   "color": "#f472b6",
+   "article": {
+    "title": "Iran's leaders want a baby boom. A struggling economy stands in the way",
+    "outlet": "CNN",
+    "url": "https://www.cnn.com/2026/11/24/middleeast/iran-population-supreme-leader-baby-boom-intl",
+    "year": 2026,
+    "published": "2026-11-26",
+    "summary": "Iran's new supreme leader, Mojtaba Khamenei, has called for young people to marry and have more children, describing population growth as a strategic priority. Officials say the fertility rate has dropped sharply and that some provinces are already losing residents. The report says young couples struggle to afford homes and families during a deep economic slump. It also notes that Iran's own earlier family-planning drive contributed to the trend, and that the country risks growing old before it grows wealthy.",
+    "facts": [
+     "Iran's fertility rate has fallen from 6.7 children per woman in the 1980s to 1.34, according to the head of the National Population Headquarters.",
+     "The same official warned the population could shrink by two-thirds, to about 31 million, over the next 75 years.",
+     "Iran has about 93 million people, and the share of those aged 14 and under fell from 25.3% to 15.8% over the period the report examines.",
+     "The share of people aged 60 and over rose from 8.2% to 12.6% over the same period."
+    ],
+    "questions": [
+     "Can financial incentives and official encouragement raise birth rates when young people say housing and marriage are unaffordable?",
+     "What does it mean for a country to grow old before it becomes prosperous, and who bears the cost?",
+     "How should governments weigh reversing a past family-planning policy against respecting individual choices about family size?"
+    ],
+    "related": [
+     {
+      "t": "Family planning in Iran (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Family_planning_in_Iran",
+      "k": "wiki"
+     },
+     {
+      "t": "Total fertility rate (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Total_fertility_rate",
+      "k": "wiki"
+     },
+     {
+      "t": "Ranked: The Fertility Rate of Every Country in 2026 (Visual Capitalist, using UN data)",
+      "u": "https://www.visualcapitalist.com/ranked-fertility-rate-every-country-1950-2026/",
+      "k": "ref"
+     },
+     {
+      "t": "Fertility Declining in the Middle East and North Africa (Population Reference Bureau)",
+      "u": "https://www.prb.org/resource/fertility-declining-in-the-middle-east-and-north-africa/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Mojtaba Khamenei Urges Higher Birth Rate As Official Data Show Steep Decline",
+    "outlet": "IranWire",
+    "url": "https://iranwire.com/en/news/160672-mojtaba-khamenei-urges-higher-birth-rate-as-official-data-show-steep-decline/",
+    "year": 2026,
+    "published": "2026-11-25",
+    "summary": "IranWire reports that Iran's supreme leader reaffirmed his father's pro-birth population policy in a message to a youth population award ceremony. He called for making up for shortcomings caused by earlier policies that curbed births. The article sets this against official statistics showing births have kept falling since the 2014 population policies were issued. It presents the government's pro-growth case alongside the data that suggest the policies have not yet reversed the trend.",
+    "facts": [
+     "Official figures show annual births in Iran fell by about 43 percent over the past decade.",
+     "The Health Ministry's fertility rate was 1.34 children per woman in the Iranian year ending March 2026, far below the 2.1 replacement level.",
+     "In 2014, Ali Khamenei issued 14-clause general population policies, and births have kept declining since they took effect.",
+     "From the early 2010s he had called for raising the population to at least 150 million, and in 2012 he called continued population control a mistake."
+    ],
+    "questions": [
+     "If births kept falling after a decade of pro-natal policy, what might that suggest about how effective such policies are?",
+     "How do arguments that population growth is a source of national strength compare with arguments focused on household finances and individual choice?",
+     "What should a country do first to support an ageing population while also trying to raise births?"
+    ],
+    "related": [
+     {
+      "t": "Family planning in Iran (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Family_planning_in_Iran",
+      "k": "wiki"
+     },
+     {
+      "t": "Birth rate (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/Birth_rate",
+      "k": "wiki"
+     },
+     {
+      "t": "Ranked: The Fertility Rate of Every Country in 2026 (Visual Capitalist, using UN data)",
+      "u": "https://www.visualcapitalist.com/ranked-fertility-rate-every-country-1950-2026/",
+      "k": "ref"
+     },
+     {
+      "t": "Fertility Declining in the Middle East and North Africa (Population Reference Bureau)",
+      "u": "https://www.prb.org/resource/fertility-declining-in-the-middle-east-and-north-africa/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Middle East & North Africa"
+  },
+  {
+   "id": "health",
+   "name": "Public Health & Society",
+   "desc": "Health systems and wellbeing",
+   "color": "#f43f5e",
+   "article": {
+    "title": "No more empty shelves in Europe's pharmacies: EU moves to secure essential drug supplies",
+    "outlet": "EU Perspectives",
+    "url": "https://euperspectives.eu/2026/12/eu-critical-medicines-act-drug-shortages/",
+    "year": 2026,
+    "published": "2026-12-12",
+    "summary": "On 11 December the EU Council formally adopted the Critical Medicines Act. It targets recurring shortages of antibiotics, insulin and painkillers that have disrupted care and left Europe reliant on outside suppliers. The law tries to diversify supply chains, make joint purchasing easier, and boost production of critical drugs and their ingredients inside the EU. Supporters expect supply to be less exposed to events far from Europe. Other coverage says the economic effect will depend on how the law is implemented and on investment.",
+    "facts": [
+     "The Council adopted the Critical Medicines Act on Friday 11 December 2026.",
+     "The act covers antibiotics, insulin and painkillers, the drug types most often in short supply.",
+     "It works through three levers: diversified supply chains, easier joint buying by member states, and more EU-based production of finished drugs and active ingredients.",
+     "A companion pharmaceutical package also has shortage provisions and enters into force on 23 December, with most rules phasing in through December 2028."
+    ],
+    "questions": [
+     "Is moving medicine production back to Europe the best way to avoid shortages, or could diversifying suppliers worldwide do the job at lower cost?",
+     "How should governments weigh the cheapest price against a reliable supply when they buy medicines for hospitals?",
+     "What would patients and pharmacists need to see in 2027 and 2028 to conclude these rules are working?"
+    ],
+    "related": [
+     {
+      "t": "Critical medicines act: Council adopts new rules to tackle shortages (Council of the EU)",
+      "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/critical-medicines-act-council-adopts-new-rules-to-tackle-shortages/",
+      "k": "ref"
+     },
+     {
+      "t": "European Medicines Agency (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/European_Medicines_Agency",
+      "k": "wiki"
+     },
+     {
+      "t": "Critical Medicines Act (European Parliament Legislative Train)",
+      "u": "https://www.europarl.europa.eu/legislative-train/theme-a-new-era-for-european-defence-and-security/file-critical-medicines-act",
+      "k": "ref"
+     },
+     {
+      "t": "Pharmaceutical Package Takes Effect 23 December With Shortage Rules (The European Post)",
+      "u": "https://theeuropeanpost.eu/policy-gazette/pharmaceutical-package-takes-effect-23-december-with-shortage-rules/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Remember the empty shelves in pharmacies? Europe wants this never to happen again",
+    "outlet": "Euronews",
+    "url": "https://www.euronews.com/2026/12/11/remember-the-empty-shelves-in-pharmacies-europe-wants-this-never-to-happen-again",
+    "year": 2026,
+    "published": "2026-12-12",
+    "summary": "Euronews looks at how shortages of antibiotics, insulin and painkillers left patients across the EU struggling and pharmacists scrambling for alternatives. It lists the causes, including manufacturing problems, raw-material gaps, global supply-chain disruption, limited capacity and companies withdrawing products. The Critical Medicines Act aims to change how medicines are made and bought in Europe, and to reduce reliance on a few foreign producers. Officials say patients should not have to worry about whether critical drugs will be in stock.",
+    "facts": [
+     "Pharmacists spent more than ten hours a week on average managing shortages.",
+     "Antibiotics were the drugs most often affected, followed by painkillers and anaesthetics.",
+     "Council and Parliament reached a provisional deal on the act in May 2026, under the Cyprus presidency.",
+     "The separate pharmaceutical legislation was signed into the Official Journal on 3 December and applies progressively until December 2028."
+    ],
+    "questions": [
+     "Why do shortages of everyday drugs like antibiotics seem to hit pharmacies so hard, and who bears the cost?",
+     "How can EU countries share scarce medicines without one country's stockpiling hurting another?",
+     "Should public money support medicine factories in Europe, and what trade-offs does that involve?"
+    ],
+    "related": [
+     {
+      "t": "EU adopts Critical Medicines Act to tackle shortages and reduce import dependence (CEO.com.pl)",
+      "u": "https://ceo.com.pl/en/eu-critical-medicines-act-shortages-pharmaceutical-production-97790/",
+      "k": "ref"
+     },
+     {
+      "t": "European Medicines Agency (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/European_Medicines_Agency",
+      "k": "wiki"
+     },
+     {
+      "t": "Access to oncology medicines in EU and OECD countries (OECD)",
+      "u": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/09/access-to-oncology-medicines-in-eu-and-oecd-countries_6cf189fe/c263c014-en.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "Critical medicines act: Council and Parliament reach provisional deal (Council of the EU)",
+      "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/05/12/critical-medicines-act-council-and-parliament-reach-provisional-deal/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Europe"
+  },
+  {
+   "id": "cities",
+   "name": "Cities & Housing",
+   "desc": "Where and how people live",
+   "color": "#38bdf8",
+   "article": {
+    "title": "China's home price slump persists despite support pledge",
+    "outlet": "Bloomberg (via Yahoo Finance Singapore)",
+    "url": "https://sg.finance.yahoo.com/news/chinas-home-price-slump-persists-165610765.html",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "China's new-home prices fell again in November, extending a years-long property slump that has hurt household confidence and the wider economy. The Politburo repeated its pledge to stabilise housing, but it gave few details. It also asked state-owned firms to help build a new development model. Analysts quoted in the piece think the downturn could last two more years and bottom out only in 2029 or later. Supporters of the policy approach point to the stabilisation pledges and state-led reforms. Sceptics argue the stimulus is not lifting sales.",
+    "facts": [
+     "New-home prices in 70 cities fell 0.16% in November from October, after a 0.15% drop the month before.",
+     "Resale prices, which face less government intervention, dropped 0.29% in November, a bigger fall than October's 0.24%.",
+     "Prices in first-tier cities rose 0.15% in October, up from a 0.05% gain in September.",
+     "BI analysts say the housing downturn may last two more years and bottom out only in 2029 or later."
+    ],
+    "questions": [
+     "If home prices keep falling, who gains and who loses: first-time buyers, existing owners whose wealth is tied up in property, or local governments?",
+     "Why might big cities show signs of stabilising while smaller cities keep sliding, and what does that mean for where people choose to live?",
+     "Is lower prices alone enough to make housing affordable if consumer confidence and incomes stay weak?"
+    ],
+    "related": [
+     {
+      "t": "Chinese property sector crisis (2020\u2013present)",
+      "u": "https://en.wikipedia.org/wiki/Chinese_property_sector_crisis_(2020%E2%80%93present)",
+      "k": "wiki"
+     },
+     {
+      "t": "China's new home prices fall again in November despite big-city gains (Reuters via KFGO)",
+      "u": "https://kfgo.com/2026/12/14/chinas-new-home-prices-fall-again-in-november/",
+      "k": "ref"
+     },
+     {
+      "t": "ULI Asia Pacific 2025 Home Attainability Index",
+      "u": "https://asia.uli.org/uli-asia-pacific-reveals-2025-home-attainability-index-home-attainability-remains-constrained-as-ownership-eludes-most/",
+      "k": "ref"
+     },
+     {
+      "t": "Real estate in China",
+      "u": "https://en.m.wikipedia.org/wiki/Real_estate_in_China",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Home Prices Fall After Two Years, Yet Seoul Sticks to Loan Caps",
+    "outlet": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/finance/2026/12/16/home-prices-fall-after-two-years-yet-seoul-sticks-to-loan",
+    "year": 2026,
+    "published": "2026-12-17",
+    "summary": "Seoul apartment prices have dipped for the first time in about two years. Household debt relative to GDP has also fallen to its lowest level in a decade. Financial regulators plan to keep annual lending volume caps next year. They argue that the debt ratio improved only because GDP grew, helped by the semiconductor boom, and that debt itself has not fallen. The article's critical framing is that the caps are being made permanent despite side effects such as lending cliffs and spillover demand in other areas. Banks are already tightening credit, for example Woori Bank.",
+    "facts": [
+     "Seoul apartment prices fell for the first time in 95 weeks.",
+     "Household debt has dropped to 80.4% of GDP, the lowest in a decade.",
+     "Woori Bank cut its year-end limit on new credit loans to 10 million won from 100 million won.",
+     "Regulators say the lower debt ratio reflects a larger GDP denominator from the chip boom, not less borrowing."
+    ],
+    "questions": [
+     "Do lending limits make housing more affordable for ordinary buyers, or do they push demand to cheaper outlying areas and squeeze young buyers?",
+     "How should governments weigh household debt risks against people's wish to own a home?",
+     "What does Korea's deposit-based jeonse rental system mean for renters when credit tightens?"
+    ],
+    "related": [
+     {
+      "t": "Jeonse",
+      "u": "https://en.wikipedia.org/wiki/Jeonse",
+      "k": "wiki"
+     },
+     {
+      "t": "Housing in South Korea",
+      "u": "https://en.wikipedia.org/wiki/Housing_in_South_Korea",
+      "k": "wiki"
+     },
+     {
+      "t": "Renting a House in South Korea: Jeonse (Asia Society)",
+      "u": "https://asiasociety.org/korea/renting-house-south-korea-jeonse",
+      "k": "ref"
+     },
+     {
+      "t": "ULI Asia Pacific 2025 Home Attainability Index",
+      "u": "https://asia.uli.org/uli-asia-pacific-reveals-2025-home-attainability-index-home-attainability-remains-constrained-as-ownership-eludes-most/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "East Asia"
   }
  ]
 }
