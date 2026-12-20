@@ -1,0 +1,700 @@
+{
+ "date": "2026-12-21",
+ "topics": [
+  {
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
+   "article": {
+    "title": "Gene-editing animal study retracted following death of child",
+    "outlet": "Nature (News)",
+    "url": "https://www.nature.com/articles/d41586-026-04134-4",
+    "year": 2026,
+    "published": "2026-12-18",
+    "summary": "Nature has retracted a February 2026 paper describing a gene-editing therapy tested in mice and macaques. The therapy aimed to fix a defect in the CHD3 gene. The authors never mentioned that the same therapy had been given to a six-year-old girl in Shanghai, who died soon afterward. Editors cited data inconsistencies and problems with animal-ethics approval, and said they had lost confidence in the study's reliability.",
+    "facts": [
+     "The retraction notice was published on 15 December, ten months after the paper appeared in print.",
+     "The paper reached Nature in December 2024, before the child's treatment. It was not accepted until January, ten months after the girl died.",
+     "The girl was treated in March 2025 as part of a clinical trial at a hospital in Shanghai. She died shortly afterward from complications of the treatment.",
+     "Science and Retraction Watch broke the story of the child's treatment on 23 July."
+    ],
+    "questions": [
+     "Should a journal be able to retract a study because of what happened in a related human trial that the paper never mentioned?",
+     "How can hospitals and ethics committees make sure animal safety data reaches the doctors treating the first human patient?",
+     "What does this case suggest about the pressure on families and researchers when no treatment exists for a rare disease?"
+    ],
+    "related": [
+     {
+      "t": "List of gene therapies (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/List_of_gene_therapies",
+      "k": "wiki"
+     },
+     {
+      "t": "Potential gene therapy for Huntington's disease shows promise (UCL)",
+      "u": "https://www.ucl.ac.uk/news/2026/dec/potential-gene-therapy-huntingtons-disease-shows-promise",
+      "k": "sci"
+     },
+     {
+      "t": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
+      "u": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
+      "k": "sci"
+     },
+     {
+      "t": "Gene therapy: latest research and news (Nature)",
+      "u": "https://www.nature.com/subjects/gene-therapy",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Boy's disease progresses too far for gene therapy after he travels to Italy",
+    "outlet": "Global News",
+    "url": "https://globalnews.ca/news/12195680/boys-disease-progresses-too-far-gene-therapy-travels-italy/",
+    "year": 2026,
+    "published": "2026-12-18",
+    "summary": "A family from Kelowna, British Columbia, travelled to Italy hoping their young son Clyde could receive a gene therapy for his rare disease. After a long process of diagnosis, testing and securing government funding, they came home without the treatment because his disease had progressed too far. The story shows how complicated and time-sensitive access to gene therapy can be. His mother says she is still glad they went, because they know they did everything they could.",
+    "facts": [
+     "Clyde's family went through hospitals in Kelowna, Vancouver and Italy.",
+     "A first doctor's visit ended with the family being told to wait for another appointment. A paediatrician then recognized the urgency and arranged an MRI and further testing.",
+     "Confirming the diagnosis, metachromatic leukodystrophy (MLD), meant more appointments, trips to Vancouver and specialist assessments.",
+     "After the diagnosis, the family still had to go through a separate process to get government funding for treatment overseas."
+    ],
+    "questions": [
+     "How could health systems shorten the time between a child's first symptoms and a treatment decision?",
+     "Who should pay when a family has to travel abroad for a gene therapy, and who decides?",
+     "Why might the same treatment work for one child and be too late for another?"
+    ],
+    "related": [
+     {
+      "t": "Sonia M. Vallabh (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Sonia_M._Vallabh",
+      "k": "wiki"
+     },
+     {
+      "t": "Gene Therapy Delivers Lasting 100-Fold Vision Improvement (Neuroscience News)",
+      "u": "https://neurosciencenews.com/gene-therapy-visual-restoration-32501/",
+      "k": "sci"
+     },
+     {
+      "t": "Experimental gene therapy (WJCT)",
+      "u": "https://news.wjct.org/show/whats-health-got-to-do-with-it/2026-12-05/experimental-gene-therapy",
+      "k": "sci"
+     },
+     {
+      "t": "Researchers develop new needle-free eye gene therapy delivery technique (Medical Xpress)",
+      "u": "https://medicalxpress.com/news/2026-12-needle-free-eye-gene-therapy.html",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
+   "article": {
+    "title": "Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital",
+    "outlet": "The Record",
+    "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
+    "year": 2026,
+    "published": "2026-11-27",
+    "summary": "France's national cybersecurity agency is investigating a suspected ransomware attack on the University Hospital of Guadeloupe. Doctors had to postpone surgeries, pause some cancer treatments and go back to pen and paper. Investigators are checking whether the intruders got in through an IT supplier that was reportedly compromised months earlier. The attack hit while the hospital was moving into a new building. Hospital management said that building's stronger security made the disruption easier to handle.",
+    "facts": [
+     "Staff at the hospital had to fall back on pen and paper, so the attack disrupted care as well as computers.",
+     "Investigators are looking at an IT supplier that was reportedly breached months earlier as a possible way in.",
+     "The attack came while the hospital was moving to a new site. The French government paid for that site after a fire damaged the old buildings in 2017.",
+     "Two other French health organizations, Bordeaux University Hospital and the National Cancer Institute, disclosed cyberattacks the same week."
+    ],
+    "questions": [
+     "Why might attackers go after a supplier instead of attacking a hospital directly?",
+     "How should hospitals balance modernizing their systems with keeping care running during a move or upgrade?",
+     "What fallback skills and systems should critical services keep in case computers fail?"
+    ],
+    "related": [
+     {
+      "t": "2025 cyberattack on the Polish power grid",
+      "u": "https://en.wikipedia.org/wiki/2025_cyberattack_on_the_Polish_power_grid",
+      "k": "wiki"
+     },
+     {
+      "t": "Ransomware 101 (CISA)",
+      "u": "https://www.cisa.gov/stopransomware/ransomware-101",
+      "k": "sci"
+     },
+     {
+      "t": "Cyberattacks in Europe Highlight Vulnerabilities (Council on Foreign Relations)",
+      "u": "https://link.cfr.org/public/48333942",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
+    "outlet": "The Record",
+    "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+    "year": 2026,
+    "published": "2026-12-10",
+    "summary": "A suspected ransomware attack hit Clinique Bizet in Paris and forced it to cancel all surgeries scheduled for two days, almost 150 operations in total. The clinic told patients it was dealing with a disruption. It did not give a cause, but reports pointed to ransomware. Doctors were contacting patients one by one and moving those who couldn't wait to other clinics. The clinic had not said whether patient data was taken. It was unsure whether its backup systems could be used.",
+    "facts": [
+     "The clinic canceled all surgeries for two days, but consultations carried on as normal.",
+     "The clinic did not say what caused the disruption, so the ransomware label comes from press reports.",
+     "The clinic was still unsure whether its backup systems could be used.",
+     "The attack came about two weeks after a suspected ransomware attack on the University Hospital of Guadeloupe."
+    ],
+    "questions": [
+     "Why do backups sometimes fail to help during a ransomware attack?",
+     "What should a hospital tell patients when it doesn't yet know what happened?",
+     "Are repeated attacks on French health care a coincidence or a sign of a pattern?"
+    ],
+    "related": [
+     {
+      "t": "LastPass 2022 data breach",
+      "u": "https://en.wikipedia.org/wiki/LastPass_2022_data_breach",
+      "k": "wiki"
+     },
+     {
+      "t": "#StopRansomware Guide (CISA)",
+      "u": "https://www.cisa.gov/stopransomware/ransomware-guide",
+      "k": "sci"
+     },
+     {
+      "t": "Cyberattacks in Europe, December 2026 (FM Cybersecurity)",
+      "u": "https://fmcybersecurity.com/en/insights/attacks/europe/2026-12/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
+   "article": {
+    "title": "Meet the mysterious life lurking under the polar ice caps",
+    "outlet": "Scientific American (Q&A originally from Knowable Magazine)",
+    "url": "https://www.scientificamerican.com/article/meet-the-mysterious-life-lurking-under-the-polar-ice-caps/",
+    "year": 2026,
+    "published": "2026-12-14",
+    "summary": "At first glance, Arctic sea ice looks like a lifeless wasteland. It is actually a porous maze of salty, liquid channels, and bacteria, algae and viruses live inside. Biological oceanographer Jody Deming explains how microbes end up in the ice and how some of them thrive there through extreme cold, high salt and months of polar darkness. Her work helps astrobiologists think about where life might exist on the icy moons of Jupiter and Saturn. The page doesn't show an exact publication date, so 2026-12-13 is my estimate from the page's '7 days ago' label.",
+    "facts": [
+     "Sea ice is a three-dimensional labyrinth of brine-filled channels, not a solid slab.",
+     "One sea-ice bacterium, Colwellia psychrerythraea strain 34H, actively swims toward ice brine.",
+     "Deming pioneered ways to study ice life under the microscope without melting its habitat.",
+     "Some sea-ice microbes have picked up useful genes, such as one linked to coping with high salt, through horizontal gene transfer."
+    ],
+    "questions": [
+     "If microbes can thrive inside frozen brine, what does that suggest about the odds of life on icy moons like Europa or Enceladus?",
+     "How might the loss of Arctic sea ice change the microbial communities that depend on it?",
+     "Why is it so hard to study ice-dwelling life in a standard laboratory, and how did Deming's methods get around that?"
+    ],
+    "related": [
+     {
+      "t": "Jody Deming (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Jody_Deming",
+      "k": "wiki"
+     },
+     {
+      "t": "The tiny life forms inhabiting Polar ice (Knowable Magazine)",
+      "u": "https://knowablemagazine.org/content/article/living-world/2026/microbial-life-in-arctic-ice",
+      "k": "sci"
+     },
+     {
+      "t": "Microbes can grow in Mars-like conditions. What that means for the search for life (University of Florida)",
+      "u": "https://news.ufl.edu/2026/11/microbes-martian-conditions/",
+      "k": "sci"
+     },
+     {
+      "t": "Jody Deming Ecosystem (University of Washington Oceanography)",
+      "u": "https://www.ocean.washington.edu/story/Jody_Deming_Ecosystem",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Scientists discover a microscopic \"dragon ball\" inside a mysterious deep-sea creature",
+    "outlet": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+    "year": 2026,
+    "published": "2026-12-20",
+    "summary": "Researchers at the Hong Kong University of Science and Technology found a previously unknown organelle inside a deep-sea mollusk from the South China Sea. They named the organelle the dracosphera. It houses nutrient-producing bacteria. This partnership lets the animal, called the Divine Dragon Glistenworm, live where oxygen is almost absent and resources are scarce. The animal also lacks much of the digestive system found in its relatives.",
+    "facts": [
+     "The creature is the deep-sea mollusk Chaetoderma shenloong, nicknamed the Divine Dragon Glistenworm.",
+     "Its newly found organelle, the dracosphera, is a cell structure built to host symbiotic bacteria.",
+     "It lives beneath the seafloor in conditions with almost no oxygen.",
+     "It has lost much of the digestive system seen in related animals, because its bacterial partners supply nutrients."
+    ],
+    "questions": [
+     "How might a partnership with bacteria change what an animal needs to eat, and what else could it lose over evolutionary time?",
+     "What does the discovery of a brand-new organelle suggest about how much we still don't know about animal cells?",
+     "Should we count an animal as an extremophile if it depends on microbial partners to survive in extreme habitats?"
+    ],
+    "related": [
+     {
+      "t": "Jody Deming (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Jody_Deming",
+      "k": "wiki"
+     },
+     {
+      "t": "Extreme engineering: Unlocking design secrets of deep-sea microbes (Emory University)",
+      "u": "https://news.emory.edu/features/2026/07/extreme-engineering-unlocking-design-secrets-deep-sea-microbes",
+      "k": "sci"
+     },
+     {
+      "t": "Scientists find a new way to study some of the ocean's most elusive microbes (Earth.com)",
+      "u": "https://www.earth.com/earth-science/scientists-find-a-new-way-to-study-some-of-the-oceans-most-elusive-microbes/",
+      "k": "sci"
+     },
+     {
+      "t": "Microbes can grow in Mars-like conditions (University of Florida)",
+      "u": "https://news.ufl.edu/2026/11/microbes-martian-conditions/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "When science does without scientists: the dizzying promise of discovery farms",
+    "outlet": "L'Express",
+    "url": "https://www.lexpress.eu/science/when-science-does-without-scientists-the-dizzying-promise-of-discovery-farms-12-18-2026-KSWN5A3C4NENJPEBJRRW3SHK7M/",
+    "year": 2026,
+    "published": "2026-12-14",
+    "summary": "Several major powers are building autonomous laboratories. In these labs, AI systems plan experiments, robots carry them out, and the results feed straight into the next round with very little human involvement. The article describes examples in China, Canada, the US and Japan. It argues that this could speed up discovery enormously, and that Europe risks being left behind.",
+    "facts": [
+     "A Shanghai Jiao Tong University lab called AutoDNA ran 11,382 separate operations to write a single sentence into DNA and then read it back.",
+     "In a showcase lab in Toronto, robots prepare 50 formulations every two hours, day and night.",
+     "Similar machines in Canada, the US and Japan screen thousands of candidate molecules for organic lasers, working in dark chambers.",
+     "In July 2026, one of these autonomous systems reportedly found new biological interactions in brewer's yeast."
+    ],
+    "questions": [
+     "If a robot lab finds a discovery with almost no human help, who should get the credit?",
+     "What might a country lose if it falls behind in building autonomous labs?",
+     "Which kinds of science are best suited to a 'discovery farm', and which still need human curiosity and judgment?"
+    ],
+    "related": [
+     {
+      "t": "Laboratory automation",
+      "u": "https://en.wikipedia.org/wiki/Laboratory_automation",
+      "k": "wiki"
+     },
+     {
+      "t": "AI agents run this automated biology lab that sequences DNA and more",
+      "u": "https://www.nature.com/articles/d41586-026-03552-8",
+      "k": "sci"
+     },
+     {
+      "t": "Self-driving laboratories in Korea: a new era of autonomous discovery",
+      "u": "https://pubs.rsc.org/en/content/articlelanding/2025/dd/d6dd00024j",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "AI math revolution named Science's 2026 Breakthrough; Chinese gains in runners-up",
+    "outlet": "China Daily Hong Kong",
+    "url": "https://www.chinadailyhk.com/hk/article/644465",
+    "year": 2026,
+    "published": "2026-12-19",
+    "summary": "Science magazine chose AI's transformation of mathematics as its 2026 Breakthrough of the Year. The report lists several AI math advances this year, including claims by OpenAI and Anthropic that they had refuted a long-standing idea in theoretical computer science. Two of the nine runner-up breakthroughs involved Chinese researchers: evidence for glueballs and the first nuclear clocks. The runners-up also cover medicine, neuroscience, climate science, astronomy and human evolution.",
+    "facts": [
+     "OpenAI uploaded 722 AI-generated math manuscripts to the internet in a single evening.",
+     "OpenAI and Anthropic each reported refuting the exponential time hypothesis, a 27-year-old pillar of theoretical computer science.",
+     "China's Beijing Spectrometer III experiment produced new evidence for glueballs, particles made entirely of gluons.",
+     "The first nuclear clocks were built by independent teams in Europe and China."
+    ],
+    "questions": [
+     "How can mathematicians check proofs when AI produces hundreds of manuscripts in one night?",
+     "Why might mathematics be a good first field for AI breakthroughs?",
+     "What does it say about global science that Chinese teams appear in two of the nine runner-up breakthroughs?"
+    ],
+    "related": [
+     {
+      "t": "AlphaFold",
+      "u": "https://en.wikipedia.org/wiki/AlphaFold",
+      "k": "wiki"
+     },
+     {
+      "t": "Demis Hassabis",
+      "u": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+      "k": "wiki"
+     },
+     {
+      "t": "When artificial intelligence meets protein research",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12413608/",
+      "k": "sci"
+     },
+     {
+      "t": "AI now a foundational force in scientific discovery, finds Clarivate report",
+      "u": "https://www.researchinformation.info/news/ai-now-a-foundational-force-in-scientific-discovery-finds-clarivate-report/",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ],
+ "world": [
+  {
+   "id": "trade",
+   "name": "Trade & Supply Chains",
+   "desc": "How goods move around the world",
+   "color": "#fb923c",
+   "article": {
+    "title": "Pakistan Plans Backup Sea Trade Routes as Hormuz Risks Rise",
+    "outlet": "Bloom Pakistan",
+    "url": "https://bloompakistan.com/pakistan-plans-backup-sea-trade-routes-as-hormuz-risks-rise/",
+    "year": 2026,
+    "published": "2026-12-20",
+    "summary": "Pakistan's Ministry of Commerce has proposed backup sea and feeder routes so the country's trade is less exposed to trouble in the Strait of Hormuz. The ideas include direct feeder services from Karachi to ports outside the strait, and ferries linking Gwadar with Gulf states. Supporters say this would give importers and exporters real alternatives and turn Gwadar into a regional hub. The government also points to cost savings from a bigger national fleet, but the plans are still proposals. Whether the new links would be commercially viable is not settled in the reporting.",
+    "facts": [
+     "The ministry recommends feeder links from Karachi to Fujairah, Khor Fakkan and Omani ports, which lie outside the Strait of Hormuz.",
+     "It also proposes passenger-and-cargo ferries between Gwadar and Gulf Cooperation Council countries.",
+     "Prime Minister Shehbaz Sharif said a larger national shipping fleet could save Pakistan $3\u20134 billion a year.",
+     "Pakistan and Iran agreed in early August 2026 to set up road transit under the TIR Carnet and electronic TIR systems."
+    ],
+    "questions": [
+     "How could a country like Pakistan balance building new sea routes against relying on neighbours for road and rail links?",
+     "Who gains and who might lose if Gwadar becomes a regional trade hub instead of Karachi?",
+     "What do chokepoint disruptions mean for ordinary consumers and small traders, not just for governments and shipping companies?"
+    ],
+    "related": [
+     {
+      "t": "Operation Urja Suraksha (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Operation_Urja_Suraksha",
+      "k": "wiki"
+     },
+     {
+      "t": "The Container Port Performance Index 2025 (World Bank)",
+      "u": "https://openknowledge.worldbank.org/entities/publication/fd314120-c813-4377-8780-178aca5dfa1b",
+      "k": "ref"
+     },
+     {
+      "t": "Port operational updates (9\u201315 Dec 2026), Kuehne+Nagel",
+      "u": "https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-09-12-2026",
+      "k": "ref"
+     },
+     {
+      "t": "Pakistan Proposes Alternative Maritime Corridors and Enhanced Trade Links",
+      "u": "https://www.archynewsy.com/pakistan-proposes-alternative-maritime-corridors-and-enhanced-trade-links-to-mitigate-shipping-disruptions/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "All 15 Indian seafarers safe after oil tanker targeted in Strait of Hormuz attack: Shipping Minister Sonowal",
+    "outlet": "ANI (Asian News International)",
+    "url": "https://www.aninews.in/news/world/asia/all-15-indian-seafarers-safe-after-oil-tanker-targeted-in-strait-of-hormuz-attack-shipping-minister-sonowal20261218133542/",
+    "year": 2026,
+    "published": "2026-12-19",
+    "summary": "A Singapore-flagged crude oil tanker with 15 Indian seafarers aboard was hit by an unidentified projectile in the Strait of Hormuz on December 17. India's shipping minister said the whole crew was safe. The report describes this as the latest in a series of attacks on commercial ships in and around the Strait and the Gulf of Oman. It shows the human side of the chokepoint crisis: South Asian crews and cargoes are exposed to danger on the routes that carry the region's energy. Iranian and other claims about who is responsible and which routes are legitimate are contested.",
+    "facts": [
+     "The attack happened on December 17, 2026, as the tanker transited the Strait of Hormuz.",
+     "The Singapore-flagged tanker was named as MT NAVIG8 PRESTIGE JKB.",
+     "All 15 Indian crew members were confirmed unharmed.",
+     "The report calls it the latest in a run of attacks on merchant ships in recent weeks."
+    ],
+    "questions": [
+     "What protections do seafarers from South Asia, who crew many of the world's ships, need when trade routes become war zones?",
+     "How should governments weigh naval escorts, diplomacy and rerouting when ships come under attack?",
+     "How does the risk to a single tanker end up affecting fuel prices and household budgets far from the Gulf?"
+    ],
+    "related": [
+     {
+      "t": "Operation Sankalp (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Operation_Sankalp",
+      "k": "wiki"
+     },
+     {
+      "t": "The Container Port Performance Index 2025 (World Bank)",
+      "u": "https://openknowledge.worldbank.org/entities/publication/fd314120-c813-4377-8780-178aca5dfa1b",
+      "k": "ref"
+     },
+     {
+      "t": "Strait of Hormuz Live Traffic Tracker",
+      "u": "https://hormuzstraitmonitor.com/",
+      "k": "ref"
+     },
+     {
+      "t": "Zencargo Market Update: 15 December 2026",
+      "u": "https://www.zencargo.com/resources/zencargo-market-update-15-december-2026/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "South Asia"
+  },
+  {
+   "id": "work",
+   "name": "Work & Jobs",
+   "desc": "Labor, wages and how people earn a living",
+   "color": "#f59e0b",
+   "article": {
+    "title": "Paro contra Milei: la CGT prepara cortes y busca paralizar los principales accesos a la Ciudad de Buenos Aires",
+    "outlet": "MDZ Online",
+    "url": "https://www.mdzol.com/politica/2026/12/17/paro-contra-milei-la-cgt-prepara-cortes-y-busca-paralizar-los-principales-accesos-a-la-ciudad-de-buenos-aires-2002990.html",
+    "year": 2026,
+    "published": "2026-12-19",
+    "summary": "Argentina's main union confederation, the CGT, has decided to step up its protest against President Javier Milei's government for a national stoppage on 21 December. The action is short, only four hours. The CGT wants it to have an impact beyond the work stoppages themselves, and it plans road blockades at the main entrances to Buenos Aires. The union leadership says the strike is about jobs, pay and labour rules, and it rejects claims that it is political. It says the real political acts were making dismissals cheaper and capping wage talks. Critics say strikes cost the country money, and some unions are divided over how far to go.",
+    "facts": [
+     "The CGT called a national stoppage for Monday 21 December, from 10:00 to 14:00, with workplace assemblies and no street march.",
+     "The CGT says registered wages are 7% below November 2023. It puts the drop at 15.4% in the public sector and 34.8% in the national public administration.",
+     "The CGT also points to 386,000 jobs lost, and it demands wage negotiations without a government-set ceiling.",
+     "The bus union UTA is not joining, while the state workers' union ATE called its own 24-hour strike with a march the same day."
+    ],
+    "questions": [
+     "Is a four-hour strike with workplace assemblies an effective way to pressure a government, compared with a full 24-hour general strike?",
+     "How should wage declines and job losses be weighed against government arguments for labour-market reform and spending cuts?",
+     "Why might unions inside the same confederation, such as transport workers, disagree about joining a strike?"
+    ],
+    "related": [
+     {
+      "t": "Permanent Congress of Trade Union Unity of Latin America (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Permanent_Congress_of_Trade_Union_Unity_of_Latin_America",
+      "k": "wiki"
+     },
+     {
+      "t": "Equal Pay for Similar Work (Chilean labor market data, unionization and informality)",
+      "u": "https://arxiv.org/pdf/2306.17111",
+      "k": "ref"
+     },
+     {
+      "t": "Paro de cuatro horas el lunes 21: la CGT present\u00f3 un balance cr\u00edtico de los tres a\u00f1os del gobierno de Milei (Perfil)",
+      "u": "https://www.perfil.com/politica/paro-de-cuatro-horas-el-lunes-21-la-cgt-presento-un-balance-critico-de-los-tres-anos-del-gobierno-de-milei-azq2i2t0nfM3",
+      "k": "ref"
+     },
+     {
+      "t": "La CGT va al paro y se divide el transporte (Examedia)",
+      "u": "https://www.examedia.com.ar/portada/post/88462267",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Update: Peru's REINFO Protests Spread as Apur\u00edmac Miners Announce Indefinite Strike",
+    "outlet": "Shanghai Metals Market (SMM)",
+    "url": "https://news.metal.com/newscontent/O6A5Y6MZRJ52V3JDUCIHP6IDS73WPHBDO5GVWYY-update-perus-reinfo-protests-spread-as-apur%C3%ADmac-miners-announce-indefinite-strike",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "Small-scale and artisanal miners in Peru are protesting a plan to close the registry that lets them work legally while they formalise. On 9 December roadblocks and traffic restrictions were reported in several regions, including along the Southern Pan-American Highway. Mining groups announced an indefinite strike from 10 December, and a group in Apur\u00edmac wants the registry extended to 2030. The bill that would close the registry is now before a Senate committee. The miners argue that the formalisation rules are too hard to meet. Supporters of the bill want a firm end date to a system that has been extended repeatedly.",
+    "facts": [
+     "Artisanal and small-scale mining groups announced an indefinite strike starting 10 December.",
+     "Roadblocks were reported on 9 December in La Libertad, Ica, Ayacucho and Arequipa, and the Oco\u00f1a bridge on the Panamericana Sur was blocked again.",
+     "About 200 to 300 miners gathered near Congress in Lima.",
+     "The Chamber of Deputies approved a bill to close the registry on 31 December 2026. Final approval is still pending in the Senate."
+    ],
+    "questions": [
+     "How should governments balance cracking down on illegal mining with protecting the livelihoods of small informal miners?",
+     "Who bears the costs when roadblocks strand travellers and freight, and when is blocking roads a legitimate form of labour protest?",
+     "What would make formalisation realistic for workers who need contracts, permits and tax compliance?"
+    ],
+    "related": [
+     {
+      "t": "Confederaci\u00f3n Sindical Latinoamericana (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Confederaci%C3%B3n_Sindical_Latinoamericana",
+      "k": "wiki"
+     },
+     {
+      "t": "Miners protest with Congress poised to pass restrictive ASM law (Peru Support Group)",
+      "u": "https://perusupportgroup.org.uk/2026/12/miners-protest-with-congress-poised-to-pass-restrictive-asm-law/",
+      "k": "ref"
+     },
+     {
+      "t": "Peru Mining Strike: Roadblocks on Panamericana Sur and Highways Enter Day Three",
+      "u": "https://www.newsminimalist.com/articles/peru-mining-strike-roadblocks-on-panamericana-sur-and-highways-enter-day-three-364b456a",
+      "k": "ref"
+     },
+     {
+      "t": "Peru's Lower House Advances Law to Close Reinfo as Miners Block Roads (Particle)",
+      "u": "https://particle.news/story/perus-lower-house-advances-law-to-close-reinfo-as-miners-block-roads",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Latin America"
+  },
+  {
+   "id": "development",
+   "name": "Global Development",
+   "desc": "Poverty, aid and living standards",
+   "color": "#22c55e",
+   "article": {
+    "title": "Tajikistan Introduces Automatic Tax Withholding for Sole Proprietors",
+    "outlet": "The Times of Central Asia",
+    "url": "https://timesca.com/tajikistan-introduces-automatic-tax-withholding-for-sole-proprietors/",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "Tajikistan began a two-year pilot on 1 December. Under it, 3% is automatically withheld from qualifying digital payments made to sole proprietors. Customers who pay by e-wallet or the unified QR code get 1% of the purchase price back, which gives people a reason to pay digitally. The central bank runs the system but has not said how many entrepreneurs are taking part or which banking apps support it. Supporters of such schemes point to a simpler way to bring small traders into the tax system. The source also flags open questions about how the rules will work in practice.",
+    "facts": [
+     "The pilot started on 1 December 2026 and runs for two years.",
+     "3% is withheld automatically from qualifying digital payments to sole proprietors.",
+     "Buyers who use an e-wallet or the unified QR code get 1% of the price back.",
+     "Personal transfers to relatives or friends are exempt, but a wallet used for business has all incoming payments withheld."
+    ],
+    "questions": [
+     "Can tax rules on e-wallet payments help small traders move into the formal economy, or might they push people back to cash?",
+     "How should governments balance tax collection against privacy and everyday family money transfers?",
+     "What does a country gain, and what does it risk, when remittance-driven households move to digital wallets?"
+    ],
+    "related": [
+     {
+      "t": "Alif Bank",
+      "u": "https://en.wikipedia.org/wiki/Alif_Bank",
+      "k": "wiki"
+     },
+     {
+      "t": "Unlocking the Potential of Fintech in Central Asia (ADB)",
+      "u": "https://www.adb.org/sites/default/files/publication/1109771/unlocking-potential-fintech-central-asia.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "Tajikistan ranks last in Central Asia in ADB Digitalization Index",
+      "u": "https://asiaplus.news/en/2026/08/11/tajikistan-ranks-last-in-central-asia-on-adbs-digitalization-index/",
+      "k": "ref"
+     },
+     {
+      "t": "Money, boxes and absent men: remittances in Central Asia",
+      "u": "https://novastan.org/en/society/remittances-central-asia-migration-russia/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "The National Bank has fined 27 organisations for usury and breaches of consumer credit regulations",
+    "outlet": "Akchabar",
+    "url": "https://www.akchabar.kg/en/news/natsbank-oshtrafoval-27-organizatsij-za-rostovshchichestvo-i-narusheniya-potrebkreditovaniya-sqjpenwkzhucaynd",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Kyrgyzstan's central bank fined 27 non-bank financial and credit organisations in Bishkek and the Chui Region over usury and breaches of consumer lending rules. The regulator announced the fines on 15 December. It also fined a payments-market participant for weaknesses in its automated systems, data safeguards and customer checks on international e-money transfers. In addition, it suspended two licences held by an international payment operator for three months. The story shows regulators trying to protect borrowers and keep mobile payments secure as these services grow. Lenders and payment firms may see compliance costs, while consumer advocates generally favour tougher oversight.",
+    "facts": [
+     "27 non-bank lenders were fined a combined 1,805,000 KGS.",
+     "The fines were announced on 15 December 2026 and covered firms in Bishkek and the Chui Region.",
+     "A separate payments-market fine on 11 December was 956,262 KGS.",
+     "Two licences of International Payment Operator LLC were suspended for three months."
+    ],
+    "questions": [
+     "Do fines of this size deter high-cost lenders, or are they just a cost of doing business?",
+     "How can regulators keep digital loans and wallets safe without making them too costly for poorer borrowers?",
+     "Who bears the risk when quick online credit grows faster than financial literacy?"
+    ],
+    "related": [
+     {
+      "t": "ICB Tajikistan",
+      "u": "https://en.wikipedia.org/wiki/ICB_Tajikistan",
+      "k": "wiki"
+     },
+     {
+      "t": "National Bank of the Kyrgyz Republic news",
+      "u": "https://www.nbkr.kg/all_news.jsp?lang=ENG&news_type=news-main",
+      "k": "ref"
+     },
+     {
+      "t": "Fines, license revocations, and deregistrations: Kyrgyzstan's central bank actions in December",
+      "u": "https://economist.kg/en/nbkr-decisions-fines-license-revocations-december/",
+      "k": "ref"
+     },
+     {
+      "t": "Impact banking: Microfinance comes of age in Kyrgyzstan",
+      "u": "https://euromoney.com/article/b1b0967crmxs3m/impact-banking-microfinance-comes-of-age-in-kyrgyzstan",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Central Asia"
+  },
+  {
+   "id": "economy",
+   "name": "Economy & Markets",
+   "desc": "Growth, prices, money and markets",
+   "color": "#10b981",
+   "article": {
+    "title": "America is spending $3.5 billion a day in interest on the national debt\u2014and Trump's grand plan for tariff revenues doesn't even cover 20% of the cost",
+    "outlet": "Fortune",
+    "url": "https://fortune.com/2026/12/09/america-budget-deficit-interest-national-debt-tariffs-costs/",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "Fortune reports on the latest Congressional Budget Office figures for the first two months of fiscal 2027. The federal government ran a large deficit, and interest on the roughly $41 trillion debt is rising. The article compares tariff income with interest costs. Tariffs are presented as a possible fix for the debt, and the piece finds they offset only a small share of interest alone. Debt hawks see this as a worrying sign. Supporters of tariffs would likely stress other aims for them, and this article does not cover that argument in depth.",
+    "facts": [
+     "The CBO says the deficit for October and November was $588 billion.",
+     "Tariffs and customs duties brought in only $39 billion over those two months, about 18% of the interest bill.",
+     "Net interest payments rose $32 billion, or 17%, to $216 billion in the two months. The CBO blames more debt and higher long-term rates.",
+     "Fortune puts interest at about $3.5 billion a day. In the same two months a year earlier, revenue was $740 billion and outlays were $1.2 trillion."
+    ],
+    "questions": [
+     "If tariffs cover only a small share of interest costs, what other levers could governments use, and what trade-offs does each involve?",
+     "How might rising federal interest payments affect everyday life, for example through taxes, public services or borrowing costs?",
+     "How much weight should people give to a deficit snapshot of two months when judging long-term fiscal health?"
+    ],
+    "related": [
+     {
+      "t": "2026 United States federal budget (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/2026_United_States_federal_budget",
+      "k": "wiki"
+     },
+     {
+      "t": "Household Debt Increased Moderately; Delinquency Transition Rates Remain Flat (New York Fed)",
+      "u": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "k": "ref"
+     },
+     {
+      "t": "US National Debt Reaches $40.86 Trillion (IBTimes UK)",
+      "u": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
+      "k": "ref"
+     },
+     {
+      "t": "US Debt Clock \u2014 Live National Debt Counter",
+      "u": "https://govspending.org/debt-clock/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "StatCan says debt-to-income ratio edged higher in Q3 as income growth slowed",
+    "outlet": "BNN Bloomberg (Canadian Press)",
+    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/11/statcan-says-debt-to-income-ratio-edged-higher-in-q3-as-income-growth-slowed/",
+    "year": 2026,
+    "published": "2026-12-13",
+    "summary": "Statistics Canada reports that Canadian households owed slightly more relative to their incomes in the third quarter of 2026. Debt rose faster than disposable income, and required payments took a slightly bigger share of income. New borrowing slowed, with mortgage borrowing the weakest in almost two years. The picture is of households that are borrowing more cautiously but are still stretched. Related coverage notes the Bank of Canada raised its rate on Dec. 9, which matters for people with variable-rate loans or renewals.",
+    "facts": [
+     "Household credit market debt reached 177.2% of disposable income, up from 176.2% in Q2. That is about $1.77 owed per $1 of income.",
+     "The debt service ratio, the share of income used for required interest and principal payments, rose to 14.45%.",
+     "Seasonally adjusted household borrowing was $30.8 billion, down $3.5 billion from the prior quarter.",
+     "Mortgage borrowing fell to $20.9 billion, the lowest since early 2024."
+    ],
+    "questions": [
+     "Why might households borrow less but still end up with a higher debt-to-income ratio?",
+     "How do rising interest rates affect families with variable-rate loans compared with those who own their homes outright?",
+     "How are household debt and government debt related, and should policymakers treat them differently?"
+    ],
+    "related": [
+     {
+      "t": "2018 Canadian federal budget (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/2018_Canadian_federal_budget",
+      "k": "wiki"
+     },
+     {
+      "t": "Debt service indicators of households, national balance sheet accounts (Statistics Canada)",
+      "u": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110006501",
+      "k": "ref"
+     },
+     {
+      "t": "Canadians Owe $1.77 for Every Dollar of Disposable Income as Household Savings Rate Falls to 3% (TodoCanada)",
+      "u": "https://www.todocanada.ca/canadians-owe-1-77-for-every-dollar-of-disposable-income-as-household-savings-rate-falls-to-3/",
+      "k": "ref"
+     },
+     {
+      "t": "Canadian Household Debt-to-Income Ratio Rises to 177.2% in Third Quarter 2026 (Archyde)",
+      "u": "https://www.archyde.com/canadian-household-debt-to-income-ratio-rises-to-177-2-in-third-quarter-2026/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "North America"
+  }
+ ]
+}
