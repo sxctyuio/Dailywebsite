@@ -1,256 +1,231 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "topics": [
   {
-   "id": "medicine",
-   "name": "Medicine",
-   "desc": "Health, disease and treatment",
-   "color": "#f43f5e",
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
    "article": {
-    "title": "Gene-editing animal study retracted following death of child",
-    "outlet": "Nature (News)",
-    "url": "https://www.nature.com/articles/d41586-026-04134-4",
-    "year": 2026,
-    "published": "2026-12-18",
-    "summary": "Nature has retracted a February 2026 paper describing a gene-editing therapy tested in mice and macaques. The therapy aimed to fix a defect in the CHD3 gene. The authors never mentioned that the same therapy had been given to a six-year-old girl in Shanghai, who died soon afterward. Editors cited data inconsistencies and problems with animal-ethics approval, and said they had lost confidence in the study's reliability.",
-    "facts": [
-     "The retraction notice was published on 15 December, ten months after the paper appeared in print.",
-     "The paper reached Nature in December 2024, before the child's treatment. It was not accepted until January, ten months after the girl died.",
-     "The girl was treated in March 2025 as part of a clinical trial at a hospital in Shanghai. She died shortly afterward from complications of the treatment.",
-     "Science and Retraction Watch broke the story of the child's treatment on 23 July."
-    ],
-    "questions": [
-     "Should a journal be able to retract a study because of what happened in a related human trial that the paper never mentioned?",
-     "How can hospitals and ethics committees make sure animal safety data reaches the doctors treating the first human patient?",
-     "What does this case suggest about the pressure on families and researchers when no treatment exists for a rare disease?"
-    ],
-    "related": [
-     {
-      "t": "List of gene therapies (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/List_of_gene_therapies",
-      "k": "wiki"
-     },
-     {
-      "t": "Potential gene therapy for Huntington's disease shows promise (UCL)",
-      "u": "https://www.ucl.ac.uk/news/2026/dec/potential-gene-therapy-huntingtons-disease-shows-promise",
-      "k": "sci"
-     },
-     {
-      "t": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
-      "u": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
-      "k": "sci"
-     },
-     {
-      "t": "Gene therapy: latest research and news (Nature)",
-      "u": "https://www.nature.com/subjects/gene-therapy",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Boy's disease progresses too far for gene therapy after he travels to Italy",
-    "outlet": "Global News",
-    "url": "https://globalnews.ca/news/12195680/boys-disease-progresses-too-far-gene-therapy-travels-italy/",
-    "year": 2026,
-    "published": "2026-12-18",
-    "summary": "A family from Kelowna, British Columbia, travelled to Italy hoping their young son Clyde could receive a gene therapy for his rare disease. After a long process of diagnosis, testing and securing government funding, they came home without the treatment because his disease had progressed too far. The story shows how complicated and time-sensitive access to gene therapy can be. His mother says she is still glad they went, because they know they did everything they could.",
-    "facts": [
-     "Clyde's family went through hospitals in Kelowna, Vancouver and Italy.",
-     "A first doctor's visit ended with the family being told to wait for another appointment. A paediatrician then recognized the urgency and arranged an MRI and further testing.",
-     "Confirming the diagnosis, metachromatic leukodystrophy (MLD), meant more appointments, trips to Vancouver and specialist assessments.",
-     "After the diagnosis, the family still had to go through a separate process to get government funding for treatment overseas."
-    ],
-    "questions": [
-     "How could health systems shorten the time between a child's first symptoms and a treatment decision?",
-     "Who should pay when a family has to travel abroad for a gene therapy, and who decides?",
-     "Why might the same treatment work for one child and be too late for another?"
-    ],
-    "related": [
-     {
-      "t": "Sonia M. Vallabh (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Sonia_M._Vallabh",
-      "k": "wiki"
-     },
-     {
-      "t": "Gene Therapy Delivers Lasting 100-Fold Vision Improvement (Neuroscience News)",
-      "u": "https://neurosciencenews.com/gene-therapy-visual-restoration-32501/",
-      "k": "sci"
-     },
-     {
-      "t": "Experimental gene therapy (WJCT)",
-      "u": "https://news.wjct.org/show/whats-health-got-to-do-with-it/2026-12-05/experimental-gene-therapy",
-      "k": "sci"
-     },
-     {
-      "t": "Researchers develop new needle-free eye gene therapy delivery technique (Medical Xpress)",
-      "u": "https://medicalxpress.com/news/2026-12-needle-free-eye-gene-therapy.html",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "cs",
-   "name": "Computer Science",
-   "desc": "Computation, information and systems",
-   "color": "#38bdf8",
-   "article": {
-    "title": "Suspected ransomware attack disrupts cancer treatments, surgeries at Guadeloupe hospital",
-    "outlet": "The Record",
-    "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
-    "year": 2026,
-    "published": "2026-11-27",
-    "summary": "France's national cybersecurity agency is investigating a suspected ransomware attack on the University Hospital of Guadeloupe. Doctors had to postpone surgeries, pause some cancer treatments and go back to pen and paper. Investigators are checking whether the intruders got in through an IT supplier that was reportedly compromised months earlier. The attack hit while the hospital was moving into a new building. Hospital management said that building's stronger security made the disruption easier to handle.",
-    "facts": [
-     "Staff at the hospital had to fall back on pen and paper, so the attack disrupted care as well as computers.",
-     "Investigators are looking at an IT supplier that was reportedly breached months earlier as a possible way in.",
-     "The attack came while the hospital was moving to a new site. The French government paid for that site after a fire damaged the old buildings in 2017.",
-     "Two other French health organizations, Bordeaux University Hospital and the National Cancer Institute, disclosed cyberattacks the same week."
-    ],
-    "questions": [
-     "Why might attackers go after a supplier instead of attacking a hospital directly?",
-     "How should hospitals balance modernizing their systems with keeping care running during a move or upgrade?",
-     "What fallback skills and systems should critical services keep in case computers fail?"
-    ],
-    "related": [
-     {
-      "t": "2025 cyberattack on the Polish power grid",
-      "u": "https://en.wikipedia.org/wiki/2025_cyberattack_on_the_Polish_power_grid",
-      "k": "wiki"
-     },
-     {
-      "t": "Ransomware 101 (CISA)",
-      "u": "https://www.cisa.gov/stopransomware/ransomware-101",
-      "k": "sci"
-     },
-     {
-      "t": "Cyberattacks in Europe Highlight Vulnerabilities (Council on Foreign Relations)",
-      "u": "https://link.cfr.org/public/48333942",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations",
-    "outlet": "The Record",
-    "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
-    "year": 2026,
-    "published": "2026-12-10",
-    "summary": "A suspected ransomware attack hit Clinique Bizet in Paris and forced it to cancel all surgeries scheduled for two days, almost 150 operations in total. The clinic told patients it was dealing with a disruption. It did not give a cause, but reports pointed to ransomware. Doctors were contacting patients one by one and moving those who couldn't wait to other clinics. The clinic had not said whether patient data was taken. It was unsure whether its backup systems could be used.",
-    "facts": [
-     "The clinic canceled all surgeries for two days, but consultations carried on as normal.",
-     "The clinic did not say what caused the disruption, so the ransomware label comes from press reports.",
-     "The clinic was still unsure whether its backup systems could be used.",
-     "The attack came about two weeks after a suspected ransomware attack on the University Hospital of Guadeloupe."
-    ],
-    "questions": [
-     "Why do backups sometimes fail to help during a ransomware attack?",
-     "What should a hospital tell patients when it doesn't yet know what happened?",
-     "Are repeated attacks on French health care a coincidence or a sign of a pattern?"
-    ],
-    "related": [
-     {
-      "t": "LastPass 2022 data breach",
-      "u": "https://en.wikipedia.org/wiki/LastPass_2022_data_breach",
-      "k": "wiki"
-     },
-     {
-      "t": "#StopRansomware Guide (CISA)",
-      "u": "https://www.cisa.gov/stopransomware/ransomware-guide",
-      "k": "sci"
-     },
-     {
-      "t": "Cyberattacks in Europe, December 2026 (FM Cybersecurity)",
-      "u": "https://fmcybersecurity.com/en/insights/attacks/europe/2026-12/",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "biology",
-   "name": "Biology",
-   "desc": "Living organisms and life processes",
-   "color": "#22c55e",
-   "article": {
-    "title": "Meet the mysterious life lurking under the polar ice caps",
-    "outlet": "Scientific American (Q&A originally from Knowable Magazine)",
-    "url": "https://www.scientificamerican.com/article/meet-the-mysterious-life-lurking-under-the-polar-ice-caps/",
-    "year": 2026,
-    "published": "2026-12-14",
-    "summary": "At first glance, Arctic sea ice looks like a lifeless wasteland. It is actually a porous maze of salty, liquid channels, and bacteria, algae and viruses live inside. Biological oceanographer Jody Deming explains how microbes end up in the ice and how some of them thrive there through extreme cold, high salt and months of polar darkness. Her work helps astrobiologists think about where life might exist on the icy moons of Jupiter and Saturn. The page doesn't show an exact publication date, so 2026-12-13 is my estimate from the page's '7 days ago' label.",
-    "facts": [
-     "Sea ice is a three-dimensional labyrinth of brine-filled channels, not a solid slab.",
-     "One sea-ice bacterium, Colwellia psychrerythraea strain 34H, actively swims toward ice brine.",
-     "Deming pioneered ways to study ice life under the microscope without melting its habitat.",
-     "Some sea-ice microbes have picked up useful genes, such as one linked to coping with high salt, through horizontal gene transfer."
-    ],
-    "questions": [
-     "If microbes can thrive inside frozen brine, what does that suggest about the odds of life on icy moons like Europa or Enceladus?",
-     "How might the loss of Arctic sea ice change the microbial communities that depend on it?",
-     "Why is it so hard to study ice-dwelling life in a standard laboratory, and how did Deming's methods get around that?"
-    ],
-    "related": [
-     {
-      "t": "Jody Deming (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Jody_Deming",
-      "k": "wiki"
-     },
-     {
-      "t": "The tiny life forms inhabiting Polar ice (Knowable Magazine)",
-      "u": "https://knowablemagazine.org/content/article/living-world/2026/microbial-life-in-arctic-ice",
-      "k": "sci"
-     },
-     {
-      "t": "Microbes can grow in Mars-like conditions. What that means for the search for life (University of Florida)",
-      "u": "https://news.ufl.edu/2026/11/microbes-martian-conditions/",
-      "k": "sci"
-     },
-     {
-      "t": "Jody Deming Ecosystem (University of Washington Oceanography)",
-      "u": "https://www.ocean.washington.edu/story/Jody_Deming_Ecosystem",
-      "k": "sci"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Scientists discover a microscopic \"dragon ball\" inside a mysterious deep-sea creature",
+    "title": "Your brain has a hidden filter that helps decide which memories to keep",
     "outlet": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
     "year": 2026,
-    "published": "2026-12-20",
-    "summary": "Researchers at the Hong Kong University of Science and Technology found a previously unknown organelle inside a deep-sea mollusk from the South China Sea. They named the organelle the dracosphera. It houses nutrient-producing bacteria. This partnership lets the animal, called the Divine Dragon Glistenworm, live where oxygen is almost absent and resources are scarce. The animal also lacks much of the digestive system found in its relatives.",
+    "published": "2026-12-15",
+    "summary": "Researchers at Cedars-Sinai say the amygdala helps decide which experiences become lasting memories and which fade. The amygdala is a small, walnut-sized region usually linked to emotion. The team pooled brain recordings from more than 100 patients. They found that how strongly neurons responded during an experience predicted how well people remembered it later. The authors say this could point to new ways of treating memory disorders, but they stress it is a lead for future work and not an established treatment.",
     "facts": [
-     "The creature is the deep-sea mollusk Chaetoderma shenloong, nicknamed the Divine Dragon Glistenworm.",
-     "Its newly found organelle, the dracosphera, is a cell structure built to host symbiotic bacteria.",
-     "It lives beneath the seafloor in conditions with almost no oxygen.",
-     "It has lost much of the digestive system seen in related animals, because its bacterial partners supply nutrients."
+     "The amygdala is about the size of a walnut, yet it seems to act as a memory filter.",
+     "Stronger neural responses while an experience happened went with better memory of it later.",
+     "The data came from more than 100 patients, an unusually large collection for human brain recordings.",
+     "The result held up in two separate datasets within the same study."
     ],
     "questions": [
-     "How might a partnership with bacteria change what an animal needs to eat, and what else could it lose over evolutionary time?",
-     "What does the discovery of a brand-new organelle suggest about how much we still don't know about animal cells?",
-     "Should we count an animal as an extremophile if it depends on microbial partners to survive in extreme habitats?"
+     "If the amygdala filters memories, what might that mean for why emotional moments stick so well?",
+     "How might a better understanding of memory filtering change the way we think about treating Alzheimer's or other memory loss?",
+     "What are the benefits and limits of learning how memory works from patients who already have brain electrodes for medical reasons?"
     ],
     "related": [
      {
-      "t": "Jody Deming (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Jody_Deming",
+      "t": "Engram",
+      "u": "https://en.wikipedia.org/wiki/Engram",
       "k": "wiki"
      },
      {
-      "t": "Extreme engineering: Unlocking design secrets of deep-sea microbes (Emory University)",
-      "u": "https://news.emory.edu/features/2026/07/extreme-engineering-unlocking-design-secrets-deep-sea-microbes",
+      "t": "New study shows the brain uses brief, slow rhythms to organise how memories are formed, stored, and later recalled (Oxford Neuroscience)",
+      "u": "https://www.neuroscience.ox.ac.uk/news/new-study-shows-the-brain-uses-brief-slow-rhythms-to-organise-how-memories-are-formed-stored-and-later-recalled",
       "k": "sci"
      },
      {
-      "t": "Scientists find a new way to study some of the ocean's most elusive microbes (Earth.com)",
-      "u": "https://www.earth.com/earth-science/scientists-find-a-new-way-to-study-some-of-the-oceans-most-elusive-microbes/",
+      "t": "How we remember may change our memories, study finds (Rice University)",
+      "u": "https://news.rice.edu/news/2026/how-we-remember-may-change-our-memories-study-finds",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Aging may alter the neuronal imprint of memories, making them less precise",
+    "outlet": "Medical Xpress",
+    "url": "https://medicalxpress.com/news/2026-12-aging-neuronal-imprint-memories-precise.html",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "A Spanish lab at the Institute for Neuroscience (CSIC and Miguel Hern\u00e1ndez University) studied how the groups of neurons that store a memory, called engrams, change with age. In older mice, these memory neurons reactivated less often when the animals recalled something. Their gene responses were also less coordinated, especially in the hippocampus's dentate gyrus. Boosting certain inhibitory neurons in young mice reproduced some of the memory problems seen in old mice. This suggests that extra inhibition may make memories less stable.",
+    "facts": [
+     "A memory is stored in a spread-out group of neurons called an engram, not in one cell.",
+     "In young animals, engram neurons switch on a shared gene program at the same time.",
+     "Older mice had engram neurons that reactivated less often during recall.",
+     "Manipulating inhibitory neurons in young mice copied some of the age-related memory problems."
+    ],
+    "questions": [
+     "If memory decline is about coordination and not only the number of neurons, how might we try to protect memory with age?",
+     "Why might the brain's inhibitory cells matter as much as its excitatory ones for forming memories?",
+     "What can mouse studies tell us about human memory, and where do they fall short?"
+    ],
+    "related": [
+     {
+      "t": "Engram",
+      "u": "https://en.wikipedia.org/wiki/Engram",
+      "k": "wiki"
+     },
+     {
+      "t": "New research reveals how the brain turns experience into memory \u2014 with help from a tiny protein (Stowers Institute)",
+      "u": "https://www.stowers.org/news/new-research-reveals-how-the-brain-turns-experience-into-memory-with-help-from-a-tiny-protein",
       "k": "sci"
      },
      {
-      "t": "Microbes can grow in Mars-like conditions (University of Florida)",
-      "u": "https://news.ufl.edu/2026/11/microbes-martian-conditions/",
+      "t": "Engram - an overview (ScienceDirect Topics)",
+      "u": "https://www.sciencedirect.com/topics/psychology/engram",
       "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "The Same Habit That Makes Group Decisions Smarter Also Locks In Hiring Bias",
+    "outlet": "Scientific Inquirer",
+    "url": "https://scientificinquirer.com/2026/12/21/the-same-habit-that-makes-group-decisions-smarter-also-locks-in-hiring-bias/",
+    "year": 2026,
+    "published": "2026-12-22",
+    "summary": "Groups can pool what they know and choose better than individuals, but they can also slide into groupthink and copy one another's biases. A new PNAS Nexus study argues that both outcomes come from one source. Once a group sees something that seems to work, it tends to stop exploring other options. The researchers ran simulated hiring rounds with several kinds of decision-makers to test the idea.",
+    "facts": [
+     "Four kinds of decision-makers ran the simulated hiring rounds: Bayesian computer agents, AI agents built on large language models, ordinary volunteers and professional hiring managers.",
+     "The authors say collective wisdom and groupthink can come from the same rational process, not from two opposing ones.",
+     "That shared process is learning from other people's choices while balancing trying new options against sticking with known good ones.",
+     "The study's title says rational social learning makes group hiring both more efficient and more biased."
+    ],
+    "questions": [
+     "If ending the search early makes a group both efficient and biased, how could a team decide when it has explored enough?",
+     "Where have you seen a group lock onto a first good-enough option, and what might it have missed?",
+     "Does it change how you see hiring bias if it can come from reasonable learning and not from prejudice alone?"
+    ],
+    "related": [
+     {
+      "t": "New Study Adds to Our Understanding of How the Brain Updates Beliefs (NYU)",
+      "u": "https://www.nyu.edu/about/news-publications/news/2026/december/new-study-adds-to-our-understanding-of-how-the-brain-updates-bel.html",
+      "k": "sci"
+     },
+     {
+      "t": "Human exploration strategically balances approaching and avoiding uncertainty (PMC)",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13030892/",
+      "k": "sci"
+     },
+     {
+      "t": "Articles on Cognitive bias (The Conversation)",
+      "u": "https://theconversation.com/topics/cognitive-bias-8885",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "The psychological cost of having no free time: People who constantly feel rushed tend to feel less human",
+    "outlet": "PsyPost",
+    "url": "https://www.psypost.org/how-feeling-constantly-rushed-makes-us-feel-less-human/",
+    "year": 2026,
+    "published": "2026-12-17",
+    "summary": "A study in the British Journal of Psychology links the constant feeling of not having enough time to a weaker belief in one's own free will. People who feel chronically rushed often describe themselves as more like machines or animals than humans. The researchers reason that a packed schedule limits the choices you can make about your day, which wears down your sense of personal agency. Strengthening people's belief in their ability to choose seemed to cushion them against this effect.",
+    "facts": [
+     "People who feel constantly rushed often report feeling like machines or animals instead of humans.",
+     "The researchers focused on compatibilist free will, which is the everyday belief that people can make choices and steer their own lives.",
+     "The proposed chain runs from time poverty to fewer choices, then to less sense of agency, then to feeling mechanical.",
+     "Boosting people's belief in their own ability to choose protected them from the psychological penalty of feeling rushed."
+    ],
+    "questions": [
+     "How much of your day feels like something you chose, and how much feels like it was chosen for you?",
+     "If feeling rushed shrinks our sense of free will, should workplaces treat scheduling as a matter of dignity and not only productivity?",
+     "What small decisions could you take back in a busy week to feel more in control?"
+    ],
+    "related": [
+     {
+      "t": "Internal body-brain-environment coupling organizes distinct decision-making regimes under uncertainty (Frontiers in Psychology)",
+      "u": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1862141/full",
+      "k": "sci"
+     },
+     {
+      "t": "Articles on Decision making process (The Conversation)",
+      "u": "https://theconversation.com/topics/decision-making-process-59191",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "'Ghost' ships revealed by microphone-toting seabirds",
+    "outlet": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-03903-5",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "Researchers fitted northern gannets with tiny audio recorders. The recordings show that the birds meet ships more often than official tracking data would predict. Many of those vessels have no working transmitter, so they never show up in the records. The result turns the sound of engines at sea into a way to spot boats that would otherwise go unseen.",
+    "facts": [
+     "The microphones were small enough to ride on the backs of gannets, seabirds with wingspans of up to about 2 metres.",
+     "Boats that don't appear in official tracking records are nicknamed 'ghost' ships.",
+     "One report of the work says about 57% of the boat sounds the gannets recorded may have come from vessels missing from public tracking data.",
+     "The birds act as mobile listening posts. They can sample ocean areas that satellite-based ship tracking doesn't cover well."
+    ],
+    "questions": [
+     "What other animals could carry sensors to help us listen to places humans can't easily monitor?",
+     "Is it fair to use wildlife as unwitting surveillance tools? Where would you draw the line?",
+     "How does engine noise travel from a ship to a bird's microphone, and what might change that signal?"
+    ],
+    "related": [
+     {
+      "t": "Ghost ship",
+      "u": "https://en.wikipedia.org/wiki/Ghost_ship",
+      "k": "wiki"
+     },
+     {
+      "t": "Underwater Acoustics - Latest research and news (Nature Portfolio)",
+      "u": "https://www.nature.com/subjects/underwater-acoustics",
+      "k": "sci"
+     },
+     {
+      "t": "Acoustical Society of America",
+      "u": "https://pubs.aip.org/asa",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Astronomers Have Discovered a New Energy Source Driving the Solar Wind",
+    "outlet": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/blogs/smithsonian-astrophysical-observatory/2026/12/14/astronomers-have-discovered-a-new-energy-source-driving-the-solar-wind/",
+    "year": 2026,
+    "published": "2026-12-18",
+    "summary": "For decades, magnetic Alfv\u00e9n waves have been the main explanation for how the Sun's outer atmosphere gets so hot and how the solar wind speeds up. A new study suggests that sound waves may also play a part. They seem to heat plasma closer to the Sun's surface and then hand the job to the Alfv\u00e9n waves. Researchers are still working out how fast these solar sound waves travel and how quickly they pass their energy to the wind.",
+    "facts": [
+     "A solar physicist compared the sound waves to first-stage booster rockets that dump their energy early in the wind's journey.",
+     "Sound waves on the Sun have such low frequencies that human ears couldn't hear them.",
+     "The study is tied to a roughly 50-year-old puzzle about why the Sun's outer atmosphere is so hot.",
+     "The team had expected the magnetic ripples to matter most, and the sound waves were a surprise."
+    ],
+    "questions": [
+     "Sound needs a medium to travel in. What counts as a medium on the Sun?",
+     "How might knowing what really drives the solar wind help us predict space weather near Earth?",
+     "Why do you think the idea of sound waves heating the corona was overlooked for so long?"
+    ],
+    "related": [
+     {
+      "t": "Solar wind",
+      "u": "https://en.wikipedia.org/wiki/Parker_solar_wind",
+      "k": "wiki"
+     },
+     {
+      "t": "Astronomers may have finally solved a 50-year-old mystery of the Sun (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Solar wind turbulence",
+      "u": "https://en.wikipedia.org/wiki/Solar_wind_turbulence",
+      "k": "wiki"
      }
     ]
    }
@@ -261,78 +236,83 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "When science does without scientists: the dizzying promise of discovery farms",
-    "outlet": "L'Express",
-    "url": "https://www.lexpress.eu/science/when-science-does-without-scientists-the-dizzying-promise-of-discovery-farms-12-18-2026-KSWN5A3C4NENJPEBJRRW3SHK7M/",
+    "title": "Govt using AI to write new $177m school tests",
+    "outlet": "Newsroom (New Zealand)",
+    "url": "https://newsroom.co.nz/2026/12/08/govt-confirms-use-of-ai-to-write-new-177m-school-tests/",
     "year": 2026,
-    "published": "2026-12-14",
-    "summary": "Several major powers are building autonomous laboratories. In these labs, AI systems plan experiments, robots carry them out, and the results feed straight into the next round with very little human involvement. The article describes examples in China, Canada, the US and Japan. It argues that this could speed up discovery enormously, and that Europe risks being left behind.",
+    "published": "2026-12-10",
+    "summary": "New Zealand's government has rolled out a free national assessment tool for schools, and it has now confirmed that AI helped produce some of its content. Some schools are choosing to pay for older standardised tests next year instead. Their reasons are technical glitches, late results and unease about the AI use. One reported glitch was AI judging written answers by their length rather than their quality.",
     "facts": [
-     "A Shanghai Jiao Tong University lab called AutoDNA ran 11,382 separate operations to write a single sentence into DNA and then read it back.",
-     "In a showcase lab in Toronto, robots prepare 50 formulations every two hours, day and night.",
-     "Similar machines in Canada, the US and Japan screen thousands of candidate molecules for organic lasers, working in dark chambers.",
-     "In July 2026, one of these autonomous systems reportedly found new biological interactions in brewer's yeast."
+     "Only a little over half of New Zealand schools have used the new Smart assessment so far this year.",
+     "Some schools said test results reached them only on the last day of term, or in early December.",
+     "A separate report says the ministry hasn't revealed how much of the test content was AI-generated or how humans checked it.",
+     "The article says none of the assessment content was written in Australia or by Australian companies."
     ],
     "questions": [
-     "If a robot lab finds a discovery with almost no human help, who should get the credit?",
-     "What might a country lose if it falls behind in building autonomous labs?",
-     "Which kinds of science are best suited to a 'discovery farm', and which still need human curiosity and judgment?"
+     "When a government uses AI to write the tests children sit, what level of human review should be required, and should it be disclosed?",
+     "Is an independent testing body or a government-run tool better for tracking how well a country's students are learning?",
+     "What might go wrong when an AI marks writing by features like word count, and how could schools spot those mistakes?"
     ],
     "related": [
      {
-      "t": "Laboratory automation",
-      "u": "https://en.wikipedia.org/wiki/Laboratory_automation",
+      "t": "Education Review Office (New Zealand)",
+      "u": "https://en.wikipedia.org/wiki/Education_Review_Office_(New_Zealand)",
       "k": "wiki"
      },
      {
-      "t": "AI agents run this automated biology lab that sequences DNA and more",
-      "u": "https://www.nature.com/articles/d41586-026-03552-8",
+      "t": "Education in New Zealand",
+      "u": "https://en.wikipedia.org/wiki/Education_in_New_Zealand",
+      "k": "wiki"
+     },
+     {
+      "t": "Beyond AI Adoption: A 2027 Education Agenda for New Zealand's Future Resilience",
+      "u": "https://edtechnz.org.nz/2026/12/07/beyond-ai-adoption-a-2027-education-agenda-for-new-zealands-future-resilience/",
       "k": "sci"
      },
      {
-      "t": "Self-driving laboratories in Korea: a new era of autonomous discovery",
-      "u": "https://pubs.rsc.org/en/content/articlelanding/2025/dd/d6dd00024j",
+      "t": "Australian and New Zealand Students Receive Free, Curriculum-Aligned AI Literacy (Day of AI)",
+      "u": "https://dayofai.org/news/australian-and-new-zealand-students-receive-free-curriculum-aligned-ai-literacy-through-tailored-local-programs",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "AI math revolution named Science's 2026 Breakthrough; Chinese gains in runners-up",
-    "outlet": "China Daily Hong Kong",
-    "url": "https://www.chinadailyhk.com/hk/article/644465",
+    "title": "5 things you should know about new AI tutor study",
+    "outlet": "KVIA (via The 74)",
+    "url": "https://kvia.com/stacker-ai/2026/12/10/5-things-you-should-know-about-new-ai-tutor-study/",
     "year": 2026,
-    "published": "2026-12-19",
-    "summary": "Science magazine chose AI's transformation of mathematics as its 2026 Breakthrough of the Year. The report lists several AI math advances this year, including claims by OpenAI and Anthropic that they had refuted a long-standing idea in theoretical computer science. Two of the nine runner-up breakthroughs involved Chinese researchers: evidence for glueballs and the first nuclear clocks. The runners-up also cover medicine, neuroscience, climate science, astronomy and human evolution.",
+    "published": "2026-12-11",
+    "summary": "A London ed-tech company called Eedi worked with Google DeepMind on a larger trial of an AI maths tutor. A human tutor checked the AI's messages before students saw them. In the moment, the AI helped students fix mistakes about as well as expert human tutors did. The results were more mixed than the company's smaller study a year earlier. The AI also made some false maths statements, and some of them reached students.",
     "facts": [
-     "OpenAI uploaded 722 AI-generated math manuscripts to the internet in a single evening.",
-     "OpenAI and Anthropic each reported refuting the exponential time hypothesis, a 27-year-old pillar of theoretical computer science.",
-     "China's Beijing Spectrometer III experiment produced new evidence for glueballs, particles made entirely of gluons.",
-     "The first nuclear clocks were built by independent teams in Europe and China."
+     "Human tutors approved about 95% of the AI's draft messages without changing them.",
+     "Researchers found 11 AI messages containing false maths statements, and seven of them reached students.",
+     "About one in five students never replied when a tutor message popped up.",
+     "Giving the AI personal background on each student didn't noticeably improve results."
     ],
     "questions": [
-     "How can mathematicians check proofs when AI produces hundreds of manuscripts in one night?",
-     "Why might mathematics be a good first field for AI breakthroughs?",
-     "What does it say about global science that Chinese teams appear in two of the nine runner-up breakthroughs?"
+     "If an AI tutor is as good as a human tutor during a lesson but test scores don't rise, what should we conclude about its value?",
+     "How much human oversight is enough when an AI is talking directly to children?",
+     "Why might students ignore a tutor, human or AI, and how could designers get them to engage?"
     ],
     "related": [
      {
-      "t": "AlphaFold",
-      "u": "https://en.wikipedia.org/wiki/AlphaFold",
+      "t": "Intelligent tutoring system",
+      "u": "https://en.wikipedia.org/wiki/Intelligent_tutoring_system",
       "k": "wiki"
      },
      {
-      "t": "Demis Hassabis",
-      "u": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+      "t": "Large language model",
+      "u": "https://en.wikipedia.org/wiki/Large_language_model",
       "k": "wiki"
      },
      {
-      "t": "When artificial intelligence meets protein research",
-      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12413608/",
+      "t": "Intelligent Tutoring System - an overview (ScienceDirect Topics)",
+      "u": "https://www.sciencedirect.com/topics/psychology/intelligent-tutoring-system",
       "k": "sci"
      },
      {
-      "t": "AI now a foundational force in scientific discovery, finds Clarivate report",
-      "u": "https://www.researchinformation.info/news/ai-now-a-foundational-force-in-scientific-discovery-finds-clarivate-report/",
+      "t": "Stanford SCALE: AI in education research repository",
+      "u": "https://scale.stanford.edu/ai/repository/student",
       "k": "sci"
      }
     ]
@@ -341,266 +321,88 @@
  ],
  "world": [
   {
-   "id": "trade",
-   "name": "Trade & Supply Chains",
-   "desc": "How goods move around the world",
-   "color": "#fb923c",
+   "id": "techsociety",
+   "name": "Technology & Society",
+   "desc": "How tech is changing daily life",
+   "color": "#06b6d4",
    "article": {
-    "title": "Pakistan Plans Backup Sea Trade Routes as Hormuz Risks Rise",
-    "outlet": "Bloom Pakistan",
-    "url": "https://bloompakistan.com/pakistan-plans-backup-sea-trade-routes-as-hormuz-risks-rise/",
+    "title": "Kazakhstan's Kurultai Backs Bills Banning Social Media Sign-Ups for Children Under 16",
+    "outlet": "Asia Daily",
+    "url": "https://asiadaily.org/news/22457/",
     "year": 2026,
-    "published": "2026-12-20",
-    "summary": "Pakistan's Ministry of Commerce has proposed backup sea and feeder routes so the country's trade is less exposed to trouble in the Strait of Hormuz. The ideas include direct feeder services from Karachi to ports outside the strait, and ferries linking Gwadar with Gulf states. Supporters say this would give importers and exporters real alternatives and turn Gwadar into a regional hub. The government also points to cost savings from a bigger national fleet, but the plans are still proposals. Whether the new links would be commercially viable is not settled in the reporting.",
+    "published": "2026-12-09",
+    "summary": "Kazakhstan's parliament, the Kurultai, has backed a package of bills that would tighten rules for social media platforms, news media and children's accounts. The package would require large public online communities to be identified, make state bodies label their official responses, and require corrections to appear in the same place as the original claim. Supporters present this as a way to protect citizens' rights and bring order to online information. Media lawyers warn it could curb investigative reporting, and business groups want a longer transition period.",
     "facts": [
-     "The ministry recommends feeder links from Karachi to Fujairah, Khor Fakkan and Omani ports, which lie outside the Strait of Hormuz.",
-     "It also proposes passenger-and-cargo ferries between Gwadar and Gulf Cooperation Council countries.",
-     "Prime Minister Shehbaz Sharif said a larger national shipping fleet could save Pakistan $3\u20134 billion a year.",
-     "Pakistan and Iran agreed in early August 2026 to set up road transit under the TIR Carnet and electronic TIR systems."
+     "The identification duty covers public communities with more than 5,000 subscribers.",
+     "Official responses from state bodies must be marked as such in publications.",
+     "Editorial offices must list their social media accounts when they register with the state.",
+     "Business groups are asking for a transition period of at least six months."
     ],
     "questions": [
-     "How could a country like Pakistan balance building new sea routes against relying on neighbours for road and rail links?",
-     "Who gains and who might lose if Gwadar becomes a regional trade hub instead of Karachi?",
-     "What do chokepoint disruptions mean for ordinary consumers and small traders, not just for governments and shipping companies?"
+     "Who should decide what counts as false or misleading content online, and how can that decision-maker be held accountable?",
+     "Do rules such as labelling official statements and publishing refutations in the same place improve trust, or do they mainly add burdens for media outlets?",
+     "How should countries balance protecting young people and citizens from harmful online content against protecting investigative journalism and free expression?"
     ],
     "related": [
      {
-      "t": "Operation Urja Suraksha (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Operation_Urja_Suraksha",
+      "t": "Misinformation (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Misinformation",
       "k": "wiki"
      },
      {
-      "t": "The Container Port Performance Index 2025 (World Bank)",
-      "u": "https://openknowledge.worldbank.org/entities/publication/fd314120-c813-4377-8780-178aca5dfa1b",
+      "t": "2026 Kazakh constitutional referendum (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum",
+      "k": "wiki"
+     },
+     {
+      "t": "New Research Highlights Structural Nature of Foreign Information Manipulation in Central Asia (Internews)",
+      "u": "https://internews.org/new-research-highlights-structural-nature-of-foreign-information-manipulation-in-central-asia/",
       "k": "ref"
      },
      {
-      "t": "Port operational updates (9\u201315 Dec 2026), Kuehne+Nagel",
-      "u": "https://mykn.kuehne-nagel.com/news/article/port-operational-updates-from-09-12-2026",
-      "k": "ref"
-     },
-     {
-      "t": "Pakistan Proposes Alternative Maritime Corridors and Enhanced Trade Links",
-      "u": "https://www.archynewsy.com/pakistan-proposes-alternative-maritime-corridors-and-enhanced-trade-links-to-mitigate-shipping-disruptions/",
+      "t": "Mapping Central Asia: Towards Healthier Information Ecosystems (CFI)",
+      "u": "https://cfi.fr/en/news/mapping-central-asia-towards-healthier-information-ecosystems",
       "k": "ref"
      }
     ]
    },
    "alt": {
-    "title": "All 15 Indian seafarers safe after oil tanker targeted in Strait of Hormuz attack: Shipping Minister Sonowal",
-    "outlet": "ANI (Asian News International)",
-    "url": "https://www.aninews.in/news/world/asia/all-15-indian-seafarers-safe-after-oil-tanker-targeted-in-strait-of-hormuz-attack-shipping-minister-sonowal20261218133542/",
+    "title": "A journalist's dilemma: Speaking about Kazakhstan",
+    "outlet": "Substack (Aisha Sharipzhan)",
+    "url": "https://aishasharipzhan.substack.com/p/a-journalists-dilemma-speaking-about",
     "year": 2026,
-    "published": "2026-12-19",
-    "summary": "A Singapore-flagged crude oil tanker with 15 Indian seafarers aboard was hit by an unidentified projectile in the Strait of Hormuz on December 17. India's shipping minister said the whole crew was safe. The report describes this as the latest in a series of attacks on commercial ships in and around the Strait and the Gulf of Oman. It shows the human side of the chokepoint crisis: South Asian crews and cargoes are exposed to danger on the routes that carry the region's energy. Iranian and other claims about who is responsible and which routes are legitimate are contested.",
+    "published": "2026-12-21",
+    "summary": "A Kazakh journalist reflects on press freedom around Independence Day. She uses the case of YouTube host Dinara Yegeubayeva to show how the online information space is contested. Yegeubayeva was prosecuted over a traffic collision she believes was staged, and a media freedom group says pro-government accounts spread false claims about the cyclist's condition. The piece is a personal newsletter, so it mixes reporting with the author's own perspective.",
     "facts": [
-     "The attack happened on December 17, 2026, as the tanker transited the Strait of Hormuz.",
-     "The Singapore-flagged tanker was named as MT NAVIG8 PRESTIGE JKB.",
-     "All 15 Indian crew members were confirmed unharmed.",
-     "The report calls it the latest in a run of attacks on merchant ships in recent weeks."
+     "Reporters Without Borders says seven journalists or media workers are currently detained in Kazakhstan.",
+     "On December 14 an Almaty court convicted Yegeubayeva of breaking traffic rules and causing moderate bodily harm.",
+     "Her sentence was 160 hours of community service and a two-year suspension of her driver's licence.",
+     "Adil Soz says pro-government accounts falsely claimed the cyclist had been killed or seriously injured."
     ],
     "questions": [
-     "What protections do seafarers from South Asia, who crew many of the world's ships, need when trade routes become war zones?",
-     "How should governments weigh naval escorts, diplomacy and rerouting when ships come under attack?",
-     "How does the risk to a single tanker end up affecting fuel prices and household budgets far from the Gulf?"
+     "How can readers tell apart genuine fact-checking from online rumours spread to shape opinion?",
+     "What role do independent outlets play in countering false claims, and what happens when only a few remain?",
+     "How much weight should a personal newsletter carry compared with traditional news reporting?"
     ],
     "related": [
      {
-      "t": "Operation Sankalp (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Operation_Sankalp",
+      "t": "Disinformation (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Disinformation",
       "k": "wiki"
      },
      {
-      "t": "The Container Port Performance Index 2025 (World Bank)",
-      "u": "https://openknowledge.worldbank.org/entities/publication/fd314120-c813-4377-8780-178aca5dfa1b",
-      "k": "ref"
-     },
-     {
-      "t": "Strait of Hormuz Live Traffic Tracker",
-      "u": "https://hormuzstraitmonitor.com/",
-      "k": "ref"
-     },
-     {
-      "t": "Zencargo Market Update: 15 December 2026",
-      "u": "https://www.zencargo.com/resources/zencargo-market-update-15-december-2026/",
-      "k": "ref"
-     }
-    ]
-   },
-   "region": "South Asia"
-  },
-  {
-   "id": "work",
-   "name": "Work & Jobs",
-   "desc": "Labor, wages and how people earn a living",
-   "color": "#f59e0b",
-   "article": {
-    "title": "Paro contra Milei: la CGT prepara cortes y busca paralizar los principales accesos a la Ciudad de Buenos Aires",
-    "outlet": "MDZ Online",
-    "url": "https://www.mdzol.com/politica/2026/12/17/paro-contra-milei-la-cgt-prepara-cortes-y-busca-paralizar-los-principales-accesos-a-la-ciudad-de-buenos-aires-2002990.html",
-    "year": 2026,
-    "published": "2026-12-19",
-    "summary": "Argentina's main union confederation, the CGT, has decided to step up its protest against President Javier Milei's government for a national stoppage on 21 December. The action is short, only four hours. The CGT wants it to have an impact beyond the work stoppages themselves, and it plans road blockades at the main entrances to Buenos Aires. The union leadership says the strike is about jobs, pay and labour rules, and it rejects claims that it is political. It says the real political acts were making dismissals cheaper and capping wage talks. Critics say strikes cost the country money, and some unions are divided over how far to go.",
-    "facts": [
-     "The CGT called a national stoppage for Monday 21 December, from 10:00 to 14:00, with workplace assemblies and no street march.",
-     "The CGT says registered wages are 7% below November 2023. It puts the drop at 15.4% in the public sector and 34.8% in the national public administration.",
-     "The CGT also points to 386,000 jobs lost, and it demands wage negotiations without a government-set ceiling.",
-     "The bus union UTA is not joining, while the state workers' union ATE called its own 24-hour strike with a march the same day."
-    ],
-    "questions": [
-     "Is a four-hour strike with workplace assemblies an effective way to pressure a government, compared with a full 24-hour general strike?",
-     "How should wage declines and job losses be weighed against government arguments for labour-market reform and spending cuts?",
-     "Why might unions inside the same confederation, such as transport workers, disagree about joining a strike?"
-    ],
-    "related": [
-     {
-      "t": "Permanent Congress of Trade Union Unity of Latin America (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Permanent_Congress_of_Trade_Union_Unity_of_Latin_America",
+      "t": "Daniyar Adilbekov (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Daniyar_Adilbekov",
       "k": "wiki"
      },
      {
-      "t": "Equal Pay for Similar Work (Chilean labor market data, unionization and informality)",
-      "u": "https://arxiv.org/pdf/2306.17111",
+      "t": "New report reveals scale of Kremlin's information warfare in Central Asia (EU Alive, ENC research)",
+      "u": "https://eualive.net/new-report-reveals-scale-of-kremlins-information-warfare-in-central-asia/",
       "k": "ref"
      },
      {
-      "t": "Paro de cuatro horas el lunes 21: la CGT present\u00f3 un balance cr\u00edtico de los tres a\u00f1os del gobierno de Milei (Perfil)",
-      "u": "https://www.perfil.com/politica/paro-de-cuatro-horas-el-lunes-21-la-cgt-presento-un-balance-critico-de-los-tres-anos-del-gobierno-de-milei-azq2i2t0nfM3",
-      "k": "ref"
-     },
-     {
-      "t": "La CGT va al paro y se divide el transporte (Examedia)",
-      "u": "https://www.examedia.com.ar/portada/post/88462267",
-      "k": "ref"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Update: Peru's REINFO Protests Spread as Apur\u00edmac Miners Announce Indefinite Strike",
-    "outlet": "Shanghai Metals Market (SMM)",
-    "url": "https://news.metal.com/newscontent/O6A5Y6MZRJ52V3JDUCIHP6IDS73WPHBDO5GVWYY-update-perus-reinfo-protests-spread-as-apur%C3%ADmac-miners-announce-indefinite-strike",
-    "year": 2026,
-    "published": "2026-12-11",
-    "summary": "Small-scale and artisanal miners in Peru are protesting a plan to close the registry that lets them work legally while they formalise. On 9 December roadblocks and traffic restrictions were reported in several regions, including along the Southern Pan-American Highway. Mining groups announced an indefinite strike from 10 December, and a group in Apur\u00edmac wants the registry extended to 2030. The bill that would close the registry is now before a Senate committee. The miners argue that the formalisation rules are too hard to meet. Supporters of the bill want a firm end date to a system that has been extended repeatedly.",
-    "facts": [
-     "Artisanal and small-scale mining groups announced an indefinite strike starting 10 December.",
-     "Roadblocks were reported on 9 December in La Libertad, Ica, Ayacucho and Arequipa, and the Oco\u00f1a bridge on the Panamericana Sur was blocked again.",
-     "About 200 to 300 miners gathered near Congress in Lima.",
-     "The Chamber of Deputies approved a bill to close the registry on 31 December 2026. Final approval is still pending in the Senate."
-    ],
-    "questions": [
-     "How should governments balance cracking down on illegal mining with protecting the livelihoods of small informal miners?",
-     "Who bears the costs when roadblocks strand travellers and freight, and when is blocking roads a legitimate form of labour protest?",
-     "What would make formalisation realistic for workers who need contracts, permits and tax compliance?"
-    ],
-    "related": [
-     {
-      "t": "Confederaci\u00f3n Sindical Latinoamericana (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Confederaci%C3%B3n_Sindical_Latinoamericana",
-      "k": "wiki"
-     },
-     {
-      "t": "Miners protest with Congress poised to pass restrictive ASM law (Peru Support Group)",
-      "u": "https://perusupportgroup.org.uk/2026/12/miners-protest-with-congress-poised-to-pass-restrictive-asm-law/",
-      "k": "ref"
-     },
-     {
-      "t": "Peru Mining Strike: Roadblocks on Panamericana Sur and Highways Enter Day Three",
-      "u": "https://www.newsminimalist.com/articles/peru-mining-strike-roadblocks-on-panamericana-sur-and-highways-enter-day-three-364b456a",
-      "k": "ref"
-     },
-     {
-      "t": "Peru's Lower House Advances Law to Close Reinfo as Miners Block Roads (Particle)",
-      "u": "https://particle.news/story/perus-lower-house-advances-law-to-close-reinfo-as-miners-block-roads",
-      "k": "ref"
-     }
-    ]
-   },
-   "region": "Latin America"
-  },
-  {
-   "id": "development",
-   "name": "Global Development",
-   "desc": "Poverty, aid and living standards",
-   "color": "#22c55e",
-   "article": {
-    "title": "Tajikistan Introduces Automatic Tax Withholding for Sole Proprietors",
-    "outlet": "The Times of Central Asia",
-    "url": "https://timesca.com/tajikistan-introduces-automatic-tax-withholding-for-sole-proprietors/",
-    "year": 2026,
-    "published": "2026-12-04",
-    "summary": "Tajikistan began a two-year pilot on 1 December. Under it, 3% is automatically withheld from qualifying digital payments made to sole proprietors. Customers who pay by e-wallet or the unified QR code get 1% of the purchase price back, which gives people a reason to pay digitally. The central bank runs the system but has not said how many entrepreneurs are taking part or which banking apps support it. Supporters of such schemes point to a simpler way to bring small traders into the tax system. The source also flags open questions about how the rules will work in practice.",
-    "facts": [
-     "The pilot started on 1 December 2026 and runs for two years.",
-     "3% is withheld automatically from qualifying digital payments to sole proprietors.",
-     "Buyers who use an e-wallet or the unified QR code get 1% of the price back.",
-     "Personal transfers to relatives or friends are exempt, but a wallet used for business has all incoming payments withheld."
-    ],
-    "questions": [
-     "Can tax rules on e-wallet payments help small traders move into the formal economy, or might they push people back to cash?",
-     "How should governments balance tax collection against privacy and everyday family money transfers?",
-     "What does a country gain, and what does it risk, when remittance-driven households move to digital wallets?"
-    ],
-    "related": [
-     {
-      "t": "Alif Bank",
-      "u": "https://en.wikipedia.org/wiki/Alif_Bank",
-      "k": "wiki"
-     },
-     {
-      "t": "Unlocking the Potential of Fintech in Central Asia (ADB)",
-      "u": "https://www.adb.org/sites/default/files/publication/1109771/unlocking-potential-fintech-central-asia.pdf",
-      "k": "ref"
-     },
-     {
-      "t": "Tajikistan ranks last in Central Asia in ADB Digitalization Index",
-      "u": "https://asiaplus.news/en/2026/08/11/tajikistan-ranks-last-in-central-asia-on-adbs-digitalization-index/",
-      "k": "ref"
-     },
-     {
-      "t": "Money, boxes and absent men: remittances in Central Asia",
-      "u": "https://novastan.org/en/society/remittances-central-asia-migration-russia/",
-      "k": "ref"
-     }
-    ]
-   },
-   "alt": {
-    "title": "The National Bank has fined 27 organisations for usury and breaches of consumer credit regulations",
-    "outlet": "Akchabar",
-    "url": "https://www.akchabar.kg/en/news/natsbank-oshtrafoval-27-organizatsij-za-rostovshchichestvo-i-narusheniya-potrebkreditovaniya-sqjpenwkzhucaynd",
-    "year": 2026,
-    "published": "2026-12-16",
-    "summary": "Kyrgyzstan's central bank fined 27 non-bank financial and credit organisations in Bishkek and the Chui Region over usury and breaches of consumer lending rules. The regulator announced the fines on 15 December. It also fined a payments-market participant for weaknesses in its automated systems, data safeguards and customer checks on international e-money transfers. In addition, it suspended two licences held by an international payment operator for three months. The story shows regulators trying to protect borrowers and keep mobile payments secure as these services grow. Lenders and payment firms may see compliance costs, while consumer advocates generally favour tougher oversight.",
-    "facts": [
-     "27 non-bank lenders were fined a combined 1,805,000 KGS.",
-     "The fines were announced on 15 December 2026 and covered firms in Bishkek and the Chui Region.",
-     "A separate payments-market fine on 11 December was 956,262 KGS.",
-     "Two licences of International Payment Operator LLC were suspended for three months."
-    ],
-    "questions": [
-     "Do fines of this size deter high-cost lenders, or are they just a cost of doing business?",
-     "How can regulators keep digital loans and wallets safe without making them too costly for poorer borrowers?",
-     "Who bears the risk when quick online credit grows faster than financial literacy?"
-    ],
-    "related": [
-     {
-      "t": "ICB Tajikistan",
-      "u": "https://en.wikipedia.org/wiki/ICB_Tajikistan",
-      "k": "wiki"
-     },
-     {
-      "t": "National Bank of the Kyrgyz Republic news",
-      "u": "https://www.nbkr.kg/all_news.jsp?lang=ENG&news_type=news-main",
-      "k": "ref"
-     },
-     {
-      "t": "Fines, license revocations, and deregistrations: Kyrgyzstan's central bank actions in December",
-      "u": "https://economist.kg/en/nbkr-decisions-fines-license-revocations-december/",
-      "k": "ref"
-     },
-     {
-      "t": "Impact banking: Microfinance comes of age in Kyrgyzstan",
-      "u": "https://euromoney.com/article/b1b0967crmxs3m/impact-banking-microfinance-comes-of-age-in-kyrgyzstan",
+      "t": "Central Asian Media Consumption and Disinformation (EU FPI infographic)",
+      "u": "https://fpi.ec.europa.eu/document/download/413581cb-30b5-49fc-ae56-2a9748a6aedb_en?filename=2023-03+ENC+Infographics+ENG+V4+(POST-PRINT).pdf",
       "k": "ref"
      }
     ]
@@ -608,93 +410,271 @@
    "region": "Central Asia"
   },
   {
-   "id": "economy",
-   "name": "Economy & Markets",
-   "desc": "Growth, prices, money and markets",
-   "color": "#10b981",
+   "id": "energy",
+   "name": "Energy & Climate Policy",
+   "desc": "Power, resources and the energy transition",
+   "color": "#84cc16",
    "article": {
-    "title": "America is spending $3.5 billion a day in interest on the national debt\u2014and Trump's grand plan for tariff revenues doesn't even cover 20% of the cost",
-    "outlet": "Fortune",
-    "url": "https://fortune.com/2026/12/09/america-budget-deficit-interest-national-debt-tariffs-costs/",
+    "title": "Somalia Among First to Get UN Climate Loss and Damage Funds",
+    "outlet": "Garowe Online",
+    "url": "https://www.garoweonline.com/en/environment/droughts-floods/somalia-among-first-to-get-un-climate-loss-and-damage-funds",
     "year": 2026,
-    "published": "2026-12-11",
-    "summary": "Fortune reports on the latest Congressional Budget Office figures for the first two months of fiscal 2027. The federal government ran a large deficit, and interest on the roughly $41 trillion debt is rising. The article compares tariff income with interest costs. Tariffs are presented as a possible fix for the debt, and the piece finds they offset only a small share of interest alone. Debt hawks see this as a worrying sign. Supporters of tariffs would likely stress other aims for them, and this article does not cover that argument in depth.",
+    "published": "2026-12-21",
+    "summary": "Somalia is one of the first five countries to get money from the UN Fund for Responding to Loss and Damage. The fund's board approved $20 million for it at a meeting in Manila on 17 December. Up to 15 communities of about 5,000 people each will run local projects such as repairing boreholes, harvesting rainwater and restoring grazing land. Legal agreements and payment arrangements still have to be finalized, and campaigners say it could take months for the money to reach communities.",
     "facts": [
-     "The CBO says the deficit for October and November was $588 billion.",
-     "Tariffs and customs duties brought in only $39 billion over those two months, about 18% of the interest bill.",
-     "Net interest payments rose $32 billion, or 17%, to $216 billion in the two months. The CBO blames more debt and higher long-term rates.",
-     "Fortune puts interest at about $3.5 billion a day. In the same two months a year earlier, revenue was $740 billion and outlays were $1.2 trillion."
+     "Somalia's approval is $20 million from the UN Fund for Responding to Loss and Damage.",
+     "The board approved the first package of funding requests at its tenth meeting in Manila on 17 December.",
+     "This is the first time the fund has approved project money. It was set up at the COP27 summit in Egypt in 2022.",
+     "Up to 15 communities of about 5,000 people each will carry out the projects."
     ],
     "questions": [
-     "If tariffs cover only a small share of interest costs, what other levers could governments use, and what trade-offs does each involve?",
-     "How might rising federal interest payments affect everyday life, for example through taxes, public services or borrowing costs?",
-     "How much weight should people give to a deficit snapshot of two months when judging long-term fiscal health?"
+     "Is it better to pay for adaptation before disasters or for recovery after them? How should funders decide between the two?",
+     "The money was approved four years after the fund was created, and campaigners say it may take months to reach communities. How could climate money reach local people faster?",
+     "What do you think of community-run projects like borehole repair and rainwater harvesting as a way to spend climate money? What could go wrong or right?"
     ],
     "related": [
      {
-      "t": "2026 United States federal budget (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/2026_United_States_federal_budget",
+      "t": "Loss and Damage Fund",
+      "u": "https://en.wikipedia.org/wiki/Loss_and_Damage_Fund",
       "k": "wiki"
      },
      {
-      "t": "Household Debt Increased Moderately; Delinquency Transition Rates Remain Flat (New York Fed)",
-      "u": "https://www.newyorkfed.org/newsevents/news/research/2026/20261110",
+      "t": "Fund for Responding to Loss and Damage (World Bank)",
+      "u": "https://www.worldbank.org/en/programs/funding-for-loss-and-damage/about",
       "k": "ref"
      },
      {
-      "t": "US National Debt Reaches $40.86 Trillion (IBTimes UK)",
-      "u": "https://www.ibtimes.co.uk/us-national-debt-trump-2016-repayment-estimate-1839708",
+      "t": "Adaptation Gap Report 2025 (UNEP)",
+      "u": "https://www.unep.org/en/publications/report/adaptation-gap-report-2025",
       "k": "ref"
      },
      {
-      "t": "US Debt Clock \u2014 Live National Debt Counter",
-      "u": "https://govspending.org/debt-clock/",
+      "t": "Africa: UNEP Warns Developing Countries Face Widening Climate Adaptation Funding Crisis",
+      "u": "https://allafrica.com/stories/202611050044.html",
       "k": "ref"
      }
     ]
    },
    "alt": {
-    "title": "StatCan says debt-to-income ratio edged higher in Q3 as income growth slowed",
-    "outlet": "BNN Bloomberg (Canadian Press)",
-    "url": "https://www.bnnbloomberg.ca/business/economics/2026/12/11/statcan-says-debt-to-income-ratio-edged-higher-in-q3-as-income-growth-slowed/",
+    "title": "Fuel Crisis Drained Ethiopia's Flood Funds",
+    "outlet": "Garowe Online",
+    "url": "https://www.garoweonline.com/en/environment/droughts-floods/fuel-crisis-drained-ethiopias-flood-funds",
     "year": 2026,
-    "published": "2026-12-13",
-    "summary": "Statistics Canada reports that Canadian households owed slightly more relative to their incomes in the third quarter of 2026. Debt rose faster than disposable income, and required payments took a slightly bigger share of income. New borrowing slowed, with mortgage borrowing the weakest in almost two years. The picture is of households that are borrowing more cautiously but are still stretched. Related coverage notes the Bank of Canada raised its rate on Dec. 9, which matters for people with variable-rate loans or renewals.",
+    "published": "2026-12-16",
+    "summary": "Ethiopia's fuel supply crisis has cut into money meant to protect people from floods and drought. World Bank project documents show $50 million was moved out of each of two climate resilience programmes, one for flood protection and one for herders in the dry lowlands. The money paid for an emergency fuel response. The World Bank is now moving to restore the funds as a strong El Ni\u00f1o threatens both floods and drought. The story shows the trade-off between urgent needs and long-term climate protection.",
     "facts": [
-     "Household credit market debt reached 177.2% of disposable income, up from 176.2% in Q2. That is about $1.77 owed per $1 of income.",
-     "The debt service ratio, the share of income used for required interest and principal payments, rose to 14.45%.",
-     "Seasonally adjusted household borrowing was $30.8 billion, down $3.5 billion from the prior quarter.",
-     "Mortgage borrowing fell to $20.9 billion, the lowest since early 2024."
+     "Ethiopia moved $100 million out of flood and drought programmes to cope with its fuel emergency.",
+     "The lowlands resilience project is worth $424 million. It covers pastoral communities in eight regions plus the Dire Dawa administration.",
+     "The flood project was approved in December 2022 with $200 million. It would rise to $250 million with the new grant.",
+     "The World Bank describes the 2026-27 El Ni\u00f1o as forecast to be strong or very strong. It says this is intensifying drought stress in the lowlands."
     ],
     "questions": [
-     "Why might households borrow less but still end up with a higher debt-to-income ratio?",
-     "How do rising interest rates affect families with variable-rate loans compared with those who own their homes outright?",
-     "How are household debt and government debt related, and should policymakers treat them differently?"
+     "When a government faces an emergency like a fuel shortage, is it reasonable to dip into long-term climate funds? What safeguards might help?",
+     "Who should pay to refill the funds when they are diverted: donors, the national government or lenders?",
+     "How might herders and flood-prone communities experience a gap in funding for water, forage and animal health?"
     ],
     "related": [
      {
-      "t": "2018 Canadian federal budget (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/2018_Canadian_federal_budget",
+      "t": "Climate change in Ethiopia",
+      "u": "https://en.wikipedia.org/wiki/Climate_change_in_Ethiopia",
       "k": "wiki"
      },
      {
-      "t": "Debt service indicators of households, national balance sheet accounts (Statistics Canada)",
-      "u": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110006501",
+      "t": "Ethiopia Climate Risk Country Profile (World Bank)",
+      "u": "https://climateknowledgeportal.worldbank.org/sites/default/files/country-profiles/15463A-WB_Ethiopia%20Country%20Profile-WEB.pdf",
       "k": "ref"
      },
      {
-      "t": "Canadians Owe $1.77 for Every Dollar of Disposable Income as Household Savings Rate Falls to 3% (TodoCanada)",
-      "u": "https://www.todocanada.ca/canadians-owe-1-77-for-every-dollar-of-disposable-income-as-household-savings-rate-falls-to-3/",
+      "t": "Adaptation Gap Report 2025 (UNEP)",
+      "u": "https://www.unep.org/en/publications/report/adaptation-gap-report-2025",
       "k": "ref"
      },
      {
-      "t": "Canadian Household Debt-to-Income Ratio Rises to 177.2% in Third Quarter 2026 (Archyde)",
-      "u": "https://www.archyde.com/canadian-household-debt-to-income-ratio-rises-to-177-2-in-third-quarter-2026/",
+      "t": "Africa: UNEP Warns Developing Countries Face Widening Climate Adaptation Funding Crisis",
+      "u": "https://allafrica.com/stories/202611050044.html",
       "k": "ref"
      }
     ]
    },
-   "region": "North America"
+   "region": "Sub-Saharan Africa"
+  },
+  {
+   "id": "health",
+   "name": "Public Health & Society",
+   "desc": "Health systems and wellbeing",
+   "color": "#f43f5e",
+   "article": {
+    "title": "Australia's average life expectancy increases by 0.2 years",
+    "outlet": "The Assam Tribune (IANS)",
+    "url": "https://assamtribune.com/international/australias-average-life-expectancy-increases-by-02-years-1623776",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "Official figures from the Australian Bureau of Statistics show that Australians born in 2023\u201325 can expect to live 0.2 years longer than those born in 2022\u201324. Women now average 85.3 years and men 81.3. The Northern Territory has the lowest life expectancy of any state or territory, but it also made the biggest gains. Australia ranks equal-seventh among OECD countries, level with Israel.",
+    "facts": [
+     "Life expectancy at birth rose 0.2 years for both sexes between 2022\u201324 and 2023\u201325.",
+     "Women can expect 85.3 years and men 81.3 years in 2023\u201325.",
+     "The ACT is highest at 86.2 years for women and 82.4 for men. The Northern Territory is lowest at 81.4 and 77.9.",
+     "The Northern Territory's gains were the largest: 0.9 years for men and 0.7 for women. In 1976 the national figures were 76.4 for women and 69.4 for men."
+    ],
+    "questions": [
+     "Why might the Northern Territory be improving fastest while still sitting at the bottom of the national table?",
+     "What do small yearly gains of 0.2 years tell us about how far life expectancy can keep rising in wealthy countries?",
+     "How should governments weigh national averages against the gaps between regions and communities?"
+    ],
+    "related": [
+     {
+      "t": "Health in Australia",
+      "u": "https://en.wikipedia.org/wiki/Health_in_Australia",
+      "k": "wiki"
+     },
+     {
+      "t": "Closing the Gap",
+      "u": "https://en.wikipedia.org/wiki/Closing_the_Gap",
+      "k": "wiki"
+     },
+     {
+      "t": "1.19 Life expectancy at birth \u2013 AIHW Indigenous HPF",
+      "u": "https://www.indigenoushpf.gov.au/measures/1-19-life-expectancy-at-birth",
+      "k": "ref"
+     },
+     {
+      "t": "Australian life expectancy at birth rises by 0.2 years \u2013 Xinhua",
+      "u": "https://english.news.cn/20261210/b8b26cf55c674e03ad0e021fffa025e0/c.html",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Independent Life Expectancy in New Zealand online version",
+    "outlet": "Health New Zealand / Ministry of Health (health.govt.nz)",
+    "url": "https://www.health.govt.nz/publications/independent-life-expectancy-in-new-zealand-online-version",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "This New Zealand government report looks beyond how long people live to how many of those years they can live without help for daily activities. It combines official 2022\u20132024 death data with the 2023 Household Disability Survey. Women born in New Zealand can expect to live longer than men. M\u0101ori have lower life expectancy and lower independent life expectancy than the Sole European/Other group. Separately, the Ministry of Health's 2025 report says the gap between life expectancy and healthy life expectancy has widened, so people are spending more years in poorer health.",
+    "facts": [
+     "Life expectancy at birth in 2022\u20132024 was 83.5 years for females and 80.1 years for males.",
+     "Independent life expectancy is the number of years people can expect to live without needing help because of functional limitations.",
+     "The estimates combine Stats NZ 2022\u20132024 period life tables with support-level prevalence figures from the 2023 Household Disability Survey.",
+     "The Ministry of Health's 2025 report says boys born in 2025 can expect 80.4 years and girls 83.7. It also says the gap between life expectancy and healthy life expectancy has widened."
+    ],
+    "questions": [
+     "Is the number of years lived in good health a better measure of a society's progress than total life expectancy?",
+     "Why might M\u0101ori and Pacific peoples, and people in more deprived areas, have shorter lives and fewer independent years?",
+     "How should health and aged-care systems plan for people living longer but needing support for more of those years?"
+    ],
+    "related": [
+     {
+      "t": "Health in New Zealand",
+      "u": "https://en.wikipedia.org/wiki/Health_in_New_Zealand",
+      "k": "wiki"
+     },
+     {
+      "t": "New Zealand cohort life tables: March 2026 update \u2013 Stats NZ",
+      "u": "https://www.stats.govt.nz/information-releases/new-zealand-cohort-life-tables-march-2026-update/",
+      "k": "ref"
+     },
+     {
+      "t": "Health and Independence Report 2025 online version",
+      "u": "https://www.health.govt.nz/publications/health-and-independence-report-2025-online-version",
+      "k": "ref"
+     },
+     {
+      "t": "Closing the Gap",
+      "u": "https://en.wikipedia.org/wiki/Closing_the_Gap",
+      "k": "wiki"
+     }
+    ]
+   },
+   "region": "Oceania & Pacific"
+  },
+  {
+   "id": "cities",
+   "name": "Cities & Housing",
+   "desc": "Where and how people live",
+   "color": "#38bdf8",
+   "article": {
+    "title": "Capell\u00e1n de TECHO-Chile advierte desalojos de campamentos en Navidad: \"Los municipios est\u00e1n muy solos\"",
+    "outlet": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/entrevistas-bbcl/entrevista-nacional/2026/12/12/capellan-de-techo-chile-advierte-desalojos-de-campamentos-en-navidad-los-municipios-estan-muy-solos.shtml",
+    "year": 2026,
+    "published": "2026-12-13",
+    "summary": "Days before Christmas, five informal settlements (campamentos) in Chile's Santiago region face eviction orders that are about to be carried out. The chaplain of the housing NGO TECHO-Chile says the state is not offering transitional housing in time and that municipalities are left on their own. He also acknowledges that campamentos have become more varied. Some land occupations were never meant for housing, and some were set up to profit from selling land. He adds that some evictions can be justified, for example to build social housing. Government and municipal officials, in a separate report, stress recovering occupied land and preventing re-occupation, while TECHO argues evictions need planning and housing alternatives.",
+    "facts": [
+     "TECHO-Chile works in 17 campamentos in the Santiago region, and 5 of them have eviction orders that are about to be carried out.",
+     "The chaplain says some of the eviction dates fall on Christmas.",
+     "He says about a third of evicted families move to other campamentos.",
+     "Chile's housing ministry counts 1,345 campamentos with about 88,000 households, and 14 eviction processes have been carried out or started in 2026, covering around 263 hectares."
+    ],
+    "questions": [
+     "Is an eviction justified if the land is needed for social housing but families have no interim shelter?",
+     "How should authorities tell apart families in genuine housing need from organised land-selling schemes?",
+     "What would help more to stop the growth of campamentos: faster formal housing, upgrading settlements in place, or stronger enforcement?"
+    ],
+    "related": [
+     {
+      "t": "Chile registra 14 desalojos de campamentos en 2026: el desaf\u00edo de reubicar a miles de familias",
+      "u": "https://www.nuevopoder.cl/chile-registra-14-desalojos-de-campamentos-en-2026-el-desafio-de-reubicar-a-miles-de-familias/",
+      "k": "ref"
+     },
+     {
+      "t": "Squatting in Chile",
+      "u": "https://en.wikipedia.org/wiki/Squatting_in_Chile",
+      "k": "wiki"
+     },
+     {
+      "t": "ONU-Habitat - Reporte Mundial de Ciudades 2026. La crisis global de la vivienda: Caminos hacia la acci\u00f3n",
+      "u": "https://onu-habitat.org/index.php/reporte-mundial-de-ciudades-2026",
+      "k": "ref"
+     },
+     {
+      "t": "Massive Evictions and Housing Crisis in Chile",
+      "u": "https://metropolitiques.eu/Massive-Evictions-and-Housing-Crisis-in-Chile.html",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "\u00c1rea das tr\u00eas menores favelas da Zona Sul cresceu 31% entre 2019 e 2022",
+    "outlet": "Di\u00e1rio do Rio",
+    "url": "https://diariodorio.com/ordem-publica/2026/12/20/area-das-tres-menores-favelas-da-zona-sul-cresceu-31-entre-2019-e-2022.html",
+    "year": 2026,
+    "published": "2026-12-21",
+    "summary": "Di\u00e1rio do Rio combined Rio's city planning institute (IPP) tables on favela area, population and households. It found that the three smallest favelas in the South Zone expanded much faster than the rest. Two small settlements in Botafogo and one near Rocinha accounted for almost 30% of the South Zone's favela expansion between 2019 and 2022. The resident and household figures are IPP estimates based on the 2022 IBGE census. Most of the eight smallest favelas are listed by the city as not yet upgraded.",
+    "facts": [
+     "The three smallest favelas grew from 5,178 to 6,785 square metres, which is 31% growth.",
+     "Over the same period, the South Zone's favelas as a whole grew only 0.27%.",
+     "The three had just 56 households and about 102 residents in 2022.",
+     "The eight smallest favelas in the area had 372 households and 815 residents combined, and seven of the eight are listed by the city as not urbanised."
+    ],
+    "questions": [
+     "Why might the smallest settlements grow fastest in percentage terms while the large ones barely change?",
+     "What should city governments do about small, unrecorded settlements in wealthy neighbourhoods: upgrade, relocate or monitor them?",
+     "How does a data analysis like this change what we know about where and how informal housing expands?"
+    ],
+    "related": [
+     {
+      "t": "Favela",
+      "u": "https://en.wikipedia.org/wiki/Favela",
+      "k": "wiki"
+     },
+     {
+      "t": "ONU-Habitat - Reporte Mundial de Ciudades 2026. La crisis global de la vivienda: Caminos hacia la acci\u00f3n",
+      "u": "https://onu-habitat.org/index.php/reporte-mundial-de-ciudades-2026",
+      "k": "ref"
+     },
+     {
+      "t": "Urbaniza\u00e7\u00e3o em favelas dobra na regi\u00e3o, enquanto vegeta\u00e7\u00e3o perde 841 hectares",
+      "u": "https://www.dgabc.com.br/Noticia/4366923/urbanizacao-em-favelas-dobra-na-regiao-enquanto-vegetacao-perde-841-hectares",
+      "k": "ref"
+     },
+     {
+      "t": "No Dia da favela, 12,3 mil comunidades passam a contar com CEP",
+      "u": "https://www.juruainformativo.com.br/2026/11/no-dia-da-favela-123-mil-comunidades-passam-a-contar-com-cep/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Latin America"
   }
  ]
 }
