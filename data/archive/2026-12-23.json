@@ -1,0 +1,681 @@
+{
+ "date": "2026-12-23",
+ "topics": [
+  {
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
+   "article": {
+    "title": "Your brain has a hidden filter that helps decide which memories to keep",
+    "outlet": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+    "year": 2026,
+    "published": "2026-12-15",
+    "summary": "Researchers at Cedars-Sinai say the amygdala helps decide which experiences become lasting memories and which fade. The amygdala is a small, walnut-sized region usually linked to emotion. The team pooled brain recordings from more than 100 patients. They found that how strongly neurons responded during an experience predicted how well people remembered it later. The authors say this could point to new ways of treating memory disorders, but they stress it is a lead for future work and not an established treatment.",
+    "facts": [
+     "The amygdala is about the size of a walnut, yet it seems to act as a memory filter.",
+     "Stronger neural responses while an experience happened went with better memory of it later.",
+     "The data came from more than 100 patients, an unusually large collection for human brain recordings.",
+     "The result held up in two separate datasets within the same study."
+    ],
+    "questions": [
+     "If the amygdala filters memories, what might that mean for why emotional moments stick so well?",
+     "How might a better understanding of memory filtering change the way we think about treating Alzheimer's or other memory loss?",
+     "What are the benefits and limits of learning how memory works from patients who already have brain electrodes for medical reasons?"
+    ],
+    "related": [
+     {
+      "t": "Engram",
+      "u": "https://en.wikipedia.org/wiki/Engram",
+      "k": "wiki"
+     },
+     {
+      "t": "New study shows the brain uses brief, slow rhythms to organise how memories are formed, stored, and later recalled (Oxford Neuroscience)",
+      "u": "https://www.neuroscience.ox.ac.uk/news/new-study-shows-the-brain-uses-brief-slow-rhythms-to-organise-how-memories-are-formed-stored-and-later-recalled",
+      "k": "sci"
+     },
+     {
+      "t": "How we remember may change our memories, study finds (Rice University)",
+      "u": "https://news.rice.edu/news/2026/how-we-remember-may-change-our-memories-study-finds",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Aging may alter the neuronal imprint of memories, making them less precise",
+    "outlet": "Medical Xpress",
+    "url": "https://medicalxpress.com/news/2026-12-aging-neuronal-imprint-memories-precise.html",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "A Spanish lab at the Institute for Neuroscience (CSIC and Miguel Hern\u00e1ndez University) studied how the groups of neurons that store a memory, called engrams, change with age. In older mice, these memory neurons reactivated less often when the animals recalled something. Their gene responses were also less coordinated, especially in the hippocampus's dentate gyrus. Boosting certain inhibitory neurons in young mice reproduced some of the memory problems seen in old mice. This suggests that extra inhibition may make memories less stable.",
+    "facts": [
+     "A memory is stored in a spread-out group of neurons called an engram, not in one cell.",
+     "In young animals, engram neurons switch on a shared gene program at the same time.",
+     "Older mice had engram neurons that reactivated less often during recall.",
+     "Manipulating inhibitory neurons in young mice copied some of the age-related memory problems."
+    ],
+    "questions": [
+     "If memory decline is about coordination and not only the number of neurons, how might we try to protect memory with age?",
+     "Why might the brain's inhibitory cells matter as much as its excitatory ones for forming memories?",
+     "What can mouse studies tell us about human memory, and where do they fall short?"
+    ],
+    "related": [
+     {
+      "t": "Engram",
+      "u": "https://en.wikipedia.org/wiki/Engram",
+      "k": "wiki"
+     },
+     {
+      "t": "New research reveals how the brain turns experience into memory \u2014 with help from a tiny protein (Stowers Institute)",
+      "u": "https://www.stowers.org/news/new-research-reveals-how-the-brain-turns-experience-into-memory-with-help-from-a-tiny-protein",
+      "k": "sci"
+     },
+     {
+      "t": "Engram - an overview (ScienceDirect Topics)",
+      "u": "https://www.sciencedirect.com/topics/psychology/engram",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "The Same Habit That Makes Group Decisions Smarter Also Locks In Hiring Bias",
+    "outlet": "Scientific Inquirer",
+    "url": "https://scientificinquirer.com/2026/12/21/the-same-habit-that-makes-group-decisions-smarter-also-locks-in-hiring-bias/",
+    "year": 2026,
+    "published": "2026-12-22",
+    "summary": "Groups can pool what they know and choose better than individuals, but they can also slide into groupthink and copy one another's biases. A new PNAS Nexus study argues that both outcomes come from one source. Once a group sees something that seems to work, it tends to stop exploring other options. The researchers ran simulated hiring rounds with several kinds of decision-makers to test the idea.",
+    "facts": [
+     "Four kinds of decision-makers ran the simulated hiring rounds: Bayesian computer agents, AI agents built on large language models, ordinary volunteers and professional hiring managers.",
+     "The authors say collective wisdom and groupthink can come from the same rational process, not from two opposing ones.",
+     "That shared process is learning from other people's choices while balancing trying new options against sticking with known good ones.",
+     "The study's title says rational social learning makes group hiring both more efficient and more biased."
+    ],
+    "questions": [
+     "If ending the search early makes a group both efficient and biased, how could a team decide when it has explored enough?",
+     "Where have you seen a group lock onto a first good-enough option, and what might it have missed?",
+     "Does it change how you see hiring bias if it can come from reasonable learning and not from prejudice alone?"
+    ],
+    "related": [
+     {
+      "t": "New Study Adds to Our Understanding of How the Brain Updates Beliefs (NYU)",
+      "u": "https://www.nyu.edu/about/news-publications/news/2026/december/new-study-adds-to-our-understanding-of-how-the-brain-updates-bel.html",
+      "k": "sci"
+     },
+     {
+      "t": "Human exploration strategically balances approaching and avoiding uncertainty (PMC)",
+      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13030892/",
+      "k": "sci"
+     },
+     {
+      "t": "Articles on Cognitive bias (The Conversation)",
+      "u": "https://theconversation.com/topics/cognitive-bias-8885",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "The psychological cost of having no free time: People who constantly feel rushed tend to feel less human",
+    "outlet": "PsyPost",
+    "url": "https://www.psypost.org/how-feeling-constantly-rushed-makes-us-feel-less-human/",
+    "year": 2026,
+    "published": "2026-12-17",
+    "summary": "A study in the British Journal of Psychology links the constant feeling of not having enough time to a weaker belief in one's own free will. People who feel chronically rushed often describe themselves as more like machines or animals than humans. The researchers reason that a packed schedule limits the choices you can make about your day, which wears down your sense of personal agency. Strengthening people's belief in their ability to choose seemed to cushion them against this effect.",
+    "facts": [
+     "People who feel constantly rushed often report feeling like machines or animals instead of humans.",
+     "The researchers focused on compatibilist free will, which is the everyday belief that people can make choices and steer their own lives.",
+     "The proposed chain runs from time poverty to fewer choices, then to less sense of agency, then to feeling mechanical.",
+     "Boosting people's belief in their own ability to choose protected them from the psychological penalty of feeling rushed."
+    ],
+    "questions": [
+     "How much of your day feels like something you chose, and how much feels like it was chosen for you?",
+     "If feeling rushed shrinks our sense of free will, should workplaces treat scheduling as a matter of dignity and not only productivity?",
+     "What small decisions could you take back in a busy week to feel more in control?"
+    ],
+    "related": [
+     {
+      "t": "Internal body-brain-environment coupling organizes distinct decision-making regimes under uncertainty (Frontiers in Psychology)",
+      "u": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1862141/full",
+      "k": "sci"
+     },
+     {
+      "t": "Articles on Decision making process (The Conversation)",
+      "u": "https://theconversation.com/topics/decision-making-process-59191",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "'Ghost' ships revealed by microphone-toting seabirds",
+    "outlet": "Nature",
+    "url": "https://www.nature.com/articles/d41586-026-03903-5",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "Researchers fitted northern gannets with tiny audio recorders. The recordings show that the birds meet ships more often than official tracking data would predict. Many of those vessels have no working transmitter, so they never show up in the records. The result turns the sound of engines at sea into a way to spot boats that would otherwise go unseen.",
+    "facts": [
+     "The microphones were small enough to ride on the backs of gannets, seabirds with wingspans of up to about 2 metres.",
+     "Boats that don't appear in official tracking records are nicknamed 'ghost' ships.",
+     "One report of the work says about 57% of the boat sounds the gannets recorded may have come from vessels missing from public tracking data.",
+     "The birds act as mobile listening posts. They can sample ocean areas that satellite-based ship tracking doesn't cover well."
+    ],
+    "questions": [
+     "What other animals could carry sensors to help us listen to places humans can't easily monitor?",
+     "Is it fair to use wildlife as unwitting surveillance tools? Where would you draw the line?",
+     "How does engine noise travel from a ship to a bird's microphone, and what might change that signal?"
+    ],
+    "related": [
+     {
+      "t": "Ghost ship",
+      "u": "https://en.wikipedia.org/wiki/Ghost_ship",
+      "k": "wiki"
+     },
+     {
+      "t": "Underwater Acoustics - Latest research and news (Nature Portfolio)",
+      "u": "https://www.nature.com/subjects/underwater-acoustics",
+      "k": "sci"
+     },
+     {
+      "t": "Acoustical Society of America",
+      "u": "https://pubs.aip.org/asa",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Astronomers Have Discovered a New Energy Source Driving the Solar Wind",
+    "outlet": "Smithsonian Magazine",
+    "url": "https://www.smithsonianmag.com/blogs/smithsonian-astrophysical-observatory/2026/12/14/astronomers-have-discovered-a-new-energy-source-driving-the-solar-wind/",
+    "year": 2026,
+    "published": "2026-12-18",
+    "summary": "For decades, magnetic Alfv\u00e9n waves have been the main explanation for how the Sun's outer atmosphere gets so hot and how the solar wind speeds up. A new study suggests that sound waves may also play a part. They seem to heat plasma closer to the Sun's surface and then hand the job to the Alfv\u00e9n waves. Researchers are still working out how fast these solar sound waves travel and how quickly they pass their energy to the wind.",
+    "facts": [
+     "A solar physicist compared the sound waves to first-stage booster rockets that dump their energy early in the wind's journey.",
+     "Sound waves on the Sun have such low frequencies that human ears couldn't hear them.",
+     "The study is tied to a roughly 50-year-old puzzle about why the Sun's outer atmosphere is so hot.",
+     "The team had expected the magnetic ripples to matter most, and the sound waves were a surprise."
+    ],
+    "questions": [
+     "Sound needs a medium to travel in. What counts as a medium on the Sun?",
+     "How might knowing what really drives the solar wind help us predict space weather near Earth?",
+     "Why do you think the idea of sound waves heating the corona was overlooked for so long?"
+    ],
+    "related": [
+     {
+      "t": "Solar wind",
+      "u": "https://en.wikipedia.org/wiki/Parker_solar_wind",
+      "k": "wiki"
+     },
+     {
+      "t": "Astronomers may have finally solved a 50-year-old mystery of the Sun (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Solar wind turbulence",
+      "u": "https://en.wikipedia.org/wiki/Solar_wind_turbulence",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Govt using AI to write new $177m school tests",
+    "outlet": "Newsroom (New Zealand)",
+    "url": "https://newsroom.co.nz/2026/12/08/govt-confirms-use-of-ai-to-write-new-177m-school-tests/",
+    "year": 2026,
+    "published": "2026-12-10",
+    "summary": "New Zealand's government has rolled out a free national assessment tool for schools, and it has now confirmed that AI helped produce some of its content. Some schools are choosing to pay for older standardised tests next year instead. Their reasons are technical glitches, late results and unease about the AI use. One reported glitch was AI judging written answers by their length rather than their quality.",
+    "facts": [
+     "Only a little over half of New Zealand schools have used the new Smart assessment so far this year.",
+     "Some schools said test results reached them only on the last day of term, or in early December.",
+     "A separate report says the ministry hasn't revealed how much of the test content was AI-generated or how humans checked it.",
+     "The article says none of the assessment content was written in Australia or by Australian companies."
+    ],
+    "questions": [
+     "When a government uses AI to write the tests children sit, what level of human review should be required, and should it be disclosed?",
+     "Is an independent testing body or a government-run tool better for tracking how well a country's students are learning?",
+     "What might go wrong when an AI marks writing by features like word count, and how could schools spot those mistakes?"
+    ],
+    "related": [
+     {
+      "t": "Education Review Office (New Zealand)",
+      "u": "https://en.wikipedia.org/wiki/Education_Review_Office_(New_Zealand)",
+      "k": "wiki"
+     },
+     {
+      "t": "Education in New Zealand",
+      "u": "https://en.wikipedia.org/wiki/Education_in_New_Zealand",
+      "k": "wiki"
+     },
+     {
+      "t": "Beyond AI Adoption: A 2027 Education Agenda for New Zealand's Future Resilience",
+      "u": "https://edtechnz.org.nz/2026/12/07/beyond-ai-adoption-a-2027-education-agenda-for-new-zealands-future-resilience/",
+      "k": "sci"
+     },
+     {
+      "t": "Australian and New Zealand Students Receive Free, Curriculum-Aligned AI Literacy (Day of AI)",
+      "u": "https://dayofai.org/news/australian-and-new-zealand-students-receive-free-curriculum-aligned-ai-literacy-through-tailored-local-programs",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "5 things you should know about new AI tutor study",
+    "outlet": "KVIA (via The 74)",
+    "url": "https://kvia.com/stacker-ai/2026/12/10/5-things-you-should-know-about-new-ai-tutor-study/",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "A London ed-tech company called Eedi worked with Google DeepMind on a larger trial of an AI maths tutor. A human tutor checked the AI's messages before students saw them. In the moment, the AI helped students fix mistakes about as well as expert human tutors did. The results were more mixed than the company's smaller study a year earlier. The AI also made some false maths statements, and some of them reached students.",
+    "facts": [
+     "Human tutors approved about 95% of the AI's draft messages without changing them.",
+     "Researchers found 11 AI messages containing false maths statements, and seven of them reached students.",
+     "About one in five students never replied when a tutor message popped up.",
+     "Giving the AI personal background on each student didn't noticeably improve results."
+    ],
+    "questions": [
+     "If an AI tutor is as good as a human tutor during a lesson but test scores don't rise, what should we conclude about its value?",
+     "How much human oversight is enough when an AI is talking directly to children?",
+     "Why might students ignore a tutor, human or AI, and how could designers get them to engage?"
+    ],
+    "related": [
+     {
+      "t": "Intelligent tutoring system",
+      "u": "https://en.wikipedia.org/wiki/Intelligent_tutoring_system",
+      "k": "wiki"
+     },
+     {
+      "t": "Large language model",
+      "u": "https://en.wikipedia.org/wiki/Large_language_model",
+      "k": "wiki"
+     },
+     {
+      "t": "Intelligent Tutoring System - an overview (ScienceDirect Topics)",
+      "u": "https://www.sciencedirect.com/topics/psychology/intelligent-tutoring-system",
+      "k": "sci"
+     },
+     {
+      "t": "Stanford SCALE: AI in education research repository",
+      "u": "https://scale.stanford.edu/ai/repository/student",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ],
+ "world": [
+  {
+   "id": "techsociety",
+   "name": "Technology & Society",
+   "desc": "How tech is changing daily life",
+   "color": "#06b6d4",
+   "article": {
+    "title": "Kazakhstan's Kurultai Backs Bills Banning Social Media Sign-Ups for Children Under 16",
+    "outlet": "Asia Daily",
+    "url": "https://asiadaily.org/news/22457/",
+    "year": 2026,
+    "published": "2026-12-09",
+    "summary": "Kazakhstan's parliament, the Kurultai, has backed a package of bills that would tighten rules for social media platforms, news media and children's accounts. The package would require large public online communities to be identified, make state bodies label their official responses, and require corrections to appear in the same place as the original claim. Supporters present this as a way to protect citizens' rights and bring order to online information. Media lawyers warn it could curb investigative reporting, and business groups want a longer transition period.",
+    "facts": [
+     "The identification duty covers public communities with more than 5,000 subscribers.",
+     "Official responses from state bodies must be marked as such in publications.",
+     "Editorial offices must list their social media accounts when they register with the state.",
+     "Business groups are asking for a transition period of at least six months."
+    ],
+    "questions": [
+     "Who should decide what counts as false or misleading content online, and how can that decision-maker be held accountable?",
+     "Do rules such as labelling official statements and publishing refutations in the same place improve trust, or do they mainly add burdens for media outlets?",
+     "How should countries balance protecting young people and citizens from harmful online content against protecting investigative journalism and free expression?"
+    ],
+    "related": [
+     {
+      "t": "Misinformation (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Misinformation",
+      "k": "wiki"
+     },
+     {
+      "t": "2026 Kazakh constitutional referendum (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum",
+      "k": "wiki"
+     },
+     {
+      "t": "New Research Highlights Structural Nature of Foreign Information Manipulation in Central Asia (Internews)",
+      "u": "https://internews.org/new-research-highlights-structural-nature-of-foreign-information-manipulation-in-central-asia/",
+      "k": "ref"
+     },
+     {
+      "t": "Mapping Central Asia: Towards Healthier Information Ecosystems (CFI)",
+      "u": "https://cfi.fr/en/news/mapping-central-asia-towards-healthier-information-ecosystems",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "A journalist's dilemma: Speaking about Kazakhstan",
+    "outlet": "Substack (Aisha Sharipzhan)",
+    "url": "https://aishasharipzhan.substack.com/p/a-journalists-dilemma-speaking-about",
+    "year": 2026,
+    "published": "2026-12-21",
+    "summary": "A Kazakh journalist reflects on press freedom around Independence Day. She uses the case of YouTube host Dinara Yegeubayeva to show how the online information space is contested. Yegeubayeva was prosecuted over a traffic collision she believes was staged, and a media freedom group says pro-government accounts spread false claims about the cyclist's condition. The piece is a personal newsletter, so it mixes reporting with the author's own perspective.",
+    "facts": [
+     "Reporters Without Borders says seven journalists or media workers are currently detained in Kazakhstan.",
+     "On December 14 an Almaty court convicted Yegeubayeva of breaking traffic rules and causing moderate bodily harm.",
+     "Her sentence was 160 hours of community service and a two-year suspension of her driver's licence.",
+     "Adil Soz says pro-government accounts falsely claimed the cyclist had been killed or seriously injured."
+    ],
+    "questions": [
+     "How can readers tell apart genuine fact-checking from online rumours spread to shape opinion?",
+     "What role do independent outlets play in countering false claims, and what happens when only a few remain?",
+     "How much weight should a personal newsletter carry compared with traditional news reporting?"
+    ],
+    "related": [
+     {
+      "t": "Disinformation (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Disinformation",
+      "k": "wiki"
+     },
+     {
+      "t": "Daniyar Adilbekov (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Daniyar_Adilbekov",
+      "k": "wiki"
+     },
+     {
+      "t": "New report reveals scale of Kremlin's information warfare in Central Asia (EU Alive, ENC research)",
+      "u": "https://eualive.net/new-report-reveals-scale-of-kremlins-information-warfare-in-central-asia/",
+      "k": "ref"
+     },
+     {
+      "t": "Central Asian Media Consumption and Disinformation (EU FPI infographic)",
+      "u": "https://fpi.ec.europa.eu/document/download/413581cb-30b5-49fc-ae56-2a9748a6aedb_en?filename=2023-03+ENC+Infographics+ENG+V4+(POST-PRINT).pdf",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Central Asia"
+  },
+  {
+   "id": "energy",
+   "name": "Energy & Climate Policy",
+   "desc": "Power, resources and the energy transition",
+   "color": "#84cc16",
+   "article": {
+    "title": "Somalia Among First to Get UN Climate Loss and Damage Funds",
+    "outlet": "Garowe Online",
+    "url": "https://www.garoweonline.com/en/environment/droughts-floods/somalia-among-first-to-get-un-climate-loss-and-damage-funds",
+    "year": 2026,
+    "published": "2026-12-21",
+    "summary": "Somalia is one of the first five countries to get money from the UN Fund for Responding to Loss and Damage. The fund's board approved $20 million for it at a meeting in Manila on 17 December. Up to 15 communities of about 5,000 people each will run local projects such as repairing boreholes, harvesting rainwater and restoring grazing land. Legal agreements and payment arrangements still have to be finalized, and campaigners say it could take months for the money to reach communities.",
+    "facts": [
+     "Somalia's approval is $20 million from the UN Fund for Responding to Loss and Damage.",
+     "The board approved the first package of funding requests at its tenth meeting in Manila on 17 December.",
+     "This is the first time the fund has approved project money. It was set up at the COP27 summit in Egypt in 2022.",
+     "Up to 15 communities of about 5,000 people each will carry out the projects."
+    ],
+    "questions": [
+     "Is it better to pay for adaptation before disasters or for recovery after them? How should funders decide between the two?",
+     "The money was approved four years after the fund was created, and campaigners say it may take months to reach communities. How could climate money reach local people faster?",
+     "What do you think of community-run projects like borehole repair and rainwater harvesting as a way to spend climate money? What could go wrong or right?"
+    ],
+    "related": [
+     {
+      "t": "Loss and Damage Fund",
+      "u": "https://en.wikipedia.org/wiki/Loss_and_Damage_Fund",
+      "k": "wiki"
+     },
+     {
+      "t": "Fund for Responding to Loss and Damage (World Bank)",
+      "u": "https://www.worldbank.org/en/programs/funding-for-loss-and-damage/about",
+      "k": "ref"
+     },
+     {
+      "t": "Adaptation Gap Report 2025 (UNEP)",
+      "u": "https://www.unep.org/en/publications/report/adaptation-gap-report-2025",
+      "k": "ref"
+     },
+     {
+      "t": "Africa: UNEP Warns Developing Countries Face Widening Climate Adaptation Funding Crisis",
+      "u": "https://allafrica.com/stories/202611050044.html",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Fuel Crisis Drained Ethiopia's Flood Funds",
+    "outlet": "Garowe Online",
+    "url": "https://www.garoweonline.com/en/environment/droughts-floods/fuel-crisis-drained-ethiopias-flood-funds",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Ethiopia's fuel supply crisis has cut into money meant to protect people from floods and drought. World Bank project documents show $50 million was moved out of each of two climate resilience programmes, one for flood protection and one for herders in the dry lowlands. The money paid for an emergency fuel response. The World Bank is now moving to restore the funds as a strong El Ni\u00f1o threatens both floods and drought. The story shows the trade-off between urgent needs and long-term climate protection.",
+    "facts": [
+     "Ethiopia moved $100 million out of flood and drought programmes to cope with its fuel emergency.",
+     "The lowlands resilience project is worth $424 million. It covers pastoral communities in eight regions plus the Dire Dawa administration.",
+     "The flood project was approved in December 2022 with $200 million. It would rise to $250 million with the new grant.",
+     "The World Bank describes the 2026-27 El Ni\u00f1o as forecast to be strong or very strong. It says this is intensifying drought stress in the lowlands."
+    ],
+    "questions": [
+     "When a government faces an emergency like a fuel shortage, is it reasonable to dip into long-term climate funds? What safeguards might help?",
+     "Who should pay to refill the funds when they are diverted: donors, the national government or lenders?",
+     "How might herders and flood-prone communities experience a gap in funding for water, forage and animal health?"
+    ],
+    "related": [
+     {
+      "t": "Climate change in Ethiopia",
+      "u": "https://en.wikipedia.org/wiki/Climate_change_in_Ethiopia",
+      "k": "wiki"
+     },
+     {
+      "t": "Ethiopia Climate Risk Country Profile (World Bank)",
+      "u": "https://climateknowledgeportal.worldbank.org/sites/default/files/country-profiles/15463A-WB_Ethiopia%20Country%20Profile-WEB.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "Adaptation Gap Report 2025 (UNEP)",
+      "u": "https://www.unep.org/en/publications/report/adaptation-gap-report-2025",
+      "k": "ref"
+     },
+     {
+      "t": "Africa: UNEP Warns Developing Countries Face Widening Climate Adaptation Funding Crisis",
+      "u": "https://allafrica.com/stories/202611050044.html",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Sub-Saharan Africa"
+  },
+  {
+   "id": "health",
+   "name": "Public Health & Society",
+   "desc": "Health systems and wellbeing",
+   "color": "#f43f5e",
+   "article": {
+    "title": "Australia's average life expectancy increases by 0.2 years",
+    "outlet": "The Assam Tribune (IANS)",
+    "url": "https://assamtribune.com/international/australias-average-life-expectancy-increases-by-02-years-1623776",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "Official figures from the Australian Bureau of Statistics show that Australians born in 2023\u201325 can expect to live 0.2 years longer than those born in 2022\u201324. Women now average 85.3 years and men 81.3. The Northern Territory has the lowest life expectancy of any state or territory, but it also made the biggest gains. Australia ranks equal-seventh among OECD countries, level with Israel.",
+    "facts": [
+     "Life expectancy at birth rose 0.2 years for both sexes between 2022\u201324 and 2023\u201325.",
+     "Women can expect 85.3 years and men 81.3 years in 2023\u201325.",
+     "The ACT is highest at 86.2 years for women and 82.4 for men. The Northern Territory is lowest at 81.4 and 77.9.",
+     "The Northern Territory's gains were the largest: 0.9 years for men and 0.7 for women. In 1976 the national figures were 76.4 for women and 69.4 for men."
+    ],
+    "questions": [
+     "Why might the Northern Territory be improving fastest while still sitting at the bottom of the national table?",
+     "What do small yearly gains of 0.2 years tell us about how far life expectancy can keep rising in wealthy countries?",
+     "How should governments weigh national averages against the gaps between regions and communities?"
+    ],
+    "related": [
+     {
+      "t": "Health in Australia",
+      "u": "https://en.wikipedia.org/wiki/Health_in_Australia",
+      "k": "wiki"
+     },
+     {
+      "t": "Closing the Gap",
+      "u": "https://en.wikipedia.org/wiki/Closing_the_Gap",
+      "k": "wiki"
+     },
+     {
+      "t": "1.19 Life expectancy at birth \u2013 AIHW Indigenous HPF",
+      "u": "https://www.indigenoushpf.gov.au/measures/1-19-life-expectancy-at-birth",
+      "k": "ref"
+     },
+     {
+      "t": "Australian life expectancy at birth rises by 0.2 years \u2013 Xinhua",
+      "u": "https://english.news.cn/20261210/b8b26cf55c674e03ad0e021fffa025e0/c.html",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Independent Life Expectancy in New Zealand online version",
+    "outlet": "Health New Zealand / Ministry of Health (health.govt.nz)",
+    "url": "https://www.health.govt.nz/publications/independent-life-expectancy-in-new-zealand-online-version",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "This New Zealand government report looks beyond how long people live to how many of those years they can live without help for daily activities. It combines official 2022\u20132024 death data with the 2023 Household Disability Survey. Women born in New Zealand can expect to live longer than men. M\u0101ori have lower life expectancy and lower independent life expectancy than the Sole European/Other group. Separately, the Ministry of Health's 2025 report says the gap between life expectancy and healthy life expectancy has widened, so people are spending more years in poorer health.",
+    "facts": [
+     "Life expectancy at birth in 2022\u20132024 was 83.5 years for females and 80.1 years for males.",
+     "Independent life expectancy is the number of years people can expect to live without needing help because of functional limitations.",
+     "The estimates combine Stats NZ 2022\u20132024 period life tables with support-level prevalence figures from the 2023 Household Disability Survey.",
+     "The Ministry of Health's 2025 report says boys born in 2025 can expect 80.4 years and girls 83.7. It also says the gap between life expectancy and healthy life expectancy has widened."
+    ],
+    "questions": [
+     "Is the number of years lived in good health a better measure of a society's progress than total life expectancy?",
+     "Why might M\u0101ori and Pacific peoples, and people in more deprived areas, have shorter lives and fewer independent years?",
+     "How should health and aged-care systems plan for people living longer but needing support for more of those years?"
+    ],
+    "related": [
+     {
+      "t": "Health in New Zealand",
+      "u": "https://en.wikipedia.org/wiki/Health_in_New_Zealand",
+      "k": "wiki"
+     },
+     {
+      "t": "New Zealand cohort life tables: March 2026 update \u2013 Stats NZ",
+      "u": "https://www.stats.govt.nz/information-releases/new-zealand-cohort-life-tables-march-2026-update/",
+      "k": "ref"
+     },
+     {
+      "t": "Health and Independence Report 2025 online version",
+      "u": "https://www.health.govt.nz/publications/health-and-independence-report-2025-online-version",
+      "k": "ref"
+     },
+     {
+      "t": "Closing the Gap",
+      "u": "https://en.wikipedia.org/wiki/Closing_the_Gap",
+      "k": "wiki"
+     }
+    ]
+   },
+   "region": "Oceania & Pacific"
+  },
+  {
+   "id": "cities",
+   "name": "Cities & Housing",
+   "desc": "Where and how people live",
+   "color": "#38bdf8",
+   "article": {
+    "title": "Capell\u00e1n de TECHO-Chile advierte desalojos de campamentos en Navidad: \"Los municipios est\u00e1n muy solos\"",
+    "outlet": "BioBioChile",
+    "url": "https://www.biobiochile.cl/noticias/entrevistas-bbcl/entrevista-nacional/2026/12/12/capellan-de-techo-chile-advierte-desalojos-de-campamentos-en-navidad-los-municipios-estan-muy-solos.shtml",
+    "year": 2026,
+    "published": "2026-12-13",
+    "summary": "Days before Christmas, five informal settlements (campamentos) in Chile's Santiago region face eviction orders that are about to be carried out. The chaplain of the housing NGO TECHO-Chile says the state is not offering transitional housing in time and that municipalities are left on their own. He also acknowledges that campamentos have become more varied. Some land occupations were never meant for housing, and some were set up to profit from selling land. He adds that some evictions can be justified, for example to build social housing. Government and municipal officials, in a separate report, stress recovering occupied land and preventing re-occupation, while TECHO argues evictions need planning and housing alternatives.",
+    "facts": [
+     "TECHO-Chile works in 17 campamentos in the Santiago region, and 5 of them have eviction orders that are about to be carried out.",
+     "The chaplain says some of the eviction dates fall on Christmas.",
+     "He says about a third of evicted families move to other campamentos.",
+     "Chile's housing ministry counts 1,345 campamentos with about 88,000 households, and 14 eviction processes have been carried out or started in 2026, covering around 263 hectares."
+    ],
+    "questions": [
+     "Is an eviction justified if the land is needed for social housing but families have no interim shelter?",
+     "How should authorities tell apart families in genuine housing need from organised land-selling schemes?",
+     "What would help more to stop the growth of campamentos: faster formal housing, upgrading settlements in place, or stronger enforcement?"
+    ],
+    "related": [
+     {
+      "t": "Chile registra 14 desalojos de campamentos en 2026: el desaf\u00edo de reubicar a miles de familias",
+      "u": "https://www.nuevopoder.cl/chile-registra-14-desalojos-de-campamentos-en-2026-el-desafio-de-reubicar-a-miles-de-familias/",
+      "k": "ref"
+     },
+     {
+      "t": "Squatting in Chile",
+      "u": "https://en.wikipedia.org/wiki/Squatting_in_Chile",
+      "k": "wiki"
+     },
+     {
+      "t": "ONU-Habitat - Reporte Mundial de Ciudades 2026. La crisis global de la vivienda: Caminos hacia la acci\u00f3n",
+      "u": "https://onu-habitat.org/index.php/reporte-mundial-de-ciudades-2026",
+      "k": "ref"
+     },
+     {
+      "t": "Massive Evictions and Housing Crisis in Chile",
+      "u": "https://metropolitiques.eu/Massive-Evictions-and-Housing-Crisis-in-Chile.html",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "\u00c1rea das tr\u00eas menores favelas da Zona Sul cresceu 31% entre 2019 e 2022",
+    "outlet": "Di\u00e1rio do Rio",
+    "url": "https://diariodorio.com/ordem-publica/2026/12/20/area-das-tres-menores-favelas-da-zona-sul-cresceu-31-entre-2019-e-2022.html",
+    "year": 2026,
+    "published": "2026-12-21",
+    "summary": "Di\u00e1rio do Rio combined Rio's city planning institute (IPP) tables on favela area, population and households. It found that the three smallest favelas in the South Zone expanded much faster than the rest. Two small settlements in Botafogo and one near Rocinha accounted for almost 30% of the South Zone's favela expansion between 2019 and 2022. The resident and household figures are IPP estimates based on the 2022 IBGE census. Most of the eight smallest favelas are listed by the city as not yet upgraded.",
+    "facts": [
+     "The three smallest favelas grew from 5,178 to 6,785 square metres, which is 31% growth.",
+     "Over the same period, the South Zone's favelas as a whole grew only 0.27%.",
+     "The three had just 56 households and about 102 residents in 2022.",
+     "The eight smallest favelas in the area had 372 households and 815 residents combined, and seven of the eight are listed by the city as not urbanised."
+    ],
+    "questions": [
+     "Why might the smallest settlements grow fastest in percentage terms while the large ones barely change?",
+     "What should city governments do about small, unrecorded settlements in wealthy neighbourhoods: upgrade, relocate or monitor them?",
+     "How does a data analysis like this change what we know about where and how informal housing expands?"
+    ],
+    "related": [
+     {
+      "t": "Favela",
+      "u": "https://en.wikipedia.org/wiki/Favela",
+      "k": "wiki"
+     },
+     {
+      "t": "ONU-Habitat - Reporte Mundial de Ciudades 2026. La crisis global de la vivienda: Caminos hacia la acci\u00f3n",
+      "u": "https://onu-habitat.org/index.php/reporte-mundial-de-ciudades-2026",
+      "k": "ref"
+     },
+     {
+      "t": "Urbaniza\u00e7\u00e3o em favelas dobra na regi\u00e3o, enquanto vegeta\u00e7\u00e3o perde 841 hectares",
+      "u": "https://www.dgabc.com.br/Noticia/4366923/urbanizacao-em-favelas-dobra-na-regiao-enquanto-vegetacao-perde-841-hectares",
+      "k": "ref"
+     },
+     {
+      "t": "No Dia da favela, 12,3 mil comunidades passam a contar com CEP",
+      "u": "https://www.juruainformativo.com.br/2026/11/no-dia-da-favela-123-mil-comunidades-passam-a-contar-com-cep/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Latin America"
+  }
+ ],
+ "carried_from": "2026-12-22"
+}

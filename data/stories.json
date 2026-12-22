@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "topics": [
   {
    "id": "neuroscience",
@@ -676,5 +676,6 @@
    },
    "region": "Latin America"
   }
- ]
+ ],
+ "carried_from": "2026-12-22"
 }
