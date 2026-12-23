@@ -1,231 +1,246 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "topics": [
   {
-   "id": "neuroscience",
-   "name": "Neuroscience",
-   "desc": "The brain and nervous system",
-   "color": "#c084fc",
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
    "article": {
-    "title": "Your brain has a hidden filter that helps decide which memories to keep",
-    "outlet": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261202080920.htm",
+    "title": "Traces of pesticides in food and water could be detected with light",
+    "outlet": "Earth.com",
+    "url": "https://www.earth.com/plants/traces-of-pesticides-in-food-and-water-could-be-detected-with-light/",
     "year": 2026,
-    "published": "2026-12-15",
-    "summary": "Researchers at Cedars-Sinai say the amygdala helps decide which experiences become lasting memories and which fade. The amygdala is a small, walnut-sized region usually linked to emotion. The team pooled brain recordings from more than 100 patients. They found that how strongly neurons responded during an experience predicted how well people remembered it later. The authors say this could point to new ways of treating memory disorders, but they stress it is a lead for future work and not an established treatment.",
+    "published": "2026-12-16",
+    "summary": "Researchers in China found a way to make common neonicotinoid insecticides reveal themselves by glowing. When UV light breaks the pesticides down in a mix with oxalic acid, a special dye in the solution lights up. The team was surprised by this. The test caught five insecticides at under half a part per billion in clean test solutions. It could one day help screen food and drinking water.",
     "facts": [
-     "The amygdala is about the size of a walnut, yet it seems to act as a memory filter.",
-     "Stronger neural responses while an experience happened went with better memory of it later.",
-     "The data came from more than 100 patients, an unusually large collection for human brain recordings.",
-     "The result held up in two separate datasets within the same study."
+     "With UV light and oxalic acid both present, the dye's light output was about nine times its natural glow.",
+     "Without either the UV light or the acid, the dye gave off no extra light at all.",
+     "Neonicotinoids make up around a quarter of all insecticide use worldwide.",
+     "The researchers have not yet confirmed which molecule actually produces the light."
     ],
     "questions": [
-     "If the amygdala filters memories, what might that mean for why emotional moments stick so well?",
-     "How might a better understanding of memory filtering change the way we think about treating Alzheimer's or other memory loss?",
-     "What are the benefits and limits of learning how memory works from patients who already have brain electrodes for medical reasons?"
+     "What other everyday hazards could be detected by making a harmless dye glow in their presence?",
+     "Why might a test that works in clean water struggle with sticky, complicated samples like honey?",
+     "How do you balance the benefits of widely used pesticides against the need to monitor their traces in food and water?"
     ],
     "related": [
      {
-      "t": "Engram",
-      "u": "https://en.wikipedia.org/wiki/Engram",
+      "t": "Chemiluminescence",
+      "u": "https://en.wikipedia.org/wiki/Chemiluminescence",
       "k": "wiki"
      },
      {
-      "t": "New study shows the brain uses brief, slow rhythms to organise how memories are formed, stored, and later recalled (Oxford Neuroscience)",
-      "u": "https://www.neuroscience.ox.ac.uk/news/new-study-shows-the-brain-uses-brief-slow-rhythms-to-organise-how-memories-are-formed-stored-and-later-recalled",
+      "t": "Detecting pesticides in food and water with light",
+      "u": "https://www.eurekalert.org/news-releases/1154325",
       "k": "sci"
      },
      {
-      "t": "How we remember may change our memories, study finds (Rice University)",
-      "u": "https://news.rice.edu/news/2026/how-we-remember-may-change-our-memories-study-finds",
-      "k": "sci"
+      "t": "Luminescence",
+      "u": "https://en.wikipedia.org/wiki/Luminescence",
+      "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "Aging may alter the neuronal imprint of memories, making them less precise",
-    "outlet": "Medical Xpress",
-    "url": "https://medicalxpress.com/news/2026-12-aging-neuronal-imprint-memories-precise.html",
+    "title": "'Natural' food dye use may dramatically raise blood pressure and contribute to heart disease",
+    "outlet": "CNN (via KESQ)",
+    "url": "https://kesq.com/health/cnn-health/2026/12/09/natural-food-dye-use-may-dramatically-raise-blood-pressure-and-contribute-to-heart-disease/",
     "year": 2026,
-    "published": "2026-12-05",
-    "summary": "A Spanish lab at the Institute for Neuroscience (CSIC and Miguel Hern\u00e1ndez University) studied how the groups of neurons that store a memory, called engrams, change with age. In older mice, these memory neurons reactivated less often when the animals recalled something. Their gene responses were also less coordinated, especially in the hippocampus's dentate gyrus. Boosting certain inhibitory neurons in young mice reproduced some of the memory problems seen in old mice. This suggests that extra inhibition may make memories less stable.",
+    "published": "2026-12-10",
+    "summary": "A large French study tracked the diets of volunteers and found that people who ate more foods with so-called natural colorings had a higher risk of high blood pressure and heart disease. The pigments in question include anthocyanins, carotenoids, curcumin, paprika extract, caramel and cochineal extract. The authors stress that the foods themselves aren't the issue. The concern is the concentrated additives in processed products, and they say more work is needed to confirm the results and explain how they might act.",
     "facts": [
-     "A memory is stored in a spread-out group of neurons called an engram, not in one cell.",
-     "In young animals, engram neurons switch on a shared gene program at the same time.",
-     "Older mice had engram neurons that reactivated less often during recall.",
-     "Manipulating inhibitory neurons in young mice copied some of the age-related memory problems."
+     "The volunteers were part of the NutriNet-Sant\u00e9 cohort, which followed the diets of people across France from 2009 through 2024.",
+     "Eating more foods with these colorings was linked to nearly a 40% higher risk of high blood pressure.",
+     "One of the pigments studied, cochineal extract, comes from a scale insect.",
+     "Lutein, a yellow-to-orange pigment from marigold petals, is used in Europe but isn't approved for human food in the US."
     ],
     "questions": [
-     "If memory decline is about coordination and not only the number of neurons, how might we try to protect memory with age?",
-     "Why might the brain's inhibitory cells matter as much as its excitatory ones for forming memories?",
-     "What can mouse studies tell us about human memory, and where do they fall short?"
+     "Does a 'natural' origin make a colorant safer, and what would evidence either way look like?",
+     "Why might a pigment extracted into a food additive behave differently from the same pigment in whole foods?",
+     "Why do manufacturers color processed foods at all, and who benefits?"
     ],
     "related": [
      {
-      "t": "Engram",
-      "u": "https://en.wikipedia.org/wiki/Engram",
+      "t": "Carmine",
+      "u": "https://en.wikipedia.org/wiki/Carmine",
       "k": "wiki"
      },
      {
-      "t": "New research reveals how the brain turns experience into memory \u2014 with help from a tiny protein (Stowers Institute)",
-      "u": "https://www.stowers.org/news/new-research-reveals-how-the-brain-turns-experience-into-memory-with-help-from-a-tiny-protein",
+      "t": "Digitizing a massive dye library (NC State)",
+      "u": "https://vinuezalabs.textiles.ncsu.edu/digitizing-a-massive-dye-library",
       "k": "sci"
      },
      {
-      "t": "Engram - an overview (ScienceDirect Topics)",
-      "u": "https://www.sciencedirect.com/topics/psychology/engram",
+      "t": "Scientists create stunning, non-fading paint without a single pigment",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "psychology",
-   "name": "Psychology",
-   "desc": "Mind and behavior",
-   "color": "#f472b6",
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
    "article": {
-    "title": "The Same Habit That Makes Group Decisions Smarter Also Locks In Hiring Bias",
-    "outlet": "Scientific Inquirer",
-    "url": "https://scientificinquirer.com/2026/12/21/the-same-habit-that-makes-group-decisions-smarter-also-locks-in-hiring-bias/",
+    "title": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks",
+    "outlet": "Sowetan (Reuters)",
+    "url": "https://www.sowetan.co.za/news/africa/2026-12-01-ebola-bundibugyo-treatment-and-prevention-trials-could-deliver-results-in-three-weeks/",
     "year": 2026,
-    "published": "2026-12-22",
-    "summary": "Groups can pool what they know and choose better than individuals, but they can also slide into groupthink and copy one another's biases. A new PNAS Nexus study argues that both outcomes come from one source. Once a group sees something that seems to work, it tends to stop exploring other options. The researchers ran simulated hiring rounds with several kinds of decision-makers to test the idea.",
+    "published": "2026-12-02",
+    "summary": "Two trials in the Democratic Republic of Congo are testing drugs against a rare Ebola species called Bundibugyo, and the lead researcher says early answers could arrive within about three weeks. The treatment trial compares an antibody drug, an antiviral, and the two combined, and it has now enrolled more than 1,000 patients. A separate prevention trial has more than 800 participants. Independent experts in DRC will review the data first and decide whether enough evidence exists to release it.",
     "facts": [
-     "Four kinds of decision-makers ran the simulated hiring rounds: Bayesian computer agents, AI agents built on large language models, ordinary volunteers and professional hiring managers.",
-     "The authors say collective wisdom and groupthink can come from the same rational process, not from two opposing ones.",
-     "That shared process is learning from other people's choices while balancing trying new options against sticking with known good ones.",
-     "The study's title says rational social learning makes group hiring both more efficient and more biased."
+     "The treatment trial compares Mapp's antibody MBP134, Gilead's antiviral remdesivir, and both together, looking at which best improves survival.",
+     "More than 1,000 patients have joined the treatment trial, and the prevention trial has more than 800 participants.",
+     "The trial's lead researcher says staff noticed fewer deaths and fewer coffins at the treatment centres, which helped persuade people to trust the trial.",
+     "The WHO calls this the largest Ebola outbreak ever recorded in DRC, whatever the virus species, and the first Bundibugyo vaccine and drug trials are running inside it."
     ],
     "questions": [
-     "If ending the search early makes a group both efficient and biased, how could a team decide when it has explored enough?",
-     "Where have you seen a group lock onto a first good-enough option, and what might it have missed?",
-     "Does it change how you see hiring bias if it can come from reasonable learning and not from prejudice alone?"
+     "How do researchers balance the urgency of an outbreak against the need for rigorous trial evidence?",
+     "Why might community trust in a trial change when people see fewer deaths around them, and is that a fair way to judge it?",
+     "What does it mean for African institutions to co-lead major outbreak trials rather than only host them?"
     ],
     "related": [
      {
-      "t": "New Study Adds to Our Understanding of How the Brain Updates Beliefs (NYU)",
-      "u": "https://www.nyu.edu/about/news-publications/news/2026/december/new-study-adds-to-our-understanding-of-how-the-brain-updates-bel.html",
+      "t": "Bundibugyo ebolavirus",
+      "u": "https://en.wikipedia.org/wiki/Bundibugyo_ebolavirus",
+      "k": "wiki"
+     },
+     {
+      "t": "Ebola disease caused by Bundibugyo virus - WHO Disease Outbreak News",
+      "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
       "k": "sci"
      },
      {
-      "t": "Human exploration strategically balances approaching and avoiding uncertainty (PMC)",
-      "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13030892/",
+      "t": "Ebola Bundibugyo - CEPI",
+      "u": "https://cepi.net/ebola-bundibugyo",
       "k": "sci"
      },
      {
-      "t": "Articles on Cognitive bias (The Conversation)",
-      "u": "https://theconversation.com/topics/cognitive-bias-8885",
+      "t": "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing - CIDRAP",
+      "u": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "The psychological cost of having no free time: People who constantly feel rushed tend to feel less human",
-    "outlet": "PsyPost",
-    "url": "https://www.psypost.org/how-feeling-constantly-rushed-makes-us-feel-less-human/",
+    "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
     "year": 2026,
-    "published": "2026-12-17",
-    "summary": "A study in the British Journal of Psychology links the constant feeling of not having enough time to a weaker belief in one's own free will. People who feel chronically rushed often describe themselves as more like machines or animals than humans. The researchers reason that a packed schedule limits the choices you can make about your day, which wears down your sense of personal agency. Strengthening people's belief in their ability to choose seemed to cushion them against this effect.",
+    "published": "2026-11-29",
+    "summary": "Uganda has begun the first clinical trial in Africa of an mRNA vaccine, aimed at the Bundibugyo strain of Ebola. The strain is behind the deadly outbreak in neighbouring DRC. A second candidate, an Oxford and Serum Institute vaccine built on an adenovirus-vector platform, was due to start testing in DRC the following Monday. Gavi has already committed to buying 1.5 million doses of that vaccine so supplies are ready if the trials succeed.",
     "facts": [
-     "People who feel constantly rushed often report feeling like machines or animals instead of humans.",
-     "The researchers focused on compatibilist free will, which is the everyday belief that people can make choices and steer their own lives.",
-     "The proposed chain runs from time poverty to fewer choices, then to less sense of agency, then to feeling mechanical.",
-     "Boosting people's belief in their own ability to choose protected them from the psychological penalty of feeling rushed."
+     "This is the first clinical trial of an mRNA vaccine in Africa, and it targets the less common Bundibugyo strain.",
+     "The Oxford and Serum Institute candidate was scheduled to begin testing in DRC on the Monday after publication.",
+     "Gavi signed a purchase commitment for 1.5 million doses of that vaccine before it had been proven to work.",
+     "Gavi plans to have hundreds of thousands of doses ready to deploy if the trials succeed and the WHO and the DRC government approve it."
     ],
     "questions": [
-     "How much of your day feels like something you chose, and how much feels like it was chosen for you?",
-     "If feeling rushed shrinks our sense of free will, should workplaces treat scheduling as a matter of dignity and not only productivity?",
-     "What small decisions could you take back in a busy week to feel more in control?"
+     "Is it wise to buy vaccine doses before trials finish, and who bears the risk if they fail?",
+     "What does hosting the first mRNA vaccine trial change for Africa's biomedical research?",
+     "Why do vaccines built for one Ebola species not automatically protect against another?"
     ],
     "related": [
      {
-      "t": "Internal body-brain-environment coupling organizes distinct decision-making regimes under uncertainty (Frontiers in Psychology)",
-      "u": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1862141/full",
+      "t": "2026 Central Africa Ebola epidemic",
+      "u": "https://en.wikipedia.org/wiki/2026_Central_Africa_Ebola_epidemic",
+      "k": "wiki"
+     },
+     {
+      "t": "First vaccine designed for Bundibugyo ebolavirus begins efficacy testing in DRC - Oxford Vaccine Group",
+      "u": "https://www.ovg.ox.ac.uk/news/first-vaccine-designed-for-bundibugyo-ebolavirus-begins-efficacy-testing-in-drc",
       "k": "sci"
      },
      {
-      "t": "Articles on Decision making process (The Conversation)",
-      "u": "https://theconversation.com/topics/decision-making-process-59191",
+      "t": "Two new Ebola vaccines to join DR Congo clinical trial - UN News",
+      "u": "https://news.un.org/en/story/2026/11/1168742",
+      "k": "sci"
+     },
+     {
+      "t": "Bundibugyo ebolavirus vaccine trial in DRC expands to include Moderna's investigational candidate - ITM",
+      "u": "https://www.itg.be/en/health-stories/press-releases/bundibugyo-vaccine-trial-expands-moderna",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "physics",
-   "name": "Physics",
-   "desc": "Matter, energy, motion and force",
-   "color": "#f59e0b",
+   "id": "quantum",
+   "name": "Quantum Physics",
+   "desc": "The rules of the very small",
+   "color": "#06b6d4",
    "article": {
-    "title": "'Ghost' ships revealed by microphone-toting seabirds",
-    "outlet": "Nature",
-    "url": "https://www.nature.com/articles/d41586-026-03903-5",
+    "title": "Machine-learning model finds new superconductor among 185,000 crystal structures",
+    "outlet": "Interesting Engineering",
+    "url": "https://interestingengineering.com/science/new-superconductor-family-predicted-transition-temperature",
     "year": 2026,
-    "published": "2026-12-03",
-    "summary": "Researchers fitted northern gannets with tiny audio recorders. The recordings show that the birds meet ships more often than official tracking data would predict. Many of those vessels have no working transmitter, so they never show up in the records. The result turns the sound of engines at sea into a way to spot boats that would otherwise go unseen.",
+    "published": "2026-12-19",
+    "summary": "Researchers at Cornell built a custom machine-learning model called GP-Tc. They trained it on a century of experimental superconductivity data and used it to search a huge pool of crystal structures. The model predicted that a platinum-lead-bismuth crystal would become superconducting at 2.93 kelvin, and lab tests found 2.98 kelvin. The work shows how AI could help point chemists toward promising materials instead of leaving them to guess. It does not involve room-temperature superconductivity.",
     "facts": [
-     "The microphones were small enough to ride on the backs of gannets, seabirds with wingspans of up to about 2 metres.",
-     "Boats that don't appear in official tracking records are nicknamed 'ghost' ships.",
-     "One report of the work says about 57% of the boat sounds the gannets recorded may have come from vessels missing from public tracking data.",
-     "The birds act as mobile listening posts. They can sample ocean areas that satellite-based ship tracking doesn't cover well."
+     "The model predicted a transition temperature of 2.93 K, and the measured value was 2.98 K. That is a gap of only 0.05 K.",
+     "The new crystal's structure was unlike that of any superconductor the team already knew.",
+     "Swapping platinum for gold, palladium or rhodium produced three more superconductors with the same crystal structure.",
+     "The same model flagged 1,032 further candidates, but those still need lab confirmation."
     ],
     "questions": [
-     "What other animals could carry sensors to help us listen to places humans can't easily monitor?",
-     "Is it fair to use wildlife as unwitting surveillance tools? Where would you draw the line?",
-     "How does engine noise travel from a ship to a bird's microphone, and what might change that signal?"
+     "If AI can predict which materials superconduct, what role is left for human intuition in materials science?",
+     "Why might a material's atomic neighborhood, such as bonded pairs and angles, matter so much for superconductivity?",
+     "Would you trust a prediction that has been confirmed once, or would you want many more successes before believing it?"
     ],
     "related": [
      {
-      "t": "Ghost ship",
-      "u": "https://en.wikipedia.org/wiki/Ghost_ship",
-      "k": "wiki"
-     },
-     {
-      "t": "Underwater Acoustics - Latest research and news (Nature Portfolio)",
-      "u": "https://www.nature.com/subjects/underwater-acoustics",
+      "t": "Chemical clue leads custom AI model to new family of superconductors (Phys.org)",
+      "u": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
       "k": "sci"
      },
      {
-      "t": "Acoustical Society of America",
-      "u": "https://pubs.aip.org/asa",
+      "t": "Chun Ning Lau",
+      "u": "https://en.wikipedia.org/wiki/Chun_Ning_Lau",
+      "k": "wiki"
+     },
+     {
+      "t": "AI Identifies 1,032 Potential Superconductors and Predicts a New One Within 0.05 Kelvin",
+      "u": "https://scicampus.com/news/ai-identifies-1032-superconductor-candidates",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Astronomers Have Discovered a New Energy Source Driving the Solar Wind",
-    "outlet": "Smithsonian Magazine",
-    "url": "https://www.smithsonianmag.com/blogs/smithsonian-astrophysical-observatory/2026/12/14/astronomers-have-discovered-a-new-energy-source-driving-the-solar-wind/",
+    "title": "A New Quantum Material Emerges From Semiconductor Research",
+    "outlet": "Electronics For You",
+    "url": "https://www.electronicsforu.com/news/a-new-quantum-material-emerges-from-semiconductor-research",
     "year": 2026,
-    "published": "2026-12-18",
-    "summary": "For decades, magnetic Alfv\u00e9n waves have been the main explanation for how the Sun's outer atmosphere gets so hot and how the solar wind speeds up. A new study suggests that sound waves may also play a part. They seem to heat plasma closer to the Sun's surface and then hand the job to the Alfv\u00e9n waves. Researchers are still working out how fast these solar sound waves travel and how quickly they pass their energy to the wind.",
+    "published": "2026-12-16",
+    "summary": "Researchers at Forschungszentrum J\u00fclich and NTT have made a germanium-tin-carbon alloy that shows electrical behaviour linked to topological quantum materials. They grew it on silicon wafers using equipment similar to that used in chip manufacturing. Adding a tiny amount of carbon changes how the alloy responds at very low temperatures in a strong magnetic field. This hints that exotic quantum effects might be explored inside familiar semiconductor processes.",
     "facts": [
-     "A solar physicist compared the sound waves to first-stage booster rockets that dump their energy early in the wind's journey.",
-     "Sound waves on the Sun have such low frequencies that human ears couldn't hear them.",
-     "The study is tied to a roughly 50-year-old puzzle about why the Sun's outer atmosphere is so hot.",
-     "The team had expected the magnetic ripples to matter most, and the sound waves were a surprise."
+     "Only about one carbon atom per 800 atoms was enough to change the alloy's electronic behaviour significantly.",
+     "At very low temperatures, with a strong magnetic field aligned with the current, the carbon-containing alloy's resistance drops.",
+     "The carbon-free version of the alloy shows the opposite response.",
+     "The material was grown on silicon wafers using tools similar to those in semiconductor manufacturing."
     ],
     "questions": [
-     "Sound needs a medium to travel in. What counts as a medium on the Sun?",
-     "How might knowing what really drives the solar wind help us predict space weather near Earth?",
-     "Why do you think the idea of sound waves heating the corona was overlooked for so long?"
+     "What would it mean for everyday electronics if exotic quantum materials could be made with standard chip-factory tools?",
+     "Why might a tiny change in composition flip a material's response to a magnetic field?",
+     "How should we weigh lab curiosities against practical technologies when deciding which materials to fund?"
     ],
     "related": [
      {
-      "t": "Solar wind",
-      "u": "https://en.wikipedia.org/wiki/Parker_solar_wind",
-      "k": "wiki"
-     },
-     {
-      "t": "Astronomers may have finally solved a 50-year-old mystery of the Sun (ScienceDaily)",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261207182448.htm",
+      "t": "Hidden quantum state identified in 2D materials (UC Riverside)",
+      "u": "https://news.ucr.edu/articles/2026/12/07/hidden-quantum-state-identified-2d-materials",
       "k": "sci"
      },
      {
-      "t": "Solar wind turbulence",
-      "u": "https://en.wikipedia.org/wiki/Solar_wind_turbulence",
+      "t": "Xue Qikun",
+      "u": "https://en.wikipedia.org/wiki/Xue_Qikun",
       "k": "wiki"
+     },
+     {
+      "t": "Scientists Break a Longstanding Barrier in Quantum Sensing (SciTechDaily)",
+      "u": "https://scitechdaily.com/scientists-break-a-longstanding-barrier-in-quantum-sensing/",
+      "k": "sci"
      }
     ]
    }
@@ -236,83 +251,78 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Govt using AI to write new $177m school tests",
-    "outlet": "Newsroom (New Zealand)",
-    "url": "https://newsroom.co.nz/2026/12/08/govt-confirms-use-of-ai-to-write-new-177m-school-tests/",
+    "title": "\u2018People\u2019s untruths to go undetected\u2019: How AI could distort the course of justice",
+    "outlet": "Lawyers Weekly (Australia)",
+    "url": "https://www.lawyersweekly.com.au/biglaw/45736-people-s-untruths-to-go-undetected-how-ai-could-distort-the-course-of-justice",
     "year": 2026,
-    "published": "2026-12-10",
-    "summary": "New Zealand's government has rolled out a free national assessment tool for schools, and it has now confirmed that AI helped produce some of its content. Some schools are choosing to pay for older standardised tests next year instead. Their reasons are technical glitches, late results and unease about the AI use. One reported glitch was AI judging written answers by their length rather than their quality.",
+    "published": "2026-12-17",
+    "summary": "New research from UNSW has counted Australian court cases where generative AI was suspected or confirmed to have been used. The number has jumped sharply this year. Most of the apparent users are people representing themselves, and the article asks what happens when chatbot-written material reaches courtrooms. One legal expert worries that AI help with witness statements could quietly change what a witness actually remembers.",
     "facts": [
-     "Only a little over half of New Zealand schools have used the new Smart assessment so far this year.",
-     "Some schools said test results reached them only on the last day of term, or in early December.",
-     "A separate report says the ministry hasn't revealed how much of the test content was AI-generated or how humans checked it.",
-     "The article says none of the assessment content was written in Australia or by Australian companies."
+     "UNSW researchers found 295 Australian cases involving suspected or confirmed generative AI use between January 2023 and September 2026.",
+     "The first nine months of 2026 produced 173 of those cases. The three years before that produced only 122.",
+     "About 81 per cent of apparent AI users in these cases were self-represented litigants.",
+     "One court, the Federal Circuit and Family Court, accounted for 54 cases, the most of any Australian forum studied."
     ],
     "questions": [
-     "When a government uses AI to write the tests children sit, what level of human review should be required, and should it be disclosed?",
-     "Is an independent testing body or a government-run tool better for tracking how well a country's students are learning?",
-     "What might go wrong when an AI marks writing by features like word count, and how could schools spot those mistakes?"
+     "If a chatbot misleads someone who is representing themselves, who should be held responsible?",
+     "How could AI-drafted witness statements change a person's memory or the way they tell their story, and how might courts guard against that?",
+     "Should courts treat AI-assisted filings differently depending on whether the person meant to mislead or was simply misled?"
     ],
     "related": [
      {
-      "t": "Education Review Office (New Zealand)",
-      "u": "https://en.wikipedia.org/wiki/Education_Review_Office_(New_Zealand)",
+      "t": "2026 in artificial intelligence",
+      "u": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence",
       "k": "wiki"
      },
      {
-      "t": "Education in New Zealand",
-      "u": "https://en.wikipedia.org/wiki/Education_in_New_Zealand",
-      "k": "wiki"
-     },
-     {
-      "t": "Beyond AI Adoption: A 2027 Education Agenda for New Zealand's Future Resilience",
-      "u": "https://edtechnz.org.nz/2026/12/07/beyond-ai-adoption-a-2027-education-agenda-for-new-zealands-future-resilience/",
+      "t": "Why using a chatbot as your lawyer is a risky move \u2013 and ties up our court system",
+      "u": "https://www.technology.org/2026/12/23/why-using-a-chatbot-as-your-lawyer-is-a-risky-move-and-ties-up-our-court-system/",
       "k": "sci"
      },
      {
-      "t": "Australian and New Zealand Students Receive Free, Curriculum-Aligned AI Literacy (Day of AI)",
-      "u": "https://dayofai.org/news/australian-and-new-zealand-students-receive-free-curriculum-aligned-ai-literacy-through-tailored-local-programs",
+      "t": "Routine errors can trigger AI agent 'meltdowns'",
+      "u": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
+      "k": "sci"
+     },
+     {
+      "t": "Fake Quotes, Real Consequences: What A Month\u2019s Worth of AI Hallucination Rulings Tells Legal Teams",
+      "u": "https://www.rittgers.com/blog/2026/12/fake-quotes-real-consequences-what-a-months-worth-of-ai-hallucination-rulings-tells-legal-teams/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "5 things you should know about new AI tutor study",
-    "outlet": "KVIA (via The 74)",
-    "url": "https://kvia.com/stacker-ai/2026/12/10/5-things-you-should-know-about-new-ai-tutor-study/",
+    "title": "Experts call for caution when taking election advice from AI",
+    "outlet": "National Observer (Canadian Press)",
+    "url": "https://nationalobserver.com/2026/12/23/news/experts-call-caution-when-taking-election-advice-ai",
     "year": 2026,
-    "published": "2026-12-11",
-    "summary": "A London ed-tech company called Eedi worked with Google DeepMind on a larger trial of an AI maths tutor. A human tutor checked the AI's messages before students saw them. In the moment, the AI helped students fix mistakes about as well as expert human tutors did. The results were more mixed than the company's smaller study a year earlier. The AI also made some false maths statements, and some of them reached students.",
+    "published": "2026-12-24",
+    "summary": "Researchers looked at how AI chatbots answered voters' questions during an election campaign. The chatbots were fairly good at knocking down false claims. They were overconfident, and sometimes wrong, on questions that depended on a particular voter's situation. Experts say nobody can easily check what answers chatbots are giving, and some want chatbots required to rely on official sources.",
     "facts": [
-     "Human tutors approved about 95% of the AI's draft messages without changing them.",
-     "Researchers found 11 AI messages containing false maths statements, and seven of them reached students.",
-     "About one in five students never replied when a tutor message popped up.",
-     "Giving the AI personal background on each student didn't noticeably improve results."
+     "In the last three weeks of the campaign, 39 per cent of ChatGPT's voting advice came from an error-filled hobby website built by AI.",
+     "The chatbots did reasonably well at refuting false claims.",
+     "They were overconfident when giving firm answers to questions that depended on an individual voter's circumstances.",
+     "One proposal is to require chatbots to use official sources when answering questions about how to vote."
     ],
     "questions": [
-     "If an AI tutor is as good as a human tutor during a lesson but test scores don't rise, what should we conclude about its value?",
-     "How much human oversight is enough when an AI is talking directly to children?",
-     "Why might students ignore a tutor, human or AI, and how could designers get them to engage?"
+     "Why might a chatbot sound most confident exactly when a question depends on personal circumstances?",
+     "Should chatbots be required to cite official sources on elections, and who should decide which sources count?",
+     "How could the public check what chatbots are telling voters if the answers are private conversations?"
     ],
     "related": [
      {
-      "t": "Intelligent tutoring system",
-      "u": "https://en.wikipedia.org/wiki/Intelligent_tutoring_system",
+      "t": "AI Security Institute",
+      "u": "https://en.wikipedia.org/wiki/AI_Security_Institute",
       "k": "wiki"
      },
      {
-      "t": "Large language model",
-      "u": "https://en.wikipedia.org/wiki/Large_language_model",
-      "k": "wiki"
-     },
-     {
-      "t": "Intelligent Tutoring System - an overview (ScienceDirect Topics)",
-      "u": "https://www.sciencedirect.com/topics/psychology/intelligent-tutoring-system",
+      "t": "Routine errors can trigger AI agent 'meltdowns'",
+      "u": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
       "k": "sci"
      },
      {
-      "t": "Stanford SCALE: AI in education research repository",
-      "u": "https://scale.stanford.edu/ai/repository/student",
+      "t": "DfE says AI gave wrong results-check advice in its tests",
+      "u": "https://vibegraveyard.ai/story/dfe-warns-schools-ai-wrong-answers-results-checking-exercise/",
       "k": "sci"
      }
     ]
@@ -321,361 +331,360 @@
  ],
  "world": [
   {
-   "id": "techsociety",
-   "name": "Technology & Society",
-   "desc": "How tech is changing daily life",
-   "color": "#06b6d4",
+   "id": "inequality",
+   "name": "Inequality & Opportunity",
+   "desc": "Who gets ahead and who doesn't",
+   "color": "#eab308",
    "article": {
-    "title": "Kazakhstan's Kurultai Backs Bills Banning Social Media Sign-Ups for Children Under 16",
-    "outlet": "Asia Daily",
-    "url": "https://asiadaily.org/news/22457/",
+    "title": "Graduates now account for a third of Bangladesh's unemployed",
+    "outlet": "Daily Waadaa",
+    "url": "https://www.dailywaadaa.com/bangladesh/2026/12/07/graduates-now-account-for-a-third-of-bangladeshs-unemployed",
     "year": 2026,
-    "published": "2026-12-09",
-    "summary": "Kazakhstan's parliament, the Kurultai, has backed a package of bills that would tighten rules for social media platforms, news media and children's accounts. The package would require large public online communities to be identified, make state bodies label their official responses, and require corrections to appear in the same place as the original claim. Supporters present this as a way to protect citizens' rights and bring order to online information. Media lawyers warn it could curb investigative reporting, and business groups want a longer transition period.",
+    "published": "2026-12-08",
+    "summary": "A study from the Bangladesh Institute of Development Studies (BIDS) finds that unemployment among university-educated Bangladeshis has more than doubled in ten years. This happened even though the national jobless rate fell. Graduates now make up about a third of all unemployed people. The researchers call this a structural problem and say growth alone will not fix it. They point to weak private investment and a mostly informal economy that offers few formal skilled jobs. So a degree no longer reliably leads to a better life.",
     "facts": [
-     "The identification duty covers public communities with more than 5,000 subscribers.",
-     "Official responses from state bodies must be marked as such in publications.",
-     "Editorial offices must list their social media accounts when they register with the state.",
-     "Business groups are asking for a transition period of at least six months."
+     "Unemployment among the tertiary-educated rose from 6.7% in 2013 to 13.5% in 2024.",
+     "Bangladesh now produces around 702,000 graduates every year.",
+     "43% of unemployed National University graduates say they would prefer a public-sector job.",
+     "The study, Youth Watch 2026, was presented on 6 December at the BIDS annual development conference."
     ],
     "questions": [
-     "Who should decide what counts as false or misleading content online, and how can that decision-maker be held accountable?",
-     "Do rules such as labelling official statements and publishing refutations in the same place improve trust, or do they mainly add burdens for media outlets?",
-     "How should countries balance protecting young people and citizens from harmful online content against protecting investigative journalism and free expression?"
+     "If a degree no longer guarantees a good job, what should families and governments invest in to help young people move up?",
+     "Is educated unemployment mainly a matter of skills mismatch, too few formal jobs, or a mix of both? What evidence would help settle it?",
+     "Why might graduates keep preferring government jobs, and what does that say about trust in the private sector?"
     ],
     "related": [
      {
-      "t": "Misinformation (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Misinformation",
-      "k": "wiki"
-     },
-     {
-      "t": "2026 Kazakh constitutional referendum (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/2026_Kazakh_constitutional_referendum",
-      "k": "wiki"
-     },
-     {
-      "t": "New Research Highlights Structural Nature of Foreign Information Manipulation in Central Asia (Internews)",
-      "u": "https://internews.org/new-research-highlights-structural-nature-of-foreign-information-manipulation-in-central-asia/",
+      "t": "Bangladesh's 36pc educated young are unemployed, says IMF (Prothom Alo)",
+      "u": "https://en.prothomalo.com/business/local/nwzd0mi3yz",
       "k": "ref"
      },
      {
-      "t": "Mapping Central Asia: Towards Healthier Information Ecosystems (CFI)",
-      "u": "https://cfi.fr/en/news/mapping-central-asia-towards-healthier-information-ecosystems",
+      "t": "36% educated youth jobless (The Daily Star)",
+      "u": "https://www.thedailystar.net/news/bangladesh/news/36-educated-youth-jobless-4279481",
       "k": "ref"
+     },
+     {
+      "t": "World Bank: South Asia Economic Focus, Spring 2023 key messages",
+      "u": "https://thedocs.worldbank.org/en/doc/dea629f42934f36eb99023c02e044ed6-0310012023/original/South-Asia-Economic-Focus-Spring-2023-Key-Messages.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "Caste Matters (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Caste_Matters",
+      "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "A journalist's dilemma: Speaking about Kazakhstan",
-    "outlet": "Substack (Aisha Sharipzhan)",
-    "url": "https://aishasharipzhan.substack.com/p/a-journalists-dilemma-speaking-about",
+    "title": "72m live below poverty line, NA informed",
+    "outlet": "The Express Tribune",
+    "url": "https://tribune.com.pk/story/2645955/72m-live-below-poverty-line-na-informed",
     "year": 2026,
-    "published": "2026-12-21",
-    "summary": "A Kazakh journalist reflects on press freedom around Independence Day. She uses the case of YouTube host Dinara Yegeubayeva to show how the online information space is contested. Yegeubayeva was prosecuted over a traffic collision she believes was staged, and a media freedom group says pro-government accounts spread false claims about the cyclist's condition. The piece is a personal newsletter, so it mixes reporting with the author's own perspective.",
+    "published": "2026-12-18",
+    "summary": "A Pakistan Bureau of Statistics report presented to the National Assembly shows poverty rising from 21.9% in 2018-19 to 28.9% in 2024-25. That leaves about 72 million people below the poverty line. The report blames falling real incomes and consumption, and says the 2022 floods made things worse. It also shows a wide gap between rural and urban areas. The preliminary estimates were prepared in February 2026 but the government has not formally released them.",
     "facts": [
-     "Reporters Without Borders says seven journalists or media workers are currently detained in Kazakhstan.",
-     "On December 14 an Almaty court convicted Yegeubayeva of breaking traffic rules and causing moderate bodily harm.",
-     "Her sentence was 160 hours of community service and a two-year suspension of her driver's licence.",
-     "Adil Soz says pro-government accounts falsely claimed the cyclist had been killed or seriously injured."
+     "The national poverty rate rose from 21.9% in 2018-19 to 28.9% in 2024-25.",
+     "About 72.2 million people now live below the poverty line.",
+     "The monthly poverty line is Rs8,483, up from Rs3,757 in 2018-19.",
+     "Rural poverty is 36.2%, against 17.4% in urban areas."
     ],
     "questions": [
-     "How can readers tell apart genuine fact-checking from online rumours spread to shape opinion?",
-     "What role do independent outlets play in countering false claims, and what happens when only a few remain?",
-     "How much weight should a personal newsletter carry compared with traditional news reporting?"
+     "When poverty rises and incomes fall, what happens to children's chances of doing better than their parents?",
+     "Why might poverty be so much higher in rural Pakistan, and what could narrow the gap with cities?",
+     "How much does it matter that poverty figures were prepared months ago but not formally released?"
     ],
     "related": [
      {
-      "t": "Disinformation (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Disinformation",
-      "k": "wiki"
-     },
-     {
-      "t": "Daniyar Adilbekov (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Daniyar_Adilbekov",
-      "k": "wiki"
-     },
-     {
-      "t": "New report reveals scale of Kremlin's information warfare in Central Asia (EU Alive, ENC research)",
-      "u": "https://eualive.net/new-report-reveals-scale-of-kremlins-information-warfare-in-central-asia/",
+      "t": "Nearly 100 million Pakistanis face multidimensional poverty, UNDP report (Profit by Pakistan Today)",
+      "u": "https://profit.pakistantoday.com.pk/2026/10/13/nearly-100-million-pakistanis-face-multidimensional-poverty-more-than-twice-the-rate-in-india-and-bangladesh-undp-report",
       "k": "ref"
      },
      {
-      "t": "Central Asian Media Consumption and Disinformation (EU FPI infographic)",
-      "u": "https://fpi.ec.europa.eu/document/download/413581cb-30b5-49fc-ae56-2a9748a6aedb_en?filename=2023-03+ENC+Infographics+ENG+V4+(POST-PRINT).pdf",
+      "t": "World Bank data for Pakistan, India, Bangladesh, Sri Lanka, Nepal, Afghanistan",
+      "u": "https://data.worldbank.org/?locations=PK-IN-BD-LK-NP-AF",
       "k": "ref"
+     },
+     {
+      "t": "Expectation, agency and opportunity (The News)",
+      "u": "https://www.thenews.pk/tns/detail/1442149-expectation-agency-and-opportunity",
+      "k": "ref"
+     },
+     {
+      "t": "Caste Matters (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Caste_Matters",
+      "k": "wiki"
      }
     ]
    },
-   "region": "Central Asia"
+   "region": "South Asia"
   },
   {
-   "id": "energy",
-   "name": "Energy & Climate Policy",
-   "desc": "Power, resources and the energy transition",
-   "color": "#84cc16",
+   "id": "work",
+   "name": "Work & Jobs",
+   "desc": "Labor, wages and how people earn a living",
+   "color": "#f59e0b",
    "article": {
-    "title": "Somalia Among First to Get UN Climate Loss and Damage Funds",
-    "outlet": "Garowe Online",
-    "url": "https://www.garoweonline.com/en/environment/droughts-floods/somalia-among-first-to-get-un-climate-loss-and-damage-funds",
+    "title": "Wage growth at lowest level since the height of the pandemic",
+    "outlet": "The Washington Post",
+    "url": "https://www.washingtonpost.com/business/2026/12/04/wage-growth-lowest-level-since-height-pandemic/",
     "year": 2026,
-    "published": "2026-12-21",
-    "summary": "Somalia is one of the first five countries to get money from the UN Fund for Responding to Loss and Damage. The fund's board approved $20 million for it at a meeting in Manila on 17 December. Up to 15 communities of about 5,000 people each will run local projects such as repairing boreholes, harvesting rainwater and restoring grazing land. Legal agreements and payment arrangements still have to be finalized, and campaigners say it could take months for the money to reach communities.",
+    "published": "2026-12-06",
+    "summary": "New federal data show US employers cut 6,000 jobs in November, and pay growth slowed to its weakest pace in more than five years. Average hourly earnings rose 3% from a year earlier, which is less than the roughly 3.7% rise in prices. In practice, many American workers are seeing their paychecks buy less even though unemployment remains low. The report points to a labor market where workers have less bargaining power than the low unemployment rate would suggest.",
     "facts": [
-     "Somalia's approval is $20 million from the UN Fund for Responding to Loss and Damage.",
-     "The board approved the first package of funding requests at its tenth meeting in Manila on 17 December.",
-     "This is the first time the fund has approved project money. It was set up at the COP27 summit in Egypt in 2022.",
-     "Up to 15 communities of about 5,000 people each will carry out the projects."
+     "Employers shed 6,000 jobs in November 2026.",
+     "Average hourly earnings grew 3% year over year.",
+     "Average hourly pay reached $38.10 in November.",
+     "Inflation was running at about 3.7%, above wage growth, and wage growth was the slowest since May 2021."
     ],
     "questions": [
-     "Is it better to pay for adaptation before disasters or for recovery after them? How should funders decide between the two?",
-     "The money was approved four years after the fund was created, and campaigners say it may take months to reach communities. How could climate money reach local people faster?",
-     "What do you think of community-run projects like borehole repair and rainwater harvesting as a way to spend climate money? What could go wrong or right?"
+     "If pay is rising more slowly than prices, how should workers and employers each respond?",
+     "Why might unemployment stay low while hiring stalls and wage growth cools?",
+     "What does a slowdown in pay growth mean for the way households budget and spend during the holidays?"
     ],
     "related": [
      {
-      "t": "Loss and Damage Fund",
-      "u": "https://en.wikipedia.org/wiki/Loss_and_Damage_Fund",
+      "t": "Labour shortage (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Labour_shortage",
       "k": "wiki"
      },
      {
-      "t": "Fund for Responding to Loss and Damage (World Bank)",
-      "u": "https://www.worldbank.org/en/programs/funding-for-loss-and-damage/about",
+      "t": "US Labor Market Snapshot \u2014 December 2026 (Indeed Hiring Lab)",
+      "u": "https://hiringlab.indeed.com/2026/12/22/us-labor-market-snapshot-december-2026/",
       "k": "ref"
      },
      {
-      "t": "Adaptation Gap Report 2025 (UNEP)",
-      "u": "https://www.unep.org/en/publications/report/adaptation-gap-report-2025",
+      "t": "Labor Market Runs Out of Steam (KPMG)",
+      "u": "https://kpmg.com/us/en/articles/2026/november-2026-jobs-report.html",
       "k": "ref"
      },
      {
-      "t": "Africa: UNEP Warns Developing Countries Face Widening Climate Adaptation Funding Crisis",
-      "u": "https://allafrica.com/stories/202611050044.html",
+      "t": "2026 Christmas Crunch Barometer: where wages keep up with inflation (WSB-TV)",
+      "u": "https://www.wsbtv.com/news/2026-christmas/O7EU5H2IWM22BMTPLXKVA2RCMM/",
       "k": "ref"
      }
     ]
    },
    "alt": {
-    "title": "Fuel Crisis Drained Ethiopia's Flood Funds",
-    "outlet": "Garowe Online",
-    "url": "https://www.garoweonline.com/en/environment/droughts-floods/fuel-crisis-drained-ethiopias-flood-funds",
+    "title": "Firmer Canadian jobs report cements BoC December rate hike",
+    "outlet": "RBC Economics",
+    "url": "https://www.rbc.com/en/economics/canadian-analysis/data-flashes/firmer-canadian-jobs-report-cements-boc-december-rate-hike/",
     "year": 2026,
-    "published": "2026-12-16",
-    "summary": "Ethiopia's fuel supply crisis has cut into money meant to protect people from floods and drought. World Bank project documents show $50 million was moved out of each of two climate resilience programmes, one for flood protection and one for herders in the dry lowlands. The money paid for an emergency fuel response. The World Bank is now moving to restore the funds as a strong El Ni\u00f1o threatens both floods and drought. The story shows the trade-off between urgent needs and long-term climate protection.",
+    "published": "2026-12-06",
+    "summary": "Canada's November jobs data showed a partial recovery after three months of losses. The unemployment rate of 6.4% is still above the level RBC treats as a healthy benchmark. As a result, pay is rising only moderately, and employers are not under strong pressure to compete for workers. The note expects hiring demand to firm up and the labour market to improve further in 2027.",
     "facts": [
-     "Ethiopia moved $100 million out of flood and drought programmes to cope with its fuel emergency.",
-     "The lowlands resilience project is worth $424 million. It covers pastoral communities in eight regions plus the Dire Dawa administration.",
-     "The flood project was approved in December 2022 with $200 million. It would rise to $250 million with the new grant.",
-     "The World Bank describes the 2026-27 El Ni\u00f1o as forecast to be strong or very strong. It says this is intensifying drought stress in the lowlands."
+     "Employment rose by 23.9k in November, after a combined drop of 114.7k over the prior three months.",
+     "Average hourly wages grew 2.4% year over year, up from 2.2% in October.",
+     "Unemployment was 6.4%, against a 6% benchmark that RBC cites.",
+     "Manufacturing lost 15.3k jobs while finance, insurance and real estate added 23.7k and construction added 17.2k."
     ],
     "questions": [
-     "When a government faces an emergency like a fuel shortage, is it reasonable to dip into long-term climate funds? What safeguards might help?",
-     "Who should pay to refill the funds when they are diverted: donors, the national government or lenders?",
-     "How might herders and flood-prone communities experience a gap in funding for water, forage and animal health?"
+     "Why does pay growth tend to lag behind changes in unemployment?",
+     "How might sectors that are losing jobs, such as manufacturing, differ from those that are gaining them in what workers earn?",
+     "What would it take for Canada to move from slack in the labour market to real worker shortages?"
     ],
     "related": [
      {
-      "t": "Climate change in Ethiopia",
-      "u": "https://en.wikipedia.org/wiki/Climate_change_in_Ethiopia",
+      "t": "Labour shortage (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Labour_shortage",
       "k": "wiki"
      },
      {
-      "t": "Ethiopia Climate Risk Country Profile (World Bank)",
-      "u": "https://climateknowledgeportal.worldbank.org/sites/default/files/country-profiles/15463A-WB_Ethiopia%20Country%20Profile-WEB.pdf",
+      "t": "Update on the 2026 Canada Job Market: November Labour Force Survey (Robert Half Canada)",
+      "u": "https://www.roberthalf.com/ca/en/insights/research/november-labour-force-survey",
       "k": "ref"
      },
      {
-      "t": "Adaptation Gap Report 2025 (UNEP)",
-      "u": "https://www.unep.org/en/publications/report/adaptation-gap-report-2025",
+      "t": "Labour Force Survey, November 2025 (Statistics Canada)",
+      "u": "https://www150.statcan.gc.ca/n1/daily-quotidien/251205/dq251205a-eng.pdf",
       "k": "ref"
      },
      {
-      "t": "Africa: UNEP Warns Developing Countries Face Widening Climate Adaptation Funding Crisis",
-      "u": "https://allafrica.com/stories/202611050044.html",
-      "k": "ref"
+      "t": "2026 New York City nurses strike (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/2026_New_York_City_nurses_strike",
+      "k": "wiki"
      }
     ]
    },
-   "region": "Sub-Saharan Africa"
+   "region": "North America"
   },
   {
-   "id": "health",
-   "name": "Public Health & Society",
-   "desc": "Health systems and wellbeing",
-   "color": "#f43f5e",
+   "id": "geopolitics",
+   "name": "Geopolitics & Governance",
+   "desc": "Countries, alliances and how they're run",
+   "color": "#94a3b8",
    "article": {
-    "title": "Australia's average life expectancy increases by 0.2 years",
-    "outlet": "The Assam Tribune (IANS)",
-    "url": "https://assamtribune.com/international/australias-average-life-expectancy-increases-by-02-years-1623776",
+    "title": "Unwieldy Pacific Islands Forum summit downsizes",
+    "outlet": "Pacific Islands News Association (PINA)",
+    "url": "https://pina.com.fj/2026/12/18/unwieldy-pacific-islands-forum-summit-downsizes/",
     "year": 2026,
-    "published": "2026-12-11",
-    "summary": "Official figures from the Australian Bureau of Statistics show that Australians born in 2023\u201325 can expect to live 0.2 years longer than those born in 2022\u201324. Women now average 85.3 years and men 81.3. The Northern Territory has the lowest life expectancy of any state or territory, but it also made the biggest gains. Australia ranks equal-seventh among OECD countries, level with Israel.",
+    "published": "2026-12-19",
+    "summary": "The Pacific Islands Forum has set up a two-tier system for outside partners. Only a dozen external countries will be invited to future leaders' summits. The aim is to ease the pressure of a surge in diplomatic interest, which can crowd out the region's own agenda and strain small host nations. Forum Secretary-General Baron Waqa says no slight is intended. The article also asks whether the new mechanism can manage outside geopolitical interests while protecting Pacific priorities.",
     "facts": [
-     "Life expectancy at birth rose 0.2 years for both sexes between 2022\u201324 and 2023\u201325.",
-     "Women can expect 85.3 years and men 81.3 years in 2023\u201325.",
-     "The ACT is highest at 86.2 years for women and 82.4 for men. The Northern Territory is lowest at 81.4 and 77.9.",
-     "The Northern Territory's gains were the largest: 0.9 years for men and 0.7 for women. In 1976 the national figures were 76.4 for women and 69.4 for men."
+     "Only 12 external nations will be invited to future Forum leaders' summits.",
+     "A further 15 sectoral partners will deal mainly with foreign ministers instead of leaders.",
+     "The Forum has 18 full members, ranging from Australia and New Zealand to states with only a few thousand citizens.",
+     "Three Forum members still recognise Taiwan rather than China. That issue returns in 2029, when the Marshall Islands chairs the Forum."
     ],
     "questions": [
-     "Why might the Northern Territory be improving fastest while still sitting at the bottom of the national table?",
-     "What do small yearly gains of 0.2 years tell us about how far life expectancy can keep rising in wealthy countries?",
-     "How should governments weigh national averages against the gaps between regions and communities?"
+     "How can a regional group balance courting big outside partners against keeping its own priorities in front?",
+     "Is a tiered partnership system fair to countries placed in the lower tier, or is it a practical way to manage limited resources?",
+     "What does hosting a huge summit cost a very small island state, and how should that shape who is invited?"
     ],
     "related": [
      {
-      "t": "Health in Australia",
-      "u": "https://en.wikipedia.org/wiki/Health_in_Australia",
+      "t": "Melanesian Spearhead Group",
+      "u": "https://en.wikipedia.org/wiki/Melanesian_Spearhead_Group",
       "k": "wiki"
      },
      {
-      "t": "Closing the Gap",
-      "u": "https://en.wikipedia.org/wiki/Closing_the_Gap",
-      "k": "wiki"
-     },
-     {
-      "t": "1.19 Life expectancy at birth \u2013 AIHW Indigenous HPF",
-      "u": "https://www.indigenoushpf.gov.au/measures/1-19-life-expectancy-at-birth",
+      "t": "Forum Leaders \u2013 Pacific Islands Forum Secretariat",
+      "u": "https://forumsec.org/forum-leaders",
       "k": "ref"
      },
      {
-      "t": "Australian life expectancy at birth rises by 0.2 years \u2013 Xinhua",
-      "u": "https://english.news.cn/20261210/b8b26cf55c674e03ad0e021fffa025e0/c.html",
+      "t": "Pacific Islands Leaders Meeting (PALM) \u2013 Japan Ministry of Foreign Affairs",
+      "u": "https://www.mofa.go.jp/region/asia-paci/palm/index.html",
+      "k": "ref"
+     },
+     {
+      "t": "Japan, Pacific Islands Forum Set 2027 Leaders Meeting",
+      "u": "https://wisevoter.com/world/2026/12/05/japan-pacific-islands-forum-2027-leaders-meeting",
       "k": "ref"
      }
     ]
    },
    "alt": {
-    "title": "Independent Life Expectancy in New Zealand online version",
-    "outlet": "Health New Zealand / Ministry of Health (health.govt.nz)",
-    "url": "https://www.health.govt.nz/publications/independent-life-expectancy-in-new-zealand-online-version",
+    "title": "Australia secures Solomon Islands security pact as China ties face review",
+    "outlet": "Business Standard",
+    "url": "https://www.business-standard.com/amp/world-news/australia-solomon-islands-sign-security-economic-treaty-china-pacific-126112500529_1.html",
     "year": 2026,
-    "published": "2026-12-16",
-    "summary": "This New Zealand government report looks beyond how long people live to how many of those years they can live without help for daily activities. It combines official 2022\u20132024 death data with the 2023 Household Disability Survey. Women born in New Zealand can expect to live longer than men. M\u0101ori have lower life expectancy and lower independent life expectancy than the Sole European/Other group. Separately, the Ministry of Health's 2025 report says the gap between life expectancy and healthy life expectancy has widened, so people are spending more years in poorer health.",
+    "published": "2026-11-26",
+    "summary": "Australia and Solomon Islands signed a security and economic treaty that makes Canberra the island nation's main security partner. It covers policing, border security, infrastructure, education and labour mobility, and it gives priority to cooperation with Pacific Islands Forum members. The treaty does not name China or ban cooperation with it. It does, however, limit foreign bases and sensitive infrastructure deals, which narrows room for a bigger foreign security presence. Beijing has said its Pacific ties rest on mutual respect and are not aimed at any third country.",
     "facts": [
-     "Life expectancy at birth in 2022\u20132024 was 83.5 years for females and 80.1 years for males.",
-     "Independent life expectancy is the number of years people can expect to live without needing help because of functional limitations.",
-     "The estimates combine Stats NZ 2022\u20132024 period life tables with support-level prevalence figures from the 2023 Household Disability Survey.",
-     "The Ministry of Health's 2025 report says boys born in 2025 can expect 80.4 years and girls 83.7. It also says the gap between life expectancy and healthy life expectancy has widened."
+     "The treaty was signed on 25 November 2026.",
+     "Australia commits AU$740 million (about US$490 million) over ten years to education, health, policing and climate resilience.",
+     "Solomon Islands became a focus of regional security concern in 2022, when its government then signed a security agreement with Beijing.",
+     "The treaty requires Honiara to consult Canberra before security or critical infrastructure deals with countries outside the Pacific Islands Forum."
     ],
     "questions": [
-     "Is the number of years lived in good health a better measure of a society's progress than total life expectancy?",
-     "Why might M\u0101ori and Pacific peoples, and people in more deprived areas, have shorter lives and fewer independent years?",
-     "How should health and aged-care systems plan for people living longer but needing support for more of those years?"
+     "Do security pacts that require consultation with one partner strengthen or limit a small country's sovereignty?",
+     "How should Pacific nations balance economic ties with China against security ties with Australia?",
+     "What would Solomon Islanders notice in daily life from investment in policing, health and labour mobility?"
     ],
     "related": [
      {
-      "t": "Health in New Zealand",
-      "u": "https://en.wikipedia.org/wiki/Health_in_New_Zealand",
+      "t": "Pacific Union",
+      "u": "https://en.wikipedia.org/wiki/Pacific_Union",
       "k": "wiki"
      },
      {
-      "t": "New Zealand cohort life tables: March 2026 update \u2013 Stats NZ",
-      "u": "https://www.stats.govt.nz/information-releases/new-zealand-cohort-life-tables-march-2026-update/",
+      "t": "Pacific Islands Forum Leaders Meeting \u2013 Forum Secretariat",
+      "u": "https://forumsec.org/events/pacific-islands-forum-leaders-meeting",
       "k": "ref"
      },
      {
-      "t": "Health and Independence Report 2025 online version",
-      "u": "https://www.health.govt.nz/publications/health-and-independence-report-2025-online-version",
+      "t": "Australia's security race in the South Pacific \u2013 Inside Story",
+      "u": "https://insidestory.org.au/australias-security-race-in-the-south-pacific/",
       "k": "ref"
      },
      {
-      "t": "Closing the Gap",
-      "u": "https://en.wikipedia.org/wiki/Closing_the_Gap",
-      "k": "wiki"
+      "t": "Australia's security pacts with Fiji, Vanuatu come into force",
+      "u": "https://dailypioneer.com/world/australias-security-pacts-with-fiji-vanuatu-come-into-force",
+      "k": "ref"
      }
     ]
    },
    "region": "Oceania & Pacific"
   },
   {
-   "id": "cities",
-   "name": "Cities & Housing",
-   "desc": "Where and how people live",
-   "color": "#38bdf8",
+   "id": "demographics",
+   "name": "Population & Migration",
+   "desc": "Births, aging and movement of people",
+   "color": "#f472b6",
    "article": {
-    "title": "Capell\u00e1n de TECHO-Chile advierte desalojos de campamentos en Navidad: \"Los municipios est\u00e1n muy solos\"",
-    "outlet": "BioBioChile",
-    "url": "https://www.biobiochile.cl/noticias/entrevistas-bbcl/entrevista-nacional/2026/12/12/capellan-de-techo-chile-advierte-desalojos-de-campamentos-en-navidad-los-municipios-estan-muy-solos.shtml",
+    "title": "Nearly 4 million Syrians return home two years after political transition",
+    "outlet": "UN News",
+    "url": "https://news.un.org/en/story/2026/12/1168961",
     "year": 2026,
-    "published": "2026-12-13",
-    "summary": "Days before Christmas, five informal settlements (campamentos) in Chile's Santiago region face eviction orders that are about to be carried out. The chaplain of the housing NGO TECHO-Chile says the state is not offering transitional housing in time and that municipalities are left on their own. He also acknowledges that campamentos have become more varied. Some land occupations were never meant for housing, and some were set up to profit from selling land. He adds that some evictions can be justified, for example to build social housing. Government and municipal officials, in a separate report, stress recovering occupied land and preventing re-occupation, while TECHO argues evictions need planning and housing alternatives.",
+    "published": "2026-12-12",
+    "summary": "UNHCR says almost four million Syrians, both refugees and people displaced inside the country, have gone back to their home areas since the political transition of December 2024. Returns are still only part of the picture. Millions remain displaced, and the agency's funding for its Syria response has fallen sharply. The UN agency calls for sustained international support so that people can rebuild rather than only arrive. Syria's government and UN partners describe a shared goal of ending camps, while aid agencies warn that housing, services and jobs are lagging.",
     "facts": [
-     "TECHO-Chile works in 17 campamentos in the Santiago region, and 5 of them have eviction orders that are about to be carried out.",
-     "The chaplain says some of the eviction dates fall on Christmas.",
-     "He says about a third of evicted families move to other campamentos.",
-     "Chile's housing ministry counts 1,345 campamentos with about 88,000 households, and 14 eviction processes have been carried out or started in 2026, covering around 263 hectares."
+     "An estimated 1.86 million refugees returned from abroad and 2.11 million people returned within Syria since 8 December 2024.",
+     "More than 13 million Syrians were forced from their homes during the nearly 14-year conflict.",
+     "UNHCR's Syria Situation Response funding fell from $789 million in 2024 to $420 million in 2026.",
+     "About 5.54 million people are still displaced inside Syria and roughly 3.8 million refugees remain in neighbouring countries."
     ],
     "questions": [
-     "Is an eviction justified if the land is needed for social housing but families have no interim shelter?",
-     "How should authorities tell apart families in genuine housing need from organised land-selling schemes?",
-     "What would help more to stop the growth of campamentos: faster formal housing, upgrading settlements in place, or stronger enforcement?"
+     "What does a return need to be 'sustainable' beyond the journey itself, and who should pay for it?",
+     "How should we judge whether returns are truly voluntary when host countries face economic strain and political pressure?",
+     "What are the trade-offs for communities receiving large numbers of returnees when housing, schools and clinics are already damaged?"
     ],
     "related": [
      {
-      "t": "Chile registra 14 desalojos de campamentos en 2026: el desaf\u00edo de reubicar a miles de familias",
-      "u": "https://www.nuevopoder.cl/chile-registra-14-desalojos-de-campamentos-en-2026-el-desafio-de-reubicar-a-miles-de-familias/",
-      "k": "ref"
-     },
-     {
-      "t": "Squatting in Chile",
-      "u": "https://en.wikipedia.org/wiki/Squatting_in_Chile",
+      "t": "Refugees of the Syrian civil war in Lebanon (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Refugees_of_the_Syrian_civil_war_in_Lebanon",
       "k": "wiki"
      },
      {
-      "t": "ONU-Habitat - Reporte Mundial de Ciudades 2026. La crisis global de la vivienda: Caminos hacia la acci\u00f3n",
-      "u": "https://onu-habitat.org/index.php/reporte-mundial-de-ciudades-2026",
+      "t": "UNHCR calls for sustained support as nearly 4 million Syrians return home in two years",
+      "u": "https://www.unhcr.org/news/press-releases/unhcr-calls-sustained-support-nearly-4-million-syrians-return-home-two-years",
       "k": "ref"
      },
      {
-      "t": "Massive Evictions and Housing Crisis in Chile",
-      "u": "https://metropolitiques.eu/Massive-Evictions-and-Housing-Crisis-in-Chile.html",
+      "t": "Syrians 'cannot afford more instability,' UN deputy relief chief tells Security Council (OCHA)",
+      "u": "https://www.unocha.org/news/syrians-cannot-afford-more-instability-un-deputy-relief-chief-tells-security-council",
+      "k": "ref"
+     },
+     {
+      "t": "Nearly 4M Syrians return home over 2 years since Assad's fall, UNHCR says",
+      "u": "https://en.yenisafak.com/world/nearly-4m-syrians-return-home-over-2-years-since-assads-fall-unhcr-says-3726470",
       "k": "ref"
      }
     ]
    },
    "alt": {
-    "title": "\u00c1rea das tr\u00eas menores favelas da Zona Sul cresceu 31% entre 2019 e 2022",
-    "outlet": "Di\u00e1rio do Rio",
-    "url": "https://diariodorio.com/ordem-publica/2026/12/20/area-das-tres-menores-favelas-da-zona-sul-cresceu-31-entre-2019-e-2022.html",
+    "title": "Nearly 446,000 displaced in Yemen this year as fighting intensifies",
+    "outlet": "TRT World",
+    "url": "https://www.trtworld.com/article/345e9fef968f",
     "year": 2026,
-    "published": "2026-12-21",
-    "summary": "Di\u00e1rio do Rio combined Rio's city planning institute (IPP) tables on favela area, population and households. It found that the three smallest favelas in the South Zone expanded much faster than the rest. Two small settlements in Botafogo and one near Rocinha accounted for almost 30% of the South Zone's favela expansion between 2019 and 2022. The resident and household figures are IPP estimates based on the 2022 IBGE census. Most of the eight smallest favelas are listed by the city as not yet upgraded.",
+    "published": "2026-12-23",
+    "summary": "The UN migration agency IOM reports that nearly 446,000 people in Yemen have been displaced at least once this year. Almost all of them fled after fighting escalated in early August. The latest weekly tracking shows continued movement, mainly in the south and southwest. The report adds to a country that already had one of the world's largest displaced populations.",
     "facts": [
-     "The three smallest favelas grew from 5,178 to 6,785 square metres, which is 31% growth.",
-     "Over the same period, the South Zone's favelas as a whole grew only 0.27%.",
-     "The three had just 56 households and about 102 residents in 2022.",
-     "The eight smallest favelas in the area had 372 households and 815 residents combined, and seven of the eight are listed by the city as not urbanised."
+     "IOM recorded 445,890 people (74,315 families) displaced between 1 January and 19 December.",
+     "About 98 percent of them fled after the conflict intensified in early August.",
+     "5,628 people (938 families) were displaced during 13\u201319 December.",
+     "Lahj received the most displaced families that week (408), followed by Taiz (323) and Aden (106)."
     ],
     "questions": [
-     "Why might the smallest settlements grow fastest in percentage terms while the large ones barely change?",
-     "What should city governments do about small, unrecorded settlements in wealthy neighbourhoods: upgrade, relocate or monitor them?",
-     "How does a data analysis like this change what we know about where and how informal housing expands?"
+     "How do repeated displacements change people's ability to work, send children to school and rebuild?",
+     "What can aid agencies do when funding is limited and new displacement keeps arriving?",
+     "Why do neighbouring countries like Somalia and Djibouti, which are themselves stretched, end up receiving refugees?"
     ],
     "related": [
      {
-      "t": "Favela",
-      "u": "https://en.wikipedia.org/wiki/Favela",
+      "t": "UNHCR seeks urgent new funding as Yemen's displacement numbers rapidly soar",
+      "u": "https://www.unhcr.org/news/press-releases/unhcr-seeks-urgent-new-funding-yemen-s-displacement-numbers-rapidly-soar",
+      "k": "ref"
+     },
+     {
+      "t": "Refugee (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Refugee",
       "k": "wiki"
      },
      {
-      "t": "ONU-Habitat - Reporte Mundial de Ciudades 2026. La crisis global de la vivienda: Caminos hacia la acci\u00f3n",
-      "u": "https://onu-habitat.org/index.php/reporte-mundial-de-ciudades-2026",
+      "t": "Humanitarian Situation Report, 17 December 2026 (OCHA oPt)",
+      "u": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
       "k": "ref"
      },
      {
-      "t": "Urbaniza\u00e7\u00e3o em favelas dobra na regi\u00e3o, enquanto vegeta\u00e7\u00e3o perde 841 hectares",
-      "u": "https://www.dgabc.com.br/Noticia/4366923/urbanizacao-em-favelas-dobra-na-regiao-enquanto-vegetacao-perde-841-hectares",
-      "k": "ref"
-     },
-     {
-      "t": "No Dia da favela, 12,3 mil comunidades passam a contar com CEP",
-      "u": "https://www.juruainformativo.com.br/2026/11/no-dia-da-favela-123-mil-comunidades-passam-a-contar-com-cep/",
+      "t": "360 people displaced in Sudan's Blue Nile state in single day: UN agency",
+      "u": "https://www.middleeastmonitor.com/20261222-360-people-displaced-in-sudans-blue-nile-state-in-single-day-un-agency/",
       "k": "ref"
      }
     ]
    },
-   "region": "Latin America"
+   "region": "Middle East & North Africa"
   }
- ],
- "carried_from": "2026-12-22"
+ ]
 }

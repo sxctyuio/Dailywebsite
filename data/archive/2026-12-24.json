@@ -1,0 +1,690 @@
+{
+ "date": "2026-12-24",
+ "topics": [
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
+   "article": {
+    "title": "Traces of pesticides in food and water could be detected with light",
+    "outlet": "Earth.com",
+    "url": "https://www.earth.com/plants/traces-of-pesticides-in-food-and-water-could-be-detected-with-light/",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Researchers in China found a way to make common neonicotinoid insecticides reveal themselves by glowing. When UV light breaks the pesticides down in a mix with oxalic acid, a special dye in the solution lights up. The team was surprised by this. The test caught five insecticides at under half a part per billion in clean test solutions. It could one day help screen food and drinking water.",
+    "facts": [
+     "With UV light and oxalic acid both present, the dye's light output was about nine times its natural glow.",
+     "Without either the UV light or the acid, the dye gave off no extra light at all.",
+     "Neonicotinoids make up around a quarter of all insecticide use worldwide.",
+     "The researchers have not yet confirmed which molecule actually produces the light."
+    ],
+    "questions": [
+     "What other everyday hazards could be detected by making a harmless dye glow in their presence?",
+     "Why might a test that works in clean water struggle with sticky, complicated samples like honey?",
+     "How do you balance the benefits of widely used pesticides against the need to monitor their traces in food and water?"
+    ],
+    "related": [
+     {
+      "t": "Chemiluminescence",
+      "u": "https://en.wikipedia.org/wiki/Chemiluminescence",
+      "k": "wiki"
+     },
+     {
+      "t": "Detecting pesticides in food and water with light",
+      "u": "https://www.eurekalert.org/news-releases/1154325",
+      "k": "sci"
+     },
+     {
+      "t": "Luminescence",
+      "u": "https://en.wikipedia.org/wiki/Luminescence",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "'Natural' food dye use may dramatically raise blood pressure and contribute to heart disease",
+    "outlet": "CNN (via KESQ)",
+    "url": "https://kesq.com/health/cnn-health/2026/12/09/natural-food-dye-use-may-dramatically-raise-blood-pressure-and-contribute-to-heart-disease/",
+    "year": 2026,
+    "published": "2026-12-10",
+    "summary": "A large French study tracked the diets of volunteers and found that people who ate more foods with so-called natural colorings had a higher risk of high blood pressure and heart disease. The pigments in question include anthocyanins, carotenoids, curcumin, paprika extract, caramel and cochineal extract. The authors stress that the foods themselves aren't the issue. The concern is the concentrated additives in processed products, and they say more work is needed to confirm the results and explain how they might act.",
+    "facts": [
+     "The volunteers were part of the NutriNet-Sant\u00e9 cohort, which followed the diets of people across France from 2009 through 2024.",
+     "Eating more foods with these colorings was linked to nearly a 40% higher risk of high blood pressure.",
+     "One of the pigments studied, cochineal extract, comes from a scale insect.",
+     "Lutein, a yellow-to-orange pigment from marigold petals, is used in Europe but isn't approved for human food in the US."
+    ],
+    "questions": [
+     "Does a 'natural' origin make a colorant safer, and what would evidence either way look like?",
+     "Why might a pigment extracted into a food additive behave differently from the same pigment in whole foods?",
+     "Why do manufacturers color processed foods at all, and who benefits?"
+    ],
+    "related": [
+     {
+      "t": "Carmine",
+      "u": "https://en.wikipedia.org/wiki/Carmine",
+      "k": "wiki"
+     },
+     {
+      "t": "Digitizing a massive dye library (NC State)",
+      "u": "https://vinuezalabs.textiles.ncsu.edu/digitizing-a-massive-dye-library",
+      "k": "sci"
+     },
+     {
+      "t": "Scientists create stunning, non-fading paint without a single pigment",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
+   "article": {
+    "title": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks",
+    "outlet": "Sowetan (Reuters)",
+    "url": "https://www.sowetan.co.za/news/africa/2026-12-01-ebola-bundibugyo-treatment-and-prevention-trials-could-deliver-results-in-three-weeks/",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "Two trials in the Democratic Republic of Congo are testing drugs against a rare Ebola species called Bundibugyo, and the lead researcher says early answers could arrive within about three weeks. The treatment trial compares an antibody drug, an antiviral, and the two combined, and it has now enrolled more than 1,000 patients. A separate prevention trial has more than 800 participants. Independent experts in DRC will review the data first and decide whether enough evidence exists to release it.",
+    "facts": [
+     "The treatment trial compares Mapp's antibody MBP134, Gilead's antiviral remdesivir, and both together, looking at which best improves survival.",
+     "More than 1,000 patients have joined the treatment trial, and the prevention trial has more than 800 participants.",
+     "The trial's lead researcher says staff noticed fewer deaths and fewer coffins at the treatment centres, which helped persuade people to trust the trial.",
+     "The WHO calls this the largest Ebola outbreak ever recorded in DRC, whatever the virus species, and the first Bundibugyo vaccine and drug trials are running inside it."
+    ],
+    "questions": [
+     "How do researchers balance the urgency of an outbreak against the need for rigorous trial evidence?",
+     "Why might community trust in a trial change when people see fewer deaths around them, and is that a fair way to judge it?",
+     "What does it mean for African institutions to co-lead major outbreak trials rather than only host them?"
+    ],
+    "related": [
+     {
+      "t": "Bundibugyo ebolavirus",
+      "u": "https://en.wikipedia.org/wiki/Bundibugyo_ebolavirus",
+      "k": "wiki"
+     },
+     {
+      "t": "Ebola disease caused by Bundibugyo virus - WHO Disease Outbreak News",
+      "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+      "k": "sci"
+     },
+     {
+      "t": "Ebola Bundibugyo - CEPI",
+      "u": "https://cepi.net/ebola-bundibugyo",
+      "k": "sci"
+     },
+     {
+      "t": "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing - CIDRAP",
+      "u": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+    "year": 2026,
+    "published": "2026-11-29",
+    "summary": "Uganda has begun the first clinical trial in Africa of an mRNA vaccine, aimed at the Bundibugyo strain of Ebola. The strain is behind the deadly outbreak in neighbouring DRC. A second candidate, an Oxford and Serum Institute vaccine built on an adenovirus-vector platform, was due to start testing in DRC the following Monday. Gavi has already committed to buying 1.5 million doses of that vaccine so supplies are ready if the trials succeed.",
+    "facts": [
+     "This is the first clinical trial of an mRNA vaccine in Africa, and it targets the less common Bundibugyo strain.",
+     "The Oxford and Serum Institute candidate was scheduled to begin testing in DRC on the Monday after publication.",
+     "Gavi signed a purchase commitment for 1.5 million doses of that vaccine before it had been proven to work.",
+     "Gavi plans to have hundreds of thousands of doses ready to deploy if the trials succeed and the WHO and the DRC government approve it."
+    ],
+    "questions": [
+     "Is it wise to buy vaccine doses before trials finish, and who bears the risk if they fail?",
+     "What does hosting the first mRNA vaccine trial change for Africa's biomedical research?",
+     "Why do vaccines built for one Ebola species not automatically protect against another?"
+    ],
+    "related": [
+     {
+      "t": "2026 Central Africa Ebola epidemic",
+      "u": "https://en.wikipedia.org/wiki/2026_Central_Africa_Ebola_epidemic",
+      "k": "wiki"
+     },
+     {
+      "t": "First vaccine designed for Bundibugyo ebolavirus begins efficacy testing in DRC - Oxford Vaccine Group",
+      "u": "https://www.ovg.ox.ac.uk/news/first-vaccine-designed-for-bundibugyo-ebolavirus-begins-efficacy-testing-in-drc",
+      "k": "sci"
+     },
+     {
+      "t": "Two new Ebola vaccines to join DR Congo clinical trial - UN News",
+      "u": "https://news.un.org/en/story/2026/11/1168742",
+      "k": "sci"
+     },
+     {
+      "t": "Bundibugyo ebolavirus vaccine trial in DRC expands to include Moderna's investigational candidate - ITM",
+      "u": "https://www.itg.be/en/health-stories/press-releases/bundibugyo-vaccine-trial-expands-moderna",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "quantum",
+   "name": "Quantum Physics",
+   "desc": "The rules of the very small",
+   "color": "#06b6d4",
+   "article": {
+    "title": "Machine-learning model finds new superconductor among 185,000 crystal structures",
+    "outlet": "Interesting Engineering",
+    "url": "https://interestingengineering.com/science/new-superconductor-family-predicted-transition-temperature",
+    "year": 2026,
+    "published": "2026-12-19",
+    "summary": "Researchers at Cornell built a custom machine-learning model called GP-Tc. They trained it on a century of experimental superconductivity data and used it to search a huge pool of crystal structures. The model predicted that a platinum-lead-bismuth crystal would become superconducting at 2.93 kelvin, and lab tests found 2.98 kelvin. The work shows how AI could help point chemists toward promising materials instead of leaving them to guess. It does not involve room-temperature superconductivity.",
+    "facts": [
+     "The model predicted a transition temperature of 2.93 K, and the measured value was 2.98 K. That is a gap of only 0.05 K.",
+     "The new crystal's structure was unlike that of any superconductor the team already knew.",
+     "Swapping platinum for gold, palladium or rhodium produced three more superconductors with the same crystal structure.",
+     "The same model flagged 1,032 further candidates, but those still need lab confirmation."
+    ],
+    "questions": [
+     "If AI can predict which materials superconduct, what role is left for human intuition in materials science?",
+     "Why might a material's atomic neighborhood, such as bonded pairs and angles, matter so much for superconductivity?",
+     "Would you trust a prediction that has been confirmed once, or would you want many more successes before believing it?"
+    ],
+    "related": [
+     {
+      "t": "Chemical clue leads custom AI model to new family of superconductors (Phys.org)",
+      "u": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+      "k": "sci"
+     },
+     {
+      "t": "Chun Ning Lau",
+      "u": "https://en.wikipedia.org/wiki/Chun_Ning_Lau",
+      "k": "wiki"
+     },
+     {
+      "t": "AI Identifies 1,032 Potential Superconductors and Predicts a New One Within 0.05 Kelvin",
+      "u": "https://scicampus.com/news/ai-identifies-1032-superconductor-candidates",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "A New Quantum Material Emerges From Semiconductor Research",
+    "outlet": "Electronics For You",
+    "url": "https://www.electronicsforu.com/news/a-new-quantum-material-emerges-from-semiconductor-research",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Researchers at Forschungszentrum J\u00fclich and NTT have made a germanium-tin-carbon alloy that shows electrical behaviour linked to topological quantum materials. They grew it on silicon wafers using equipment similar to that used in chip manufacturing. Adding a tiny amount of carbon changes how the alloy responds at very low temperatures in a strong magnetic field. This hints that exotic quantum effects might be explored inside familiar semiconductor processes.",
+    "facts": [
+     "Only about one carbon atom per 800 atoms was enough to change the alloy's electronic behaviour significantly.",
+     "At very low temperatures, with a strong magnetic field aligned with the current, the carbon-containing alloy's resistance drops.",
+     "The carbon-free version of the alloy shows the opposite response.",
+     "The material was grown on silicon wafers using tools similar to those in semiconductor manufacturing."
+    ],
+    "questions": [
+     "What would it mean for everyday electronics if exotic quantum materials could be made with standard chip-factory tools?",
+     "Why might a tiny change in composition flip a material's response to a magnetic field?",
+     "How should we weigh lab curiosities against practical technologies when deciding which materials to fund?"
+    ],
+    "related": [
+     {
+      "t": "Hidden quantum state identified in 2D materials (UC Riverside)",
+      "u": "https://news.ucr.edu/articles/2026/12/07/hidden-quantum-state-identified-2d-materials",
+      "k": "sci"
+     },
+     {
+      "t": "Xue Qikun",
+      "u": "https://en.wikipedia.org/wiki/Xue_Qikun",
+      "k": "wiki"
+     },
+     {
+      "t": "Scientists Break a Longstanding Barrier in Quantum Sensing (SciTechDaily)",
+      "u": "https://scitechdaily.com/scientists-break-a-longstanding-barrier-in-quantum-sensing/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "\u2018People\u2019s untruths to go undetected\u2019: How AI could distort the course of justice",
+    "outlet": "Lawyers Weekly (Australia)",
+    "url": "https://www.lawyersweekly.com.au/biglaw/45736-people-s-untruths-to-go-undetected-how-ai-could-distort-the-course-of-justice",
+    "year": 2026,
+    "published": "2026-12-17",
+    "summary": "New research from UNSW has counted Australian court cases where generative AI was suspected or confirmed to have been used. The number has jumped sharply this year. Most of the apparent users are people representing themselves, and the article asks what happens when chatbot-written material reaches courtrooms. One legal expert worries that AI help with witness statements could quietly change what a witness actually remembers.",
+    "facts": [
+     "UNSW researchers found 295 Australian cases involving suspected or confirmed generative AI use between January 2023 and September 2026.",
+     "The first nine months of 2026 produced 173 of those cases. The three years before that produced only 122.",
+     "About 81 per cent of apparent AI users in these cases were self-represented litigants.",
+     "One court, the Federal Circuit and Family Court, accounted for 54 cases, the most of any Australian forum studied."
+    ],
+    "questions": [
+     "If a chatbot misleads someone who is representing themselves, who should be held responsible?",
+     "How could AI-drafted witness statements change a person's memory or the way they tell their story, and how might courts guard against that?",
+     "Should courts treat AI-assisted filings differently depending on whether the person meant to mislead or was simply misled?"
+    ],
+    "related": [
+     {
+      "t": "2026 in artificial intelligence",
+      "u": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence",
+      "k": "wiki"
+     },
+     {
+      "t": "Why using a chatbot as your lawyer is a risky move \u2013 and ties up our court system",
+      "u": "https://www.technology.org/2026/12/23/why-using-a-chatbot-as-your-lawyer-is-a-risky-move-and-ties-up-our-court-system/",
+      "k": "sci"
+     },
+     {
+      "t": "Routine errors can trigger AI agent 'meltdowns'",
+      "u": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
+      "k": "sci"
+     },
+     {
+      "t": "Fake Quotes, Real Consequences: What A Month\u2019s Worth of AI Hallucination Rulings Tells Legal Teams",
+      "u": "https://www.rittgers.com/blog/2026/12/fake-quotes-real-consequences-what-a-months-worth-of-ai-hallucination-rulings-tells-legal-teams/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Experts call for caution when taking election advice from AI",
+    "outlet": "National Observer (Canadian Press)",
+    "url": "https://nationalobserver.com/2026/12/23/news/experts-call-caution-when-taking-election-advice-ai",
+    "year": 2026,
+    "published": "2026-12-24",
+    "summary": "Researchers looked at how AI chatbots answered voters' questions during an election campaign. The chatbots were fairly good at knocking down false claims. They were overconfident, and sometimes wrong, on questions that depended on a particular voter's situation. Experts say nobody can easily check what answers chatbots are giving, and some want chatbots required to rely on official sources.",
+    "facts": [
+     "In the last three weeks of the campaign, 39 per cent of ChatGPT's voting advice came from an error-filled hobby website built by AI.",
+     "The chatbots did reasonably well at refuting false claims.",
+     "They were overconfident when giving firm answers to questions that depended on an individual voter's circumstances.",
+     "One proposal is to require chatbots to use official sources when answering questions about how to vote."
+    ],
+    "questions": [
+     "Why might a chatbot sound most confident exactly when a question depends on personal circumstances?",
+     "Should chatbots be required to cite official sources on elections, and who should decide which sources count?",
+     "How could the public check what chatbots are telling voters if the answers are private conversations?"
+    ],
+    "related": [
+     {
+      "t": "AI Security Institute",
+      "u": "https://en.wikipedia.org/wiki/AI_Security_Institute",
+      "k": "wiki"
+     },
+     {
+      "t": "Routine errors can trigger AI agent 'meltdowns'",
+      "u": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
+      "k": "sci"
+     },
+     {
+      "t": "DfE says AI gave wrong results-check advice in its tests",
+      "u": "https://vibegraveyard.ai/story/dfe-warns-schools-ai-wrong-answers-results-checking-exercise/",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ],
+ "world": [
+  {
+   "id": "inequality",
+   "name": "Inequality & Opportunity",
+   "desc": "Who gets ahead and who doesn't",
+   "color": "#eab308",
+   "article": {
+    "title": "Graduates now account for a third of Bangladesh's unemployed",
+    "outlet": "Daily Waadaa",
+    "url": "https://www.dailywaadaa.com/bangladesh/2026/12/07/graduates-now-account-for-a-third-of-bangladeshs-unemployed",
+    "year": 2026,
+    "published": "2026-12-08",
+    "summary": "A study from the Bangladesh Institute of Development Studies (BIDS) finds that unemployment among university-educated Bangladeshis has more than doubled in ten years. This happened even though the national jobless rate fell. Graduates now make up about a third of all unemployed people. The researchers call this a structural problem and say growth alone will not fix it. They point to weak private investment and a mostly informal economy that offers few formal skilled jobs. So a degree no longer reliably leads to a better life.",
+    "facts": [
+     "Unemployment among the tertiary-educated rose from 6.7% in 2013 to 13.5% in 2024.",
+     "Bangladesh now produces around 702,000 graduates every year.",
+     "43% of unemployed National University graduates say they would prefer a public-sector job.",
+     "The study, Youth Watch 2026, was presented on 6 December at the BIDS annual development conference."
+    ],
+    "questions": [
+     "If a degree no longer guarantees a good job, what should families and governments invest in to help young people move up?",
+     "Is educated unemployment mainly a matter of skills mismatch, too few formal jobs, or a mix of both? What evidence would help settle it?",
+     "Why might graduates keep preferring government jobs, and what does that say about trust in the private sector?"
+    ],
+    "related": [
+     {
+      "t": "Bangladesh's 36pc educated young are unemployed, says IMF (Prothom Alo)",
+      "u": "https://en.prothomalo.com/business/local/nwzd0mi3yz",
+      "k": "ref"
+     },
+     {
+      "t": "36% educated youth jobless (The Daily Star)",
+      "u": "https://www.thedailystar.net/news/bangladesh/news/36-educated-youth-jobless-4279481",
+      "k": "ref"
+     },
+     {
+      "t": "World Bank: South Asia Economic Focus, Spring 2023 key messages",
+      "u": "https://thedocs.worldbank.org/en/doc/dea629f42934f36eb99023c02e044ed6-0310012023/original/South-Asia-Economic-Focus-Spring-2023-Key-Messages.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "Caste Matters (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Caste_Matters",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "72m live below poverty line, NA informed",
+    "outlet": "The Express Tribune",
+    "url": "https://tribune.com.pk/story/2645955/72m-live-below-poverty-line-na-informed",
+    "year": 2026,
+    "published": "2026-12-18",
+    "summary": "A Pakistan Bureau of Statistics report presented to the National Assembly shows poverty rising from 21.9% in 2018-19 to 28.9% in 2024-25. That leaves about 72 million people below the poverty line. The report blames falling real incomes and consumption, and says the 2022 floods made things worse. It also shows a wide gap between rural and urban areas. The preliminary estimates were prepared in February 2026 but the government has not formally released them.",
+    "facts": [
+     "The national poverty rate rose from 21.9% in 2018-19 to 28.9% in 2024-25.",
+     "About 72.2 million people now live below the poverty line.",
+     "The monthly poverty line is Rs8,483, up from Rs3,757 in 2018-19.",
+     "Rural poverty is 36.2%, against 17.4% in urban areas."
+    ],
+    "questions": [
+     "When poverty rises and incomes fall, what happens to children's chances of doing better than their parents?",
+     "Why might poverty be so much higher in rural Pakistan, and what could narrow the gap with cities?",
+     "How much does it matter that poverty figures were prepared months ago but not formally released?"
+    ],
+    "related": [
+     {
+      "t": "Nearly 100 million Pakistanis face multidimensional poverty, UNDP report (Profit by Pakistan Today)",
+      "u": "https://profit.pakistantoday.com.pk/2026/10/13/nearly-100-million-pakistanis-face-multidimensional-poverty-more-than-twice-the-rate-in-india-and-bangladesh-undp-report",
+      "k": "ref"
+     },
+     {
+      "t": "World Bank data for Pakistan, India, Bangladesh, Sri Lanka, Nepal, Afghanistan",
+      "u": "https://data.worldbank.org/?locations=PK-IN-BD-LK-NP-AF",
+      "k": "ref"
+     },
+     {
+      "t": "Expectation, agency and opportunity (The News)",
+      "u": "https://www.thenews.pk/tns/detail/1442149-expectation-agency-and-opportunity",
+      "k": "ref"
+     },
+     {
+      "t": "Caste Matters (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Caste_Matters",
+      "k": "wiki"
+     }
+    ]
+   },
+   "region": "South Asia"
+  },
+  {
+   "id": "work",
+   "name": "Work & Jobs",
+   "desc": "Labor, wages and how people earn a living",
+   "color": "#f59e0b",
+   "article": {
+    "title": "Wage growth at lowest level since the height of the pandemic",
+    "outlet": "The Washington Post",
+    "url": "https://www.washingtonpost.com/business/2026/12/04/wage-growth-lowest-level-since-height-pandemic/",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "New federal data show US employers cut 6,000 jobs in November, and pay growth slowed to its weakest pace in more than five years. Average hourly earnings rose 3% from a year earlier, which is less than the roughly 3.7% rise in prices. In practice, many American workers are seeing their paychecks buy less even though unemployment remains low. The report points to a labor market where workers have less bargaining power than the low unemployment rate would suggest.",
+    "facts": [
+     "Employers shed 6,000 jobs in November 2026.",
+     "Average hourly earnings grew 3% year over year.",
+     "Average hourly pay reached $38.10 in November.",
+     "Inflation was running at about 3.7%, above wage growth, and wage growth was the slowest since May 2021."
+    ],
+    "questions": [
+     "If pay is rising more slowly than prices, how should workers and employers each respond?",
+     "Why might unemployment stay low while hiring stalls and wage growth cools?",
+     "What does a slowdown in pay growth mean for the way households budget and spend during the holidays?"
+    ],
+    "related": [
+     {
+      "t": "Labour shortage (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Labour_shortage",
+      "k": "wiki"
+     },
+     {
+      "t": "US Labor Market Snapshot \u2014 December 2026 (Indeed Hiring Lab)",
+      "u": "https://hiringlab.indeed.com/2026/12/22/us-labor-market-snapshot-december-2026/",
+      "k": "ref"
+     },
+     {
+      "t": "Labor Market Runs Out of Steam (KPMG)",
+      "u": "https://kpmg.com/us/en/articles/2026/november-2026-jobs-report.html",
+      "k": "ref"
+     },
+     {
+      "t": "2026 Christmas Crunch Barometer: where wages keep up with inflation (WSB-TV)",
+      "u": "https://www.wsbtv.com/news/2026-christmas/O7EU5H2IWM22BMTPLXKVA2RCMM/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Firmer Canadian jobs report cements BoC December rate hike",
+    "outlet": "RBC Economics",
+    "url": "https://www.rbc.com/en/economics/canadian-analysis/data-flashes/firmer-canadian-jobs-report-cements-boc-december-rate-hike/",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "Canada's November jobs data showed a partial recovery after three months of losses. The unemployment rate of 6.4% is still above the level RBC treats as a healthy benchmark. As a result, pay is rising only moderately, and employers are not under strong pressure to compete for workers. The note expects hiring demand to firm up and the labour market to improve further in 2027.",
+    "facts": [
+     "Employment rose by 23.9k in November, after a combined drop of 114.7k over the prior three months.",
+     "Average hourly wages grew 2.4% year over year, up from 2.2% in October.",
+     "Unemployment was 6.4%, against a 6% benchmark that RBC cites.",
+     "Manufacturing lost 15.3k jobs while finance, insurance and real estate added 23.7k and construction added 17.2k."
+    ],
+    "questions": [
+     "Why does pay growth tend to lag behind changes in unemployment?",
+     "How might sectors that are losing jobs, such as manufacturing, differ from those that are gaining them in what workers earn?",
+     "What would it take for Canada to move from slack in the labour market to real worker shortages?"
+    ],
+    "related": [
+     {
+      "t": "Labour shortage (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Labour_shortage",
+      "k": "wiki"
+     },
+     {
+      "t": "Update on the 2026 Canada Job Market: November Labour Force Survey (Robert Half Canada)",
+      "u": "https://www.roberthalf.com/ca/en/insights/research/november-labour-force-survey",
+      "k": "ref"
+     },
+     {
+      "t": "Labour Force Survey, November 2025 (Statistics Canada)",
+      "u": "https://www150.statcan.gc.ca/n1/daily-quotidien/251205/dq251205a-eng.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "2026 New York City nurses strike (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/2026_New_York_City_nurses_strike",
+      "k": "wiki"
+     }
+    ]
+   },
+   "region": "North America"
+  },
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics & Governance",
+   "desc": "Countries, alliances and how they're run",
+   "color": "#94a3b8",
+   "article": {
+    "title": "Unwieldy Pacific Islands Forum summit downsizes",
+    "outlet": "Pacific Islands News Association (PINA)",
+    "url": "https://pina.com.fj/2026/12/18/unwieldy-pacific-islands-forum-summit-downsizes/",
+    "year": 2026,
+    "published": "2026-12-19",
+    "summary": "The Pacific Islands Forum has set up a two-tier system for outside partners. Only a dozen external countries will be invited to future leaders' summits. The aim is to ease the pressure of a surge in diplomatic interest, which can crowd out the region's own agenda and strain small host nations. Forum Secretary-General Baron Waqa says no slight is intended. The article also asks whether the new mechanism can manage outside geopolitical interests while protecting Pacific priorities.",
+    "facts": [
+     "Only 12 external nations will be invited to future Forum leaders' summits.",
+     "A further 15 sectoral partners will deal mainly with foreign ministers instead of leaders.",
+     "The Forum has 18 full members, ranging from Australia and New Zealand to states with only a few thousand citizens.",
+     "Three Forum members still recognise Taiwan rather than China. That issue returns in 2029, when the Marshall Islands chairs the Forum."
+    ],
+    "questions": [
+     "How can a regional group balance courting big outside partners against keeping its own priorities in front?",
+     "Is a tiered partnership system fair to countries placed in the lower tier, or is it a practical way to manage limited resources?",
+     "What does hosting a huge summit cost a very small island state, and how should that shape who is invited?"
+    ],
+    "related": [
+     {
+      "t": "Melanesian Spearhead Group",
+      "u": "https://en.wikipedia.org/wiki/Melanesian_Spearhead_Group",
+      "k": "wiki"
+     },
+     {
+      "t": "Forum Leaders \u2013 Pacific Islands Forum Secretariat",
+      "u": "https://forumsec.org/forum-leaders",
+      "k": "ref"
+     },
+     {
+      "t": "Pacific Islands Leaders Meeting (PALM) \u2013 Japan Ministry of Foreign Affairs",
+      "u": "https://www.mofa.go.jp/region/asia-paci/palm/index.html",
+      "k": "ref"
+     },
+     {
+      "t": "Japan, Pacific Islands Forum Set 2027 Leaders Meeting",
+      "u": "https://wisevoter.com/world/2026/12/05/japan-pacific-islands-forum-2027-leaders-meeting",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Australia secures Solomon Islands security pact as China ties face review",
+    "outlet": "Business Standard",
+    "url": "https://www.business-standard.com/amp/world-news/australia-solomon-islands-sign-security-economic-treaty-china-pacific-126112500529_1.html",
+    "year": 2026,
+    "published": "2026-11-26",
+    "summary": "Australia and Solomon Islands signed a security and economic treaty that makes Canberra the island nation's main security partner. It covers policing, border security, infrastructure, education and labour mobility, and it gives priority to cooperation with Pacific Islands Forum members. The treaty does not name China or ban cooperation with it. It does, however, limit foreign bases and sensitive infrastructure deals, which narrows room for a bigger foreign security presence. Beijing has said its Pacific ties rest on mutual respect and are not aimed at any third country.",
+    "facts": [
+     "The treaty was signed on 25 November 2026.",
+     "Australia commits AU$740 million (about US$490 million) over ten years to education, health, policing and climate resilience.",
+     "Solomon Islands became a focus of regional security concern in 2022, when its government then signed a security agreement with Beijing.",
+     "The treaty requires Honiara to consult Canberra before security or critical infrastructure deals with countries outside the Pacific Islands Forum."
+    ],
+    "questions": [
+     "Do security pacts that require consultation with one partner strengthen or limit a small country's sovereignty?",
+     "How should Pacific nations balance economic ties with China against security ties with Australia?",
+     "What would Solomon Islanders notice in daily life from investment in policing, health and labour mobility?"
+    ],
+    "related": [
+     {
+      "t": "Pacific Union",
+      "u": "https://en.wikipedia.org/wiki/Pacific_Union",
+      "k": "wiki"
+     },
+     {
+      "t": "Pacific Islands Forum Leaders Meeting \u2013 Forum Secretariat",
+      "u": "https://forumsec.org/events/pacific-islands-forum-leaders-meeting",
+      "k": "ref"
+     },
+     {
+      "t": "Australia's security race in the South Pacific \u2013 Inside Story",
+      "u": "https://insidestory.org.au/australias-security-race-in-the-south-pacific/",
+      "k": "ref"
+     },
+     {
+      "t": "Australia's security pacts with Fiji, Vanuatu come into force",
+      "u": "https://dailypioneer.com/world/australias-security-pacts-with-fiji-vanuatu-come-into-force",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Oceania & Pacific"
+  },
+  {
+   "id": "demographics",
+   "name": "Population & Migration",
+   "desc": "Births, aging and movement of people",
+   "color": "#f472b6",
+   "article": {
+    "title": "Nearly 4 million Syrians return home two years after political transition",
+    "outlet": "UN News",
+    "url": "https://news.un.org/en/story/2026/12/1168961",
+    "year": 2026,
+    "published": "2026-12-12",
+    "summary": "UNHCR says almost four million Syrians, both refugees and people displaced inside the country, have gone back to their home areas since the political transition of December 2024. Returns are still only part of the picture. Millions remain displaced, and the agency's funding for its Syria response has fallen sharply. The UN agency calls for sustained international support so that people can rebuild rather than only arrive. Syria's government and UN partners describe a shared goal of ending camps, while aid agencies warn that housing, services and jobs are lagging.",
+    "facts": [
+     "An estimated 1.86 million refugees returned from abroad and 2.11 million people returned within Syria since 8 December 2024.",
+     "More than 13 million Syrians were forced from their homes during the nearly 14-year conflict.",
+     "UNHCR's Syria Situation Response funding fell from $789 million in 2024 to $420 million in 2026.",
+     "About 5.54 million people are still displaced inside Syria and roughly 3.8 million refugees remain in neighbouring countries."
+    ],
+    "questions": [
+     "What does a return need to be 'sustainable' beyond the journey itself, and who should pay for it?",
+     "How should we judge whether returns are truly voluntary when host countries face economic strain and political pressure?",
+     "What are the trade-offs for communities receiving large numbers of returnees when housing, schools and clinics are already damaged?"
+    ],
+    "related": [
+     {
+      "t": "Refugees of the Syrian civil war in Lebanon (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Refugees_of_the_Syrian_civil_war_in_Lebanon",
+      "k": "wiki"
+     },
+     {
+      "t": "UNHCR calls for sustained support as nearly 4 million Syrians return home in two years",
+      "u": "https://www.unhcr.org/news/press-releases/unhcr-calls-sustained-support-nearly-4-million-syrians-return-home-two-years",
+      "k": "ref"
+     },
+     {
+      "t": "Syrians 'cannot afford more instability,' UN deputy relief chief tells Security Council (OCHA)",
+      "u": "https://www.unocha.org/news/syrians-cannot-afford-more-instability-un-deputy-relief-chief-tells-security-council",
+      "k": "ref"
+     },
+     {
+      "t": "Nearly 4M Syrians return home over 2 years since Assad's fall, UNHCR says",
+      "u": "https://en.yenisafak.com/world/nearly-4m-syrians-return-home-over-2-years-since-assads-fall-unhcr-says-3726470",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Nearly 446,000 displaced in Yemen this year as fighting intensifies",
+    "outlet": "TRT World",
+    "url": "https://www.trtworld.com/article/345e9fef968f",
+    "year": 2026,
+    "published": "2026-12-23",
+    "summary": "The UN migration agency IOM reports that nearly 446,000 people in Yemen have been displaced at least once this year. Almost all of them fled after fighting escalated in early August. The latest weekly tracking shows continued movement, mainly in the south and southwest. The report adds to a country that already had one of the world's largest displaced populations.",
+    "facts": [
+     "IOM recorded 445,890 people (74,315 families) displaced between 1 January and 19 December.",
+     "About 98 percent of them fled after the conflict intensified in early August.",
+     "5,628 people (938 families) were displaced during 13\u201319 December.",
+     "Lahj received the most displaced families that week (408), followed by Taiz (323) and Aden (106)."
+    ],
+    "questions": [
+     "How do repeated displacements change people's ability to work, send children to school and rebuild?",
+     "What can aid agencies do when funding is limited and new displacement keeps arriving?",
+     "Why do neighbouring countries like Somalia and Djibouti, which are themselves stretched, end up receiving refugees?"
+    ],
+    "related": [
+     {
+      "t": "UNHCR seeks urgent new funding as Yemen's displacement numbers rapidly soar",
+      "u": "https://www.unhcr.org/news/press-releases/unhcr-seeks-urgent-new-funding-yemen-s-displacement-numbers-rapidly-soar",
+      "k": "ref"
+     },
+     {
+      "t": "Refugee (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Refugee",
+      "k": "wiki"
+     },
+     {
+      "t": "Humanitarian Situation Report, 17 December 2026 (OCHA oPt)",
+      "u": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+      "k": "ref"
+     },
+     {
+      "t": "360 people displaced in Sudan's Blue Nile state in single day: UN agency",
+      "u": "https://www.middleeastmonitor.com/20261222-360-people-displaced-in-sudans-blue-nile-state-in-single-day-un-agency/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Middle East & North Africa"
+  }
+ ]
+}
