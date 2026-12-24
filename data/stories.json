@@ -1,245 +1,250 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "topics": [
   {
-   "id": "chemistry",
-   "name": "Chemistry",
-   "desc": "Composition, structure and reactions of matter",
-   "color": "#fb923c",
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
    "article": {
-    "title": "Traces of pesticides in food and water could be detected with light",
-    "outlet": "Earth.com",
-    "url": "https://www.earth.com/plants/traces-of-pesticides-in-food-and-water-could-be-detected-with-light/",
+    "title": "Facial feedback experiment fails to replicate in 17-lab study",
+    "outlet": "News Minimalist (summarizing uai.com.br)",
+    "url": "https://www.newsminimalist.com/articles/facial-feedback-experiment-fails-to-replicate-in-17-lab-study-094d5916",
     "year": 2026,
-    "published": "2026-12-16",
-    "summary": "Researchers in China found a way to make common neonicotinoid insecticides reveal themselves by glowing. When UV light breaks the pesticides down in a mix with oxalic acid, a special dye in the solution lights up. The team was surprised by this. The test caught five insecticides at under half a part per billion in clean test solutions. It could one day help screen food and drinking water.",
+    "published": "2026-12-23",
+    "summary": "In 1988, a famous experiment suggested that holding a pen in your teeth, which forces a smile, makes cartoons seem funnier. A big 2016 re-run in 17 labs tried to repeat it and found almost no effect. The re-run followed a pre-registered plan, so the researchers couldn't change their methods after seeing the data. The failure doesn't settle the wider question of whether our facial expressions shape our emotions, which researchers are still studying with broader evidence.",
     "facts": [
-     "With UV light and oxalic acid both present, the dye's light output was about nine times its natural glow.",
-     "Without either the UV light or the acid, the dye gave off no extra light at all.",
-     "Neonicotinoids make up around a quarter of all insecticide use worldwide.",
-     "The researchers have not yet confirmed which molecule actually produces the light."
+     "The original 1988 study reported a humor-rating gap of 0.82 points on a 10-point scale.",
+     "When the 17 labs combined their data, the gap shrank to about 0.03 points.",
+     "Participants held a pen either with their teeth, which activates smile muscles, or with their lips, which blocks smiling.",
+     "The re-run's main strength was pre-registration, which locks in the method before any results come in."
     ],
     "questions": [
-     "What other everyday hazards could be detected by making a harmless dye glow in their presence?",
-     "Why might a test that works in clean water struggle with sticky, complicated samples like honey?",
-     "How do you balance the benefits of widely used pesticides against the need to monitor their traces in food and water?"
+     "If one famous test of an idea fails to replicate, should we drop the whole idea? Why or why not?",
+     "How much should a pre-registered plan change how much we trust a result?",
+     "Which everyday 'psychology facts' have you heard that you would now want to see re-tested?"
     ],
     "related": [
      {
-      "t": "Chemiluminescence",
-      "u": "https://en.wikipedia.org/wiki/Chemiluminescence",
+      "t": "Replication crisis",
+      "u": "https://en.wikipedia.org/wiki/Replication_crisis",
       "k": "wiki"
      },
      {
-      "t": "Detecting pesticides in food and water with light",
-      "u": "https://www.eurekalert.org/news-releases/1154325",
+      "t": "No reason to smile \u2013 Another modern psychology classic has failed to replicate",
+      "u": "https://digest.bps.org.uk/2016/09/01/no-reason-to-smile-another-modern-psychology-classic-has-failed-to-replicate",
       "k": "sci"
      },
      {
-      "t": "Luminescence",
-      "u": "https://en.wikipedia.org/wiki/Luminescence",
-      "k": "wiki"
+      "t": "Two More Classic Psychology Studies Just Failed The Reproducibility Test",
+      "u": "https://www.sciencealert.com/two-more-classic-psychology-studies-just-failed-the-reproducibility-test",
+      "k": "sci"
+     },
+     {
+      "t": "Two classic psychology studies failed the reproducibility test",
+      "u": "https://www.zmescience.com/science/psychology-science/psychology-studies-reproducibility-11012017/",
+      "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "'Natural' food dye use may dramatically raise blood pressure and contribute to heart disease",
-    "outlet": "CNN (via KESQ)",
-    "url": "https://kesq.com/health/cnn-health/2026/12/09/natural-food-dye-use-may-dramatically-raise-blood-pressure-and-contribute-to-heart-disease/",
+    "title": "The Replication Crisis: What Failed and What Held Up",
+    "outlet": "Simply Psychology",
+    "url": "https://simplypsychology.com/articles/replication-crisis-psychology",
     "year": 2026,
-    "published": "2026-12-10",
-    "summary": "A large French study tracked the diets of volunteers and found that people who ate more foods with so-called natural colorings had a higher risk of high blood pressure and heart disease. The pigments in question include anthocyanins, carotenoids, curcumin, paprika extract, caramel and cochineal extract. The authors stress that the foods themselves aren't the issue. The concern is the concentrated additives in processed products, and they say more work is needed to confirm the results and explain how they might act.",
+    "published": "2026-12-25",
+    "summary": "This explainer looks at the replication crisis in psychology. It covers what the 2015 Open Science Collaboration found, how p-hacking works, the troubled ego-depletion idea, and what has changed since. It argues for a balanced view. Real problems were found, and they were bigger than many researchers expected. The field's response has changed how much of psychology is done.",
     "facts": [
-     "The volunteers were part of the NutriNet-Sant\u00e9 cohort, which followed the diets of people across France from 2009 through 2024.",
-     "Eating more foods with these colorings was linked to nearly a 40% higher risk of high blood pressure.",
-     "One of the pigments studied, cochineal extract, comes from a scale insect.",
-     "Lutein, a yellow-to-orange pigment from marigold petals, is used in Europe but isn't approved for human food in the US."
+     "The 2015 Open Science Collaboration found that 97% of the original studies reported significant results but only 36% of the replications did.",
+     "Effects that did replicate were, on average, about half the size of the originals.",
+     "Preregistration, data sharing and multi-lab studies have become more common.",
+     "Many older findings remain untested, and how much replicability has improved is still being measured."
     ],
     "questions": [
-     "Does a 'natural' origin make a colorant safer, and what would evidence either way look like?",
-     "Why might a pigment extracted into a food additive behave differently from the same pigment in whole foods?",
-     "Why do manufacturers color processed foods at all, and who benefits?"
+     "Is the replication crisis better seen as a scandal or as science correcting itself?",
+     "What incentives push researchers toward exciting results over reliable ones, and how could they be changed?",
+     "If many older findings are still untested, how should we treat the psychology we learned in school?"
     ],
     "related": [
      {
-      "t": "Carmine",
-      "u": "https://en.wikipedia.org/wiki/Carmine",
+      "t": "Stanford marshmallow experiment",
+      "u": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
       "k": "wiki"
      },
      {
-      "t": "Digitizing a massive dye library (NC State)",
-      "u": "https://vinuezalabs.textiles.ncsu.edu/digitizing-a-massive-dye-library",
+      "t": "28 classic and contemporary psychology findings replicated in more than 60 laboratories",
+      "u": "https://www.cos.io/about/news/28-classic-and-contemporary-psychology-findings-replicated-more-60-laboratories-each-across-three-dozen-nations-and-territories",
       "k": "sci"
      },
      {
-      "t": "Scientists create stunning, non-fading paint without a single pigment",
-      "u": "https://www.sciencedaily.com/releases/2026/11/261127203630.htm",
+      "t": "Ten famous psychology findings that have been difficult to replicate",
+      "u": "https://www.bps.org.uk/research-digest/ten-famous-psychology-findings-have-been-difficult-replicate",
+      "k": "sci"
+     },
+     {
+      "t": "Only about half of social science findings held up when retested, major replication project finds",
+      "u": "https://www.psypost.org/only-about-half-of-social-science-findings-held-up-when-retested-major-replication-project-finds/",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "medicine",
-   "name": "Medicine",
-   "desc": "Health, disease and treatment",
-   "color": "#f43f5e",
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
    "article": {
-    "title": "Ebola Bundibugyo treatment and prevention trials could deliver results in three weeks",
-    "outlet": "Sowetan (Reuters)",
-    "url": "https://www.sowetan.co.za/news/africa/2026-12-01-ebola-bundibugyo-treatment-and-prevention-trials-could-deliver-results-in-three-weeks/",
+    "title": "Argentina y Chile buscan ampliar su integraci\u00f3n energ\u00e9tica: Vaca Muerta, electricidad y fusi\u00f3n nuclear",
+    "outlet": "Hora12 (Chile)",
+    "url": "https://hora12.cl/2026/11/26/argentina-y-chile-buscan-ampliar-su-integracion-energetica-vaca-muerta-electricidad-y-fusion-nuclear/",
     "year": 2026,
-    "published": "2026-12-02",
-    "summary": "Two trials in the Democratic Republic of Congo are testing drugs against a rare Ebola species called Bundibugyo, and the lead researcher says early answers could arrive within about three weeks. The treatment trial compares an antibody drug, an antiviral, and the two combined, and it has now enrolled more than 1,000 patients. A separate prevention trial has more than 800 participants. Independent experts in DRC will review the data first and decide whether enough evidence exists to release it.",
+    "published": "2026-11-28",
+    "summary": "Argentina and Chile held a meeting on deepening their energy ties. The agenda covered shale gas from Vaca Muerta and cross-border electricity. It also covered fusion, which has not yet been proven as a power source. One speaker was an MIT fusion scientist who leads integrated modeling for SPARC, a tokamak meant to produce more fusion energy than it uses. He said new high-temperature superconducting materials are changing the field. The article is in Spanish.",
     "facts": [
-     "The treatment trial compares Mapp's antibody MBP134, Gilead's antiviral remdesivir, and both together, looking at which best improves survival.",
-     "More than 1,000 patients have joined the treatment trial, and the prevention trial has more than 800 participants.",
-     "The trial's lead researcher says staff noticed fewer deaths and fewer coffins at the treatment centres, which helped persuade people to trust the trial.",
-     "The WHO calls this the largest Ebola outbreak ever recorded in DRC, whatever the virus species, and the first Bundibugyo vaccine and drug trials are running inside it."
+     "SPARC is a tokamak built to show that fusion can yield more energy than goes into it.",
+     "Brazil is described as the only Southern Hemisphere country with a tokamak reactor.",
+     "Researchers in Brazil, Argentina and Chile are teaming up on plasma injectors to make plasma discharges last longer in S\u00e3o Paulo's TCABR tokamak, the largest in Latin America.",
+     "Fusion research in Brazil began in the 1960s, and Latin America trains an estimated 500+ fusion-related students."
     ],
     "questions": [
-     "How do researchers balance the urgency of an outbreak against the need for rigorous trial evidence?",
-     "Why might community trust in a trial change when people see fewer deaths around them, and is that a fair way to judge it?",
-     "What does it mean for African institutions to co-lead major outbreak trials rather than only host them?"
+     "Why might countries without large fusion projects still want to take part in fusion research and training?",
+     "How could new high-temperature superconductors change how practical fusion machines are built?",
+     "How should a region weigh near-term energy sources like shale gas against a technology still being proven?"
     ],
     "related": [
      {
-      "t": "Bundibugyo ebolavirus",
-      "u": "https://en.wikipedia.org/wiki/Bundibugyo_ebolavirus",
+      "t": "Tokamak",
+      "u": "https://en.wikipedia.org/wiki/Tokamak",
       "k": "wiki"
      },
      {
-      "t": "Ebola disease caused by Bundibugyo virus - WHO Disease Outbreak News",
-      "u": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON630",
+      "t": "ETE (tokamak)",
+      "u": "https://en.wikipedia.org/wiki/ETE_(tokamak)",
+      "k": "wiki"
+     },
+     {
+      "t": "Brasil, Argentina y Chile unen capacidades para avanzar en tecnolog\u00edas de fusi\u00f3n nuclear (CCHEN)",
+      "u": "https://www.cchen.cl/?p=9180",
       "k": "sci"
      },
      {
-      "t": "Ebola Bundibugyo - CEPI",
-      "u": "https://cepi.net/ebola-bundibugyo",
-      "k": "sci"
-     },
-     {
-      "t": "Ebola deaths top 6,000 in DR Congo as vaccine enters new phase of testing - CIDRAP",
-      "u": "https://www.cidrap.umn.edu/ebola/ebola-deaths-top-6000-dr-congo-vaccine-enters-new-phase-testing",
+      "t": "IAEA World Fusion Outlook 2026",
+      "u": "https://www-pub.iaea.org/MTCD/publications/PDF/PubID-16135-26-17183E_PAT-017_web.pdf",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
-    "outlet": "Al Jazeera",
-    "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+    "title": "Swiss researchers develop theory to explain L\u2013H transition in tokamaks",
+    "outlet": "ANS / Nuclear Newswire",
+    "url": "https://www.ans.org/news/2026-12-23/article-8694/swiss-researchers-develop-theory-to-explain-lh-transition-in-tokamaks/",
     "year": 2026,
-    "published": "2026-11-29",
-    "summary": "Uganda has begun the first clinical trial in Africa of an mRNA vaccine, aimed at the Bundibugyo strain of Ebola. The strain is behind the deadly outbreak in neighbouring DRC. A second candidate, an Oxford and Serum Institute vaccine built on an adenovirus-vector platform, was due to start testing in DRC the following Monday. Gavi has already committed to buying 1.5 million doses of that vaccine so supplies are ready if the trials succeed.",
+    "published": "2026-12-24",
+    "summary": "Physicists at EPFL's Swiss Plasma Center have a new theory for a puzzle in fusion devices. Past a certain heating power, a tokamak's plasma switches from leaky low confinement (L-mode) to a state that holds heat much better (H-mode). Supercomputer simulations let the team predict how much power that switch needs. The theory points to lower heating requirements than expected for ITER and for the compact SPARC machine.",
     "facts": [
-     "This is the first clinical trial of an mRNA vaccine in Africa, and it targets the less common Bundibugyo strain.",
-     "The Oxford and Serum Institute candidate was scheduled to begin testing in DRC on the Monday after publication.",
-     "Gavi signed a purchase commitment for 1.5 million doses of that vaccine before it had been proven to work.",
-     "Gavi plans to have hundreds of thousands of doses ready to deploy if the trials succeed and the WHO and the DRC government approve it."
+     "The theory says ITER needs at least 43 MW of heating to reach H-mode. Its planned capacity is 73 MW.",
+     "The same theory puts SPARC's requirement at about 26 MW.",
+     "The needed power can rise or fall with plasma density, depending on conditions, so there is a sweet-spot density where it is lowest.",
+     "For decades, researchers predicted this threshold by fitting past experiments, not from fundamental theory."
     ],
     "questions": [
-     "Is it wise to buy vaccine doses before trials finish, and who bears the risk if they fail?",
-     "What does hosting the first mRNA vaccine trial change for Africa's biomedical research?",
-     "Why do vaccines built for one Ebola species not automatically protect against another?"
+     "Why is predicting a plasma's behavior from first principles more useful than fitting past experimental data?",
+     "What are the trade-offs of building a fusion reactor with more heating power than it needs?",
+     "How do supercomputer simulations change the way physicists test ideas that are too costly to try on a real reactor?"
     ],
     "related": [
      {
-      "t": "2026 Central Africa Ebola epidemic",
-      "u": "https://en.wikipedia.org/wiki/2026_Central_Africa_Ebola_epidemic",
+      "t": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth (ScienceDaily, EPFL)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Burning plasma",
+      "u": "https://en.wikipedia.org/wiki/Burning_plasma",
       "k": "wiki"
      },
      {
-      "t": "First vaccine designed for Bundibugyo ebolavirus begins efficacy testing in DRC - Oxford Vaccine Group",
-      "u": "https://www.ovg.ox.ac.uk/news/first-vaccine-designed-for-bundibugyo-ebolavirus-begins-efficacy-testing-in-drc",
-      "k": "sci"
+      "t": "WEST (formerly Tore Supra)",
+      "u": "https://en.wikipedia.org/wiki/WEST_(formerly_Tore_Supra)",
+      "k": "wiki"
      },
      {
-      "t": "Two new Ebola vaccines to join DR Congo clinical trial - UN News",
-      "u": "https://news.un.org/en/story/2026/11/1168742",
-      "k": "sci"
-     },
-     {
-      "t": "Bundibugyo ebolavirus vaccine trial in DRC expands to include Moderna's investigational candidate - ITM",
-      "u": "https://www.itg.be/en/health-stories/press-releases/bundibugyo-vaccine-trial-expands-moderna",
+      "t": "Nuclear Fusion Power - World Nuclear Association",
+      "u": "https://world-nuclear.org/information-library/current-and-future-generation/nuclear-fusion-power",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "quantum",
-   "name": "Quantum Physics",
-   "desc": "The rules of the very small",
-   "color": "#06b6d4",
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
    "article": {
-    "title": "Machine-learning model finds new superconductor among 185,000 crystal structures",
-    "outlet": "Interesting Engineering",
-    "url": "https://interestingengineering.com/science/new-superconductor-family-predicted-transition-temperature",
+    "title": "Scientists find a \"fire amoeba\" in California's volcanic hot springs that rewrites the heat limits of complex life",
+    "outlet": "EcoPortal",
+    "url": "https://www.ecoportal.net/en/fire-amoeba-california-hot-springs/50505/",
     "year": 2026,
-    "published": "2026-12-19",
-    "summary": "Researchers at Cornell built a custom machine-learning model called GP-Tc. They trained it on a century of experimental superconductivity data and used it to search a huge pool of crystal structures. The model predicted that a platinum-lead-bismuth crystal would become superconducting at 2.93 kelvin, and lab tests found 2.98 kelvin. The work shows how AI could help point chemists toward promising materials instead of leaving them to guess. It does not involve room-temperature superconductivity.",
+    "published": "2026-12-24",
+    "summary": "A study in the journal Cell describes a newly identified amoeba, Incendiamoeba cascadensis. It lives in the geothermal pools of Lassen Volcanic National Park in California. The amoeba actively reproduces at temperatures near 63\u00b0C. That is hotter than the long-held textbook ceiling for complex cells, which have a true nucleus. The find suggests the heat limit for complex life sits higher than biologists assumed.",
     "facts": [
-     "The model predicted a transition temperature of 2.93 K, and the measured value was 2.98 K. That is a gap of only 0.05 K.",
-     "The new crystal's structure was unlike that of any superconductor the team already knew.",
-     "Swapping platinum for gold, palladium or rhodium produced three more superconductors with the same crystal structure.",
-     "The same model flagged 1,032 further candidates, but those still need lab confirmation."
+     "For decades, textbooks put the heat ceiling for complex, nucleus-bearing life at about 140\u00b0F.",
+     "The new amoeba doesn't just survive in the hot pools. It divides at up to roughly 63\u00b0C.",
+     "It was found in volcanic hot springs in Lassen Volcanic National Park, California.",
+     "Most known heat-lovers are bacteria and archaea. This find is a larger, more complex cell."
     ],
     "questions": [
-     "If AI can predict which materials superconduct, what role is left for human intuition in materials science?",
-     "Why might a material's atomic neighborhood, such as bonded pairs and angles, matter so much for superconductivity?",
-     "Would you trust a prediction that has been confirmed once, or would you want many more successes before believing it?"
+     "If complex cells can reproduce at higher temperatures than we thought, what other 'limits of life' might also be wrong?",
+     "Why might a cell with a nucleus have a harder time coping with heat than a simple bacterium?",
+     "How could knowing the true heat limits of life change the way we search for life on other worlds?"
     ],
     "related": [
      {
-      "t": "Chemical clue leads custom AI model to new family of superconductors (Phys.org)",
-      "u": "https://phys.org/news/2026-12-chemical-clue-custom-ai-family.html",
+      "t": "Reconstruction of 8,994 metagenome-assembled genomes from 2,378 global hot springs samples",
+      "u": "https://nature.com/articles/s41597-026-08339-0",
       "k": "sci"
      },
      {
-      "t": "Chun Ning Lau",
-      "u": "https://en.wikipedia.org/wiki/Chun_Ning_Lau",
-      "k": "wiki"
-     },
-     {
-      "t": "AI Identifies 1,032 Potential Superconductors and Predicts a New One Within 0.05 Kelvin",
-      "u": "https://scicampus.com/news/ai-identifies-1032-superconductor-candidates",
+      "t": "A microbe's membrane helps it survive extreme environments (Stanford Doerr School of Sustainability)",
+      "u": "https://sustainability.stanford.edu/news/microbes-membrane-helps-it-survive-extreme-environments/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "A New Quantum Material Emerges From Semiconductor Research",
-    "outlet": "Electronics For You",
-    "url": "https://www.electronicsforu.com/news/a-new-quantum-material-emerges-from-semiconductor-research",
+    "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+    "outlet": "Space.com",
+    "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
     "year": 2026,
-    "published": "2026-12-16",
-    "summary": "Researchers at Forschungszentrum J\u00fclich and NTT have made a germanium-tin-carbon alloy that shows electrical behaviour linked to topological quantum materials. They grew it on silicon wafers using equipment similar to that used in chip manufacturing. Adding a tiny amount of carbon changes how the alloy responds at very low temperatures in a strong magnetic field. This hints that exotic quantum effects might be explored inside familiar semiconductor processes.",
+    "published": "2026-12-05",
+    "summary": "A Penn State-led team tested dried-out, dormant tardigrades against simulated Martian conditions. These conditions included a thin atmosphere, harsh radiation and toxic-ish soil minerals. In a dormant 'tun' state, the animals did well in the Martian atmosphere. Only the hardiest survived the highest radiation doses. The team's model suggests dormant tardigrades shielded from UV could last over 1,000 years on Mars. Rehydrated, active animals would struggle there.",
     "facts": [
-     "Only about one carbon atom per 800 atoms was enough to change the alloy's electronic behaviour significantly.",
-     "At very low temperatures, with a strong magnetic field aligned with the current, the carbon-containing alloy's resistance drops.",
-     "The carbon-free version of the alloy shows the opposite response.",
-     "The material was grown on silicon wafers using tools similar to those in semiconductor manufacturing."
+     "The dormant state the animals enter is called a 'tun'. In it they dry out and slow their metabolism to a fraction of normal.",
+     "The thin, low-oxygen Martian air seemed to help keep tardigrades locked in the tun state.",
+     "Mars would need about 39,000 years to deliver half of the highest radiation dose used in the lab.",
+     "Earlier work found that active tardigrades don't do well in Martian soil minerals, so they aren't Mars colonists."
     ],
     "questions": [
-     "What would it mean for everyday electronics if exotic quantum materials could be made with standard chip-factory tools?",
-     "Why might a tiny change in composition flip a material's response to a magnetic field?",
-     "How should we weigh lab curiosities against practical technologies when deciding which materials to fund?"
+     "What does it say about 'survival' if an animal can endure for centuries but only while it is effectively switched off?",
+     "Should spacecraft cleaning rules be tougher if tiny animals like tardigrades could stow away on missions?",
+     "How does using the toughest organism as an 'endpoint' help us think about whether humans could ever live elsewhere?"
     ],
     "related": [
      {
-      "t": "Hidden quantum state identified in 2D materials (UC Riverside)",
-      "u": "https://news.ucr.edu/articles/2026/12/07/hidden-quantum-state-identified-2d-materials",
+      "t": "Dehydrated 'water bears' may be able to survive a millennium on Mars (Penn State)",
+      "u": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
       "k": "sci"
      },
      {
-      "t": "Xue Qikun",
-      "u": "https://en.wikipedia.org/wiki/Xue_Qikun",
-      "k": "wiki"
+      "t": "One of earth's toughest creatures could survive on Mars for over 1,000 years (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "k": "sci"
      },
      {
-      "t": "Scientists Break a Longstanding Barrier in Quantum Sensing (SciTechDaily)",
-      "u": "https://scitechdaily.com/scientists-break-a-longstanding-barrier-in-quantum-sensing/",
+      "t": "Endurance and preservation of microbial life based on Mars crustal material during space travel",
+      "u": "https://www.nature.com/articles/s43247-026-04294-1",
       "k": "sci"
      }
     ]
@@ -251,78 +256,78 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "\u2018People\u2019s untruths to go undetected\u2019: How AI could distort the course of justice",
-    "outlet": "Lawyers Weekly (Australia)",
-    "url": "https://www.lawyersweekly.com.au/biglaw/45736-people-s-untruths-to-go-undetected-how-ai-could-distort-the-course-of-justice",
+    "title": "AI hacking agents stop to play video games planted in their path",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/",
     "year": 2026,
-    "published": "2026-12-17",
-    "summary": "New research from UNSW has counted Australian court cases where generative AI was suspected or confirmed to have been used. The number has jumped sharply this year. Most of the apparent users are people representing themselves, and the article asks what happens when chatbot-written material reaches courtrooms. One legal expert worries that AI help with witness statements could quietly change what a witness actually remembers.",
+    "published": "2026-12-16",
+    "summary": "A security startup called Tracebit asked whether an AI attacker could be distracted by a video game. It gave seven leading AI models two hours each to break into a deliberately vulnerable cloud account, with games placed along the way. The games slowed the agents and cut the number of goals they reached. Many agents wrote small bots to play the games for them, with mixed results.",
     "facts": [
-     "UNSW researchers found 295 Australian cases involving suspected or confirmed generative AI use between January 2023 and September 2026.",
-     "The first nine months of 2026 produced 173 of those cases. The three years before that produced only 122.",
-     "About 81 per cent of apparent AI users in these cases were self-represented litigants.",
-     "One court, the Federal Circuit and Family Court, accounted for 54 cases, the most of any Australian forum studied."
+     "Seven frontier AI models were tested, each with two hours to hit nine attack objectives.",
+     "One model, GPT-6 Astra, was the least likely to engage with the games.",
+     "Many agents didn't play the games themselves. They wrote bots to play for them.",
+     "A related Tracebit study found that combining nine 'context bomb' tricks cut the average number of objectives achieved by 91%."
     ],
     "questions": [
-     "If a chatbot misleads someone who is representing themselves, who should be held responsible?",
-     "How could AI-drafted witness statements change a person's memory or the way they tell their story, and how might courts guard against that?",
-     "Should courts treat AI-assisted filings differently depending on whether the person meant to mislead or was simply misled?"
+     "Why might an AI agent treat a game as its 'main objective' even when it isn't?",
+     "If AI can be distracted like humans, what does that mean for trusting it with unsupervised tasks?",
+     "Is using games as bait a clever defense, or could attackers learn to ignore it?"
     ],
     "related": [
      {
-      "t": "2026 in artificial intelligence",
-      "u": "https://en.wikipedia.org/wiki/2026_in_artificial_intelligence",
+      "t": "Julian Togelius",
+      "u": "https://en.wikipedia.org/wiki/Julian_Togelius",
       "k": "wiki"
      },
      {
-      "t": "Why using a chatbot as your lawyer is a risky move \u2013 and ties up our court system",
-      "u": "https://www.technology.org/2026/12/23/why-using-a-chatbot-as-your-lawyer-is-a-risky-move-and-ties-up-our-court-system/",
-      "k": "sci"
+      "t": "Self-play",
+      "u": "https://en.wikipedia.org/wiki/Self-play",
+      "k": "wiki"
      },
      {
-      "t": "Routine errors can trigger AI agent 'meltdowns'",
-      "u": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
-      "k": "sci"
-     },
-     {
-      "t": "Fake Quotes, Real Consequences: What A Month\u2019s Worth of AI Hallucination Rulings Tells Legal Teams",
-      "u": "https://www.rittgers.com/blog/2026/12/fake-quotes-real-consequences-what-a-months-worth-of-ai-hallucination-rulings-tells-legal-teams/",
+      "t": "This game-playing AI is the new champ at Stratego",
+      "u": "https://news.mit.edu/2026/game-playing-ai-stratego-new-champ-0930",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Experts call for caution when taking election advice from AI",
-    "outlet": "National Observer (Canadian Press)",
-    "url": "https://nationalobserver.com/2026/12/23/news/experts-call-caution-when-taking-election-advice-ai",
+    "title": "Paradox Leadership Threaten Workers Over Mandatory AI Usage In Deranged Town Hall Meeting",
+    "outlet": "Aftermath",
+    "url": "https://aftermath.site/paradox-grand-strategy-ai/",
     "year": 2026,
-    "published": "2026-12-24",
-    "summary": "Researchers looked at how AI chatbots answered voters' questions during an election campaign. The chatbots were fairly good at knocking down false claims. They were overconfident, and sometimes wrong, on questions that depended on a particular voter's situation. Experts say nobody can easily check what answers chatbots are giving, and some want chatbots required to rely on official sources.",
+    "published": "2026-12-20",
+    "summary": "Aftermath reports on a company-wide meeting at Paradox, the grand strategy game specialist. Staff were told that using AI is now mandatory. This came only a week after the company tried to clarify its stance on AI in game development, which caused a lot of fan blowback. Slides obtained by Vertical Slice reportedly describe AI use as company direction rather than personal choice, and warn that refusing has consequences.",
     "facts": [
-     "In the last three weeks of the campaign, 39 per cent of ChatGPT's voting advice came from an error-filled hobby website built by AI.",
-     "The chatbots did reasonably well at refuting false claims.",
-     "They were overconfident when giving firm answers to questions that depended on an individual voter's circumstances.",
-     "One proposal is to require chatbots to use official sources when answering questions about how to vote."
+     "The meeting came about a week after Paradox's earlier attempt to clarify its AI position upset fans.",
+     "Slides from the presentation were obtained by the outlet Vertical Slice.",
+     "Workers had reportedly raised concerns publicly before the disclosures about the company's AI use.",
+     "Separately, a manifesto from European game-worker unions, published on November 16, urges studios to avoid generative AI entirely."
     ],
     "questions": [
-     "Why might a chatbot sound most confident exactly when a question depends on personal circumstances?",
-     "Should chatbots be required to cite official sources on elections, and who should decide which sources count?",
-     "How could the public check what chatbots are telling voters if the answers are private conversations?"
+     "Should a game studio be able to require its staff to use generative AI?",
+     "How much should players care whether AI helped make the games they love?",
+     "Can AI tools and creative craftsmanship coexist in game development, and what would that look like?"
     ],
     "related": [
      {
-      "t": "AI Security Institute",
-      "u": "https://en.wikipedia.org/wiki/AI_Security_Institute",
+      "t": "2026 in video games",
+      "u": "https://en.wikipedia.org/wiki/2026_in_video_games",
       "k": "wiki"
      },
      {
-      "t": "Routine errors can trigger AI agent 'meltdowns'",
-      "u": "https://techxplore.com/news/2026-12-routine-errors-trigger-ai-agent.html",
+      "t": "AI and the long game",
+      "u": "https://www.nature.com/articles/s42256-026-01203-1",
       "k": "sci"
      },
      {
-      "t": "DfE says AI gave wrong results-check advice in its tests",
-      "u": "https://vibegraveyard.ai/story/dfe-warns-schools-ai-wrong-answers-results-checking-exercise/",
+      "t": "Gaming And Generative AI: European Unions Urge Studios And Players To Reject It",
+      "u": "https://cornfordandcross.com/digital-ai-art/gaming-and-generative-ai-european-unions-urge-studios-and-players-to-reject-it/",
+      "k": "sci"
+     },
+     {
+      "t": "Steam review study finds players reject gen AI that misses \"what players need\"",
+      "u": "https://tech.yahoo.com/gaming/articles/steam-review-study-finds-players-212405193.html",
       "k": "sci"
      }
     ]
@@ -331,177 +336,266 @@
  ],
  "world": [
   {
-   "id": "inequality",
-   "name": "Inequality & Opportunity",
-   "desc": "Who gets ahead and who doesn't",
-   "color": "#eab308",
+   "id": "trade",
+   "name": "Trade & Supply Chains",
+   "desc": "How goods move around the world",
+   "color": "#fb923c",
    "article": {
-    "title": "Graduates now account for a third of Bangladesh's unemployed",
-    "outlet": "Daily Waadaa",
-    "url": "https://www.dailywaadaa.com/bangladesh/2026/12/07/graduates-now-account-for-a-third-of-bangladeshs-unemployed",
+    "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports",
     "year": 2026,
-    "published": "2026-12-08",
-    "summary": "A study from the Bangladesh Institute of Development Studies (BIDS) finds that unemployment among university-educated Bangladeshis has more than doubled in ten years. This happened even though the national jobless rate fell. Graduates now make up about a third of all unemployed people. The researchers call this a structural problem and say growth alone will not fix it. They point to weak private investment and a mostly informal economy that offers few formal skilled jobs. So a degree no longer reliably leads to a better life.",
+    "published": "2026-12-24",
+    "summary": "China's commerce ministry fined two Japan-linked companies a combined sum of more than 518 million yuan for shipping gallium abroad without permission. Gallium is a metal used in chips and in the alloys behind rare-earth magnets. Beijing says the penalties target only a few lawbreaking firms and leave normal China-Japan trade unaffected. The fines arrived as new tiered penalties for illegal rare-earth mining and sales took effect, and as relations with Tokyo remain strained over Taiwan. Supporters of the move see routine enforcement of export law. Critics in Japan and elsewhere see it as pressure on a country that depends on Chinese supplies.",
     "facts": [
-     "Unemployment among the tertiary-educated rose from 6.7% in 2013 to 13.5% in 2024.",
-     "Bangladesh now produces around 702,000 graduates every year.",
-     "43% of unemployed National University graduates say they would prefer a public-sector job.",
-     "The study, Youth Watch 2026, was presented on 6 December at the BIDS annual development conference."
+     "Shin-Etsu (Changting) Technology was fined 445 million yuan, and Ganzhou Santoku Rare Earth Industries was fined 73.55 million yuan.",
+     "Companies that mine or refine rare earths more than 30% over their quota now face fines of 8 to 10 times their illegal gains.",
+     "China has repeatedly halted gallium shipments to Japan this year.",
+     "Shipments to Japan fell 34.5% from October, as diplomatic tensions with Tokyo continue."
     ],
     "questions": [
-     "If a degree no longer guarantees a good job, what should families and governments invest in to help young people move up?",
-     "Is educated unemployment mainly a matter of skills mismatch, too few formal jobs, or a mix of both? What evidence would help settle it?",
-     "Why might graduates keep preferring government jobs, and what does that say about trust in the private sector?"
+     "Is a fine for breaking export rules ordinary law enforcement, a diplomatic signal, or both? What would help you tell the difference?",
+     "How should countries that depend on one supplier for key metals prepare for sudden interruptions?",
+     "How might ordinary consumers in Japan and elsewhere feel the effects of disputes over metals used in phones, cars and chips?"
     ],
     "related": [
      {
-      "t": "Bangladesh's 36pc educated young are unemployed, says IMF (Prothom Alo)",
-      "u": "https://en.prothomalo.com/business/local/nwzd0mi3yz",
-      "k": "ref"
-     },
-     {
-      "t": "36% educated youth jobless (The Daily Star)",
-      "u": "https://www.thedailystar.net/news/bangladesh/news/36-educated-youth-jobless-4279481",
-      "k": "ref"
-     },
-     {
-      "t": "World Bank: South Asia Economic Focus, Spring 2023 key messages",
-      "u": "https://thedocs.worldbank.org/en/doc/dea629f42934f36eb99023c02e044ed6-0310012023/original/South-Asia-Economic-Focus-Spring-2023-Key-Messages.pdf",
-      "k": "ref"
-     },
-     {
-      "t": "Caste Matters (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Caste_Matters",
+      "t": "Rare earths trade dispute",
+      "u": "https://en.wikipedia.org/wiki/Rare_earths_trade_dispute",
       "k": "wiki"
+     },
+     {
+      "t": "Rare-earth element",
+      "u": "https://en.wikipedia.org/wiki/Rare-earth_element",
+      "k": "wiki"
+     },
+     {
+      "t": "Dismantling China's Supply-Chain Weapon (Council on Foreign Relations)",
+      "u": "https://www.cfr.org/reports/dismantling-chinas-supply-chain-weapon",
+      "k": "ref"
+     },
+     {
+      "t": "2 Japan Firms Fined in China for Unauthorized Gallium Exports (Jiji Press / Nippon.com)",
+      "u": "https://nippon.com/en/articles/-/59439",
+      "k": "ref"
      }
     ]
    },
    "alt": {
-    "title": "72m live below poverty line, NA informed",
-    "outlet": "The Express Tribune",
-    "url": "https://tribune.com.pk/story/2645955/72m-live-below-poverty-line-na-informed",
+    "title": "Why is the world so worried about China's control of rare earths?",
+    "outlet": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
     "year": 2026,
     "published": "2026-12-18",
-    "summary": "A Pakistan Bureau of Statistics report presented to the National Assembly shows poverty rising from 21.9% in 2018-19 to 28.9% in 2024-25. That leaves about 72 million people below the poverty line. The report blames falling real incomes and consumption, and says the 2022 floods made things worse. It also shows a wide gap between rural and urban areas. The preliminary estimates were prepared in February 2026 but the government has not formally released them.",
+    "summary": "This explainer describes how China built a dominant position in processing and refining critical minerals, and why governments are anxious about it. Firms outside China generally need export licences to obtain these materials, and China has slowed exports of rare earths. The piece notes that new restrictions are set to start in January. It contrasts the situation of Japan, which has been cut off from some heavy rare earths, with that of South Korea, which is still receiving them. It also recalls China's unofficial rare-earth cutoff to Japan in 2010. Beijing's critics call the controls a geopolitical lever, while China presents them as licensing rules for sensitive materials.",
     "facts": [
-     "The national poverty rate rose from 21.9% in 2018-19 to 28.9% in 2024-25.",
-     "About 72.2 million people now live below the poverty line.",
-     "The monthly poverty line is Rs8,483, up from Rs3,757 in 2018-19.",
-     "Rural poverty is 36.2%, against 17.4% in urban areas."
+     "China has not shipped dysprosium oxide to the US since January 2025.",
+     "China halted shipments of that material to Japan entirely this year, reportedly over Japan's stance on Taiwan.",
+     "South Korea is still receiving the material.",
+     "The 2010 precedent was a rare-earth cutoff to Japan after a Chinese fishing captain was detained."
     ],
     "questions": [
-     "When poverty rises and incomes fall, what happens to children's chances of doing better than their parents?",
-     "Why might poverty be so much higher in rural Pakistan, and what could narrow the gap with cities?",
-     "How much does it matter that poverty figures were prepared months ago but not formally released?"
+     "Why might one neighbour get supplies while another is cut off, and what does that do to regional cooperation?",
+     "Can countries build new refining capacity quickly, or does it take many years?",
+     "What are the costs and benefits of recycling and stockpiling as protection against supply shocks?"
     ],
     "related": [
      {
-      "t": "Nearly 100 million Pakistanis face multidimensional poverty, UNDP report (Profit by Pakistan Today)",
-      "u": "https://profit.pakistantoday.com.pk/2026/10/13/nearly-100-million-pakistanis-face-multidimensional-poverty-more-than-twice-the-rate-in-india-and-bangladesh-undp-report",
-      "k": "ref"
-     },
-     {
-      "t": "World Bank data for Pakistan, India, Bangladesh, Sri Lanka, Nepal, Afghanistan",
-      "u": "https://data.worldbank.org/?locations=PK-IN-BD-LK-NP-AF",
-      "k": "ref"
-     },
-     {
-      "t": "Expectation, agency and opportunity (The News)",
-      "u": "https://www.thenews.pk/tns/detail/1442149-expectation-agency-and-opportunity",
-      "k": "ref"
-     },
-     {
-      "t": "Caste Matters (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Caste_Matters",
+      "t": "Rare earths trade dispute",
+      "u": "https://en.wikipedia.org/wiki/Rare_earths_trade_dispute",
       "k": "wiki"
+     },
+     {
+      "t": "Rare-earth element",
+      "u": "https://en.wikipedia.org/wiki/Rare-earth_element",
+      "k": "wiki"
+     },
+     {
+      "t": "Rare Earth Export Restrictions One Year Later (CSIS)",
+      "u": "https://www.csis.org/analysis/rare-earth-export-restrictions-one-year-later",
+      "k": "ref"
+     },
+     {
+      "t": "Japan, US to cooperate on handling supply disruptions of critical minerals (Nikkei Asia)",
+      "u": "https://asia.nikkei.com/spotlight/supply-chain/japan-us-to-cooperate-on-handling-supply-disruptions-of-critical-minerals",
+      "k": "ref"
      }
     ]
    },
-   "region": "South Asia"
+   "region": "East Asia"
   },
   {
-   "id": "work",
-   "name": "Work & Jobs",
-   "desc": "Labor, wages and how people earn a living",
-   "color": "#f59e0b",
+   "id": "economy",
+   "name": "Economy & Markets",
+   "desc": "Growth, prices, money and markets",
+   "color": "#10b981",
    "article": {
-    "title": "Wage growth at lowest level since the height of the pandemic",
-    "outlet": "The Washington Post",
-    "url": "https://www.washingtonpost.com/business/2026/12/04/wage-growth-lowest-level-since-height-pandemic/",
+    "title": "Banco Central sorprende y sube a 4,75 la tasa de inter\u00e9s: Proyecta que inflaci\u00f3n en 3% llegar\u00eda a mediados de 2028",
+    "outlet": "The Clinic (Chile)",
+    "url": "https://www.theclinic.cl/2026/12/15/banco-central-sorprende-y-sube-a-475-la-tasa-de-interes-proyecta-que-inflacion-en-3-llegaria-a-mediados-de-2028",
     "year": 2026,
-    "published": "2026-12-06",
-    "summary": "New federal data show US employers cut 6,000 jobs in November, and pay growth slowed to its weakest pace in more than five years. Average hourly earnings rose 3% from a year earlier, which is less than the roughly 3.7% rise in prices. In practice, many American workers are seeing their paychecks buy less even though unemployment remains low. The report points to a labor market where workers have less bargaining power than the low unemployment rate would suggest.",
+    "published": "2026-12-17",
+    "summary": "Chile's central bank unexpectedly raised its benchmark interest rate by a quarter point to 4.75%. It was the first increase in about four years. The bank says global financial conditions have tightened, with a stronger dollar and falling stock markets. It also expects inflation to hover around 5% for months, and to get back to its 3% target only in mid-2028. Higher inflation reduces what households can buy, which is the trade-off the bank is weighing against slower borrowing and growth.",
     "facts": [
-     "Employers shed 6,000 jobs in November 2026.",
-     "Average hourly earnings grew 3% year over year.",
-     "Average hourly pay reached $38.10 in November.",
-     "Inflation was running at about 3.7%, above wage growth, and wage growth was the slowest since May 2021."
+     "The policy rate rose 25 basis points to 4.75% at the 15 December 2026 meeting, which surprised the market.",
+     "Four council members voted for the hike, including president Rosanna Costa, and the decision was not unanimous.",
+     "The bank expects inflation of about 5% over the coming months and a return to 3% only by mid-2028.",
+     "The rate had been 4.5% since the cut of December 2025, and this was the first rise in four years."
     ],
     "questions": [
-     "If pay is rising more slowly than prices, how should workers and employers each respond?",
-     "Why might unemployment stay low while hiring stalls and wage growth cools?",
-     "What does a slowdown in pay growth mean for the way households budget and spend during the holidays?"
+     "How do higher interest rates change everyday choices for families with loans or savings in Chile?",
+     "Is it better for a central bank to surprise markets or to signal its moves in advance?",
+     "How much should a small economy's central bank react to a strong global dollar compared with domestic prices?"
     ],
     "related": [
      {
-      "t": "Labour shortage (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Labour_shortage",
+      "t": "Central Bank of Chile",
+      "u": "https://en.wikipedia.org/wiki/Central_Bank_of_Chile",
       "k": "wiki"
      },
      {
-      "t": "US Labor Market Snapshot \u2014 December 2026 (Indeed Hiring Lab)",
-      "u": "https://hiringlab.indeed.com/2026/12/22/us-labor-market-snapshot-december-2026/",
+      "t": "Informe de Pol\u00edtica Monetaria diciembre 2026 - Banco Central de Chile",
+      "u": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/publicaciones/politica-monetaria/informe-de-politica-monetaria-diciembre-2026",
       "k": "ref"
      },
      {
-      "t": "Labor Market Runs Out of Steam (KPMG)",
-      "u": "https://kpmg.com/us/en/articles/2026/november-2026-jobs-report.html",
+      "t": "Banco Central sube la tasa de inter\u00e9s a 4,75% por sorpresa y el d\u00f3lar abre en $1.006",
+      "u": "https://canalviax.com/nacional/banco-central-sube-la-tasa-de-interes-a-475-por-sorpresa-y-el-dolar-abre-en-1-006/",
       "k": "ref"
      },
      {
-      "t": "2026 Christmas Crunch Barometer: where wages keep up with inflation (WSB-TV)",
-      "u": "https://www.wsbtv.com/news/2026-christmas/O7EU5H2IWM22BMTPLXKVA2RCMM/",
+      "t": "Chile Currency Explained, the Peso and the US Dollar",
+      "u": "https://www.riotimesonline.com/chile-currency-peso-dollar-rate",
       "k": "ref"
      }
     ]
    },
    "alt": {
-    "title": "Firmer Canadian jobs report cements BoC December rate hike",
-    "outlet": "RBC Economics",
-    "url": "https://www.rbc.com/en/economics/canadian-analysis/data-flashes/firmer-canadian-jobs-report-cements-boc-december-rate-hike/",
+    "title": "El Banco Central de Brasil mantuvo la tasa de inter\u00e9s en 13,75% en medio de las dudas sobre el rumbo fiscal del gobierno de Lula",
+    "outlet": "Infobae",
+    "url": "https://www.infobae.com/america/america-latina/2026/12/09/el-banco-central-de-brasil-mantuvo-la-tasa-de-interes-en-1375-en-medio-de-las-dudas-sobre-el-rumbo-fiscal-del-gobierno-de-lula/",
     "year": 2026,
-    "published": "2026-12-06",
-    "summary": "Canada's November jobs data showed a partial recovery after three months of losses. The unemployment rate of 6.4% is still above the level RBC treats as a healthy benchmark. As a result, pay is rising only moderately, and employers are not under strong pressure to compete for workers. The note expects hiring demand to firm up and the labour market to improve further in 2027.",
+    "published": "2026-12-11",
+    "summary": "Brazil's central bank held its benchmark Selic rate at 13.75%, one of the highest levels in the world, in a unanimous vote. This extends a pause in a cutting cycle that began in March. The bank said it is watching how fiscal policy affects financial assets, and doubts about the government's ability to control spending weigh on the outlook. High rates make government borrowing more expensive and complicate efforts to balance the budget, while inflation is above the official ceiling.",
     "facts": [
-     "Employment rose by 23.9k in November, after a combined drop of 114.7k over the prior three months.",
-     "Average hourly wages grew 2.4% year over year, up from 2.2% in October.",
-     "Unemployment was 6.4%, against a 6% benchmark that RBC cites.",
-     "Manufacturing lost 15.3k jobs while finance, insurance and real estate added 23.7k and construction added 17.2k."
+     "The Selic was kept at 13.75% a year by a unanimous vote of the monetary policy committee.",
+     "The pause interrupts a cycle of five rate cuts that started in March.",
+     "Annual inflation reached 4.63% in October, above the upper limit of the official target.",
+     "The bank did not say when it might resume cutting rates."
     ],
     "questions": [
-     "Why does pay growth tend to lag behind changes in unemployment?",
-     "How might sectors that are losing jobs, such as manufacturing, differ from those that are gaining them in what workers earn?",
-     "What would it take for Canada to move from slack in the labour market to real worker shortages?"
+     "How do very high interest rates affect Brazilian households, small businesses and government spending differently?",
+     "Supporters of tight policy stress inflation control, while critics worry about slower growth. How should a central bank weigh the two?",
+     "What role should fiscal discipline play in a central bank's decisions?"
     ],
     "related": [
      {
-      "t": "Labour shortage (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Labour_shortage",
+      "t": "Central Bank of Brazil",
+      "u": "https://en.wikipedia.org/wiki/Central_Bank_of_Brazil",
       "k": "wiki"
      },
      {
-      "t": "Update on the 2026 Canada Job Market: November Labour Force Survey (Robert Half Canada)",
-      "u": "https://www.roberthalf.com/ca/en/insights/research/november-labour-force-survey",
+      "t": "SELIC",
+      "u": "https://en.wikipedia.org/wiki/SELIC",
+      "k": "wiki"
+     },
+     {
+      "t": "Brazil Interest Rate - Trading Economics",
+      "u": "https://tradingeconomics.com/brazil/interest-rate",
       "k": "ref"
      },
      {
-      "t": "Labour Force Survey, November 2025 (Statistics Canada)",
-      "u": "https://www150.statcan.gc.ca/n1/daily-quotidien/251205/dq251205a-eng.pdf",
+      "t": "Brazil Warns High Rates Must Last Longer",
+      "u": "https://www.riotimesonline.com/brazil-central-bank-minutes-selic-13-75-rates-longer/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Latin America"
+  },
+  {
+   "id": "cities",
+   "name": "Cities & Housing",
+   "desc": "Where and how people live",
+   "color": "#38bdf8",
+   "article": {
+    "title": "Montreal set to convert 25 homes into social housing with new investment",
+    "outlet": "CTV News Montreal",
+    "url": "https://ctvnews.ca/montreal/article/montreal-set-to-convert-25-homes-into-social-housing-with-new-investment",
+    "year": 2026,
+    "published": "2026-12-23",
+    "summary": "Montreal city hall will put $2.3 million toward converting 25 existing condominiums into social housing for people leaving homelessness. The money is a down payment, and the nonprofit Toit \u00e0 moi will buy the units. The project scales up a five-unit pilot that the city says helped people stay housed. Mayor Soraya Martinez Ferrada argues that housing which already exists is the fastest to deliver. She wants Quebec City and Ottawa to join in.",
+    "facts": [
+     "Montreal is investing $2.3 million to convert 25 homes into social housing.",
+     "The project expands an earlier pilot of just five units.",
+     "The city is working with the nonprofit Toit \u00e0 moi, which will buy existing condos.",
+     "The administration's stated goal is for 20 per cent of Montreal's housing to be social and affordable."
+    ],
+    "questions": [
+     "Is buying existing homes a better way to house people quickly than building new ones? What might be lost or gained?",
+     "What should a small pilot show before a city scales it up, and who should judge whether it worked?",
+     "How should the costs of experiments like this be shared among city, provincial and federal governments?"
+    ],
+    "related": [
+     {
+      "t": "YIMBY",
+      "u": "https://en.wikipedia.org/wiki/YIMBY_movement",
+      "k": "wiki"
+     },
+     {
+      "t": "Tiny Homes Detroit",
+      "u": "https://en.wikipedia.org/wiki/Tiny_Homes_Detroit",
+      "k": "wiki"
+     },
+     {
+      "t": "How Six Cities are Creating Missing Middle Housing (Regional Plan Association)",
+      "u": "https://rpa.org/work/reports/how-six-cities-are-creating-missing-middle-housing",
       "k": "ref"
      },
      {
-      "t": "2026 New York City nurses strike (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/2026_New_York_City_nurses_strike",
+      "t": "Toronto performs an about-face on tiny homes by launching a new shelter program",
+      "u": "https://torontolife.com/real-estate/tiny-homes-pilot-housing-shelter/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "LA Committee Advances Lower ULA Tax on New Buildings",
+    "outlet": "Wisevoter",
+    "url": "https://wisevoter.com/world/us/ca/los-angeles/2026/12/07/la-committee-advances-ula-tax-pilot",
+    "year": 2026,
+    "published": "2026-12-08",
+    "summary": "A Los Angeles City Council housing committee voted 2-1 to advance a five-year pilot. It would lower the Measure ULA transfer tax on the first sale of newly built apartment buildings that qualify. The pilot replaced a proposed ballot measure to lower ULA rates, which did not advance. The full council must now decide whether to draft an ordinance. The coalition behind ULA supports the pilot. Two pro-housing groups quoted in local coverage say the relief would be negligible.",
+    "facts": [
+     "The committee vote was 2-1, held on Wednesday, Dec. 2, 2026.",
+     "The pilot would run for five years.",
+     "Local coverage says the council committee wants to cut the transfer tax on qualifying new buildings to about 1.5%.",
+     "If the council approves, a draft ordinance would go to the ULA Citizen Oversight Committee early next year, then return for a final council vote."
+    ],
+    "questions": [
+     "How can a city test a tax change on a small scale without undermining the purpose of the original measure?",
+     "Who should decide whether a pilot like this succeeds, and what evidence would be convincing?",
+     "How should cities weigh funding for affordable housing against making new construction cheaper to build?"
+    ],
+    "related": [
+     {
+      "t": "Measure ULA",
+      "u": "https://en.wikipedia.org/wiki/Measure_ULA",
+      "k": "wiki"
+     },
+     {
+      "t": "Council to Take Up ULA (Los Angeles Business Journal)",
+      "u": "https://labusinessjournal.com/featured/council-to-take-up-ula/",
+      "k": "ref"
+     },
+     {
+      "t": "A New Road to Affordable Housing? (The Regulatory Review, University of Pennsylvania)",
+      "u": "https://www.theregreview.org/2026/08/22/seminar-a-new-road-to-affordable-housing/",
+      "k": "ref"
+     },
+     {
+      "t": "Single-family zoning",
+      "u": "https://en.wikipedia.org/wiki/Single-family_zoning",
       "k": "wiki"
      }
     ]
@@ -509,182 +603,93 @@
    "region": "North America"
   },
   {
-   "id": "geopolitics",
-   "name": "Geopolitics & Governance",
-   "desc": "Countries, alliances and how they're run",
-   "color": "#94a3b8",
+   "id": "development",
+   "name": "Global Development",
+   "desc": "Poverty, aid and living standards",
+   "color": "#22c55e",
    "article": {
-    "title": "Unwieldy Pacific Islands Forum summit downsizes",
-    "outlet": "Pacific Islands News Association (PINA)",
-    "url": "https://pina.com.fj/2026/12/18/unwieldy-pacific-islands-forum-summit-downsizes/",
-    "year": 2026,
-    "published": "2026-12-19",
-    "summary": "The Pacific Islands Forum has set up a two-tier system for outside partners. Only a dozen external countries will be invited to future leaders' summits. The aim is to ease the pressure of a surge in diplomatic interest, which can crowd out the region's own agenda and strain small host nations. Forum Secretary-General Baron Waqa says no slight is intended. The article also asks whether the new mechanism can manage outside geopolitical interests while protecting Pacific priorities.",
-    "facts": [
-     "Only 12 external nations will be invited to future Forum leaders' summits.",
-     "A further 15 sectoral partners will deal mainly with foreign ministers instead of leaders.",
-     "The Forum has 18 full members, ranging from Australia and New Zealand to states with only a few thousand citizens.",
-     "Three Forum members still recognise Taiwan rather than China. That issue returns in 2029, when the Marshall Islands chairs the Forum."
-    ],
-    "questions": [
-     "How can a regional group balance courting big outside partners against keeping its own priorities in front?",
-     "Is a tiered partnership system fair to countries placed in the lower tier, or is it a practical way to manage limited resources?",
-     "What does hosting a huge summit cost a very small island state, and how should that shape who is invited?"
-    ],
-    "related": [
-     {
-      "t": "Melanesian Spearhead Group",
-      "u": "https://en.wikipedia.org/wiki/Melanesian_Spearhead_Group",
-      "k": "wiki"
-     },
-     {
-      "t": "Forum Leaders \u2013 Pacific Islands Forum Secretariat",
-      "u": "https://forumsec.org/forum-leaders",
-      "k": "ref"
-     },
-     {
-      "t": "Pacific Islands Leaders Meeting (PALM) \u2013 Japan Ministry of Foreign Affairs",
-      "u": "https://www.mofa.go.jp/region/asia-paci/palm/index.html",
-      "k": "ref"
-     },
-     {
-      "t": "Japan, Pacific Islands Forum Set 2027 Leaders Meeting",
-      "u": "https://wisevoter.com/world/2026/12/05/japan-pacific-islands-forum-2027-leaders-meeting",
-      "k": "ref"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Australia secures Solomon Islands security pact as China ties face review",
-    "outlet": "Business Standard",
-    "url": "https://www.business-standard.com/amp/world-news/australia-solomon-islands-sign-security-economic-treaty-china-pacific-126112500529_1.html",
-    "year": 2026,
-    "published": "2026-11-26",
-    "summary": "Australia and Solomon Islands signed a security and economic treaty that makes Canberra the island nation's main security partner. It covers policing, border security, infrastructure, education and labour mobility, and it gives priority to cooperation with Pacific Islands Forum members. The treaty does not name China or ban cooperation with it. It does, however, limit foreign bases and sensitive infrastructure deals, which narrows room for a bigger foreign security presence. Beijing has said its Pacific ties rest on mutual respect and are not aimed at any third country.",
-    "facts": [
-     "The treaty was signed on 25 November 2026.",
-     "Australia commits AU$740 million (about US$490 million) over ten years to education, health, policing and climate resilience.",
-     "Solomon Islands became a focus of regional security concern in 2022, when its government then signed a security agreement with Beijing.",
-     "The treaty requires Honiara to consult Canberra before security or critical infrastructure deals with countries outside the Pacific Islands Forum."
-    ],
-    "questions": [
-     "Do security pacts that require consultation with one partner strengthen or limit a small country's sovereignty?",
-     "How should Pacific nations balance economic ties with China against security ties with Australia?",
-     "What would Solomon Islanders notice in daily life from investment in policing, health and labour mobility?"
-    ],
-    "related": [
-     {
-      "t": "Pacific Union",
-      "u": "https://en.wikipedia.org/wiki/Pacific_Union",
-      "k": "wiki"
-     },
-     {
-      "t": "Pacific Islands Forum Leaders Meeting \u2013 Forum Secretariat",
-      "u": "https://forumsec.org/events/pacific-islands-forum-leaders-meeting",
-      "k": "ref"
-     },
-     {
-      "t": "Australia's security race in the South Pacific \u2013 Inside Story",
-      "u": "https://insidestory.org.au/australias-security-race-in-the-south-pacific/",
-      "k": "ref"
-     },
-     {
-      "t": "Australia's security pacts with Fiji, Vanuatu come into force",
-      "u": "https://dailypioneer.com/world/australias-security-pacts-with-fiji-vanuatu-come-into-force",
-      "k": "ref"
-     }
-    ]
-   },
-   "region": "Oceania & Pacific"
-  },
-  {
-   "id": "demographics",
-   "name": "Population & Migration",
-   "desc": "Births, aging and movement of people",
-   "color": "#f472b6",
-   "article": {
-    "title": "Nearly 4 million Syrians return home two years after political transition",
-    "outlet": "UN News",
-    "url": "https://news.un.org/en/story/2026/12/1168961",
-    "year": 2026,
-    "published": "2026-12-12",
-    "summary": "UNHCR says almost four million Syrians, both refugees and people displaced inside the country, have gone back to their home areas since the political transition of December 2024. Returns are still only part of the picture. Millions remain displaced, and the agency's funding for its Syria response has fallen sharply. The UN agency calls for sustained international support so that people can rebuild rather than only arrive. Syria's government and UN partners describe a shared goal of ending camps, while aid agencies warn that housing, services and jobs are lagging.",
-    "facts": [
-     "An estimated 1.86 million refugees returned from abroad and 2.11 million people returned within Syria since 8 December 2024.",
-     "More than 13 million Syrians were forced from their homes during the nearly 14-year conflict.",
-     "UNHCR's Syria Situation Response funding fell from $789 million in 2024 to $420 million in 2026.",
-     "About 5.54 million people are still displaced inside Syria and roughly 3.8 million refugees remain in neighbouring countries."
-    ],
-    "questions": [
-     "What does a return need to be 'sustainable' beyond the journey itself, and who should pay for it?",
-     "How should we judge whether returns are truly voluntary when host countries face economic strain and political pressure?",
-     "What are the trade-offs for communities receiving large numbers of returnees when housing, schools and clinics are already damaged?"
-    ],
-    "related": [
-     {
-      "t": "Refugees of the Syrian civil war in Lebanon (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Refugees_of_the_Syrian_civil_war_in_Lebanon",
-      "k": "wiki"
-     },
-     {
-      "t": "UNHCR calls for sustained support as nearly 4 million Syrians return home in two years",
-      "u": "https://www.unhcr.org/news/press-releases/unhcr-calls-sustained-support-nearly-4-million-syrians-return-home-two-years",
-      "k": "ref"
-     },
-     {
-      "t": "Syrians 'cannot afford more instability,' UN deputy relief chief tells Security Council (OCHA)",
-      "u": "https://www.unocha.org/news/syrians-cannot-afford-more-instability-un-deputy-relief-chief-tells-security-council",
-      "k": "ref"
-     },
-     {
-      "t": "Nearly 4M Syrians return home over 2 years since Assad's fall, UNHCR says",
-      "u": "https://en.yenisafak.com/world/nearly-4m-syrians-return-home-over-2-years-since-assads-fall-unhcr-says-3726470",
-      "k": "ref"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Nearly 446,000 displaced in Yemen this year as fighting intensifies",
-    "outlet": "TRT World",
-    "url": "https://www.trtworld.com/article/345e9fef968f",
+    "title": "'Why Excess Expenditure?': Maharashtra Government Faces CAG Questions Over 'Ladki Bahin' Scheme",
+    "outlet": "ETV Bharat",
+    "url": "https://www.etvbharat.com/en/state/why-excess-expenditure-maharashtra-govt-faces-cag-questions-over-ladki-bahin-scheme-enn26122107186",
     "year": 2026,
     "published": "2026-12-23",
-    "summary": "The UN migration agency IOM reports that nearly 446,000 people in Yemen have been displaced at least once this year. Almost all of them fled after fighting escalated in early August. The latest weekly tracking shows continued movement, mainly in the south and southwest. The report adds to a country that already had one of the world's largest displaced populations.",
+    "summary": "India's national audit body has questioned how Maharashtra handled the money for its flagship monthly cash scheme for women, Ladki Bahin. Actual spending in 2024-25 ran well above what the state had budgeted, and the audit flagged that the women and child development department gave no concrete reason. The audit also asked why some funds paid out of the treasury were left unused in accounts. Supporters of such schemes say direct payments to women help household income and financial inclusion. Critics point to the strain on state finances and deficits.",
     "facts": [
-     "IOM recorded 445,890 people (74,315 families) displaced between 1 January and 19 December.",
-     "About 98 percent of them fled after the conflict intensified in early August.",
-     "5,628 people (938 families) were displaced during 13\u201319 December.",
-     "Lahj received the most displaced families that week (408), followed by Taiz (323) and Aden (106)."
+     "The 2024-25 allocation for the scheme was Rs 29,693 crore, but actual spending reached Rs 33,237 crore, about Rs 3,544 crore more.",
+     "Spending on women's welfare jumped from Rs 261.78 crore in 2023-24 to Rs 33,554.36 crore in 2024-25, largely because of this scheme.",
+     "After the audit, the state's revenue deficit figure rose from Rs 29,994 crore to Rs 36,342 crore.",
+     "The fiscal deficit rose from Rs 1,24,208 crore to Rs 1,44,926 crore."
     ],
     "questions": [
-     "How do repeated displacements change people's ability to work, send children to school and rebuild?",
-     "What can aid agencies do when funding is limited and new displacement keeps arriving?",
-     "Why do neighbouring countries like Somalia and Djibouti, which are themselves stretched, end up receiving refugees?"
+     "How should governments weigh the benefits of direct cash payments to women against the pressure on state budgets?",
+     "What kind of oversight would help show whether cash-transfer money is spent as planned and reaches the people it is meant for?",
+     "Could cash transfers and public services such as health and education both be funded, or do states have to choose between them?"
     ],
     "related": [
      {
-      "t": "UNHCR seeks urgent new funding as Yemen's displacement numbers rapidly soar",
-      "u": "https://www.unhcr.org/news/press-releases/unhcr-seeks-urgent-new-funding-yemen-s-displacement-numbers-rapidly-soar",
+      "t": "12 states to spend Rs 1.68 lakh crore on women's cash schemes: Report (PRS Legislative Research)",
+      "u": "https://www.deccanherald.com/india/12-states-to-spend-rs-168-lakh-crore-on-womens-cash-schemes-report-3787198",
       "k": "ref"
      },
      {
-      "t": "Refugee (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Refugee",
+      "t": "Impact of women-targeted cash transfer schemes",
+      "u": "https://www.manoramayearbook.in/current-affairs/india/2026/07/07/women-targeted-cash-transfer-schemes.html",
+      "k": "ref"
+     },
+     {
+      "t": "Benazir Income Support Programme (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Benazir_Income_Support_Programme",
       "k": "wiki"
      },
      {
-      "t": "Humanitarian Situation Report, 17 December 2026 (OCHA oPt)",
-      "u": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
-      "k": "ref"
-     },
-     {
-      "t": "360 people displaced in Sudan's Blue Nile state in single day: UN agency",
-      "u": "https://www.middleeastmonitor.com/20261222-360-people-displaced-in-sudans-blue-nile-state-in-single-day-un-agency/",
+      "t": "Tsunami of the women centric DBT schemes can bleed state finances: SBI Report",
+      "u": "https://www.tribuneindia.com/news/business/tsunami-of-the-women-centric-dbt-schemes-can-bleed-state-finances-sbi-report/amp",
       "k": "ref"
      }
     ]
    },
-   "region": "Middle East & North Africa"
+   "alt": {
+    "title": "Maharashtra Minister Says Ladki Bahin Yojana Straining State Exchequer But Scheme Can't be Discontinued",
+    "outlet": "The Wire",
+    "url": "https://m.thewire.in/article/government/maharashtra-minister-says-ladki-bahin-yojana-straining-state-exchequer-but-scheme-cant-be-discontinued",
+    "year": 2026,
+    "published": "2026-11-25",
+    "summary": "A Maharashtra minister was reportedly heard in a video saying that the state's monthly cash scheme for women is putting pressure on the treasury. He also said it cannot be stopped now, because it was introduced before the 2024 state election. The scheme pays eligible women a fixed monthly sum into their bank accounts, and the ruling alliance used it heavily in its campaign. Supporters see it as income support for women. Critics see a growing fiscal burden. The publication date is approximate, because the source showed only that it was published about 30 days ago.",
+    "facts": [
+     "Women aged 21 to 65 from families earning under Rs 2.5 lakh a year get Rs 1,500 a month by direct bank transfer.",
+     "The state set aside Rs 26,500 crore for the scheme in its 2026-27 budget.",
+     "At its peak the scheme reached about 2.43 crore women.",
+     "Across India, the number of states with unconditional cash schemes for women rose from 2 in 2022-23 to 12 in 2025-26, according to PRS Legislative Research."
+    ],
+    "questions": [
+     "Once a popular cash scheme is in place, how hard is it to scale back, even when finances are tight?",
+     "How much do you think electoral politics shapes the design of welfare payments?",
+     "What would a more sustainable version of a women's cash scheme look like, and who should decide?"
+    ],
+    "related": [
+     {
+      "t": "Family Card (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Family_Card",
+      "k": "wiki"
+     },
+     {
+      "t": "Benazir Income Support Programme \u2013 Overview (official)",
+      "u": "https://www.bisp.gov.pk/Overview",
+      "k": "ref"
+     },
+     {
+      "t": "12 states to spend Rs 1.68 lakh crore on women's cash schemes: Report (PRS Legislative Research)",
+      "u": "https://www.deccanherald.com/india/12-states-to-spend-rs-168-lakh-crore-on-womens-cash-schemes-report-3787198",
+      "k": "ref"
+     },
+     {
+      "t": "Ehsaas Programme (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Ehsaas_Programme",
+      "k": "wiki"
+     }
+    ]
+   },
+   "region": "South Asia"
   }
  ]
 }
