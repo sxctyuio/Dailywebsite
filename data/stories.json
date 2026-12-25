@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "topics": [
   {
    "id": "psychology",
@@ -691,5 +691,6 @@
    },
    "region": "South Asia"
   }
- ]
+ ],
+ "carried_from": "2026-12-25"
 }

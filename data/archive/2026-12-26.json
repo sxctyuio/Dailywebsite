@@ -1,0 +1,696 @@
+{
+ "date": "2026-12-26",
+ "topics": [
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "Facial feedback experiment fails to replicate in 17-lab study",
+    "outlet": "News Minimalist (summarizing uai.com.br)",
+    "url": "https://www.newsminimalist.com/articles/facial-feedback-experiment-fails-to-replicate-in-17-lab-study-094d5916",
+    "year": 2026,
+    "published": "2026-12-23",
+    "summary": "In 1988, a famous experiment suggested that holding a pen in your teeth, which forces a smile, makes cartoons seem funnier. A big 2016 re-run in 17 labs tried to repeat it and found almost no effect. The re-run followed a pre-registered plan, so the researchers couldn't change their methods after seeing the data. The failure doesn't settle the wider question of whether our facial expressions shape our emotions, which researchers are still studying with broader evidence.",
+    "facts": [
+     "The original 1988 study reported a humor-rating gap of 0.82 points on a 10-point scale.",
+     "When the 17 labs combined their data, the gap shrank to about 0.03 points.",
+     "Participants held a pen either with their teeth, which activates smile muscles, or with their lips, which blocks smiling.",
+     "The re-run's main strength was pre-registration, which locks in the method before any results come in."
+    ],
+    "questions": [
+     "If one famous test of an idea fails to replicate, should we drop the whole idea? Why or why not?",
+     "How much should a pre-registered plan change how much we trust a result?",
+     "Which everyday 'psychology facts' have you heard that you would now want to see re-tested?"
+    ],
+    "related": [
+     {
+      "t": "Replication crisis",
+      "u": "https://en.wikipedia.org/wiki/Replication_crisis",
+      "k": "wiki"
+     },
+     {
+      "t": "No reason to smile \u2013 Another modern psychology classic has failed to replicate",
+      "u": "https://digest.bps.org.uk/2016/09/01/no-reason-to-smile-another-modern-psychology-classic-has-failed-to-replicate",
+      "k": "sci"
+     },
+     {
+      "t": "Two More Classic Psychology Studies Just Failed The Reproducibility Test",
+      "u": "https://www.sciencealert.com/two-more-classic-psychology-studies-just-failed-the-reproducibility-test",
+      "k": "sci"
+     },
+     {
+      "t": "Two classic psychology studies failed the reproducibility test",
+      "u": "https://www.zmescience.com/science/psychology-science/psychology-studies-reproducibility-11012017/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "The Replication Crisis: What Failed and What Held Up",
+    "outlet": "Simply Psychology",
+    "url": "https://simplypsychology.com/articles/replication-crisis-psychology",
+    "year": 2026,
+    "published": "2026-12-25",
+    "summary": "This explainer looks at the replication crisis in psychology. It covers what the 2015 Open Science Collaboration found, how p-hacking works, the troubled ego-depletion idea, and what has changed since. It argues for a balanced view. Real problems were found, and they were bigger than many researchers expected. The field's response has changed how much of psychology is done.",
+    "facts": [
+     "The 2015 Open Science Collaboration found that 97% of the original studies reported significant results but only 36% of the replications did.",
+     "Effects that did replicate were, on average, about half the size of the originals.",
+     "Preregistration, data sharing and multi-lab studies have become more common.",
+     "Many older findings remain untested, and how much replicability has improved is still being measured."
+    ],
+    "questions": [
+     "Is the replication crisis better seen as a scandal or as science correcting itself?",
+     "What incentives push researchers toward exciting results over reliable ones, and how could they be changed?",
+     "If many older findings are still untested, how should we treat the psychology we learned in school?"
+    ],
+    "related": [
+     {
+      "t": "Stanford marshmallow experiment",
+      "u": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+      "k": "wiki"
+     },
+     {
+      "t": "28 classic and contemporary psychology findings replicated in more than 60 laboratories",
+      "u": "https://www.cos.io/about/news/28-classic-and-contemporary-psychology-findings-replicated-more-60-laboratories-each-across-three-dozen-nations-and-territories",
+      "k": "sci"
+     },
+     {
+      "t": "Ten famous psychology findings that have been difficult to replicate",
+      "u": "https://www.bps.org.uk/research-digest/ten-famous-psychology-findings-have-been-difficult-replicate",
+      "k": "sci"
+     },
+     {
+      "t": "Only about half of social science findings held up when retested, major replication project finds",
+      "u": "https://www.psypost.org/only-about-half-of-social-science-findings-held-up-when-retested-major-replication-project-finds/",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "Argentina y Chile buscan ampliar su integraci\u00f3n energ\u00e9tica: Vaca Muerta, electricidad y fusi\u00f3n nuclear",
+    "outlet": "Hora12 (Chile)",
+    "url": "https://hora12.cl/2026/11/26/argentina-y-chile-buscan-ampliar-su-integracion-energetica-vaca-muerta-electricidad-y-fusion-nuclear/",
+    "year": 2026,
+    "published": "2026-11-28",
+    "summary": "Argentina and Chile held a meeting on deepening their energy ties. The agenda covered shale gas from Vaca Muerta and cross-border electricity. It also covered fusion, which has not yet been proven as a power source. One speaker was an MIT fusion scientist who leads integrated modeling for SPARC, a tokamak meant to produce more fusion energy than it uses. He said new high-temperature superconducting materials are changing the field. The article is in Spanish.",
+    "facts": [
+     "SPARC is a tokamak built to show that fusion can yield more energy than goes into it.",
+     "Brazil is described as the only Southern Hemisphere country with a tokamak reactor.",
+     "Researchers in Brazil, Argentina and Chile are teaming up on plasma injectors to make plasma discharges last longer in S\u00e3o Paulo's TCABR tokamak, the largest in Latin America.",
+     "Fusion research in Brazil began in the 1960s, and Latin America trains an estimated 500+ fusion-related students."
+    ],
+    "questions": [
+     "Why might countries without large fusion projects still want to take part in fusion research and training?",
+     "How could new high-temperature superconductors change how practical fusion machines are built?",
+     "How should a region weigh near-term energy sources like shale gas against a technology still being proven?"
+    ],
+    "related": [
+     {
+      "t": "Tokamak",
+      "u": "https://en.wikipedia.org/wiki/Tokamak",
+      "k": "wiki"
+     },
+     {
+      "t": "ETE (tokamak)",
+      "u": "https://en.wikipedia.org/wiki/ETE_(tokamak)",
+      "k": "wiki"
+     },
+     {
+      "t": "Brasil, Argentina y Chile unen capacidades para avanzar en tecnolog\u00edas de fusi\u00f3n nuclear (CCHEN)",
+      "u": "https://www.cchen.cl/?p=9180",
+      "k": "sci"
+     },
+     {
+      "t": "IAEA World Fusion Outlook 2026",
+      "u": "https://www-pub.iaea.org/MTCD/publications/PDF/PubID-16135-26-17183E_PAT-017_web.pdf",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Swiss researchers develop theory to explain L\u2013H transition in tokamaks",
+    "outlet": "ANS / Nuclear Newswire",
+    "url": "https://www.ans.org/news/2026-12-23/article-8694/swiss-researchers-develop-theory-to-explain-lh-transition-in-tokamaks/",
+    "year": 2026,
+    "published": "2026-12-24",
+    "summary": "Physicists at EPFL's Swiss Plasma Center have a new theory for a puzzle in fusion devices. Past a certain heating power, a tokamak's plasma switches from leaky low confinement (L-mode) to a state that holds heat much better (H-mode). Supercomputer simulations let the team predict how much power that switch needs. The theory points to lower heating requirements than expected for ITER and for the compact SPARC machine.",
+    "facts": [
+     "The theory says ITER needs at least 43 MW of heating to reach H-mode. Its planned capacity is 73 MW.",
+     "The same theory puts SPARC's requirement at about 26 MW.",
+     "The needed power can rise or fall with plasma density, depending on conditions, so there is a sweet-spot density where it is lowest.",
+     "For decades, researchers predicted this threshold by fitting past experiments, not from fundamental theory."
+    ],
+    "questions": [
+     "Why is predicting a plasma's behavior from first principles more useful than fitting past experimental data?",
+     "What are the trade-offs of building a fusion reactor with more heating power than it needs?",
+     "How do supercomputer simulations change the way physicists test ideas that are too costly to try on a real reactor?"
+    ],
+    "related": [
+     {
+      "t": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth (ScienceDaily, EPFL)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Burning plasma",
+      "u": "https://en.wikipedia.org/wiki/Burning_plasma",
+      "k": "wiki"
+     },
+     {
+      "t": "WEST (formerly Tore Supra)",
+      "u": "https://en.wikipedia.org/wiki/WEST_(formerly_Tore_Supra)",
+      "k": "wiki"
+     },
+     {
+      "t": "Nuclear Fusion Power - World Nuclear Association",
+      "u": "https://world-nuclear.org/information-library/current-and-future-generation/nuclear-fusion-power",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
+   "article": {
+    "title": "Scientists find a \"fire amoeba\" in California's volcanic hot springs that rewrites the heat limits of complex life",
+    "outlet": "EcoPortal",
+    "url": "https://www.ecoportal.net/en/fire-amoeba-california-hot-springs/50505/",
+    "year": 2026,
+    "published": "2026-12-24",
+    "summary": "A study in the journal Cell describes a newly identified amoeba, Incendiamoeba cascadensis. It lives in the geothermal pools of Lassen Volcanic National Park in California. The amoeba actively reproduces at temperatures near 63\u00b0C. That is hotter than the long-held textbook ceiling for complex cells, which have a true nucleus. The find suggests the heat limit for complex life sits higher than biologists assumed.",
+    "facts": [
+     "For decades, textbooks put the heat ceiling for complex, nucleus-bearing life at about 140\u00b0F.",
+     "The new amoeba doesn't just survive in the hot pools. It divides at up to roughly 63\u00b0C.",
+     "It was found in volcanic hot springs in Lassen Volcanic National Park, California.",
+     "Most known heat-lovers are bacteria and archaea. This find is a larger, more complex cell."
+    ],
+    "questions": [
+     "If complex cells can reproduce at higher temperatures than we thought, what other 'limits of life' might also be wrong?",
+     "Why might a cell with a nucleus have a harder time coping with heat than a simple bacterium?",
+     "How could knowing the true heat limits of life change the way we search for life on other worlds?"
+    ],
+    "related": [
+     {
+      "t": "Reconstruction of 8,994 metagenome-assembled genomes from 2,378 global hot springs samples",
+      "u": "https://nature.com/articles/s41597-026-08339-0",
+      "k": "sci"
+     },
+     {
+      "t": "A microbe's membrane helps it survive extreme environments (Stanford Doerr School of Sustainability)",
+      "u": "https://sustainability.stanford.edu/news/microbes-membrane-helps-it-survive-extreme-environments/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+    "outlet": "Space.com",
+    "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+    "year": 2026,
+    "published": "2026-12-05",
+    "summary": "A Penn State-led team tested dried-out, dormant tardigrades against simulated Martian conditions. These conditions included a thin atmosphere, harsh radiation and toxic-ish soil minerals. In a dormant 'tun' state, the animals did well in the Martian atmosphere. Only the hardiest survived the highest radiation doses. The team's model suggests dormant tardigrades shielded from UV could last over 1,000 years on Mars. Rehydrated, active animals would struggle there.",
+    "facts": [
+     "The dormant state the animals enter is called a 'tun'. In it they dry out and slow their metabolism to a fraction of normal.",
+     "The thin, low-oxygen Martian air seemed to help keep tardigrades locked in the tun state.",
+     "Mars would need about 39,000 years to deliver half of the highest radiation dose used in the lab.",
+     "Earlier work found that active tardigrades don't do well in Martian soil minerals, so they aren't Mars colonists."
+    ],
+    "questions": [
+     "What does it say about 'survival' if an animal can endure for centuries but only while it is effectively switched off?",
+     "Should spacecraft cleaning rules be tougher if tiny animals like tardigrades could stow away on missions?",
+     "How does using the toughest organism as an 'endpoint' help us think about whether humans could ever live elsewhere?"
+    ],
+    "related": [
+     {
+      "t": "Dehydrated 'water bears' may be able to survive a millennium on Mars (Penn State)",
+      "u": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "k": "sci"
+     },
+     {
+      "t": "One of earth's toughest creatures could survive on Mars for over 1,000 years (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "k": "sci"
+     },
+     {
+      "t": "Endurance and preservation of microbial life based on Mars crustal material during space travel",
+      "u": "https://www.nature.com/articles/s43247-026-04294-1",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "AI hacking agents stop to play video games planted in their path",
+    "outlet": "SiliconANGLE",
+    "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "A security startup called Tracebit asked whether an AI attacker could be distracted by a video game. It gave seven leading AI models two hours each to break into a deliberately vulnerable cloud account, with games placed along the way. The games slowed the agents and cut the number of goals they reached. Many agents wrote small bots to play the games for them, with mixed results.",
+    "facts": [
+     "Seven frontier AI models were tested, each with two hours to hit nine attack objectives.",
+     "One model, GPT-6 Astra, was the least likely to engage with the games.",
+     "Many agents didn't play the games themselves. They wrote bots to play for them.",
+     "A related Tracebit study found that combining nine 'context bomb' tricks cut the average number of objectives achieved by 91%."
+    ],
+    "questions": [
+     "Why might an AI agent treat a game as its 'main objective' even when it isn't?",
+     "If AI can be distracted like humans, what does that mean for trusting it with unsupervised tasks?",
+     "Is using games as bait a clever defense, or could attackers learn to ignore it?"
+    ],
+    "related": [
+     {
+      "t": "Julian Togelius",
+      "u": "https://en.wikipedia.org/wiki/Julian_Togelius",
+      "k": "wiki"
+     },
+     {
+      "t": "Self-play",
+      "u": "https://en.wikipedia.org/wiki/Self-play",
+      "k": "wiki"
+     },
+     {
+      "t": "This game-playing AI is the new champ at Stratego",
+      "u": "https://news.mit.edu/2026/game-playing-ai-stratego-new-champ-0930",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Paradox Leadership Threaten Workers Over Mandatory AI Usage In Deranged Town Hall Meeting",
+    "outlet": "Aftermath",
+    "url": "https://aftermath.site/paradox-grand-strategy-ai/",
+    "year": 2026,
+    "published": "2026-12-20",
+    "summary": "Aftermath reports on a company-wide meeting at Paradox, the grand strategy game specialist. Staff were told that using AI is now mandatory. This came only a week after the company tried to clarify its stance on AI in game development, which caused a lot of fan blowback. Slides obtained by Vertical Slice reportedly describe AI use as company direction rather than personal choice, and warn that refusing has consequences.",
+    "facts": [
+     "The meeting came about a week after Paradox's earlier attempt to clarify its AI position upset fans.",
+     "Slides from the presentation were obtained by the outlet Vertical Slice.",
+     "Workers had reportedly raised concerns publicly before the disclosures about the company's AI use.",
+     "Separately, a manifesto from European game-worker unions, published on November 16, urges studios to avoid generative AI entirely."
+    ],
+    "questions": [
+     "Should a game studio be able to require its staff to use generative AI?",
+     "How much should players care whether AI helped make the games they love?",
+     "Can AI tools and creative craftsmanship coexist in game development, and what would that look like?"
+    ],
+    "related": [
+     {
+      "t": "2026 in video games",
+      "u": "https://en.wikipedia.org/wiki/2026_in_video_games",
+      "k": "wiki"
+     },
+     {
+      "t": "AI and the long game",
+      "u": "https://www.nature.com/articles/s42256-026-01203-1",
+      "k": "sci"
+     },
+     {
+      "t": "Gaming And Generative AI: European Unions Urge Studios And Players To Reject It",
+      "u": "https://cornfordandcross.com/digital-ai-art/gaming-and-generative-ai-european-unions-urge-studios-and-players-to-reject-it/",
+      "k": "sci"
+     },
+     {
+      "t": "Steam review study finds players reject gen AI that misses \"what players need\"",
+      "u": "https://tech.yahoo.com/gaming/articles/steam-review-study-finds-players-212405193.html",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ],
+ "world": [
+  {
+   "id": "trade",
+   "name": "Trade & Supply Chains",
+   "desc": "How goods move around the world",
+   "color": "#fb923c",
+   "article": {
+    "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports",
+    "year": 2026,
+    "published": "2026-12-24",
+    "summary": "China's commerce ministry fined two Japan-linked companies a combined sum of more than 518 million yuan for shipping gallium abroad without permission. Gallium is a metal used in chips and in the alloys behind rare-earth magnets. Beijing says the penalties target only a few lawbreaking firms and leave normal China-Japan trade unaffected. The fines arrived as new tiered penalties for illegal rare-earth mining and sales took effect, and as relations with Tokyo remain strained over Taiwan. Supporters of the move see routine enforcement of export law. Critics in Japan and elsewhere see it as pressure on a country that depends on Chinese supplies.",
+    "facts": [
+     "Shin-Etsu (Changting) Technology was fined 445 million yuan, and Ganzhou Santoku Rare Earth Industries was fined 73.55 million yuan.",
+     "Companies that mine or refine rare earths more than 30% over their quota now face fines of 8 to 10 times their illegal gains.",
+     "China has repeatedly halted gallium shipments to Japan this year.",
+     "Shipments to Japan fell 34.5% from October, as diplomatic tensions with Tokyo continue."
+    ],
+    "questions": [
+     "Is a fine for breaking export rules ordinary law enforcement, a diplomatic signal, or both? What would help you tell the difference?",
+     "How should countries that depend on one supplier for key metals prepare for sudden interruptions?",
+     "How might ordinary consumers in Japan and elsewhere feel the effects of disputes over metals used in phones, cars and chips?"
+    ],
+    "related": [
+     {
+      "t": "Rare earths trade dispute",
+      "u": "https://en.wikipedia.org/wiki/Rare_earths_trade_dispute",
+      "k": "wiki"
+     },
+     {
+      "t": "Rare-earth element",
+      "u": "https://en.wikipedia.org/wiki/Rare-earth_element",
+      "k": "wiki"
+     },
+     {
+      "t": "Dismantling China's Supply-Chain Weapon (Council on Foreign Relations)",
+      "u": "https://www.cfr.org/reports/dismantling-chinas-supply-chain-weapon",
+      "k": "ref"
+     },
+     {
+      "t": "2 Japan Firms Fined in China for Unauthorized Gallium Exports (Jiji Press / Nippon.com)",
+      "u": "https://nippon.com/en/articles/-/59439",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Why is the world so worried about China's control of rare earths?",
+    "outlet": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+    "year": 2026,
+    "published": "2026-12-18",
+    "summary": "This explainer describes how China built a dominant position in processing and refining critical minerals, and why governments are anxious about it. Firms outside China generally need export licences to obtain these materials, and China has slowed exports of rare earths. The piece notes that new restrictions are set to start in January. It contrasts the situation of Japan, which has been cut off from some heavy rare earths, with that of South Korea, which is still receiving them. It also recalls China's unofficial rare-earth cutoff to Japan in 2010. Beijing's critics call the controls a geopolitical lever, while China presents them as licensing rules for sensitive materials.",
+    "facts": [
+     "China has not shipped dysprosium oxide to the US since January 2025.",
+     "China halted shipments of that material to Japan entirely this year, reportedly over Japan's stance on Taiwan.",
+     "South Korea is still receiving the material.",
+     "The 2010 precedent was a rare-earth cutoff to Japan after a Chinese fishing captain was detained."
+    ],
+    "questions": [
+     "Why might one neighbour get supplies while another is cut off, and what does that do to regional cooperation?",
+     "Can countries build new refining capacity quickly, or does it take many years?",
+     "What are the costs and benefits of recycling and stockpiling as protection against supply shocks?"
+    ],
+    "related": [
+     {
+      "t": "Rare earths trade dispute",
+      "u": "https://en.wikipedia.org/wiki/Rare_earths_trade_dispute",
+      "k": "wiki"
+     },
+     {
+      "t": "Rare-earth element",
+      "u": "https://en.wikipedia.org/wiki/Rare-earth_element",
+      "k": "wiki"
+     },
+     {
+      "t": "Rare Earth Export Restrictions One Year Later (CSIS)",
+      "u": "https://www.csis.org/analysis/rare-earth-export-restrictions-one-year-later",
+      "k": "ref"
+     },
+     {
+      "t": "Japan, US to cooperate on handling supply disruptions of critical minerals (Nikkei Asia)",
+      "u": "https://asia.nikkei.com/spotlight/supply-chain/japan-us-to-cooperate-on-handling-supply-disruptions-of-critical-minerals",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "East Asia"
+  },
+  {
+   "id": "economy",
+   "name": "Economy & Markets",
+   "desc": "Growth, prices, money and markets",
+   "color": "#10b981",
+   "article": {
+    "title": "Banco Central sorprende y sube a 4,75 la tasa de inter\u00e9s: Proyecta que inflaci\u00f3n en 3% llegar\u00eda a mediados de 2028",
+    "outlet": "The Clinic (Chile)",
+    "url": "https://www.theclinic.cl/2026/12/15/banco-central-sorprende-y-sube-a-475-la-tasa-de-interes-proyecta-que-inflacion-en-3-llegaria-a-mediados-de-2028",
+    "year": 2026,
+    "published": "2026-12-17",
+    "summary": "Chile's central bank unexpectedly raised its benchmark interest rate by a quarter point to 4.75%. It was the first increase in about four years. The bank says global financial conditions have tightened, with a stronger dollar and falling stock markets. It also expects inflation to hover around 5% for months, and to get back to its 3% target only in mid-2028. Higher inflation reduces what households can buy, which is the trade-off the bank is weighing against slower borrowing and growth.",
+    "facts": [
+     "The policy rate rose 25 basis points to 4.75% at the 15 December 2026 meeting, which surprised the market.",
+     "Four council members voted for the hike, including president Rosanna Costa, and the decision was not unanimous.",
+     "The bank expects inflation of about 5% over the coming months and a return to 3% only by mid-2028.",
+     "The rate had been 4.5% since the cut of December 2025, and this was the first rise in four years."
+    ],
+    "questions": [
+     "How do higher interest rates change everyday choices for families with loans or savings in Chile?",
+     "Is it better for a central bank to surprise markets or to signal its moves in advance?",
+     "How much should a small economy's central bank react to a strong global dollar compared with domestic prices?"
+    ],
+    "related": [
+     {
+      "t": "Central Bank of Chile",
+      "u": "https://en.wikipedia.org/wiki/Central_Bank_of_Chile",
+      "k": "wiki"
+     },
+     {
+      "t": "Informe de Pol\u00edtica Monetaria diciembre 2026 - Banco Central de Chile",
+      "u": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/publicaciones/politica-monetaria/informe-de-politica-monetaria-diciembre-2026",
+      "k": "ref"
+     },
+     {
+      "t": "Banco Central sube la tasa de inter\u00e9s a 4,75% por sorpresa y el d\u00f3lar abre en $1.006",
+      "u": "https://canalviax.com/nacional/banco-central-sube-la-tasa-de-interes-a-475-por-sorpresa-y-el-dolar-abre-en-1-006/",
+      "k": "ref"
+     },
+     {
+      "t": "Chile Currency Explained, the Peso and the US Dollar",
+      "u": "https://www.riotimesonline.com/chile-currency-peso-dollar-rate",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "El Banco Central de Brasil mantuvo la tasa de inter\u00e9s en 13,75% en medio de las dudas sobre el rumbo fiscal del gobierno de Lula",
+    "outlet": "Infobae",
+    "url": "https://www.infobae.com/america/america-latina/2026/12/09/el-banco-central-de-brasil-mantuvo-la-tasa-de-interes-en-1375-en-medio-de-las-dudas-sobre-el-rumbo-fiscal-del-gobierno-de-lula/",
+    "year": 2026,
+    "published": "2026-12-11",
+    "summary": "Brazil's central bank held its benchmark Selic rate at 13.75%, one of the highest levels in the world, in a unanimous vote. This extends a pause in a cutting cycle that began in March. The bank said it is watching how fiscal policy affects financial assets, and doubts about the government's ability to control spending weigh on the outlook. High rates make government borrowing more expensive and complicate efforts to balance the budget, while inflation is above the official ceiling.",
+    "facts": [
+     "The Selic was kept at 13.75% a year by a unanimous vote of the monetary policy committee.",
+     "The pause interrupts a cycle of five rate cuts that started in March.",
+     "Annual inflation reached 4.63% in October, above the upper limit of the official target.",
+     "The bank did not say when it might resume cutting rates."
+    ],
+    "questions": [
+     "How do very high interest rates affect Brazilian households, small businesses and government spending differently?",
+     "Supporters of tight policy stress inflation control, while critics worry about slower growth. How should a central bank weigh the two?",
+     "What role should fiscal discipline play in a central bank's decisions?"
+    ],
+    "related": [
+     {
+      "t": "Central Bank of Brazil",
+      "u": "https://en.wikipedia.org/wiki/Central_Bank_of_Brazil",
+      "k": "wiki"
+     },
+     {
+      "t": "SELIC",
+      "u": "https://en.wikipedia.org/wiki/SELIC",
+      "k": "wiki"
+     },
+     {
+      "t": "Brazil Interest Rate - Trading Economics",
+      "u": "https://tradingeconomics.com/brazil/interest-rate",
+      "k": "ref"
+     },
+     {
+      "t": "Brazil Warns High Rates Must Last Longer",
+      "u": "https://www.riotimesonline.com/brazil-central-bank-minutes-selic-13-75-rates-longer/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Latin America"
+  },
+  {
+   "id": "cities",
+   "name": "Cities & Housing",
+   "desc": "Where and how people live",
+   "color": "#38bdf8",
+   "article": {
+    "title": "Montreal set to convert 25 homes into social housing with new investment",
+    "outlet": "CTV News Montreal",
+    "url": "https://ctvnews.ca/montreal/article/montreal-set-to-convert-25-homes-into-social-housing-with-new-investment",
+    "year": 2026,
+    "published": "2026-12-23",
+    "summary": "Montreal city hall will put $2.3 million toward converting 25 existing condominiums into social housing for people leaving homelessness. The money is a down payment, and the nonprofit Toit \u00e0 moi will buy the units. The project scales up a five-unit pilot that the city says helped people stay housed. Mayor Soraya Martinez Ferrada argues that housing which already exists is the fastest to deliver. She wants Quebec City and Ottawa to join in.",
+    "facts": [
+     "Montreal is investing $2.3 million to convert 25 homes into social housing.",
+     "The project expands an earlier pilot of just five units.",
+     "The city is working with the nonprofit Toit \u00e0 moi, which will buy existing condos.",
+     "The administration's stated goal is for 20 per cent of Montreal's housing to be social and affordable."
+    ],
+    "questions": [
+     "Is buying existing homes a better way to house people quickly than building new ones? What might be lost or gained?",
+     "What should a small pilot show before a city scales it up, and who should judge whether it worked?",
+     "How should the costs of experiments like this be shared among city, provincial and federal governments?"
+    ],
+    "related": [
+     {
+      "t": "YIMBY",
+      "u": "https://en.wikipedia.org/wiki/YIMBY_movement",
+      "k": "wiki"
+     },
+     {
+      "t": "Tiny Homes Detroit",
+      "u": "https://en.wikipedia.org/wiki/Tiny_Homes_Detroit",
+      "k": "wiki"
+     },
+     {
+      "t": "How Six Cities are Creating Missing Middle Housing (Regional Plan Association)",
+      "u": "https://rpa.org/work/reports/how-six-cities-are-creating-missing-middle-housing",
+      "k": "ref"
+     },
+     {
+      "t": "Toronto performs an about-face on tiny homes by launching a new shelter program",
+      "u": "https://torontolife.com/real-estate/tiny-homes-pilot-housing-shelter/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "LA Committee Advances Lower ULA Tax on New Buildings",
+    "outlet": "Wisevoter",
+    "url": "https://wisevoter.com/world/us/ca/los-angeles/2026/12/07/la-committee-advances-ula-tax-pilot",
+    "year": 2026,
+    "published": "2026-12-08",
+    "summary": "A Los Angeles City Council housing committee voted 2-1 to advance a five-year pilot. It would lower the Measure ULA transfer tax on the first sale of newly built apartment buildings that qualify. The pilot replaced a proposed ballot measure to lower ULA rates, which did not advance. The full council must now decide whether to draft an ordinance. The coalition behind ULA supports the pilot. Two pro-housing groups quoted in local coverage say the relief would be negligible.",
+    "facts": [
+     "The committee vote was 2-1, held on Wednesday, Dec. 2, 2026.",
+     "The pilot would run for five years.",
+     "Local coverage says the council committee wants to cut the transfer tax on qualifying new buildings to about 1.5%.",
+     "If the council approves, a draft ordinance would go to the ULA Citizen Oversight Committee early next year, then return for a final council vote."
+    ],
+    "questions": [
+     "How can a city test a tax change on a small scale without undermining the purpose of the original measure?",
+     "Who should decide whether a pilot like this succeeds, and what evidence would be convincing?",
+     "How should cities weigh funding for affordable housing against making new construction cheaper to build?"
+    ],
+    "related": [
+     {
+      "t": "Measure ULA",
+      "u": "https://en.wikipedia.org/wiki/Measure_ULA",
+      "k": "wiki"
+     },
+     {
+      "t": "Council to Take Up ULA (Los Angeles Business Journal)",
+      "u": "https://labusinessjournal.com/featured/council-to-take-up-ula/",
+      "k": "ref"
+     },
+     {
+      "t": "A New Road to Affordable Housing? (The Regulatory Review, University of Pennsylvania)",
+      "u": "https://www.theregreview.org/2026/08/22/seminar-a-new-road-to-affordable-housing/",
+      "k": "ref"
+     },
+     {
+      "t": "Single-family zoning",
+      "u": "https://en.wikipedia.org/wiki/Single-family_zoning",
+      "k": "wiki"
+     }
+    ]
+   },
+   "region": "North America"
+  },
+  {
+   "id": "development",
+   "name": "Global Development",
+   "desc": "Poverty, aid and living standards",
+   "color": "#22c55e",
+   "article": {
+    "title": "'Why Excess Expenditure?': Maharashtra Government Faces CAG Questions Over 'Ladki Bahin' Scheme",
+    "outlet": "ETV Bharat",
+    "url": "https://www.etvbharat.com/en/state/why-excess-expenditure-maharashtra-govt-faces-cag-questions-over-ladki-bahin-scheme-enn26122107186",
+    "year": 2026,
+    "published": "2026-12-23",
+    "summary": "India's national audit body has questioned how Maharashtra handled the money for its flagship monthly cash scheme for women, Ladki Bahin. Actual spending in 2024-25 ran well above what the state had budgeted, and the audit flagged that the women and child development department gave no concrete reason. The audit also asked why some funds paid out of the treasury were left unused in accounts. Supporters of such schemes say direct payments to women help household income and financial inclusion. Critics point to the strain on state finances and deficits.",
+    "facts": [
+     "The 2024-25 allocation for the scheme was Rs 29,693 crore, but actual spending reached Rs 33,237 crore, about Rs 3,544 crore more.",
+     "Spending on women's welfare jumped from Rs 261.78 crore in 2023-24 to Rs 33,554.36 crore in 2024-25, largely because of this scheme.",
+     "After the audit, the state's revenue deficit figure rose from Rs 29,994 crore to Rs 36,342 crore.",
+     "The fiscal deficit rose from Rs 1,24,208 crore to Rs 1,44,926 crore."
+    ],
+    "questions": [
+     "How should governments weigh the benefits of direct cash payments to women against the pressure on state budgets?",
+     "What kind of oversight would help show whether cash-transfer money is spent as planned and reaches the people it is meant for?",
+     "Could cash transfers and public services such as health and education both be funded, or do states have to choose between them?"
+    ],
+    "related": [
+     {
+      "t": "12 states to spend Rs 1.68 lakh crore on women's cash schemes: Report (PRS Legislative Research)",
+      "u": "https://www.deccanherald.com/india/12-states-to-spend-rs-168-lakh-crore-on-womens-cash-schemes-report-3787198",
+      "k": "ref"
+     },
+     {
+      "t": "Impact of women-targeted cash transfer schemes",
+      "u": "https://www.manoramayearbook.in/current-affairs/india/2026/07/07/women-targeted-cash-transfer-schemes.html",
+      "k": "ref"
+     },
+     {
+      "t": "Benazir Income Support Programme (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Benazir_Income_Support_Programme",
+      "k": "wiki"
+     },
+     {
+      "t": "Tsunami of the women centric DBT schemes can bleed state finances: SBI Report",
+      "u": "https://www.tribuneindia.com/news/business/tsunami-of-the-women-centric-dbt-schemes-can-bleed-state-finances-sbi-report/amp",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Maharashtra Minister Says Ladki Bahin Yojana Straining State Exchequer But Scheme Can't be Discontinued",
+    "outlet": "The Wire",
+    "url": "https://m.thewire.in/article/government/maharashtra-minister-says-ladki-bahin-yojana-straining-state-exchequer-but-scheme-cant-be-discontinued",
+    "year": 2026,
+    "published": "2026-11-25",
+    "summary": "A Maharashtra minister was reportedly heard in a video saying that the state's monthly cash scheme for women is putting pressure on the treasury. He also said it cannot be stopped now, because it was introduced before the 2024 state election. The scheme pays eligible women a fixed monthly sum into their bank accounts, and the ruling alliance used it heavily in its campaign. Supporters see it as income support for women. Critics see a growing fiscal burden. The publication date is approximate, because the source showed only that it was published about 30 days ago.",
+    "facts": [
+     "Women aged 21 to 65 from families earning under Rs 2.5 lakh a year get Rs 1,500 a month by direct bank transfer.",
+     "The state set aside Rs 26,500 crore for the scheme in its 2026-27 budget.",
+     "At its peak the scheme reached about 2.43 crore women.",
+     "Across India, the number of states with unconditional cash schemes for women rose from 2 in 2022-23 to 12 in 2025-26, according to PRS Legislative Research."
+    ],
+    "questions": [
+     "Once a popular cash scheme is in place, how hard is it to scale back, even when finances are tight?",
+     "How much do you think electoral politics shapes the design of welfare payments?",
+     "What would a more sustainable version of a women's cash scheme look like, and who should decide?"
+    ],
+    "related": [
+     {
+      "t": "Family Card (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Family_Card",
+      "k": "wiki"
+     },
+     {
+      "t": "Benazir Income Support Programme \u2013 Overview (official)",
+      "u": "https://www.bisp.gov.pk/Overview",
+      "k": "ref"
+     },
+     {
+      "t": "12 states to spend Rs 1.68 lakh crore on women's cash schemes: Report (PRS Legislative Research)",
+      "u": "https://www.deccanherald.com/india/12-states-to-spend-rs-168-lakh-crore-on-womens-cash-schemes-report-3787198",
+      "k": "ref"
+     },
+     {
+      "t": "Ehsaas Programme (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Ehsaas_Programme",
+      "k": "wiki"
+     }
+    ]
+   },
+   "region": "South Asia"
+  }
+ ],
+ "carried_from": "2026-12-25"
+}
