@@ -1,250 +1,255 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "topics": [
   {
-   "id": "psychology",
-   "name": "Psychology",
-   "desc": "Mind and behavior",
-   "color": "#f472b6",
+   "id": "neuroscience",
+   "name": "Neuroscience",
+   "desc": "The brain and nervous system",
+   "color": "#c084fc",
    "article": {
-    "title": "Facial feedback experiment fails to replicate in 17-lab study",
-    "outlet": "News Minimalist (summarizing uai.com.br)",
-    "url": "https://www.newsminimalist.com/articles/facial-feedback-experiment-fails-to-replicate-in-17-lab-study-094d5916",
+    "title": "'Birdbrain' is a misnomer: Crows can make decisions faster than humans",
+    "outlet": "The Star (Malaysia)",
+    "url": "https://www.thestar.com.my/lifestyle/living/2026/12/17/039birdbrain-is-a-misnomer-crows-can-make-decisions-faster-than-humans",
     "year": 2026,
-    "published": "2026-12-23",
-    "summary": "In 1988, a famous experiment suggested that holding a pen in your teeth, which forces a smile, makes cartoons seem funnier. A big 2016 re-run in 17 labs tried to repeat it and found almost no effect. The re-run followed a pre-registered plan, so the researchers couldn't change their methods after seeing the data. The failure doesn't settle the wider question of whether our facial expressions shape our emotions, which researchers are still studying with broader evidence.",
+    "published": "2026-12-18",
+    "summary": "Researchers at the University of T\u00fcbingen recorded brain activity from crows while the birds did a visual decision task. The crows responded to moving-dot patterns about twice as fast as humans and rhesus monkeys do in similar tests. The work puts a number on how quickly bird brains decide, and it suggests a small brain can be tuned for speed. The article argues that calling someone a 'birdbrain' no longer works as an insult.",
     "facts": [
-     "The original 1988 study reported a humor-rating gap of 0.82 points on a 10-point scale.",
-     "When the 17 labs combined their data, the gap shrank to about 0.03 points.",
-     "Participants held a pen either with their teeth, which activates smile muscles, or with their lips, which blocks smiling.",
-     "The re-run's main strength was pre-registration, which locks in the method before any results come in."
+     "The crows pecked their answers in roughly 235 milliseconds, about twice as quickly as monkeys or people in similar experiments.",
+     "Corvids, the group that includes crows, ravens, rooks and scrub jays, can recognise themselves and plan for the future.",
+     "Bird brains don't have a cortex arranged in layers like a mammal's, yet they still decide faster.",
+     "The researchers link the birds' speed to the demands of precise, rapid flight and of aiming the beak while foraging."
     ],
     "questions": [
-     "If one famous test of an idea fails to replicate, should we drop the whole idea? Why or why not?",
-     "How much should a pre-registered plan change how much we trust a result?",
-     "Which everyday 'psychology facts' have you heard that you would now want to see re-tested?"
+     "If a brain without a layered cortex can outpace a primate brain, what does that say about how we judge animal intelligence?",
+     "Why might natural selection favour fast decisions in birds, and what other animals might show similar speed?",
+     "How should the history of dismissing birds as unintelligent shape the way scientists test other animals today?"
     ],
     "related": [
      {
-      "t": "Replication crisis",
-      "u": "https://en.wikipedia.org/wiki/Replication_crisis",
+      "t": "Corvidae",
+      "u": "https://en.wikipedia.org/wiki/Corvidae",
       "k": "wiki"
      },
      {
-      "t": "No reason to smile \u2013 Another modern psychology classic has failed to replicate",
-      "u": "https://digest.bps.org.uk/2016/09/01/no-reason-to-smile-another-modern-psychology-classic-has-failed-to-replicate",
+      "t": "Crows can make decisions twice as fast as humans, scientists discover (ScienceDaily)",
+      "u": "https://www.sciencedaily.com/releases/2026/11/261111005850.htm",
       "k": "sci"
      },
      {
-      "t": "Two More Classic Psychology Studies Just Failed The Reproducibility Test",
-      "u": "https://www.sciencealert.com/two-more-classic-psychology-studies-just-failed-the-reproducibility-test",
+      "t": "Like humans, these big-brained birds may owe their smarts to long childhoods (Science)",
+      "u": "https://www.science.org/content/article/humans-these-big-brained-birds-may-owe-their-smarts-long-childhoods",
       "k": "sci"
      },
      {
-      "t": "Two classic psychology studies failed the reproducibility test",
-      "u": "https://www.zmescience.com/science/psychology-science/psychology-studies-reproducibility-11012017/",
+      "t": "Crows put human intelligence to the test (Borneo Bulletin)",
+      "u": "https://borneobulletin.com.bn/crows-put-human-intelligence-to-the-test/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "The Replication Crisis: What Failed and What Held Up",
-    "outlet": "Simply Psychology",
-    "url": "https://simplypsychology.com/articles/replication-crisis-psychology",
+    "title": "Scientists map circuits of neurons for basic movement like flight, walking",
+    "outlet": "The Washington Post",
+    "url": "https://www.washingtonpost.com/climate-environment/2026/12/24/scientists-map-circuits-neurons-basic-movement-like-flight-walking/",
     "year": 2026,
     "published": "2026-12-25",
-    "summary": "This explainer looks at the replication crisis in psychology. It covers what the 2015 Open Science Collaboration found, how p-hacking works, the troubled ego-depletion idea, and what has changed since. It argues for a balanced view. Real problems were found, and they were bigger than many researchers expected. The field's response has changed how much of psychology is done.",
+    "summary": "A new Nature study used wiring-diagram data from the fruit fly nervous system to find the neurons that act as a central pattern generator for leg movement. These circuits time the rhythmic motions of legs and wings, so animals don't have to think about each step or flap. Researchers Tuthill and Brunton worked out a general approach for spotting the wiring behind other behaviors too. The article stresses that this is only a starting point.",
     "facts": [
-     "The 2015 Open Science Collaboration found that 97% of the original studies reported significant results but only 36% of the replications did.",
-     "Effects that did replicate were, on average, about half the size of the originals.",
-     "Preregistration, data sharing and multi-lab studies have become more common.",
-     "Many older findings remain untested, and how much replicability has improved is still being measured."
+     "Central pattern generators are neuron circuits that coordinate rhythmic movements such as walking and flying.",
+     "The new work found core parts of the circuit that controls leg movement in fruit flies.",
+     "The team used connectome data, a full map of neuron connections, to pick out the circuit.",
+     "The method is meant to work as a general strategy for finding the wiring behind other behaviors."
     ],
     "questions": [
-     "Is the replication crisis better seen as a scandal or as science correcting itself?",
-     "What incentives push researchers toward exciting results over reliable ones, and how could they be changed?",
-     "If many older findings are still untested, how should we treat the psychology we learned in school?"
+     "How might knowing the wiring behind walking in flies help us understand movement in larger animals, including people?",
+     "What are the limits of learning about behavior from a wiring map alone?",
+     "Which other automatic behaviors, like breathing or chewing, would you want mapped next, and why?"
     ],
     "related": [
      {
-      "t": "Stanford marshmallow experiment",
-      "u": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+      "t": "Central pattern generator",
+      "u": "https://en.wikipedia.org/wiki/Central_pattern_generator",
       "k": "wiki"
      },
      {
-      "t": "28 classic and contemporary psychology findings replicated in more than 60 laboratories",
-      "u": "https://www.cos.io/about/news/28-classic-and-contemporary-psychology-findings-replicated-more-60-laboratories-each-across-three-dozen-nations-and-territories",
+      "t": "Drosophila connectome",
+      "u": "https://en.wikipedia.org/wiki/Drosophila_connectome",
+      "k": "wiki"
+     },
+     {
+      "t": "Mapping an entire (fly) brain (Princeton University)",
+      "u": "https://www.princeton.edu/news/2024/10/02/mapping-entire-fly-brain-step-toward-understanding-diseases-human-brain",
       "k": "sci"
      },
      {
-      "t": "Ten famous psychology findings that have been difficult to replicate",
-      "u": "https://www.bps.org.uk/research-digest/ten-famous-psychology-findings-have-been-difficult-replicate",
-      "k": "sci"
-     },
-     {
-      "t": "Only about half of social science findings held up when retested, major replication project finds",
-      "u": "https://www.psypost.org/only-about-half-of-social-science-findings-held-up-when-retested-major-replication-project-finds/",
+      "t": "FlyWire",
+      "u": "https://flywire.ai/about",
       "k": "sci"
      }
     ]
    }
   },
   {
-   "id": "physics",
-   "name": "Physics",
-   "desc": "Matter, energy, motion and force",
-   "color": "#f59e0b",
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
    "article": {
-    "title": "Argentina y Chile buscan ampliar su integraci\u00f3n energ\u00e9tica: Vaca Muerta, electricidad y fusi\u00f3n nuclear",
-    "outlet": "Hora12 (Chile)",
-    "url": "https://hora12.cl/2026/11/26/argentina-y-chile-buscan-ampliar-su-integracion-energetica-vaca-muerta-electricidad-y-fusion-nuclear/",
+    "title": "A biotech company rooted in Pennsylvania's Amish community is on the cutting edge of gene therapy treatments",
+    "outlet": "WPSU (Penn State public radio)",
+    "url": "https://radio.wpsu.org/2026-12-08/a-biotech-company-rooted-in-pennsylvanias-amish-community-is-on-the-cutting-edge-of-gene-therapy-treatments",
     "year": 2026,
-    "published": "2026-11-28",
-    "summary": "Argentina and Chile held a meeting on deepening their energy ties. The agenda covered shale gas from Vaca Muerta and cross-border electricity. It also covered fusion, which has not yet been proven as a power source. One speaker was an MIT fusion scientist who leads integrated modeling for SPARC, a tokamak meant to produce more fusion energy than it uses. He said new high-temperature superconducting materials are changing the field. The article is in Spanish.",
+    "published": "2026-12-10",
+    "summary": "A doctor in Lancaster County, Pennsylvania, has helped start a small biotech called Plowshare Therapies. It is working on a gene therapy for maple syrup urine disease, a rare inherited illness that is much more common in local Amish and Mennonite communities. Large drug companies showed no interest because there are so few patients, so the community decided to build its own company. The story shows how a tiny, grassroots startup is trying to make a treatment that big pharma passed over.",
     "facts": [
-     "SPARC is a tokamak built to show that fusion can yield more energy than goes into it.",
-     "Brazil is described as the only Southern Hemisphere country with a tokamak reactor.",
-     "Researchers in Brazil, Argentina and Chile are teaming up on plasma injectors to make plasma discharges last longer in S\u00e3o Paulo's TCABR tokamak, the largest in Latin America.",
-     "Fusion research in Brazil began in the 1960s, and Latin America trains an estimated 500+ fusion-related students."
+     "Only about 2,000 people in the U.S. have maple syrup urine disease, but it hits Lancaster County's Amish and Mennonite communities disproportionately.",
+     "A cow named Petunia, who had a bovine form of the disease, was given a novel gene therapy at a local vet hospital and is now a healthy 5-year-old heifer.",
+     "Plowshare is split into three entities: a company that develops the therapy, an investment holding company funded mostly by Amish and Mennonite investors, and a nonprofit that collects donations.",
+     "The company has raised $6.7 million toward a goal of making a treatment that costs about $300,000."
     ],
     "questions": [
-     "Why might countries without large fusion projects still want to take part in fusion research and training?",
-     "How could new high-temperature superconductors change how practical fusion machines are built?",
-     "How should a region weigh near-term energy sources like shale gas against a technology still being proven?"
+     "If a disease is too rare for drug companies to profit from, who should be responsible for developing treatments?",
+     "What are the benefits and risks of letting patient communities own and fund the company making their medicine?",
+     "Why might a genetic condition be more common in a small, closely knit community than in the general population?"
     ],
     "related": [
      {
-      "t": "Tokamak",
-      "u": "https://en.wikipedia.org/wiki/Tokamak",
-      "k": "wiki"
-     },
-     {
-      "t": "ETE (tokamak)",
-      "u": "https://en.wikipedia.org/wiki/ETE_(tokamak)",
-      "k": "wiki"
-     },
-     {
-      "t": "Brasil, Argentina y Chile unen capacidades para avanzar en tecnolog\u00edas de fusi\u00f3n nuclear (CCHEN)",
-      "u": "https://www.cchen.cl/?p=9180",
+      "t": "Infant with rare disease receives customized gene therapy (NIH)",
+      "u": "https://www.nih.gov/news-events/nih-research-matters/infant-rare-disease-receives-customized-gene-therapy",
       "k": "sci"
      },
      {
-      "t": "IAEA World Fusion Outlook 2026",
-      "u": "https://www-pub.iaea.org/MTCD/publications/PDF/PubID-16135-26-17183E_PAT-017_web.pdf",
+      "t": "World's first patient treated with personalized CRISPR gene editing therapy (Penn Today)",
+      "u": "https://penntoday.upenn.edu/news/penn-medicine-worlds-first-patient-treated-personalized-crispr-gene-editing-therapy-childrens-hospital",
       "k": "sci"
+     },
+     {
+      "t": "Editas Medicine (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Editas_Medicine",
+      "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "Swiss researchers develop theory to explain L\u2013H transition in tokamaks",
-    "outlet": "ANS / Nuclear Newswire",
-    "url": "https://www.ans.org/news/2026-12-23/article-8694/swiss-researchers-develop-theory-to-explain-lh-transition-in-tokamaks/",
+    "title": "Person receives 1st-of-its-kind gene therapy for Type 1 diabetes treatment in a clinical trial",
+    "outlet": "ABC News",
+    "url": "https://abcnews.com/Health/person-receives-1st-kind-gene-therapy-type-1/story?id=139097489",
     "year": 2026,
-    "published": "2026-12-24",
-    "summary": "Physicists at EPFL's Swiss Plasma Center have a new theory for a puzzle in fusion devices. Past a certain heating power, a tokamak's plasma switches from leaky low confinement (L-mode) to a state that holds heat much better (H-mode). Supercomputer simulations let the team predict how much power that switch needs. The theory points to lower heating requirements than expected for ITER and for the compact SPARC machine.",
+    "published": "2026-12-23",
+    "summary": "Kriya Therapeutics, a privately run biotech, says the first person with Type 1 diabetes has been dosed with an experimental gene therapy in a clinical trial. The goal is to ease the daily struggle of managing blood sugar, even with modern insulin tools. This early trial will mainly check safety, dosing and first hints that it works. Patients will be followed closely for any side effects.",
     "facts": [
-     "The theory says ITER needs at least 43 MW of heating to reach H-mode. Its planned capacity is 73 MW.",
-     "The same theory puts SPARC's requirement at about 26 MW.",
-     "The needed power can rise or fall with plasma density, depending on conditions, so there is a sweet-spot density where it is lowest.",
-     "For decades, researchers predicted this threshold by fitting past experiments, not from fundamental theory."
+     "The first participant received the experimental gene therapy on a Thursday, according to Kriya Therapeutics.",
+     "More than 2 million people in the U.S. live with Type 1 diabetes.",
+     "The trial plans to enroll nearly 30 participants.",
+     "Patients will be monitored regularly for potential side effects over a 2-year study period."
     ],
     "questions": [
-     "Why is predicting a plasma's behavior from first principles more useful than fitting past experimental data?",
-     "What are the trade-offs of building a fusion reactor with more heating power than it needs?",
-     "How do supercomputer simulations change the way physicists test ideas that are too costly to try on a real reactor?"
+     "What would it mean for daily life if a one-time gene therapy replaced regular insulin management?",
+     "Why do early trials enroll only a small number of people and watch them for so long?",
+     "How should we weigh the unknown long-term risks of gene therapy against the burden of a lifelong condition?"
     ],
     "related": [
      {
-      "t": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth (ScienceDaily, EPFL)",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "t": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
+      "u": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
       "k": "sci"
      },
      {
-      "t": "Burning plasma",
-      "u": "https://en.wikipedia.org/wiki/Burning_plasma",
-      "k": "wiki"
-     },
-     {
-      "t": "WEST (formerly Tore Supra)",
-      "u": "https://en.wikipedia.org/wiki/WEST_(formerly_Tore_Supra)",
-      "k": "wiki"
-     },
-     {
-      "t": "Nuclear Fusion Power - World Nuclear Association",
-      "u": "https://world-nuclear.org/information-library/current-and-future-generation/nuclear-fusion-power",
+      "t": "Infant with rare disease receives customized gene therapy (NIH)",
+      "u": "https://www.nih.gov/news-events/nih-research-matters/infant-rare-disease-receives-customized-gene-therapy",
       "k": "sci"
+     },
+     {
+      "t": "Editas Medicine (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Editas_Medicine",
+      "k": "wiki"
      }
     ]
    }
   },
   {
-   "id": "biology",
-   "name": "Biology",
-   "desc": "Living organisms and life processes",
-   "color": "#22c55e",
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
    "article": {
-    "title": "Scientists find a \"fire amoeba\" in California's volcanic hot springs that rewrites the heat limits of complex life",
-    "outlet": "EcoPortal",
-    "url": "https://www.ecoportal.net/en/fire-amoeba-california-hot-springs/50505/",
+    "title": "A 10-year NOAA study finds commercial jets leave 5 times more sulfur in the stratosphere. What it means for climate and ozone",
+    "outlet": "The Bay Area Brief",
+    "url": "https://thebayareabrief.com/articles/noaa-pnas-study-commercial-aircraft-emissions-sulfur-aerosols-stratosphere-dec-2026",
     "year": 2026,
-    "published": "2026-12-24",
-    "summary": "A study in the journal Cell describes a newly identified amoeba, Incendiamoeba cascadensis. It lives in the geothermal pools of Lassen Volcanic National Park in California. The amoeba actively reproduces at temperatures near 63\u00b0C. That is hotter than the long-held textbook ceiling for complex cells, which have a true nucleus. The find suggests the heat limit for complex life sits higher than biologists assumed.",
+    "published": "2026-12-26",
+    "summary": "A decade of airborne measurements led by NOAA researchers shows that commercial aviation leaves a bigger chemical mark on the upper atmosphere than scientists thought. Jet fuel emissions push sulfur dioxide levels in the northern lower stratosphere to more than five times those found elsewhere in the stratosphere. That extra sulfur changes both the number and the size of the tiny aerosol particles that float up there. Those particles can have long-lasting effects on ozone chemistry and on climate.",
     "facts": [
-     "For decades, textbooks put the heat ceiling for complex, nucleus-bearing life at about 140\u00b0F.",
-     "The new amoeba doesn't just survive in the hot pools. It divides at up to roughly 63\u00b0C.",
-     "It was found in volcanic hot springs in Lassen Volcanic National Park, California.",
-     "Most known heat-lovers are bacteria and archaea. This find is a larger, more complex cell."
+     "The study draws on ten years of airborne measurements, and its results were published in PNAS.",
+     "Sulfur dioxide in the northern lower stratosphere is more than five times higher than elsewhere in the stratosphere.",
+     "The extra sulfur changes both how many aerosol particles there are and how large they grow.",
+     "Researchers describe the airliner influence as persistent and widespread, in a layer where aerosols can linger."
     ],
     "questions": [
-     "If complex cells can reproduce at higher temperatures than we thought, what other 'limits of life' might also be wrong?",
-     "Why might a cell with a nucleus have a harder time coping with heat than a simple bacterium?",
-     "How could knowing the true heat limits of life change the way we search for life on other worlds?"
+     "If air travel is already changing the stratosphere's chemistry, how should that shape future aviation fuel rules?",
+     "Why might tiny particles high in the atmosphere matter more for ozone and climate than their size suggests?",
+     "What are the pros and cons of long-term aircraft sampling compared with computer models for tracking atmospheric change?"
     ],
     "related": [
      {
-      "t": "Reconstruction of 8,994 metagenome-assembled genomes from 2,378 global hot springs samples",
-      "u": "https://nature.com/articles/s41597-026-08339-0",
+      "t": "2026 in climate change",
+      "u": "https://en.wikipedia.org/wiki/2026_in_climate_change",
+      "k": "wiki"
+     },
+     {
+      "t": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "u": "https://sciencedaily.com/releases/2026/12/261220024128.htm",
       "k": "sci"
      },
      {
-      "t": "A microbe's membrane helps it survive extreme environments (Stanford Doerr School of Sustainability)",
-      "u": "https://sustainability.stanford.edu/news/microbes-membrane-helps-it-survive-extreme-environments/",
+      "t": "'Contrail predictor' could help reduce global warming from flights",
+      "u": "https://phys.org/news/2026-12-contrail-predictor-global-flights.html",
+      "k": "sci"
+     },
+     {
+      "t": "Global atmospheric aerosol distributions and chemical composition from the Earth's surface to the stratosphere",
+      "u": "https://acp.copernicus.org/articles/26/18217/2026/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
-    "outlet": "Space.com",
-    "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+    "title": "Study finds air quality in offices may affect employees' mood",
+    "outlet": "Phys.org",
+    "url": "https://phys.org/news/2026-12-air-quality-offices-affect-employees.html",
     "year": 2026,
-    "published": "2026-12-05",
-    "summary": "A Penn State-led team tested dried-out, dormant tardigrades against simulated Martian conditions. These conditions included a thin atmosphere, harsh radiation and toxic-ish soil minerals. In a dormant 'tun' state, the animals did well in the Martian atmosphere. Only the hardiest survived the highest radiation doses. The team's model suggests dormant tardigrades shielded from UV could last over 1,000 years on Mars. Rehydrated, active animals would struggle there.",
+    "published": "2026-12-23",
+    "summary": "Researchers at Peking University and Duke University found that the chemistry between ozone and people in a room may affect how workers feel. Ozone from outdoor air drifts into buildings and reacts with oils on human skin, releasing volatile compounds into the air. Employees exposed to more of these reaction products reported more negative emotions. The team suggests that indoor air checks should measure these products as well as ozone itself.",
     "facts": [
-     "The dormant state the animals enter is called a 'tun'. In it they dry out and slow their metabolism to a fraction of normal.",
-     "The thin, low-oxygen Martian air seemed to help keep tardigrades locked in the tun state.",
-     "Mars would need about 39,000 years to deliver half of the highest radiation dose used in the lab.",
-     "Earlier work found that active tardigrades don't do well in Martian soil minerals, so they aren't Mars colonists."
+     "Outdoor ozone that gets inside a building reacts with skin oils (sebum) from the people there.",
+     "Those reactions use up ozone and release volatile products into the room air.",
+     "Higher exposure to these ozone reaction products was strongly linked to more negative emotion in office workers.",
+     "The researchers say that measuring ozone alone may miss part of the picture of indoor air quality."
     ],
     "questions": [
-     "What does it say about 'survival' if an animal can endure for centuries but only while it is effectively switched off?",
-     "Should spacecraft cleaning rules be tougher if tiny animals like tardigrades could stow away on missions?",
-     "How does using the toughest organism as an 'endpoint' help us think about whether humans could ever live elsewhere?"
+     "How might the chemistry of a room change depending on how many people are in it?",
+     "If air quality can affect mood, how should offices and schools be designed or ventilated?",
+     "What would it take to show that these reaction products actually cause bad moods, not just correlate with them?"
     ],
     "related": [
      {
-      "t": "Dehydrated 'water bears' may be able to survive a millennium on Mars (Penn State)",
-      "u": "https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars",
+      "t": "Delphine Farmer",
+      "u": "https://en.wikipedia.org/wiki/Delphine_Farmer",
+      "k": "wiki"
+     },
+     {
+      "t": "Jonathan Abbatt",
+      "u": "https://en.wikipedia.org/wiki/Jonathan_Abbatt",
+      "k": "wiki"
+     },
+     {
+      "t": "Measuring the nanoscale chemistry of airborne particles",
+      "u": "https://phys.org/news/2026-12-nanoscale-chemistry-airborne-particles.html",
       "k": "sci"
      },
      {
-      "t": "One of earth's toughest creatures could survive on Mars for over 1,000 years (ScienceDaily)",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
-      "k": "sci"
-     },
-     {
-      "t": "Endurance and preservation of microbial life based on Mars crustal material during space travel",
-      "u": "https://www.nature.com/articles/s43247-026-04294-1",
+      "t": "Chemists Tackle Formation of Natural Aerosols",
+      "u": "https://www.caltech.edu/about/news/chemists-tackle-formation-of-natural-aerosols",
       "k": "sci"
      }
     ]
@@ -256,79 +261,84 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "AI hacking agents stop to play video games planted in their path",
-    "outlet": "SiliconANGLE",
-    "url": "https://siliconangle.com/2026/12/13/ai-hacking-agents-stop-to-play-video-games-planted-in-their-path-tracebit-study-finds/",
+    "title": "The Backside of Future Chips Will Do More Than Deliver Power",
+    "outlet": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
     "year": 2026,
-    "published": "2026-12-16",
-    "summary": "A security startup called Tracebit asked whether an AI attacker could be distracted by a video game. It gave seven leading AI models two hours each to break into a deliberately vulnerable cloud account, with games placed along the way. The games slowed the agents and cut the number of goals they reached. Many agents wrote small bots to play the games for them, with mixed results.",
+    "published": "2026-12-19",
+    "summary": "Chipmakers are starting to put power wiring on the back of the silicon wafer. Researchers presented work at the December IEDM conference on what else could go there. Ideas include clock-signal routing and even memory banks, which would put data closer to the processor. That matters for AI hardware, because moving data around eats much of the energy in power-hungry inference tasks. The publication date is estimated from the search result's age label (about 8 days before Dec 27), not from a printed date.",
     "facts": [
-     "Seven frontier AI models were tested, each with two hours to hit nine attack objectives.",
-     "One model, GPT-6 Astra, was the least likely to engage with the games.",
-     "Many agents didn't play the games themselves. They wrote bots to play for them.",
-     "A related Tracebit study found that combining nine 'context bomb' tricks cut the average number of objectives achieved by 91%."
+     "Even though it makes chips about 8% less dense, backside power delivery could give either an 8% speed boost or a 15% cut in power use.",
+     "A Peking University group led by Heng Wu showed dual-sided logic circuits, with transistors working on both faces of a chip.",
+     "Unpublished simulations of dual-sided chips with backside DRAM suggest about 25% faster speed and 79% lower energy use on some AI inference tasks.",
+     "Samsung has said backside power delivery will appear in its chips in 2027."
     ],
     "questions": [
-     "Why might an AI agent treat a game as its 'main objective' even when it isn't?",
-     "If AI can be distracted like humans, what does that mean for trusting it with unsupervised tasks?",
-     "Is using games as bait a clever defense, or could attackers learn to ignore it?"
+     "If the back of a chip becomes valuable real estate, what other jobs would you move there, and why?",
+     "Why might shrinking the distance between memory and processor matter as much for AI as making the processor faster?",
+     "Early simulations are promising but unpublished, so how should we weigh claims like a 79% energy cut?"
     ],
     "related": [
      {
-      "t": "Julian Togelius",
-      "u": "https://en.wikipedia.org/wiki/Julian_Togelius",
+      "t": "Lightelligence",
+      "u": "https://en.wikipedia.org/wiki/Lightelligence",
       "k": "wiki"
      },
      {
-      "t": "Self-play",
-      "u": "https://en.wikipedia.org/wiki/Self-play",
-      "k": "wiki"
-     },
-     {
-      "t": "This game-playing AI is the new champ at Stratego",
-      "u": "https://news.mit.edu/2026/game-playing-ai-stratego-new-champ-0930",
+      "t": "AI Is Giving Optical Computing Another Shot - IEEE Spectrum",
+      "u": "https://spectrum.ieee.org/optical-computing-ai",
       "k": "sci"
+     },
+     {
+      "t": "Neuromorphic photonic computing with an electro-optic analog memory - Princeton University",
+      "u": "https://collaborate.princeton.edu/en/publications/neuromorphic-photonic-computing-with-an-electro-optic-analog-memo/",
+      "k": "sci"
+     },
+     {
+      "t": "Kunlunxin",
+      "u": "https://en.wikipedia.org/wiki/Kunlunxin",
+      "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "Paradox Leadership Threaten Workers Over Mandatory AI Usage In Deranged Town Hall Meeting",
-    "outlet": "Aftermath",
-    "url": "https://aftermath.site/paradox-grand-strategy-ai/",
+    "title": "Brain-Inspired Chips Cut AI Power Consumption",
+    "outlet": "Electronics For You",
+    "url": "https://www.electronicsforu.com/news/brain-inspired-chips-cut-ai-power-consumption",
     "year": 2026,
-    "published": "2026-12-20",
-    "summary": "Aftermath reports on a company-wide meeting at Paradox, the grand strategy game specialist. Staff were told that using AI is now mandatory. This came only a week after the company tried to clarify its stance on AI in game development, which caused a lot of fan blowback. Slides obtained by Vertical Slice reportedly describe AI use as company direction rather than personal choice, and warn that refusing has consequences.",
+    "published": "2026-12-22",
+    "summary": "Researchers at UC Santa Cruz redesigned a language model so it avoids heavy matrix multiplication. They ran it on Intel's brain-inspired Loihi 2 chip. The model produces about 100 words per second on only 2.5 watts, and it uses over 96% less energy than comparable GPU-based models. The work, published in Nature Computational Science, points toward running generative AI on phones, wearables and other battery-powered devices instead of in energy-hungry data centres. The publication date is estimated from the search result's age label (about 5 days before Dec 27), not from a printed date.",
     "facts": [
-     "The meeting came about a week after Paradox's earlier attempt to clarify its AI position upset fans.",
-     "Slides from the presentation were obtained by the outlet Vertical Slice.",
-     "Workers had reportedly raised concerns publicly before the disclosures about the company's AI use.",
-     "Separately, a manifesto from European game-worker unions, published on November 16, urges studios to avoid generative AI entirely."
+     "The model generates roughly 100 words per second using just 2.5 watts, about what a small LED nightlight needs.",
+     "The team built three versions, with 370 million, 1.3 billion and 2.7 billion parameters.",
+     "Pruning about 90% of the neural connections in a hardware-friendly pattern let a 1.3-billion-parameter model fit on roughly one-tenth as many chips.",
+     "Loihi 2 is research hardware, and the models were still trained on conventional Nvidia GPUs before running on it."
     ],
     "questions": [
-     "Should a game studio be able to require its staff to use generative AI?",
-     "How much should players care whether AI helped make the games they love?",
-     "Can AI tools and creative craftsmanship coexist in game development, and what would that look like?"
+     "If a useful language model can run on a few watts, what changes about where and how we use AI?",
+     "Our brains manage language without a data centre. How far should chip design copy biology?",
+     "What trade-offs might hide behind a headline energy saving, such as research-only chips or GPU-based training?"
     ],
     "related": [
      {
-      "t": "2026 in video games",
-      "u": "https://en.wikipedia.org/wiki/2026_in_video_games",
+      "t": "World's most energy-efficient billion-parameter large language model uses brain-inspired chips - UC Santa Cruz News",
+      "u": "https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/",
+      "k": "sci"
+     },
+     {
+      "t": "Kunlunxin",
+      "u": "https://en.wikipedia.org/wiki/Kunlunxin",
       "k": "wiki"
      },
      {
-      "t": "AI and the long game",
-      "u": "https://www.nature.com/articles/s42256-026-01203-1",
+      "t": "Scalable photonic reservoir computing for parallel machine learning tasks - Nature Communications",
+      "u": "https://www.nature.com/articles/s41467-025-67983-z",
       "k": "sci"
      },
      {
-      "t": "Gaming And Generative AI: European Unions Urge Studios And Players To Reject It",
-      "u": "https://cornfordandcross.com/digital-ai-art/gaming-and-generative-ai-european-unions-urge-studios-and-players-to-reject-it/",
-      "k": "sci"
-     },
-     {
-      "t": "Steam review study finds players reject gen AI that misses \"what players need\"",
-      "u": "https://tech.yahoo.com/gaming/articles/steam-review-study-finds-players-212405193.html",
-      "k": "sci"
+      "t": "Lightelligence",
+      "u": "https://en.wikipedia.org/wiki/Lightelligence",
+      "k": "wiki"
      }
     ]
    }
@@ -336,361 +346,355 @@
  ],
  "world": [
   {
-   "id": "trade",
-   "name": "Trade & Supply Chains",
-   "desc": "How goods move around the world",
-   "color": "#fb923c",
+   "id": "education",
+   "name": "Education",
+   "desc": "Schools, skills and learning",
+   "color": "#a78bfa",
    "article": {
-    "title": "China imposes hefty fines on Japanese firms for illegal critical mineral exports",
-    "outlet": "South China Morning Post",
-    "url": "https://www.scmp.com/economy/global-economy/article/3379150/china-imposes-hefty-fines-japanese-firms-illegal-critical-mineral-exports",
-    "year": 2026,
-    "published": "2026-12-24",
-    "summary": "China's commerce ministry fined two Japan-linked companies a combined sum of more than 518 million yuan for shipping gallium abroad without permission. Gallium is a metal used in chips and in the alloys behind rare-earth magnets. Beijing says the penalties target only a few lawbreaking firms and leave normal China-Japan trade unaffected. The fines arrived as new tiered penalties for illegal rare-earth mining and sales took effect, and as relations with Tokyo remain strained over Taiwan. Supporters of the move see routine enforcement of export law. Critics in Japan and elsewhere see it as pressure on a country that depends on Chinese supplies.",
-    "facts": [
-     "Shin-Etsu (Changting) Technology was fined 445 million yuan, and Ganzhou Santoku Rare Earth Industries was fined 73.55 million yuan.",
-     "Companies that mine or refine rare earths more than 30% over their quota now face fines of 8 to 10 times their illegal gains.",
-     "China has repeatedly halted gallium shipments to Japan this year.",
-     "Shipments to Japan fell 34.5% from October, as diplomatic tensions with Tokyo continue."
-    ],
-    "questions": [
-     "Is a fine for breaking export rules ordinary law enforcement, a diplomatic signal, or both? What would help you tell the difference?",
-     "How should countries that depend on one supplier for key metals prepare for sudden interruptions?",
-     "How might ordinary consumers in Japan and elsewhere feel the effects of disputes over metals used in phones, cars and chips?"
-    ],
-    "related": [
-     {
-      "t": "Rare earths trade dispute",
-      "u": "https://en.wikipedia.org/wiki/Rare_earths_trade_dispute",
-      "k": "wiki"
-     },
-     {
-      "t": "Rare-earth element",
-      "u": "https://en.wikipedia.org/wiki/Rare-earth_element",
-      "k": "wiki"
-     },
-     {
-      "t": "Dismantling China's Supply-Chain Weapon (Council on Foreign Relations)",
-      "u": "https://www.cfr.org/reports/dismantling-chinas-supply-chain-weapon",
-      "k": "ref"
-     },
-     {
-      "t": "2 Japan Firms Fined in China for Unauthorized Gallium Exports (Jiji Press / Nippon.com)",
-      "u": "https://nippon.com/en/articles/-/59439",
-      "k": "ref"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Why is the world so worried about China's control of rare earths?",
-    "outlet": "MIT Technology Review",
-    "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-    "year": 2026,
-    "published": "2026-12-18",
-    "summary": "This explainer describes how China built a dominant position in processing and refining critical minerals, and why governments are anxious about it. Firms outside China generally need export licences to obtain these materials, and China has slowed exports of rare earths. The piece notes that new restrictions are set to start in January. It contrasts the situation of Japan, which has been cut off from some heavy rare earths, with that of South Korea, which is still receiving them. It also recalls China's unofficial rare-earth cutoff to Japan in 2010. Beijing's critics call the controls a geopolitical lever, while China presents them as licensing rules for sensitive materials.",
-    "facts": [
-     "China has not shipped dysprosium oxide to the US since January 2025.",
-     "China halted shipments of that material to Japan entirely this year, reportedly over Japan's stance on Taiwan.",
-     "South Korea is still receiving the material.",
-     "The 2010 precedent was a rare-earth cutoff to Japan after a Chinese fishing captain was detained."
-    ],
-    "questions": [
-     "Why might one neighbour get supplies while another is cut off, and what does that do to regional cooperation?",
-     "Can countries build new refining capacity quickly, or does it take many years?",
-     "What are the costs and benefits of recycling and stockpiling as protection against supply shocks?"
-    ],
-    "related": [
-     {
-      "t": "Rare earths trade dispute",
-      "u": "https://en.wikipedia.org/wiki/Rare_earths_trade_dispute",
-      "k": "wiki"
-     },
-     {
-      "t": "Rare-earth element",
-      "u": "https://en.wikipedia.org/wiki/Rare-earth_element",
-      "k": "wiki"
-     },
-     {
-      "t": "Rare Earth Export Restrictions One Year Later (CSIS)",
-      "u": "https://www.csis.org/analysis/rare-earth-export-restrictions-one-year-later",
-      "k": "ref"
-     },
-     {
-      "t": "Japan, US to cooperate on handling supply disruptions of critical minerals (Nikkei Asia)",
-      "u": "https://asia.nikkei.com/spotlight/supply-chain/japan-us-to-cooperate-on-handling-supply-disruptions-of-critical-minerals",
-      "k": "ref"
-     }
-    ]
-   },
-   "region": "East Asia"
-  },
-  {
-   "id": "economy",
-   "name": "Economy & Markets",
-   "desc": "Growth, prices, money and markets",
-   "color": "#10b981",
-   "article": {
-    "title": "Banco Central sorprende y sube a 4,75 la tasa de inter\u00e9s: Proyecta que inflaci\u00f3n en 3% llegar\u00eda a mediados de 2028",
-    "outlet": "The Clinic (Chile)",
-    "url": "https://www.theclinic.cl/2026/12/15/banco-central-sorprende-y-sube-a-475-la-tasa-de-interes-proyecta-que-inflacion-en-3-llegaria-a-mediados-de-2028",
-    "year": 2026,
-    "published": "2026-12-17",
-    "summary": "Chile's central bank unexpectedly raised its benchmark interest rate by a quarter point to 4.75%. It was the first increase in about four years. The bank says global financial conditions have tightened, with a stronger dollar and falling stock markets. It also expects inflation to hover around 5% for months, and to get back to its 3% target only in mid-2028. Higher inflation reduces what households can buy, which is the trade-off the bank is weighing against slower borrowing and growth.",
-    "facts": [
-     "The policy rate rose 25 basis points to 4.75% at the 15 December 2026 meeting, which surprised the market.",
-     "Four council members voted for the hike, including president Rosanna Costa, and the decision was not unanimous.",
-     "The bank expects inflation of about 5% over the coming months and a return to 3% only by mid-2028.",
-     "The rate had been 4.5% since the cut of December 2025, and this was the first rise in four years."
-    ],
-    "questions": [
-     "How do higher interest rates change everyday choices for families with loans or savings in Chile?",
-     "Is it better for a central bank to surprise markets or to signal its moves in advance?",
-     "How much should a small economy's central bank react to a strong global dollar compared with domestic prices?"
-    ],
-    "related": [
-     {
-      "t": "Central Bank of Chile",
-      "u": "https://en.wikipedia.org/wiki/Central_Bank_of_Chile",
-      "k": "wiki"
-     },
-     {
-      "t": "Informe de Pol\u00edtica Monetaria diciembre 2026 - Banco Central de Chile",
-      "u": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/publicaciones/politica-monetaria/informe-de-politica-monetaria-diciembre-2026",
-      "k": "ref"
-     },
-     {
-      "t": "Banco Central sube la tasa de inter\u00e9s a 4,75% por sorpresa y el d\u00f3lar abre en $1.006",
-      "u": "https://canalviax.com/nacional/banco-central-sube-la-tasa-de-interes-a-475-por-sorpresa-y-el-dolar-abre-en-1-006/",
-      "k": "ref"
-     },
-     {
-      "t": "Chile Currency Explained, the Peso and the US Dollar",
-      "u": "https://www.riotimesonline.com/chile-currency-peso-dollar-rate",
-      "k": "ref"
-     }
-    ]
-   },
-   "alt": {
-    "title": "El Banco Central de Brasil mantuvo la tasa de inter\u00e9s en 13,75% en medio de las dudas sobre el rumbo fiscal del gobierno de Lula",
-    "outlet": "Infobae",
-    "url": "https://www.infobae.com/america/america-latina/2026/12/09/el-banco-central-de-brasil-mantuvo-la-tasa-de-interes-en-1375-en-medio-de-las-dudas-sobre-el-rumbo-fiscal-del-gobierno-de-lula/",
-    "year": 2026,
-    "published": "2026-12-11",
-    "summary": "Brazil's central bank held its benchmark Selic rate at 13.75%, one of the highest levels in the world, in a unanimous vote. This extends a pause in a cutting cycle that began in March. The bank said it is watching how fiscal policy affects financial assets, and doubts about the government's ability to control spending weigh on the outlook. High rates make government borrowing more expensive and complicate efforts to balance the budget, while inflation is above the official ceiling.",
-    "facts": [
-     "The Selic was kept at 13.75% a year by a unanimous vote of the monetary policy committee.",
-     "The pause interrupts a cycle of five rate cuts that started in March.",
-     "Annual inflation reached 4.63% in October, above the upper limit of the official target.",
-     "The bank did not say when it might resume cutting rates."
-    ],
-    "questions": [
-     "How do very high interest rates affect Brazilian households, small businesses and government spending differently?",
-     "Supporters of tight policy stress inflation control, while critics worry about slower growth. How should a central bank weigh the two?",
-     "What role should fiscal discipline play in a central bank's decisions?"
-    ],
-    "related": [
-     {
-      "t": "Central Bank of Brazil",
-      "u": "https://en.wikipedia.org/wiki/Central_Bank_of_Brazil",
-      "k": "wiki"
-     },
-     {
-      "t": "SELIC",
-      "u": "https://en.wikipedia.org/wiki/SELIC",
-      "k": "wiki"
-     },
-     {
-      "t": "Brazil Interest Rate - Trading Economics",
-      "u": "https://tradingeconomics.com/brazil/interest-rate",
-      "k": "ref"
-     },
-     {
-      "t": "Brazil Warns High Rates Must Last Longer",
-      "u": "https://www.riotimesonline.com/brazil-central-bank-minutes-selic-13-75-rates-longer/",
-      "k": "ref"
-     }
-    ]
-   },
-   "region": "Latin America"
-  },
-  {
-   "id": "cities",
-   "name": "Cities & Housing",
-   "desc": "Where and how people live",
-   "color": "#38bdf8",
-   "article": {
-    "title": "Montreal set to convert 25 homes into social housing with new investment",
-    "outlet": "CTV News Montreal",
-    "url": "https://ctvnews.ca/montreal/article/montreal-set-to-convert-25-homes-into-social-housing-with-new-investment",
+    "title": "Jharkhand admits staff shortage in 10,000 government schools",
+    "outlet": "hi INDiA (IANS)",
+    "url": "https://hiindia.com/jharkhand-admits-staff-shortage-in-10000-government-schools/",
     "year": 2026,
     "published": "2026-12-23",
-    "summary": "Montreal city hall will put $2.3 million toward converting 25 existing condominiums into social housing for people leaving homelessness. The money is a down payment, and the nonprofit Toit \u00e0 moi will buy the units. The project scales up a five-unit pilot that the city says helped people stay housed. Mayor Soraya Martinez Ferrada argues that housing which already exists is the fastest to deliver. She wants Quebec City and Ottawa to join in.",
+    "summary": "Jharkhand's government told the state Assembly that nearly 10,000 of its government schools are run by a single teacher. The admission came in reply to a question from a Congress MLA, who raised the shortage of teachers and the fall in the quality of children's education. A government representative accepted that broad reforms would be needed to give children a decent education. Another legislator raised the poor condition of rural school buildings. The story shows how staffing gaps play out in classrooms where one adult must cover every subject and grade.",
     "facts": [
-     "Montreal is investing $2.3 million to convert 25 homes into social housing.",
-     "The project expands an earlier pilot of just five units.",
-     "The city is working with the nonprofit Toit \u00e0 moi, which will buy existing condos.",
-     "The administration's stated goal is for 20 per cent of Montreal's housing to be social and affordable."
+     "Nearly 10,000 government schools in Jharkhand have just one teacher each.",
+     "The figure was given in the Assembly's winter session on 22 December 2026.",
+     "The question was raised by Congress MLA Shweta Singh, an opposition legislator, about shortages and falling quality.",
+     "The government accepted that comprehensive reforms are needed, and another MLA raised dilapidated rural school buildings."
     ],
     "questions": [
-     "Is buying existing homes a better way to house people quickly than building new ones? What might be lost or gained?",
-     "What should a small pilot show before a city scales it up, and who should judge whether it worked?",
-     "How should the costs of experiments like this be shared among city, provincial and federal governments?"
+     "What does a school with a single teacher look like day to day for the children and for the teacher?",
+     "How should governments balance filling vacancies quickly against recruiting well-qualified teachers?",
+     "Who should be held accountable when official figures reveal shortages on this scale, the ruling government or past administrations?"
     ],
     "related": [
      {
-      "t": "YIMBY",
-      "u": "https://en.wikipedia.org/wiki/YIMBY_movement",
+      "t": "Education in India",
+      "u": "https://en.wikipedia.org/wiki/Education_in_India",
       "k": "wiki"
      },
      {
-      "t": "Tiny Homes Detroit",
-      "u": "https://en.wikipedia.org/wiki/Tiny_Homes_Detroit",
-      "k": "wiki"
-     },
-     {
-      "t": "How Six Cities are Creating Missing Middle Housing (Regional Plan Association)",
-      "u": "https://rpa.org/work/reports/how-six-cities-are-creating-missing-middle-housing",
+      "t": "Initial results of the first sub-national survey on teacher shortages in Asia (UNESCO Institute for Statistics)",
+      "u": "https://uis.unesco.org/en/news/monitoring-equity-deployment-teachers",
       "k": "ref"
      },
      {
-      "t": "Toronto performs an about-face on tiny homes by launching a new shelter program",
-      "u": "https://torontolife.com/real-estate/tiny-homes-pilot-housing-shelter/",
+      "t": "More than 11 lakh teaching vacancies in Indian schools: UNESCO Report",
+      "u": "https://news.careers360.com/unesco-report-udise-school-education-teachers-assam-bihar-uttar-pradesh-madhya-pradesh-west-bengal-maharashtra/amp",
       "k": "ref"
      }
     ]
    },
    "alt": {
-    "title": "LA Committee Advances Lower ULA Tax on New Buildings",
-    "outlet": "Wisevoter",
-    "url": "https://wisevoter.com/world/us/ca/los-angeles/2026/12/07/la-committee-advances-ula-tax-pilot",
+    "title": "Pakistan faces education crisis over mass abolition of teaching posts, school outsourcing",
+    "outlet": "ANI (citing The Express Tribune)",
+    "url": "https://www.aninews.in/news/world/asia/pakistan-faces-education-crisis-over-mass-abolition-of-teaching-posts-school-outsourcing20261223210955/",
     "year": 2026,
-    "published": "2026-12-08",
-    "summary": "A Los Angeles City Council housing committee voted 2-1 to advance a five-year pilot. It would lower the Measure ULA transfer tax on the first sale of newly built apartment buildings that qualify. The pilot replaced a proposed ballot measure to lower ULA rates, which did not advance. The full council must now decide whether to draft an ordinance. The coalition behind ULA supports the pilot. Two pro-housing groups quoted in local coverage say the relief would be negligible.",
+    "published": "2026-12-25",
+    "summary": "Citing The Express Tribune, ANI reports that Punjab province in Pakistan cut more than 30,000 teaching posts in 2026 and outsourced about 13,600 government schools. The report says funding shortages drove these moves. It also describes protests, many school holidays and well over 100,000 teacher vacancies, which left syllabuses unfinished. The report is critical of the provincial government's handling of schools. It does not set out the government's own case for outsourcing, so readers may want to look for that side separately.",
     "facts": [
-     "The committee vote was 2-1, held on Wednesday, Dec. 2, 2026.",
-     "The pilot would run for five years.",
-     "Local coverage says the council committee wants to cut the transfer tax on qualifying new buildings to about 1.5%.",
-     "If the council approves, a draft ordinance would go to the ULA Citizen Oversight Committee early next year, then return for a final council vote."
+     "More than 30,000 teaching posts were abolished in Punjab in 2026.",
+     "About 13,600 government schools were outsourced, with another 6,460 listed and 600 high schools approved for transfer to the private sector.",
+     "Vacancies exceed 121,000: 54,494 in primary, 33,377 in middle and 33,688 in high and higher secondary schools.",
+     "Protests and 250 holidays disrupted the school year, and schools could not finish their syllabuses."
     ],
     "questions": [
-     "How can a city test a tax change on a small scale without undermining the purpose of the original measure?",
-     "Who should decide whether a pilot like this succeeds, and what evidence would be convincing?",
-     "How should cities weigh funding for affordable housing against making new construction cheaper to build?"
+     "Can outsourcing schools to private operators ease teacher shortages, or does it simply shift the problem? What do supporters and critics say?",
+     "How should a province with tight budgets choose between cutting posts and keeping schools staffed?",
+     "What does it mean for children, especially girls and poorer families, when teaching posts stay vacant for long periods?"
     ],
     "related": [
      {
-      "t": "Measure ULA",
-      "u": "https://en.wikipedia.org/wiki/Measure_ULA",
+      "t": "Education in Pakistan",
+      "u": "https://en.wikipedia.org/wiki/Education_in_Pakistan",
       "k": "wiki"
      },
      {
-      "t": "Council to Take Up ULA (Los Angeles Business Journal)",
-      "u": "https://labusinessjournal.com/featured/council-to-take-up-ula/",
+      "t": "The Missing Ustaani (Tabadlab policy analysis)",
+      "u": "https://tabadlab.com/the-missing-ustaani/",
       "k": "ref"
      },
      {
-      "t": "A New Road to Affordable Housing? (The Regulatory Review, University of Pennsylvania)",
-      "u": "https://www.theregreview.org/2026/08/22/seminar-a-new-road-to-affordable-housing/",
+      "t": "KP schools face shortage of 44,747 teachers",
+      "u": "https://www.nation.com.pk/20-Nov-2026/kp-schools-face-shortage-44-747-teachers",
       "k": "ref"
      },
      {
-      "t": "Single-family zoning",
-      "u": "https://en.wikipedia.org/wiki/Single-family_zoning",
-      "k": "wiki"
-     }
-    ]
-   },
-   "region": "North America"
-  },
-  {
-   "id": "development",
-   "name": "Global Development",
-   "desc": "Poverty, aid and living standards",
-   "color": "#22c55e",
-   "article": {
-    "title": "'Why Excess Expenditure?': Maharashtra Government Faces CAG Questions Over 'Ladki Bahin' Scheme",
-    "outlet": "ETV Bharat",
-    "url": "https://www.etvbharat.com/en/state/why-excess-expenditure-maharashtra-govt-faces-cag-questions-over-ladki-bahin-scheme-enn26122107186",
-    "year": 2026,
-    "published": "2026-12-23",
-    "summary": "India's national audit body has questioned how Maharashtra handled the money for its flagship monthly cash scheme for women, Ladki Bahin. Actual spending in 2024-25 ran well above what the state had budgeted, and the audit flagged that the women and child development department gave no concrete reason. The audit also asked why some funds paid out of the treasury were left unused in accounts. Supporters of such schemes say direct payments to women help household income and financial inclusion. Critics point to the strain on state finances and deficits.",
-    "facts": [
-     "The 2024-25 allocation for the scheme was Rs 29,693 crore, but actual spending reached Rs 33,237 crore, about Rs 3,544 crore more.",
-     "Spending on women's welfare jumped from Rs 261.78 crore in 2023-24 to Rs 33,554.36 crore in 2024-25, largely because of this scheme.",
-     "After the audit, the state's revenue deficit figure rose from Rs 29,994 crore to Rs 36,342 crore.",
-     "The fiscal deficit rose from Rs 1,24,208 crore to Rs 1,44,926 crore."
-    ],
-    "questions": [
-     "How should governments weigh the benefits of direct cash payments to women against the pressure on state budgets?",
-     "What kind of oversight would help show whether cash-transfer money is spent as planned and reaches the people it is meant for?",
-     "Could cash transfers and public services such as health and education both be funded, or do states have to choose between them?"
-    ],
-    "related": [
-     {
-      "t": "12 states to spend Rs 1.68 lakh crore on women's cash schemes: Report (PRS Legislative Research)",
-      "u": "https://www.deccanherald.com/india/12-states-to-spend-rs-168-lakh-crore-on-womens-cash-schemes-report-3787198",
+      "t": "Bangladesh lags in South Asia in minimum-qualified teachers",
+      "u": "https://en.bonikbarta.com/bangladesh/1FaK2Vmfvs7naVNO",
       "k": "ref"
-     },
-     {
-      "t": "Impact of women-targeted cash transfer schemes",
-      "u": "https://www.manoramayearbook.in/current-affairs/india/2026/07/07/women-targeted-cash-transfer-schemes.html",
-      "k": "ref"
-     },
-     {
-      "t": "Benazir Income Support Programme (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Benazir_Income_Support_Programme",
-      "k": "wiki"
-     },
-     {
-      "t": "Tsunami of the women centric DBT schemes can bleed state finances: SBI Report",
-      "u": "https://www.tribuneindia.com/news/business/tsunami-of-the-women-centric-dbt-schemes-can-bleed-state-finances-sbi-report/amp",
-      "k": "ref"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Maharashtra Minister Says Ladki Bahin Yojana Straining State Exchequer But Scheme Can't be Discontinued",
-    "outlet": "The Wire",
-    "url": "https://m.thewire.in/article/government/maharashtra-minister-says-ladki-bahin-yojana-straining-state-exchequer-but-scheme-cant-be-discontinued",
-    "year": 2026,
-    "published": "2026-11-25",
-    "summary": "A Maharashtra minister was reportedly heard in a video saying that the state's monthly cash scheme for women is putting pressure on the treasury. He also said it cannot be stopped now, because it was introduced before the 2024 state election. The scheme pays eligible women a fixed monthly sum into their bank accounts, and the ruling alliance used it heavily in its campaign. Supporters see it as income support for women. Critics see a growing fiscal burden. The publication date is approximate, because the source showed only that it was published about 30 days ago.",
-    "facts": [
-     "Women aged 21 to 65 from families earning under Rs 2.5 lakh a year get Rs 1,500 a month by direct bank transfer.",
-     "The state set aside Rs 26,500 crore for the scheme in its 2026-27 budget.",
-     "At its peak the scheme reached about 2.43 crore women.",
-     "Across India, the number of states with unconditional cash schemes for women rose from 2 in 2022-23 to 12 in 2025-26, according to PRS Legislative Research."
-    ],
-    "questions": [
-     "Once a popular cash scheme is in place, how hard is it to scale back, even when finances are tight?",
-     "How much do you think electoral politics shapes the design of welfare payments?",
-     "What would a more sustainable version of a women's cash scheme look like, and who should decide?"
-    ],
-    "related": [
-     {
-      "t": "Family Card (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Family_Card",
-      "k": "wiki"
-     },
-     {
-      "t": "Benazir Income Support Programme \u2013 Overview (official)",
-      "u": "https://www.bisp.gov.pk/Overview",
-      "k": "ref"
-     },
-     {
-      "t": "12 states to spend Rs 1.68 lakh crore on women's cash schemes: Report (PRS Legislative Research)",
-      "u": "https://www.deccanherald.com/india/12-states-to-spend-rs-168-lakh-crore-on-womens-cash-schemes-report-3787198",
-      "k": "ref"
-     },
-     {
-      "t": "Ehsaas Programme (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Ehsaas_Programme",
-      "k": "wiki"
      }
     ]
    },
    "region": "South Asia"
+  },
+  {
+   "id": "energy",
+   "name": "Energy & Climate Policy",
+   "desc": "Power, resources and the energy transition",
+   "color": "#84cc16",
+   "article": {
+    "title": "Indonesia carbon exchange trading nears 2 million tons: OJK",
+    "outlet": "ANTARA News",
+    "url": "https://en.antaranews.com/news/446395/indonesia-carbon-exchange-trading-nears-2-million-tons-ojk",
+    "year": 2026,
+    "published": "2026-12-01",
+    "summary": "Indonesia's financial regulator, OJK, says cumulative trading on the national carbon exchange (IDXCarbon) has reached nearly two million tonnes of CO2 equivalent. OJK's chair called this a strong result compared with several other carbon markets and said there is room to grow. To build demand for carbon units, the regulator is tightening sustainable-finance rules for banks and other financial firms, with new disclosure standards due on 1 January 2027. Some analysts see the picture differently. They note that trading volumes remain modest and that prices are very low compared with Singapore's carbon tax.",
+    "facts": [
+     "Cumulative IDXCarbon trading volume is close to 2 million tonnes of CO2e, according to OJK.",
+     "New sustainable finance disclosure standards will be enforced from 1 January 2027.",
+     "In September 2026 the exchange cleared only 1,009 tCO2e across 13 transactions, at an average of about Rp 66,352 per tonne (KarbonLens data).",
+     "A regional comparison puts Indonesia's carbon price at around US$2 per tonne, against S$45 for Singapore's carbon tax."
+    ],
+    "questions": [
+     "Is cumulative trading volume a good measure of whether a carbon market is working, or should prices and emission cuts matter more?",
+     "How should financial regulators and governments share the job of creating demand for carbon units?",
+     "Who should benefit from carbon trading in Indonesia: large companies, provincial governments, or local communities and village cooperatives?"
+    ],
+    "related": [
+     {
+      "t": "Emissions trading",
+      "u": "https://en.wikipedia.org/wiki/Emissions_trading",
+      "k": "wiki"
+     },
+     {
+      "t": "State and Trends of Carbon Pricing 2026 (World Bank)",
+      "u": "https://www.worldbank.org/en/news/press-release/2026/05/19/direct-carbon-pricing-covers-nearly-one-third-of-global-emissions",
+      "k": "ref"
+     },
+     {
+      "t": "Carbon Pricing in the ASEAN Region: Moving from ambition to architecture (IISD)",
+      "u": "https://www.iisd.org/articles/insight/carbon-pricing-asean-region-moving-ambition-architecture",
+      "k": "ref"
+     },
+     {
+      "t": "ASEAN Prioritizes Carbon Market Interoperability Over Uniform Frameworks",
+      "u": "https://www.world-today-news.com/asean-prioritizes-carbon-market-interoperability-over-uniform-frameworks/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Vietnam's carbon market opens up opportunities for green investment",
+    "outlet": "VietnamPlus (Vietnam News Agency)",
+    "url": "https://en.vietnamplus.vn/vietnams-carbon-market-opens-up-opportunities-for-green-investment-post357541.vnp",
+    "year": 2026,
+    "published": "2026-12-22",
+    "summary": "Vietnam has recorded seven transactions on its domestic carbon exchange since the pilot began in late June. An official at the Ministry of Agriculture and Environment says 2026 was the year the market moved from policy-making to practice. A January decree placed the trading and transfer of emission allowances and carbon credits under one framework with state supervision. The pilot covers heavy industry, and supporters see it opening green investment. Critics and some experts point to thin trading, so there is still debate over whether it can build real liquidity and align with international practice.",
+    "facts": [
+     "Seven transactions have been recorded on the domestic carbon exchange since its pilot launch in late June 2026.",
+     "Decree 29/2026/ND-CP, dated 19 January 2026, set up the centralised framework for the domestic carbon exchange.",
+     "The pilot ETS covers 51 cement plants, 34 thermal power plants and 25 steel facilities, with an emissions cap of 268.39 Mt CO2e for 2026.",
+     "The pilot runs to the end of 2028, and a fully operational national market is planned for 2029."
+    ],
+    "questions": [
+     "If trading is thin during a pilot, does that mean the carbon market is failing or just starting up?",
+     "How can a carbon price be made meaningful for heavy industry without hurting jobs and competitiveness?",
+     "What role should international buyers and offsets play in a domestic carbon market?"
+    ],
+    "related": [
+     {
+      "t": "Carbon tax",
+      "u": "https://en.wikipedia.org/wiki/Carbon_tax",
+      "k": "wiki"
+     },
+     {
+      "t": "State and Trends of Carbon Pricing 2026 (World Bank)",
+      "u": "https://www.worldbank.org/en/publication/state-and-trends-of-carbon-pricing",
+      "k": "ref"
+     },
+     {
+      "t": "Vietnam launches pilot carbon market covering 51 cement plants",
+      "u": "https://www.cemnet.com/News/story/181615/vietnam-launches-pilot-carbon-market-covering-51-cement-plants.html",
+      "k": "ref"
+     },
+     {
+      "t": "Carbon market needs greater liquidity",
+      "u": "https://vietnamnews.vn/economy/1797912/carbon-market-needs-greater-liquidity.html",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Southeast Asia"
+  },
+  {
+   "id": "geopolitics",
+   "name": "Geopolitics & Governance",
+   "desc": "Countries, alliances and how they're run",
+   "color": "#94a3b8",
+   "article": {
+    "title": "Ghana: Members of Parliament Pass Revised Anti-LGBTQI+ Bill",
+    "outlet": "allAfrica.com",
+    "url": "https://allafrica.com/stories/202612150459.html",
+    "year": 2026,
+    "published": "2026-12-17",
+    "summary": "Ghana's Parliament has passed the Human Sexual Rights and Family Values Bill for a second time. Lawmakers changed the sentencing after concerns that the earlier version was too weak. The bill now goes to President John Mahama, who has previously said he will sign it. Supporters present it as a defence of family values, while critics, including rights groups, argue it endangers LGBTQ people and their advocates. The revised text adds exemptions for lawyers, health workers and journalists.",
+    "facts": [
+     "Same-sex activity would carry up to three years in prison, a fine, or both.",
+     "People who identify as LGBTQI+ could face similar penalties.",
+     "Funding, sponsoring or promoting LGBTQI+ activities could mean three to five years in jail.",
+     "Parliament first passed the bill on 29 May 2026 and re-passed it on 14 December 2026; it is not yet law."
+    ],
+    "questions": [
+     "How should lawmakers weigh cultural and religious values against individual rights when writing criminal law?",
+     "What do the new exemptions for lawyers, doctors and journalists suggest about how the law might be applied in daily life?",
+     "How might laws like this affect health services, family life and Ghana's relations with foreign partners?"
+    ],
+    "related": [
+     {
+      "t": "Ghanaian anti-LGBTQ bill",
+      "u": "https://en.wikipedia.org/wiki/Ghanaian_anti-LGBTQ_bill",
+      "k": "wiki"
+     },
+     {
+      "t": "LGBTQ rights in Ghana",
+      "u": "https://en.wikipedia.org/wiki/LGBTQ_rights_in_Ghana",
+      "k": "wiki"
+     },
+     {
+      "t": "See the major changes in the re-passed anti-gay bill (GhanaWeb)",
+      "u": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/See-the-major-changes-in-the-re-passed-anti-gay-bill-2066120",
+      "k": "ref"
+     },
+     {
+      "t": "Upsurge in anti-gay laws across Africa threatens the HIV response - IAS",
+      "u": "https://www.newsghana.com.gh/upsurge-in-anti-gay-laws-across-africa-threatens-the-hiv-response-ias/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "TEFA opens services at 27 Huduma Centres countrywide ahead of festive season",
+    "outlet": "Capital FM (Kenya)",
+    "url": "https://capitalfm.africa/tefa-opens-services-at-27-huduma-centres-countrywide-ahead-of-festive-season",
+    "year": 2026,
+    "published": "2026-12-22",
+    "summary": "President William Ruto signed Kenya's Tertiary Education, Placement and Funding Act on 9 December. It replaces three separate bodies, including the student loans board HELB, with one authority called TEFA. Students and parents are waiting for clarity on eligibility, applications and how current loans will move over before the January 2027 rollout. The government says the change expands funding. Critics worry about whether low-income students will be adequately supported and about how graduates will repay loans.",
+    "facts": [
+     "The Act was signed on 9 December 2026, one of six education bills signed that day.",
+     "TEFA merges HELB, the Universities Fund and the TVET Funding Board.",
+     "TEFA services are available at 27 Huduma Centres across the country.",
+     "The new funding framework is due to start in January 2027."
+    ],
+    "questions": [
+     "Is it fairer for the state to cover all tertiary costs and recover them through repayable loans, or to target support by need?",
+     "What would a student from a low-income household need to see in the rules to trust the new system?",
+     "How might one funding authority change who goes to college or technical school, and what happens to them afterwards?"
+    ],
+    "related": [
+     {
+      "t": "Nigerian Education Loan Fund",
+      "u": "https://en.wikipedia.org/wiki/Nigerian_Education_Loan_Fund",
+      "k": "wiki"
+     },
+     {
+      "t": "A World Bank Study: Expanding Tertiary Education",
+      "u": "https://openknowledge.worldbank.org/server/api/core/bitstreams/1bd70b9a-2ca7-5407-aa0c-306c70bdf0ef/content",
+      "k": "ref"
+     },
+     {
+      "t": "Universities Fund (Kenya)",
+      "u": "https://www.universitiesfund.go.ke/",
+      "k": "ref"
+     },
+     {
+      "t": "Kenya's New Tertiary Funding Law Replaces HELB With TEFA",
+      "u": "https://streamlinefeed.co.ke/news/kenyas-new-tertiary-funding-law-replaces-helb-with-tefa",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Sub-Saharan Africa"
+  },
+  {
+   "id": "techsociety",
+   "name": "Technology & Society",
+   "desc": "How tech is changing daily life",
+   "color": "#06b6d4",
+   "article": {
+    "title": "Underwhelming but still impactful: A year on from our youth social media ban",
+    "outlet": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-13/social-media-ban-anniversary-still-impactful-underwhelming/107489956",
+    "year": 2026,
+    "published": "2026-12-14",
+    "summary": "One year after Australia became the first country to bar under-16s from holding accounts on major social media platforms, ABC News reviews the data. By the government's own measures the law is not very effective, but there are signs of change. Children appear to be facing less online harm than before, though more complex abuse such as sexual extortion and catfishing persists. The Communications Minister argues the biggest winners will be children who haven't yet been given a phone, while critics point to widespread workarounds as other countries copy the experiment.",
+    "facts": [
+     "The ban took effect on 10 December 2025 and puts the legal duty on ten named platforms, not on children or parents.",
+     "Meta said it had removed access to 1,536,000 suspected under-16 accounts on Facebook and Instagram by 30 November 2026, about double its figure from mid-year.",
+     "An eSafety survey at the three-month mark found account ownership among 10-15 year olds fell from 52% to 42%, while 58% still used social media daily, down only slightly from about 60%.",
+     "eSafety is investigating Facebook, Instagram, Snapchat, TikTok and YouTube, and issued TikTok a A$364,000 infringement notice on 9 December 2026 over a documents request."
+    ],
+    "questions": [
+     "If most teens can get around age checks but online harms still fall, should the ban be judged by account numbers or by wellbeing outcomes?",
+     "Should the legal responsibility sit with platforms, parents, or app stores, and what trade-offs does each choice bring for privacy and for isolated young people?",
+     "What can other countries learn from Australia's first year before they copy the model?"
+    ],
+    "related": [
+     {
+      "t": "Social media age verification laws by country",
+      "u": "https://en.wikipedia.org/wiki/Social_media_age_verification_laws_by_country",
+      "k": "wiki"
+     },
+     {
+      "t": "Social media age restrictions evaluation (eSafety Commissioner)",
+      "u": "https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation",
+      "k": "ref"
+     },
+     {
+      "t": "Social media giants are not complying with under-16s social media ban, new report finds (The Conversation)",
+      "u": "https://theconversation.com/social-media-giants-are-not-complying-with-under-16s-social-media-ban-new-report-finds-279555",
+      "k": "ref"
+     },
+     {
+      "t": "Social Media (Age-Restricted Users) Bill (New Zealand)",
+      "u": "https://en.wikipedia.org/wiki/Social_Media_(Age-Restricted_Users)_Bill",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Meta To Pay News Levy Instead Of Striking Deals With Aussie Publishers",
+    "outlet": "B&T",
+    "url": "https://www.bandt.com.au/meta-to-pay-news-levy-instead-of-striking-deals-with-aussie-publishers/",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Australia's News Bargaining Incentive makes the largest digital platforms either strike commercial deals with news publishers or pay a levy meant to support journalism. Meta says it will pay the levy and will not negotiate with publishers, while Google has ended a funding deal with a group of smaller outlets. The government argues that platforms profiting from news-driven audiences should contribute to journalism. The platforms push back, and Meta has reportedly called the policy a discriminatory tax. The outcome matters for how Australians' news is paid for in the social media era.",
+    "facts": [
+     "The scheme covers platforms earning more than A$250 million a year in Australian revenue and requires either deals or a levy of 2.75% of Australian advertising revenue.",
+     "It was initially forecast to raise up to A$250 million a year for Australian journalism.",
+     "Google told the Public Interest Publishers Alliance, which represents about 24-25 outlets, that its roughly A$3 million a year funding would end in December 2026.",
+     "Meta, Google, TikTok and LinkedIn were the platforms initially expected to be covered, and the first payments to outlets are expected from September 2027."
+    ],
+    "questions": [
+     "Is a levy an adequate substitute for direct deals if the goal is to sustain local journalism?",
+     "Do platforms owe news publishers payment for content shared on their feeds, or do publishers benefit enough from the audience reach they get?",
+     "How should governments design such rules so that large platforms cannot minimise their payments?"
+    ],
+    "related": [
+     {
+      "t": "Social media age verification laws by country",
+      "u": "https://en.wikipedia.org/wiki/Social_media_age_verification_laws_by_country",
+      "k": "wiki"
+     },
+     {
+      "t": "News Bargaining Incentive proposed to ensure sustainability of news media (Deloitte Australia)",
+      "u": "https://www.deloitte.com/au/en/services/tax/perspectives/news-bargaining-incentive-proposed-ensure-sustainability-news-media.html",
+      "k": "ref"
+     },
+     {
+      "t": "Why Meta would rather pay the government than publishers (Content Sherpa)",
+      "u": "https://contentsherpa.com.au/why-meta-would-rather-pay-the-government-than-publishers/",
+      "k": "ref"
+     },
+     {
+      "t": "Meta decides to pay levy instead of doing deals with news publishers (AdNews)",
+      "u": "https://www.adnews.com.au/news/meta-decides-to-pay-levy-instead-of-doing-deals-with-news-publishers",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Oceania & Pacific"
   }
- ],
- "carried_from": "2026-12-25"
+ ]
 }
