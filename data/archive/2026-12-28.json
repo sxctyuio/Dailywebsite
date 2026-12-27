@@ -1,0 +1,675 @@
+{
+ "date": "2026-12-28",
+ "topics": [
+  {
+   "id": "physics",
+   "name": "Physics",
+   "desc": "Matter, energy, motion and force",
+   "color": "#f59e0b",
+   "article": {
+    "title": "CERN physicists glimpse first evidence of 'instantons' \u2014 bizarre 'quantum tunneling' events predicted 50 years ago",
+    "outlet": "Live Science",
+    "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "Physicists working with the ATLAS experiment at CERN's Large Hadron Collider may have found the first experimental hint of instantons. These are rare events in which quantum particles tunnel through space, and theorists predicted them about 50 years ago. The team saw more round, particle-rich collision sprays than their model of ordinary collisions predicted. The excess is not yet strong enough to count as a discovery, and ordinary collisions could still explain it. If it holds up, it would give a first look at the 'topology' of the vacuum, meaning the ways the strong-force field can twist even in empty space.",
+    "facts": [
+     "The excess in the data reached 3.5 sigma, short of the 5-sigma bar needed to claim a discovery.",
+     "A 5-sigma result means odds of roughly 1 in 3.5 million that it's a fluke.",
+     "Instantons would offer a first experimental look at how the strong-force field can be twisted even in empty space.",
+     "Researchers at the University of Bonn, with colleagues from Oxford and Prague, played a leading role in the analysis."
+    ],
+    "questions": [
+     "Why do particle physicists insist on such a strict 5-sigma threshold before calling something a discovery, and is it the right standard?",
+     "What does it mean for 'empty space' to have a structure, and how might a collider reveal it?",
+     "If ordinary collisions could still explain this excess, how should scientists and the public treat a tantalizing but unconfirmed signal?"
+    ],
+    "related": [
+     {
+      "t": "Anadi Canepa (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Anadi_Canepa",
+      "k": "wiki"
+     },
+     {
+      "t": "CERN Detects Strange Particle Collisions That Could Help Explain Why We Exist (SciTechDaily, University of Bonn)",
+      "u": "https://scitechdaily.com/cern-detects-strange-particle-collisions-that-could-help-explain-why-we-exist/",
+      "k": "sci"
+     },
+     {
+      "t": "ATLAS strengthens the case for the origin of mass (CERN via Phys.org)",
+      "u": "https://phys.org/news/2026-12-atlas-case-mass.html",
+      "k": "sci"
+     },
+     {
+      "t": "Particle and nuclear physics: highlights of 2026 (Physics World)",
+      "u": "https://physicsworld.com/a/particle-and-nuclear-physics-highlights-of-2026/",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "A Mysterious Particle Blasted Through Earth. Nearly Four Years Later, Physicists Still Can't Explain It",
+    "outlet": "ZME Science",
+    "url": "https://www.zmescience.com/science/news-science/particle-through-earth-dark-matter-icecube-rep/",
+    "year": 2026,
+    "published": "2026-12-17",
+    "summary": "A mysterious high-energy particle was detected by the KM3NeT neutrino telescope in the Mediterranean, and physicists still can't explain it almost four years on. To be detected, it had to pass through about 150 kilometres of rock and seawater. Some researchers suggest it could be a sign of dark matter at work. One of them says neutrino telescopes might be turned into dark-matter detectors under the right conditions. The mystery is still unresolved.",
+    "facts": [
+     "The particle had to thread through roughly 93 miles (150 km) of rock and seawater to reach the detector.",
+     "Nearly four years after the event, physicists still have no agreed explanation for it.",
+     "One physicist told New Scientist the result opens a new way to test dark matter.",
+     "The idea is that neutrino telescopes could be converted into dark-matter detectors under the right conditions."
+    ],
+    "questions": [
+     "Why might a detector built to catch neutrinos also be useful for hunting dark matter?",
+     "How should scientists weigh a single, unexplained event against a body of repeatable measurements?",
+     "What kinds of follow-up observations would you want before accepting a dark-matter explanation?"
+    ],
+    "related": [
+     {
+      "t": "Anadi Canepa (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Anadi_Canepa",
+      "k": "wiki"
+     },
+     {
+      "t": "A Possible Hint of a Mighty WIMP (Physics, APS)",
+      "u": "https://physics.aps.org/articles/v19/177",
+      "k": "sci"
+     },
+     {
+      "t": "One of the biggest assumptions about dark matter may be wrong (ScienceDaily, UC Santa Cruz)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
+      "k": "sci"
+     },
+     {
+      "t": "The universe's ghostliest particles expose a hidden limit of quantum physics (ScienceDaily, MIT)",
+      "u": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cs",
+   "name": "Computer Science",
+   "desc": "Computation, information and systems",
+   "color": "#38bdf8",
+   "article": {
+    "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
+    "outlet": "IEEE Spectrum",
+    "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "Amazon's new tool, Greenlight, tries to stop AI agents from going rogue by using mathematical proof instead of hope. Developers describe rules in everyday language, and an AI model turns them into formally verified policies. Those policies are expressed in Lean, a programming language built for writing machine-checkable proofs. The agent's actions are then checked against the rules as it runs.",
+    "facts": [
+     "Lean is a programming language designed for writing proofs that a computer can check, not just for building apps.",
+     "Formal methods have traditionally needed expert mathematicians to write the rules, and Greenlight automates that step with language models.",
+     "Greenlight works as a plug-in for AI coding assistants such as Claude Code, Codex and Kiro.",
+     "Once policies are approved, they are compiled to SQL, and checking each agent action adds only tens of milliseconds to a tool call."
+    ],
+    "questions": [
+     "If an AI writes the rules that constrain another AI, how much should we trust the result?",
+     "Could formal proofs about software behavior become a normal part of everyday programming?",
+     "Which high-stakes industries would benefit most from mathematically guaranteed agent behavior, and why?"
+    ],
+    "related": [
+     {
+      "t": "Python (programming language)",
+      "u": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+      "k": "wiki"
+     },
+     {
+      "t": "Agents as Software: A Programming Languages Agenda for Agent Reliability",
+      "u": "https://arxiv.org/pdf/2609.32198",
+      "k": "sci"
+     },
+     {
+      "t": "TIOBE Index for December 2026",
+      "u": "https://www.tiobe.com/tiobe-index/",
+      "k": "sci"
+     },
+     {
+      "t": "Rust (programming language)",
+      "u": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Four in 10 developers have shipped AI-written code they did not fully understand",
+    "outlet": "e27",
+    "url": "https://e27.co/four-in-10-developers-have-shipped-ai-written-code-they-did-not-fully-understand-20261223/",
+    "year": 2026,
+    "published": "2026-12-25",
+    "summary": "Agoda surveyed more than 800 developers and engineering leaders across Southeast Asia and India about working with AI coding agents. Most say a human must sign off on AI-written work before it goes live. The article argues that sign-off means little if the approver doesn't understand the code. It also covers junior developers' job worries, pay differences for AI skills, and the effect of usage caps on how developers work.",
+    "facts": [
+     "49% of junior developers in the Agoda survey felt less secure about their future because of AI agents.",
+     "79% said a human must approve AI-generated work before release, and 42% would blame the approving developer for an outage.",
+     "Singapore's NodeFlair found that engineers with AI skills earn 13 to 25 percent more than their peers.",
+     "Four in five developers in the study already work under token quotas, usage limits or budget restrictions."
+    ],
+    "questions": [
+     "What does it mean to be responsible for code you did not write and do not fully understand?",
+     "How might AI coding agents change which programming skills are worth learning first?",
+     "Should companies cap AI usage if it makes developers lose sight of the code?"
+    ],
+    "related": [
+     {
+      "t": "Cangjie (programming language)",
+      "u": "https://en.wikipedia.org/wiki/Cangjie_(programming_language)",
+      "k": "wiki"
+     },
+     {
+      "t": "TIOBE Index for December 2026",
+      "u": "https://www.tiobe.com/tiobe-index/",
+      "k": "sci"
+     },
+     {
+      "t": "Developer confidence in AI remains high, but nearly nine in ten still check its output",
+      "u": "https://www.tribuneindia.com/news/business/developer-confidence-in-ai-remains-high-but-nearly-nine-in-ten-still-check-its-output-according-to-new-agoda-report",
+      "k": "sci"
+     },
+     {
+      "t": "Python (programming language)",
+      "u": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+      "k": "wiki"
+     }
+    ]
+   }
+  },
+  {
+   "id": "psychology",
+   "name": "Psychology",
+   "desc": "Mind and behavior",
+   "color": "#f472b6",
+   "article": {
+    "title": "Cognitive Dissonance: Everyday Examples and the Evidence",
+    "outlet": "Yalom",
+    "url": "https://www.yalom.com/cognitive-dissonance-explained/",
+    "year": 2026,
+    "published": "2026-12-28",
+    "summary": "This explainer looks at cognitive dissonance, the uncomfortable tension we feel when our actions don't match our beliefs. It walks through the famous one-dollar versus twenty-dollar experiments that made Festinger's theory a social psychology staple. It then asks how well the idea holds up, using a large multi-laboratory replication published in 2024. The piece weighs what that replication did and didn't confirm.",
+    "facts": [
+     "Leon Festinger set out the theory of cognitive dissonance in 1957.",
+     "In the classic experiments, people paid only one dollar to say something untrue ended up changing their own opinion of a dull task.",
+     "Twenty dollars was reason enough for the fib, so those students felt no need to change their minds.",
+     "The 2024 replication was run by many laboratories working together, led by David Vaidis, and tested the essay version of the paradigm."
+    ],
+    "questions": [
+     "Why might a small reward change our attitudes more than a big one?",
+     "If a replication confirms only part of a famous theory, should we still trust the theory?",
+     "What everyday decision of yours looks like dissonance in action, and how did you justify it?"
+    ],
+    "related": [
+     {
+      "t": "Replication crisis",
+      "u": "https://en.wikipedia.org/wiki/Replication_crisis",
+      "k": "wiki"
+     },
+     {
+      "t": "28 classic and contemporary psychology findings replicated in more than 60 laboratories across three dozen nations and territories",
+      "u": "https://www.cos.io/about/news/28-classic-and-contemporary-psychology-findings-replicated-more-60-laboratories-each-across-three-dozen-nations-and-territories",
+      "k": "sci"
+     },
+     {
+      "t": "Dozens of Labs Respond to Call to Bolster Reliability of Psychology Research",
+      "u": "https://www.scientificamerican.com/article/dozens-of-labs-respond-to-bolster-reliability-of-psychology-research/",
+      "k": "sci"
+     },
+     {
+      "t": "Stanford marshmallow experiment",
+      "u": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": {
+    "title": "What is priming in psychology? Types, examples, evidence",
+    "outlet": "Yalom",
+    "url": "https://yalom.com/priming-explained",
+    "year": 2026,
+    "published": "2026-12-28",
+    "summary": "This explainer separates the solid parts of priming research from the shaky parts. Classic word-based priming, where related words are recognised a little faster, is a well-established lab effect. Social priming is more contested. A famous study claimed that old-age words slow people's walking, but a Brussels team repeated it with more participants and automatic timing and found no slowing. They also found that the experimenters' expectations may have shaped the result.",
+    "facts": [
+     "In the 1971 Meyer and Schvaneveldt study, related word pairs like nurse and doctor were accepted slightly faster than unrelated pairs.",
+     "The speed gain was just under a tenth of a second.",
+     "In 2012, St\u00e9phane Doyen's team in Brussels repeated the elderly-walking study with infrared-style automatic timing and found no slowing.",
+     "In a second experiment, the effect appeared when the experimenters believed participants would walk slowly."
+    ],
+    "questions": [
+     "Can the expectations of the people running an experiment quietly change its results, and how could researchers guard against that?",
+     "Why do some priming effects replicate while others fade?",
+     "How should we treat a striking psychology finding that has been popular for decades but is now disputed?"
+    ],
+    "related": [
+     {
+      "t": "Replication crisis",
+      "u": "https://en.wikipedia.org/wiki/Replication_crisis",
+      "k": "wiki"
+     },
+     {
+      "t": "Ten famous psychology findings that have been difficult to replicate",
+      "u": "https://www.bps.org.uk/research-digest/ten-famous-psychology-findings-have-been-difficult-replicate",
+      "k": "sci"
+     },
+     {
+      "t": "Stanford marshmallow experiment",
+      "u": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+      "k": "wiki"
+     },
+     {
+      "t": "A replication tour de force",
+      "u": "https://www.bps.org.uk/research-digest/replication-tour-de-force",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ai",
+   "name": "Artificial Intelligence",
+   "desc": "Machines that learn and reason",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Euclyd runs language model on first AI inference chips",
+    "outlet": "Bits&Chips",
+    "url": "https://bits-chips.com/article/euclyd-runs-language-model-on-first-ai-inference-chips/",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "Euclyd is a young chip company in Eindhoven, the Netherlands. It has shown a large language model running on lab boards that carry several of its first programmable AI chips. The company says only ten weeks passed between getting the silicon back from Samsung Foundry and running the model. Euclyd aims the design at fast, interactive and agent-style AI, where requests can't easily be bundled into big batches. It claims much lower power use and cost than GPUs, but these are the company's own figures, and selected customers are only now being invited to lab demos.",
+    "facts": [
+     "The chips were built by Samsung Foundry on an 8-nanometer process, but the company expects its energy figures to improve a lot on a 2nm process.",
+     "Euclyd says it went from receiving silicon to running a language model in just ten weeks.",
+     "The design is a grid of many small processors that can be reprogrammed for different jobs. That makes it more flexible than fixed-function accelerators.",
+     "The firm targets latency-sensitive 'agentic' uses, where answers must come back quickly instead of waiting to be grouped into large batches."
+    ],
+    "questions": [
+     "If a chip is cheaper to run but a little less flexible, who should decide whether it is worth switching away from GPUs?",
+     "Why might Europe focus on chips for running trained AI models (inference) instead of racing to build the biggest training hardware?",
+     "How much should we trust efficiency numbers that a company measures and reports itself?"
+    ],
+    "related": [
+     {
+      "t": "Axelera AI",
+      "u": "https://en.wikipedia.org/wiki/Axelera_AI",
+      "k": "wiki"
+     },
+     {
+      "t": "Groq",
+      "u": "https://en.wikipedia.org/wiki/Groq",
+      "k": "wiki"
+     },
+     {
+      "t": "AI Hardware Accelerators for Large Language Models: Architectures and the Memory Wall",
+      "u": "https://arxiv.org/pdf/2608.28048",
+      "k": "sci"
+     },
+     {
+      "t": "Photonic and Neuromorphic Chips: The Post-Silicon Computing Race",
+      "u": "https://ai.info/future/photonic-neuromorphic-chips-post-silicon-computing-race",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "European tech industry backs chip design house for physical AI",
+    "outlet": "Bits&Chips",
+    "url": "https://bits-chips.com/article/european-tech-industry-backs-chip-design-house-for-physical-ai/",
+    "year": 2026,
+    "published": "2026-12-03",
+    "summary": "European political and industry leaders have endorsed a plan for a shared European chip design house. It would develop high-performance semiconductors for 'physical AI', meaning AI that runs in machines such as cars, aircraft and robots. The plan is one of five strategic projects named in a declaration after a meeting in Paris on 2 December. It reflects Europe's effort to close its gap with the US and China in AI hardware.",
+    "facts": [
+     "Europe is strong in chipmaking equipment: Dutch firm ASML is the world's only supplier of extreme-ultraviolet lithography machines.",
+     "Even so, the most advanced chips are made in Taiwan and South Korea, because Europe lacks leading-edge factories of its own.",
+     "Companies behind the wider Paris package estimate that the projects could add up to \u20ac150 billion a year to Europe's economic output from 2030 to 2035.",
+     "The chip design firm is meant to be industry-funded and to deliver its first designs by 2028, though funding details have not been disclosed and the commitments are non-binding."
+    ],
+    "questions": [
+     "Is it smarter for Europe to pool chip design across companies, or to let firms compete separately?",
+     "What does 'physical AI' need from hardware that chatbots don't?",
+     "Can a continent be technologically independent if its chips are still made elsewhere?"
+    ],
+    "related": [
+     {
+      "t": "LightOn",
+      "u": "https://en.wikipedia.org/wiki/LightOn",
+      "k": "wiki"
+     },
+     {
+      "t": "Axelera AI",
+      "u": "https://en.wikipedia.org/wiki/Axelera_AI",
+      "k": "wiki"
+     },
+     {
+      "t": "Chips JU 2026-2027: deadlines, funding, how to apply",
+      "u": "https://www.euacc.ai/programmes/chips-ju",
+      "k": "sci"
+     },
+     {
+      "t": "Photonic and Neuromorphic Chips: The Post-Silicon Computing Race",
+      "u": "https://ai.info/future/photonic-neuromorphic-chips-post-silicon-computing-race",
+      "k": "sci"
+     }
+    ]
+   }
+  }
+ ],
+ "world": [
+  {
+   "id": "trade",
+   "name": "Trade & Supply Chains",
+   "desc": "How goods move around the world",
+   "color": "#fb923c",
+   "article": {
+    "title": "Egypt's Rockal Plans $7 Million Insulation Factory in Morocco",
+    "outlet": "Morocco World News",
+    "url": "https://www.moroccoworldnews.com/2026/12/350950/egypts-rockal-plans-7-million-insulation-factory-in-morocco/",
+    "year": 2026,
+    "published": "2026-12-15",
+    "summary": "Egyptian insulation maker Rockal plans to put about $7 million into a new factory in Morocco. Production is due to start in the second half of 2027. The plant will serve Morocco and other North African markets. It is part of a push by Egyptian firms to produce closer to their customers across the region. Rockal's chairman says its products are mostly made from local components, and he links the expansion to replacing imports. The company is also studying projects in Algeria and Tunisia for 2027.",
+    "facts": [
+     "The planned Moroccan plant would cover 12,000 square meters, with production targeted for the second half of 2027.",
+     "Egypt gets the biggest share of Rockal's spending: about $34 million for a new factory.",
+     "The chairman says local components make up more than 85% of the products.",
+     "Rockal is studying industrial projects in Algeria and Tunisia in 2027."
+    ],
+    "questions": [
+     "What makes a country such as Morocco attractive to a manufacturer from another North African country, rather than from Europe or Asia?",
+     "How might factories spreading across North Africa change jobs, prices and import dependence for ordinary households?",
+     "What risks could a company face when it builds plants in several countries at once?"
+    ],
+    "related": [
+     {
+      "t": "Egypt's Rocal Targets $45mn North African Expansion as It Seeks to Double Exports",
+      "u": "https://meobserver.news/industry/2026/12/13/egypts-rocal-targets-45mn-north-african-expansion-as-it-seeks-to-double-exports/",
+      "k": "ref"
+     },
+     {
+      "t": "Stellantis Tafraoui Plant",
+      "u": "https://en.wikipedia.org/wiki/Stellantis_Tafraoui_Plant",
+      "k": "wiki"
+     },
+     {
+      "t": "Moroccan Agency for Investment and Export Development",
+      "u": "https://en.wikipedia.org/wiki/Moroccan_Agency_for_Investment_and_Export_Development",
+      "k": "wiki"
+     },
+     {
+      "t": "Digitalise to Industrialise: Egypt, Morocco, Tunisia (Policy Center for the New South)",
+      "u": "https://ccfranco-arabe.fr/wp-content/uploads/2022/12/Digitalise-to-industrialize-Egypte-Morocco-Tunisia-Policy-Center-for-the-new-South-November.pdf",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Saudi Industry Tests its Path Toward 2030 Targets",
+    "outlet": "Asharq Al-Awsat",
+    "url": "https://english.aawsat.com/business/5352904-saudi-industry-tests-its-path-toward-2030-targets",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "Saudi Arabia is adding factories for cars, computers and medicines as it approaches the midpoint of its 2030 national industrial strategy. Examples include Lenovo's Riyadh plant, which the company calls its largest outside China. Officials point to large investment pipelines and signed agreements. The article also raises the question of whether new investment will turn into lasting production, exports and jobs.",
+    "facts": [
+     "Meeting the 2030 goals would need about SAR 564 billion ($150.4 billion) more industrial output than in 2020, and about 1.18 million extra jobs.",
+     "The strategy aims to lift industrial localization from 41% to 57%.",
+     "Lenovo's Riyadh plant is its largest outside China. It is the first in the company's network to make laptops, desktops, Motorola phones and servers at one site.",
+     "A companion report says Saudi manufacturing grew 6% in 2025, with 12,946 industrial facilities."
+    ],
+    "questions": [
+     "What is the difference between a country assembling imported parts and building a full local industry, and why does it matter for workers?",
+     "How should a country judge whether factory announcements are really producing jobs and exports?",
+     "What might it mean for ordinary Saudis if manufacturing shifts from China into the Gulf?"
+    ],
+    "related": [
+     {
+      "t": "List of Saudi Vision 2030 projects",
+      "u": "https://en.wikipedia.org/wiki/List_of_Saudi_Vision_2030_projects",
+      "k": "wiki"
+     },
+     {
+      "t": "Saudi Arabian Military Industries",
+      "u": "https://en.wikipedia.org/wiki/Saudi_Arabian_Military_Industries",
+      "k": "wiki"
+     },
+     {
+      "t": "The Commercial Expansion of Chinese Companies in Saudi Arabia's Renewable Energy Sector (Duke University)",
+      "u": "https://dukespace.lib.duke.edu/server/api/core/bitstreams/f2d004f2-95b5-4cb7-b2e8-1fd028a36d1c/content",
+      "k": "ref"
+     },
+     {
+      "t": "Saudi Industry Tests Its Path Toward 2030 Targets (Alnahar360)",
+      "u": "https://alnahar360.com/en/saudi-industry-tests-its-path-toward",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Middle East & North Africa"
+  },
+  {
+   "id": "cities",
+   "name": "Cities & Housing",
+   "desc": "Where and how people live",
+   "color": "#38bdf8",
+   "article": {
+    "title": "Greater Seoul Renters Face 7 Million Won Yearly Housing Costs, With More Hikes Ahead",
+    "outlet": "Seoul Economic Daily",
+    "url": "https://en.sedaily.com/economy/2026/12/26/seoul-renters-face-7-million-won-yearly-housing-costs-with",
+    "year": 2026,
+    "published": "2026-12-27",
+    "summary": "Renters in the Seoul area are paying more whether they sign a jeonse (lump-sum deposit) lease or a monthly-rent contract. Monthly rent has become the most common arrangement and now makes up about half of apartment leases in the capital region. The Bank of Korea links this to more single-person households, worries about jeonse fraud, and tighter jeonse loan rules. Landlords also like monthly rent because it brings steady cash flow. Both kinds of rent are expected to keep rising.",
+    "facts": [
+     "In the 12 months through November, Seoul jeonse prices and monthly rents each rose 8.7%.",
+     "Across greater Seoul, both jeonse and monthly rents rose 6.6% over the same period.",
+     "Monthly-rent households in greater Seoul spent an average of 6.95 million won a year on housing.",
+     "The monthly-rent share of apartment leases in greater Seoul rose from 31.5% in January 2020 to an average of 50.1% over the 12 months to September."
+    ],
+    "questions": [
+     "If tighter loan rules are pushing tenants toward monthly rent, how should policymakers weigh those rules against tenant costs?",
+     "What does the move away from jeonse mean for young and single-person households?",
+     "How might landlords' preference for steady monthly income change the long-term rental market?"
+    ],
+    "related": [
+     {
+      "t": "Home prices cool but tenants still struggle... Seoul jeonse seen up 3.7% next year",
+      "u": "https://en.nocutnews.co.kr/news/6626125",
+      "k": "ref"
+     },
+     {
+      "t": "Seoul housing crisis drives up jeonse deposits and monthly rent",
+      "u": "https://www.koreajoongangdaily.com/bilingual-news/how-everyone-ended-up-paying-rent-kor/13027552",
+      "k": "ref"
+     },
+     {
+      "t": "OECD Affordable Housing Database: housing costs over income",
+      "u": "https://www.oecd.org/content/dam/oecd/en/data/datasets/affordable-housing-database/hc1-2-housing-costs-over-income.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "Affordable housing (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Affordable_housing",
+      "k": "wiki"
+     }
+    ]
+   },
+   "alt": null,
+   "region": "East Asia"
+  },
+  {
+   "id": "demographics",
+   "name": "Population & Migration",
+   "desc": "Births, aging and movement of people",
+   "color": "#f472b6",
+   "article": {
+    "title": "Central Asia's Population Exceeds 85 Million People",
+    "outlet": "tafs.uz",
+    "url": "https://tafs.uz/en/2026/12/14/central-asias-population-exceeds-85-million-people",
+    "year": 2026,
+    "published": "2026-12-16",
+    "summary": "The article compiles the latest official figures from national statistics agencies and says Central Asia now has more than 85 million people. Uzbekistan is by far the largest country, and Tajikistan is growing fastest. Turkmenistan has no current official figure, so the 2022 census is still its latest count. The piece also cites a census finding that large families are much less common than they were in 1989.",
+    "facts": [
+     "Uzbekistan had 39.54 million people on 1 October 2026, about 700,000 more than a year earlier.",
+     "Kazakhstan had 20.65 million people on 1 October 2026, and Tajikistan had 10.87 million, up 2% over the year.",
+     "Kyrgyzstan's permanent population reached 7.51 million by 1 November, after growing by 95,100 (1.3%) from January to September.",
+     "The share of women with five or more children fell from 35.7% in 1989 to 8.8% in 2026, according to the census. Turkmenistan's last official count is 7.06 million from the 2022 census."
+    ],
+    "questions": [
+     "What might falling family size mean for schools, jobs and pensions in Central Asia over the next 20 years?",
+     "Why might Tajikistan be growing faster than its neighbours, and what pressures does that create?",
+     "How reliable are population comparisons when one country, Turkmenistan, has no recent official data?"
+    ],
+    "related": [
+     {
+      "t": "Demographics of Central Asia",
+      "u": "https://en.wikipedia.org/wiki/Demographics_of_Central_Asia",
+      "k": "wiki"
+     },
+     {
+      "t": "Demographics of Uzbekistan",
+      "u": "https://en.wikipedia.org/wiki/Demographics_of_Uzbekistan",
+      "k": "wiki"
+     },
+     {
+      "t": "Central Asia Population Pyramid 2026 (UN World Population Prospects data)",
+      "u": "https://www.populationpyramid.net/central-asia/2026/",
+      "k": "ref"
+     },
+     {
+      "t": "Population by Subregion in Asia (2026) - Worldometer",
+      "u": "https://www.worldometers.info/world-population/population-by-asia-subregion/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Kazakhstan's Population Grows by Nearly 147,000 Since Start of 2026",
+    "outlet": "The Astana Times",
+    "url": "https://astanatimes.com/2026/12/kazakhstans-population-grows-by-nearly-147000-since-start-of-2026/",
+    "year": 2026,
+    "published": "2026-12-04",
+    "summary": "Kazakhstan's population has grown this year, according to its National Bureau of Statistics. Nearly all the growth comes from births outnumbering deaths, not from migration. Cities, especially the capital Astana, are gaining people. The countryside is losing residents to moves elsewhere, even though rural areas have more births than deaths.",
+    "facts": [
+     "Kazakhstan's population was 20,646,602 on 1 November, up 146,780 since the start of 2026.",
+     "Natural growth added 141,230 people this year, and net migration added 5,550.",
+     "The urban population grew by 183,328 and the rural population shrank by 36,548. Rural areas had natural growth of 54,393 but a migration outflow of 90,941.",
+     "Astana's population reached 1,712,912. The Almaty Region had the biggest regional increase, with natural growth of 26,646 offset by a migration outflow of 34,890."
+    ],
+    "questions": [
+     "Why might rural Kazakhstan lose people even though more babies are born there than people die?",
+     "What do the capital's rapid growth and rural decline mean for services, housing and regional development?",
+     "How should governments balance investment between fast-growing cities and shrinking rural areas?"
+    ],
+    "related": [
+     {
+      "t": "Demographics of Kazakhstan",
+      "u": "https://en.wikipedia.org/wiki/Demographics_of_Kazakhstan",
+      "k": "wiki"
+     },
+     {
+      "t": "Demographics of Central Asia",
+      "u": "https://en.wikipedia.org/wiki/Demographics_of_Central_Asia",
+      "k": "wiki"
+     },
+     {
+      "t": "Policy Brief: Migration flow change in Central Asia (University of Central Asia)",
+      "u": "https://www.ucentralasia.org/media/psdnh1p1/pbmigration-flow-change-in-central-asia-en.pdf",
+      "k": "ref"
+     },
+     {
+      "t": "Central Asia Population Pyramid 2026 (UN World Population Prospects data)",
+      "u": "https://www.populationpyramid.net/central-asia/2026/",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Central Asia"
+  },
+  {
+   "id": "work",
+   "name": "Work & Jobs",
+   "desc": "Labor, wages and how people earn a living",
+   "color": "#f59e0b",
+   "article": {
+    "title": "Pacific Economic Update",
+    "outlet": "Westpac IQ",
+    "url": "https://www.westpaciq.com.au/economics/2026/12/pacific-update-dec-26",
+    "year": 2026,
+    "published": "2026-12-17",
+    "summary": "Westpac's December Pacific update looks at how Pacific countries that send workers to Australia and New Zealand are now short of workers at home. Money sent back by workers on the PALM scheme (Australia's Pacific labour scheme) is a major source of foreign exchange. But Samoa's Prime Minister has warned that critical workers are leaving. The report says sending countries have to weigh overseas opportunities against their own labour needs, and should invest in training and in helping returning workers reintegrate.",
+    "facts": [
+     "Around 16% of Samoan men aged 20\u201349 are working abroad, according to Samoa's Prime Minister.",
+     "Vanuatu is the largest PALM source with 6,665 workers. PNG's numbers are up about 75% since mid-2023 to 2,825, while Fiji's fell from over 6,500 to 4,460.",
+     "A government-commissioned report estimates PALM workers remitted over A$2bn between April 2022 and December 2025, including A$556mn in 2025. That is about A$1,460 per worker per month.",
+     "About 7,200 PALM workers left their employers, breaching visa conditions and often losing health cover."
+    ],
+    "questions": [
+     "How should Pacific countries weigh the remittances from overseas work against the loss of nurses, teachers and tradespeople at home?",
+     "What would make it attractive for skilled workers to stay, or to come back, in places where wages abroad are much higher?",
+     "Who should be responsible for protecting workers who leave their PALM employer and lose their health cover?"
+    ],
+    "related": [
+     {
+      "t": "Pacific Australia Labour Mobility scheme (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Pacific_Australia_Labour_Mobility_scheme",
+      "k": "wiki"
+     },
+     {
+      "t": "PALM sending-country diversification (Devpolicy Blog, ANU Development Policy Centre)",
+      "u": "https://devpolicy.org/palm-sending-country-equalisation-20260224/",
+      "k": "ref"
+     },
+     {
+      "t": "Dependence on seasonal worker schemes alarms Samoan PM",
+      "u": "https://nit.com.au/23-02-2026/22793/dependence-on-seasonal-worker-schemed-alarms-samoan-pm",
+      "k": "ref"
+     },
+     {
+      "t": "PALM Workers by Country: Ten Profiles",
+      "u": "https://www.orchardtech.com.au/news/palm-workers-country-profiles/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "A$640,000 underpayment case exposes risks in Australian labour scheme employing 2,830 Tongans",
+    "outlet": "Kaniva Tonga News",
+    "url": "https://kanivatonga.co.nz/2026/12/a640000-underpayment-case-exposes-risks-in-australian-labour-scheme-employing-2830-tongans",
+    "year": 2026,
+    "published": "2026-12-26",
+    "summary": "An underpayment case involving Bulmer Farms has drawn attention to the risks facing Pacific workers in Australia's PALM scheme. The affected workers came from Kiribati, the Solomon Islands and Timor-Leste, and were recruited through the same scheme that employs thousands of Tongans. The farm admitted breaches but is still an approved PALM employer, according to the Department of Employment and Workplace Relations. Under the scheme, employers first cover costs such as airfares, and workers repay them through wage deductions.",
+    "facts": [
+     "The underpayment case involved about A$640,000.",
+     "Tongans made up about 8.8% of the PALM scheme's 31,985 workers in October 2026.",
+     "Tonga is the sixth-largest source country, behind Vanuatu, Timor-Leste, Solomon Islands, Fiji and Papua New Guinea.",
+     "Tongan PALM workers have sent home more than A$352 million since 2022, according to the Australian High Commission in Tonga."
+    ],
+    "questions": [
+     "Should an employer that admits underpaying workers stay on an approved list for hiring seasonal workers?",
+     "Is it fair for workers to repay travel costs through wage deductions? What protections would make that work?",
+     "How can countries get the benefits of labour mobility while limiting the risks of exploitation?"
+    ],
+    "related": [
+     {
+      "t": "Pacific Australia Labour Mobility scheme (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Pacific_Australia_Labour_Mobility_scheme",
+      "k": "wiki"
+     },
+     {
+      "t": "Minimum wage (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Minimum_wage",
+      "k": "wiki"
+     },
+     {
+      "t": "PALM sending-country diversification (Devpolicy Blog, ANU Development Policy Centre)",
+      "u": "https://devpolicy.org/palm-sending-country-equalisation-20260224/",
+      "k": "ref"
+     },
+     {
+      "t": "Pacific Economic Update (Westpac IQ)",
+      "u": "https://www.westpaciq.com.au/economics/2026/12/pacific-update-dec-26",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Oceania & Pacific"
+  }
+ ]
+}
