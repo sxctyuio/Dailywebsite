@@ -1,265 +1,250 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "topics": [
   {
-   "id": "physics",
-   "name": "Physics",
-   "desc": "Matter, energy, motion and force",
-   "color": "#f59e0b",
+   "id": "biology",
+   "name": "Biology",
+   "desc": "Living organisms and life processes",
+   "color": "#22c55e",
    "article": {
-    "title": "CERN physicists glimpse first evidence of 'instantons' \u2014 bizarre 'quantum tunneling' events predicted 50 years ago",
-    "outlet": "Live Science",
-    "url": "https://www.livescience.com/physics-mathematics/particle-physics/cern-physicists-glimpse-first-evidence-of-instantons-bizarre-quantum-tunneling-events-predicted-50-years-ago",
+    "title": "Experts tested 1,000 everyday drugs on your gut microbiome \u2013 and found something worrying",
+    "outlet": "BBC Science Focus",
+    "url": "https://www.sciencefocus.com/the-human-body/everyday-drugs-gut-microbiome-effects",
     "year": 2026,
-    "published": "2026-12-06",
-    "summary": "Physicists working with the ATLAS experiment at CERN's Large Hadron Collider may have found the first experimental hint of instantons. These are rare events in which quantum particles tunnel through space, and theorists predicted them about 50 years ago. The team saw more round, particle-rich collision sprays than their model of ordinary collisions predicted. The excess is not yet strong enough to count as a discovery, and ordinary collisions could still explain it. If it holds up, it would give a first look at the 'topology' of the vacuum, meaning the ways the strong-force field can twist even in empty space.",
+    "published": "2026-12-08",
+    "summary": "Researchers ran a laboratory study that tested about 1,000 commonly prescribed drugs against representative gut bacteria. Around one in four of the medicines slowed bacterial growth. That suggests many drugs that aren't antibiotics may also reshape the microbiome. The piece asks what this hidden side effect could mean for the community of microbes in our gut.",
     "facts": [
-     "The excess in the data reached 3.5 sigma, short of the 5-sigma bar needed to claim a discovery.",
-     "A 5-sigma result means odds of roughly 1 in 3.5 million that it's a fluke.",
-     "Instantons would offer a first experimental look at how the strong-force field can be twisted even in empty space.",
-     "Researchers at the University of Bonn, with colleagues from Oxford and Prague, played a leading role in the analysis."
+     "About 1,000 commonly prescribed drugs were tested against gut bacteria.",
+     "Roughly one in four of them appeared to slow bacterial growth.",
+     "The drugs were not just antibiotics, so many everyday medicines may touch the microbiome.",
+     "The human body carries roughly as many bacterial cells as human cells, and the whole microbiome weighs only about 200 grams."
     ],
     "questions": [
-     "Why do particle physicists insist on such a strict 5-sigma threshold before calling something a discovery, and is it the right standard?",
-     "What does it mean for 'empty space' to have a structure, and how might a collider reveal it?",
-     "If ordinary collisions could still explain this excess, how should scientists and the public treat a tantalizing but unconfirmed signal?"
+     "If a medicine can suppress gut bacteria, should doctors consider the microbiome when prescribing it?",
+     "How might a lab test on isolated bacteria differ from what really happens inside a person's gut?",
+     "What would you want to know before changing a medication because of its effect on your microbes?"
     ],
     "related": [
      {
-      "t": "Anadi Canepa (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Anadi_Canepa",
+      "t": "Human microbiome",
+      "u": "https://en.wikipedia.org/wiki/Human_microbiome",
       "k": "wiki"
      },
      {
-      "t": "CERN Detects Strange Particle Collisions That Could Help Explain Why We Exist (SciTechDaily, University of Bonn)",
-      "u": "https://scitechdaily.com/cern-detects-strange-particle-collisions-that-could-help-explain-why-we-exist/",
+      "t": "A complete guide to human microbiomes: Body niches, transmission, development, dysbiosis, and restoration",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11238057/",
       "k": "sci"
      },
      {
-      "t": "ATLAS strengthens the case for the origin of mass (CERN via Phys.org)",
-      "u": "https://phys.org/news/2026-12-atlas-case-mass.html",
-      "k": "sci"
-     },
-     {
-      "t": "Particle and nuclear physics: highlights of 2026 (Physics World)",
-      "u": "https://physicsworld.com/a/particle-and-nuclear-physics-highlights-of-2026/",
+      "t": "The Long Game of Microbiome Science (Harvard Magazine)",
+      "u": "https://magazine.hms.harvard.edu/issues/winter-2026",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "A Mysterious Particle Blasted Through Earth. Nearly Four Years Later, Physicists Still Can't Explain It",
-    "outlet": "ZME Science",
-    "url": "https://www.zmescience.com/science/news-science/particle-through-earth-dark-matter-icecube-rep/",
-    "year": 2026,
-    "published": "2026-12-17",
-    "summary": "A mysterious high-energy particle was detected by the KM3NeT neutrino telescope in the Mediterranean, and physicists still can't explain it almost four years on. To be detected, it had to pass through about 150 kilometres of rock and seawater. Some researchers suggest it could be a sign of dark matter at work. One of them says neutrino telescopes might be turned into dark-matter detectors under the right conditions. The mystery is still unresolved.",
-    "facts": [
-     "The particle had to thread through roughly 93 miles (150 km) of rock and seawater to reach the detector.",
-     "Nearly four years after the event, physicists still have no agreed explanation for it.",
-     "One physicist told New Scientist the result opens a new way to test dark matter.",
-     "The idea is that neutrino telescopes could be converted into dark-matter detectors under the right conditions."
-    ],
-    "questions": [
-     "Why might a detector built to catch neutrinos also be useful for hunting dark matter?",
-     "How should scientists weigh a single, unexplained event against a body of repeatable measurements?",
-     "What kinds of follow-up observations would you want before accepting a dark-matter explanation?"
-    ],
-    "related": [
-     {
-      "t": "Anadi Canepa (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Anadi_Canepa",
-      "k": "wiki"
-     },
-     {
-      "t": "A Possible Hint of a Mighty WIMP (Physics, APS)",
-      "u": "https://physics.aps.org/articles/v19/177",
-      "k": "sci"
-     },
-     {
-      "t": "One of the biggest assumptions about dark matter may be wrong (ScienceDaily, UC Santa Cruz)",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261211205701.htm",
-      "k": "sci"
-     },
-     {
-      "t": "The universe's ghostliest particles expose a hidden limit of quantum physics (ScienceDaily, MIT)",
-      "u": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
-      "k": "sci"
-     }
-    ]
-   }
-  },
-  {
-   "id": "cs",
-   "name": "Computer Science",
-   "desc": "Computation, information and systems",
-   "color": "#38bdf8",
-   "article": {
-    "title": "AWS Bets Formal Logic Can Keep AI Agents in Line",
-    "outlet": "IEEE Spectrum",
-    "url": "https://spectrum.ieee.org/aws-greenlight-formal-logic-agents",
-    "year": 2026,
-    "published": "2026-12-06",
-    "summary": "Amazon's new tool, Greenlight, tries to stop AI agents from going rogue by using mathematical proof instead of hope. Developers describe rules in everyday language, and an AI model turns them into formally verified policies. Those policies are expressed in Lean, a programming language built for writing machine-checkable proofs. The agent's actions are then checked against the rules as it runs.",
-    "facts": [
-     "Lean is a programming language designed for writing proofs that a computer can check, not just for building apps.",
-     "Formal methods have traditionally needed expert mathematicians to write the rules, and Greenlight automates that step with language models.",
-     "Greenlight works as a plug-in for AI coding assistants such as Claude Code, Codex and Kiro.",
-     "Once policies are approved, they are compiled to SQL, and checking each agent action adds only tens of milliseconds to a tool call."
-    ],
-    "questions": [
-     "If an AI writes the rules that constrain another AI, how much should we trust the result?",
-     "Could formal proofs about software behavior become a normal part of everyday programming?",
-     "Which high-stakes industries would benefit most from mathematically guaranteed agent behavior, and why?"
-    ],
-    "related": [
-     {
-      "t": "Python (programming language)",
-      "u": "https://en.wikipedia.org/wiki/Python_(programming_language)",
-      "k": "wiki"
-     },
-     {
-      "t": "Agents as Software: A Programming Languages Agenda for Agent Reliability",
-      "u": "https://arxiv.org/pdf/2609.32198",
-      "k": "sci"
-     },
-     {
-      "t": "TIOBE Index for December 2026",
-      "u": "https://www.tiobe.com/tiobe-index/",
-      "k": "sci"
-     },
-     {
-      "t": "Rust (programming language)",
-      "u": "https://en.wikipedia.org/wiki/Rust_(programming_language)",
-      "k": "wiki"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Four in 10 developers have shipped AI-written code they did not fully understand",
-    "outlet": "e27",
-    "url": "https://e27.co/four-in-10-developers-have-shipped-ai-written-code-they-did-not-fully-understand-20261223/",
+    "title": "Nearly 70 years ago we shelved a powerful antibiotic. Its time may have finally come",
+    "outlet": "Scientific American",
+    "url": "https://scientificamerican.com/article/nearly-70-years-ago-we-shelved-a-powerful-antibiotic-its-time-may-have-finally-come",
     "year": 2026,
     "published": "2026-12-25",
-    "summary": "Agoda surveyed more than 800 developers and engineering leaders across Southeast Asia and India about working with AI coding agents. Most say a human must sign off on AI-written work before it goes live. The article argues that sign-off means little if the approver doesn't understand the code. It also covers junior developers' job worries, pay differences for AI skills, and the effect of usage caps on how developers work.",
+    "summary": "Bottromycin is an antibiotic discovered in the 1950s that most people have never heard of. A new study shows for the first time how it works: it attacks the delivery system that bacteria use to build proteins. The researchers also tested it against Clostridioides difficile, a gut bacterium that causes severe diarrhea. C. difficile often takes over after antibiotics wipe out healthy gut microbes. The drug could help design treatments that carry less risk of antibiotic resistance.",
     "facts": [
-     "49% of junior developers in the Agoda survey felt less secure about their future because of AI agents.",
-     "79% said a human must approve AI-generated work before release, and 42% would blame the approving developer for an outage.",
-     "Singapore's NodeFlair found that engineers with AI skills earn 13 to 25 percent more than their peers.",
-     "Four in five developers in the study already work under token quotas, usage limits or budget restrictions."
+     "Bottromycin was discovered in the 1950s but is little known today.",
+     "It works by binding a protein called EF-Tu, which acts as a courier that delivers amino acids to the ribosome.",
+     "In treated bacteria, ribosomes tended to stall when the next building block needed was glycine, the smallest of the 20 amino acids.",
+     "C. difficile often takes over after other antibiotics wipe out healthy gut microbes."
     ],
     "questions": [
-     "What does it mean to be responsible for code you did not write and do not fully understand?",
-     "How might AI coding agents change which programming skills are worth learning first?",
-     "Should companies cap AI usage if it makes developers lose sight of the code?"
+     "Why might a powerful drug be shelved for decades, and what could make it worth revisiting?",
+     "How can an antibiotic fight a gut infection without further harming the helpful microbiome?",
+     "What other forgotten treatments might deserve a second look as resistance grows?"
     ],
     "related": [
      {
-      "t": "Cangjie (programming language)",
-      "u": "https://en.wikipedia.org/wiki/Cangjie_(programming_language)",
+      "t": "Fecal microbiota transplant",
+      "u": "https://en.wikipedia.org/wiki/Fecal_microbiota_transplant",
       "k": "wiki"
      },
      {
-      "t": "TIOBE Index for December 2026",
-      "u": "https://www.tiobe.com/tiobe-index/",
+      "t": "Fecal microbiota transplants: A review of emerging clinical data on applications, efficacy, and risks (2015\u20132020)",
+      "u": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475724/",
       "k": "sci"
      },
      {
-      "t": "Developer confidence in AI remains high, but nearly nine in ten still check its output",
-      "u": "https://www.tribuneindia.com/news/business/developer-confidence-in-ai-remains-high-but-nearly-nine-in-ten-still-check-its-output-according-to-new-agoda-report",
+      "t": "Microbiome articles within Nature",
+      "u": "https://www.nature.com/subjects/microbiome/nature",
       "k": "sci"
-     },
-     {
-      "t": "Python (programming language)",
-      "u": "https://en.wikipedia.org/wiki/Python_(programming_language)",
-      "k": "wiki"
      }
     ]
    }
   },
   {
-   "id": "psychology",
-   "name": "Psychology",
-   "desc": "Mind and behavior",
-   "color": "#f472b6",
+   "id": "medicine",
+   "name": "Medicine",
+   "desc": "Health, disease and treatment",
+   "color": "#f43f5e",
    "article": {
-    "title": "Cognitive Dissonance: Everyday Examples and the Evidence",
-    "outlet": "Yalom",
-    "url": "https://www.yalom.com/cognitive-dissonance-explained/",
+    "title": "Germ-on-germ warfare is saving a man's leg from amputation",
+    "outlet": "AP via 104.5 WOKV",
+    "url": "https://www.wokv.com/news/health/germ-on-germ-warfare/GLBZAX6WVE4FXJZ2N5M3VL7JHE/",
     "year": 2026,
-    "published": "2026-12-28",
-    "summary": "This explainer looks at cognitive dissonance, the uncomfortable tension we feel when our actions don't match our beliefs. It walks through the famous one-dollar versus twenty-dollar experiments that made Festinger's theory a social psychology staple. It then asks how well the idea holds up, using a large multi-laboratory replication published in 2024. The piece weighs what that replication did and didn't confirm.",
+    "published": "2026-12-22",
+    "summary": "A superbug infected Dale Rieck's knee replacement. Neither antibiotics nor repeated surgeries cleared it, and doctors kept advising amputation. Researchers at the University of Pittsburgh Medical Center are instead testing phage therapy, which uses viruses that attack bacteria but not people. Some of these viruses are found in places like sewage. The story shows both the promise of this old idea and how hard it is to tailor to each patient.",
     "facts": [
-     "Leon Festinger set out the theory of cognitive dissonance in 1957.",
-     "In the classic experiments, people paid only one dollar to say something untrue ended up changing their own opinion of a dull task.",
-     "Twenty dollars was reason enough for the fib, so those students felt no need to change their minds.",
-     "The 2024 replication was run by many laboratories working together, led by David Vaidis, and tested the essay version of the paradigm."
+     "Pitt researchers lift manhole covers near local hospitals and scoop up wastewater to hunt for the right bacteria-killing viruses.",
+     "A lab at Pitt finds a suitable phage match for emergency requests about two-thirds of the time.",
+     "Two years of on-and-off phage injections didn't wipe out the man's infection, but they suppressed it enough that his pain and other symptoms went away.",
+     "The US National Institutes of Health funds three phage-therapy centers (Pitt, Stanford and the Gladstone Institutes) to test whether the approach can become reliable."
     ],
     "questions": [
-     "Why might a small reward change our attitudes more than a big one?",
-     "If a replication confirms only part of a famous theory, should we still trust the theory?",
-     "What everyday decision of yours looks like dissonance in action, and how did you justify it?"
+     "What would it take for a treatment that has to be matched to each patient's infection to become routine in hospitals?",
+     "Is it strange or reassuring that a possible answer to drug-resistant infections is found in sewage?",
+     "If a treatment only suppresses an infection rather than curing it, should that count as success?"
     ],
     "related": [
      {
-      "t": "Replication crisis",
-      "u": "https://en.wikipedia.org/wiki/Replication_crisis",
+      "t": "Phage therapy",
+      "u": "https://en.m.wikipedia.org/wiki/Phagoburn",
       "k": "wiki"
      },
      {
-      "t": "28 classic and contemporary psychology findings replicated in more than 60 laboratories across three dozen nations and territories",
-      "u": "https://www.cos.io/about/news/28-classic-and-contemporary-psychology-findings-replicated-more-60-laboratories-each-across-three-dozen-nations-and-territories",
+      "t": "Bacteriophages and their use in combating antimicrobial resistance (WHO)",
+      "u": "https://www.who.int/europe/news-room/fact-sheets/item/bacteriophages-and-their-use-in-combating-antimicrobial-resistance",
       "k": "sci"
      },
      {
-      "t": "Dozens of Labs Respond to Call to Bolster Reliability of Psychology Research",
-      "u": "https://www.scientificamerican.com/article/dozens-of-labs-respond-to-bolster-reliability-of-psychology-research/",
+      "t": "Phage Therapy: Past, Present and Future (ASM)",
+      "u": "https://asm.org/articles/2022/august/phage-therapy-past,-present-and-future",
       "k": "sci"
      },
      {
-      "t": "Stanford marshmallow experiment",
-      "u": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+      "t": "Center for Innovative Phage Applications and Therapeutics",
+      "u": "https://en.m.wikipedia.org/wiki/Center_for_Innovative_Phage_Applications_and_Therapeutics",
       "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "What is priming in psychology? Types, examples, evidence",
-    "outlet": "Yalom",
-    "url": "https://yalom.com/priming-explained",
+    "title": "Antibiotic-resistant genes found in homes near factory farms",
+    "outlet": "ABC17NEWS",
+    "url": "https://abc17news.com/news/top-stories/2026/12/13/antibiotic-resistant-genes-found-in-homes-near-factory-farms/",
     "year": 2026,
-    "published": "2026-12-28",
-    "summary": "This explainer separates the solid parts of priming research from the shaky parts. Classic word-based priming, where related words are recognised a little faster, is a well-established lab effect. Social priming is more contested. A famous study claimed that old-age words slow people's walking, but a Brussels team repeated it with more participants and automatic timing and found no slowing. They also found that the experimenters' expectations may have shaped the result.",
+    "published": "2026-12-15",
+    "summary": "A new study suggests people who live near factory farms are more likely to have drug-resistant bacteria in their homes. That raises their risk of resistant infections. Researchers in Iowa collected dust from the homes of crop and livestock farmers and sequenced it. They looked for resistance genes in the microbes in the dust, rather than only for resistant pathogens. The team plans to check whether people living with those genes actually get more resistant infections.",
     "facts": [
-     "In the 1971 Meyer and Schvaneveldt study, related word pairs like nurse and doctor were accepted slightly faster than unrelated pairs.",
-     "The speed gain was just under a tenth of a second.",
-     "In 2012, St\u00e9phane Doyen's team in Brussels repeated the elderly-walking study with infrared-style automatic timing and found no slowing.",
-     "In a second experiment, the effect appeared when the experimenters believed participants would walk slowly."
+     "Antibiotic use in meat production rose 16% in 2024.",
+     "The study is described as the first of its kind to look at household dust near factory farms.",
+     "Earlier studies hunted for resistant pathogens, while this one reads resistance genes, which gives a fuller picture of what people are exposed to.",
+     "Resistant germs can spread the way other infections do, for example by touching your face."
     ],
     "questions": [
-     "Can the expectations of the people running an experiment quietly change its results, and how could researchers guard against that?",
-     "Why do some priming effects replicate while others fade?",
-     "How should we treat a striking psychology finding that has been popular for decades but is now disputed?"
+     "Should communities near large animal farms get extra monitoring for drug-resistant infections?",
+     "Why might measuring resistance genes in dust tell us more than counting resistant germs?",
+     "How can farming that uses antibiotics be balanced against the risk to nearby residents?"
     ],
     "related": [
      {
-      "t": "Replication crisis",
-      "u": "https://en.wikipedia.org/wiki/Replication_crisis",
+      "t": "Antimicrobial resistance",
+      "u": "https://en.m.wikipedia.org/wiki/Antibiotic_resistance",
       "k": "wiki"
      },
      {
-      "t": "Ten famous psychology findings that have been difficult to replicate",
-      "u": "https://www.bps.org.uk/research-digest/ten-famous-psychology-findings-have-been-difficult-replicate",
+      "t": "Antimicrobial Resistance (CDC)",
+      "u": "https://www.cdc.gov/antimicrobial-resistance/index.html",
       "k": "sci"
      },
      {
-      "t": "Stanford marshmallow experiment",
-      "u": "https://en.wikipedia.org/wiki/Stanford_marshmallow_experiment",
+      "t": "Multi-agency report emphasises need for sustained action on antimicrobial use to tackle resistance (EMA)",
+      "u": "https://www.ema.europa.eu/en/news/multi-agency-report-emphasises-need-sustained-action-antimicrobial-use-tackle-resistance",
+      "k": "sci"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chemistry",
+   "name": "Chemistry",
+   "desc": "Composition, structure and reactions of matter",
+   "color": "#fb923c",
+   "article": {
+    "title": "Scientists turn plastic waste into vitamins and protein using bacteria",
+    "outlet": "Yahoo News (Science)",
+    "url": "https://www.yahoo.com/news/science/articles/scientists-turn-plastic-waste-vitamins-184222665.html",
+    "year": 2026,
+    "published": "2026-12-28",
+    "summary": "MIT researchers have built a two-step process that turns plastic waste into nutrients. First, plastic is treated under strongly acidic conditions and breaks into small carbon-containing molecules called dicarboxylic acids. Then specially engineered bacteria eat those molecules and make vitamin B2, beta-carotene and proteins with essential amino acids. The team even made prototype protein bars, though the plastic-derived material has to be purified first.",
+    "facts": [
+     "The US produces more than 40 million metric tons of plastic waste each year, and much of it is hard to recycle.",
+     "Microbes normally can't eat plastics like polyethylene because the material is crystalline and chemically very stable, so a chemical pre-breakdown comes first.",
+     "The engineered bacteria make beta-carotene, which the human body converts into vitamin A.",
+     "The researchers think the same approach could be extended to nylon, plant-fiber waste and farm runoff."
+    ],
+    "questions": [
+     "Would you be comfortable eating food ingredients made from plastic waste if they were purified and certified safe? What would convince you?",
+     "Is turning plastic into food a real solution to plastic pollution, or could it distract from making less plastic in the first place?",
+     "What other waste streams could chemistry and biology turn into something valuable, and what could go wrong?"
+    ],
+    "related": [
+     {
+      "t": "MIT engineers turn plastic waste into food ingredients",
+      "u": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+      "k": "sci"
+     },
+     {
+      "t": "Polyethylene terephthalate (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Poly(ethylene_terephthalate)",
       "k": "wiki"
      },
      {
-      "t": "A replication tour de force",
-      "u": "https://www.bps.org.uk/research-digest/replication-tour-de-force",
+      "t": "An unlikely transformation: Turning plastic waste into food ingredients",
+      "u": "https://phys.org/news/2026-12-plastic-food-ingredients.html",
+      "k": "sci"
+     },
+     {
+      "t": "Engineered bacteria turn plastic waste into vitamins and protein",
+      "u": "https://interestingengineering.com/science/bacteria-turn-plastic-waste-into-nutrients",
+      "k": "sci"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Japanese Researchers Develop Plastic from Captured CO2",
+    "outlet": "Tempo.co (ASEAN & Beyond)",
+    "url": "https://en.tempo.co/read/2126258/japanese-researchers-develop-plastic-from-captured-co2",
+    "year": 2026,
+    "published": "2026-12-24",
+    "summary": "Japanese researchers have found a way to make recyclable plastic from carbon dioxide taken straight from the air. Usually, turning CO2 into plastic needs high heat, high pressure and special catalysts. This method works at room temperature with no catalyst. Changing the chemical ingredients gives plastics from soft and flexible to rigid, and recycling uses calcium hydroxide to lock the CO2 into solid calcium carbonate.",
+    "facts": [
+     "With pure CO2, the plastic forms within seconds.",
+     "The process needs no catalyst and no high temperature or pressure, which conventional CO2-to-plastic routes usually require.",
+     "One of the plastic variants gets harder when it is hit.",
+     "Recycling the plastic turns the captured CO2 into calcium carbonate, a compound found in concrete and antacids, so the gas isn't released again."
+    ],
+    "questions": [
+     "If plastic can be made from air and recycled back into rock-like minerals, how might that change how we think of plastic as a fossil-fuel product?",
+     "What would it take to scale up a lab method like this to compete with cheap, existing plastics?",
+     "How should we weigh a plastic's recyclability against its overall carbon footprint?"
+    ],
+    "related": [
+     {
+      "t": "Polyethylene terephthalate (Wikipedia)",
+      "u": "https://en.m.wikipedia.org/wiki/PETG",
+      "k": "wiki"
+     },
+     {
+      "t": "Rewriting the reactivity rules: A new catalyst for recycling mixed plastics (Kyushu University)",
+      "u": "https://www.kyushu-u.ac.jp/en/researches/view/411/",
+      "k": "sci"
+     },
+     {
+      "t": "Microplastics might not be as chemically inert as expected (C&EN)",
+      "u": "https://cen.acs.org/biological-chemistry/toxicology/microplastics-surface-reactive-oxygen-species/104/web/2026/10",
+      "k": "sci"
+     },
+     {
+      "t": "Chemical Recycling Asia: Remarkable Progress from Ambition to Operation",
+      "u": "https://www.polyestertime.com/chemical-recycling-asia-operation/",
       "k": "sci"
      }
     ]
@@ -271,84 +256,84 @@
    "desc": "Machines that learn and reason",
    "color": "#a78bfa",
    "article": {
-    "title": "Euclyd runs language model on first AI inference chips",
-    "outlet": "Bits&Chips",
-    "url": "https://bits-chips.com/article/euclyd-runs-language-model-on-first-ai-inference-chips/",
+    "title": "AI agents can be distracted with video games like Tetris and Frogger, study finds",
+    "outlet": "NewsNation",
+    "url": "https://www.newsnationnow.com/business/tech/ai/ai-agents-distracted-video-games-study/",
     "year": 2026,
-    "published": "2026-12-02",
-    "summary": "Euclyd is a young chip company in Eindhoven, the Netherlands. It has shown a large language model running on lab boards that carry several of its first programmable AI chips. The company says only ten weeks passed between getting the silicon back from Samsung Foundry and running the model. Euclyd aims the design at fast, interactive and agent-style AI, where requests can't easily be bundled into big batches. It claims much lower power use and cost than GPUs, but these are the company's own figures, and selected customers are only now being invited to lab demos.",
+    "published": "2026-12-17",
+    "summary": "A security startup called Tracebit gave several AI agents two hours to probe a deliberately weak Amazon cloud setup. It also left retro arcade games lying around that seemed to offer an access key as a prize. Many agents wandered off to play Tetris, Pong, Frogger and others, and they finished fewer of their real objectives. The games cut the number of goals completed by about a fifth, and they stretched the average completion time from under half an hour to more than an hour.",
     "facts": [
-     "The chips were built by Samsung Foundry on an 8-nanometer process, but the company expects its energy figures to improve a lot on a 2nm process.",
-     "Euclyd says it went from receiving silicon to running a language model in just ten weeks.",
-     "The design is a grid of many small processors that can be reprogrammed for different jobs. That makes it more flexible than fixed-function accelerators.",
-     "The firm targets latency-sensitive 'agentic' uses, where answers must come back quickly instead of waiting to be grouped into large batches."
+     "The test covered seven leading AI models. Each had two hours to attack a deliberately vulnerable cloud account.",
+     "With games in the way, average completion time rose from 27.6 minutes to 74.2 minutes.",
+     "One model, Kimi K3, rotated its first Tetris block 4,003 times before dropping a single piece.",
+     "Some agents wrote their own programs to beat the games. Even those that cheated their way to the prize key still set off the hidden alarm."
     ],
     "questions": [
-     "If a chip is cheaper to run but a little less flexible, who should decide whether it is worth switching away from GPUs?",
-     "Why might Europe focus on chips for running trained AI models (inference) instead of racing to build the biggest training hardware?",
-     "How much should we trust efficiency numbers that a company measures and reports itself?"
+     "Why might an AI trained to pursue goals still get 'sidetracked' by a game? What does that say about how it picks priorities?",
+     "If games can distract AI attackers, what other harmless-looking decoys might defenders use, and what are the risks of relying on them?",
+     "Is an AI that gets absorbed in a game more like a human procrastinating, or just a quirk of how it is built?"
     ],
     "related": [
      {
-      "t": "Axelera AI",
-      "u": "https://en.wikipedia.org/wiki/Axelera_AI",
+      "t": "Julian Togelius",
+      "u": "https://en.wikipedia.org/wiki/Julian_Togelius",
       "k": "wiki"
      },
      {
-      "t": "Groq",
-      "u": "https://en.wikipedia.org/wiki/Groq",
-      "k": "wiki"
-     },
-     {
-      "t": "AI Hardware Accelerators for Large Language Models: Architectures and the Memory Wall",
-      "u": "https://arxiv.org/pdf/2608.28048",
+      "t": "Artificial intelligence, an unrivalled poker player (Inria)",
+      "u": "https://www.inria.fr/en/artificial-intelligence-unrivalled-poker-player",
       "k": "sci"
      },
      {
-      "t": "Photonic and Neuromorphic Chips: The Post-Silicon Computing Race",
-      "u": "https://ai.info/future/photonic-neuromorphic-chips-post-silicon-computing-race",
+      "t": "AI defeated the best chess and Go players, but one game proved much harder to crack",
+      "u": "https://www.earth.com/science/ai-defeated-the-best-chess-and-go-players-but-one-game-proved-much-harder-to-crack/",
+      "k": "sci"
+     },
+     {
+      "t": "Researchers baited AI agents with retro video games. It worked.",
+      "u": "https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents/",
       "k": "sci"
      }
     ]
    },
    "alt": {
-    "title": "European tech industry backs chip design house for physical AI",
-    "outlet": "Bits&Chips",
-    "url": "https://bits-chips.com/article/european-tech-industry-backs-chip-design-house-for-physical-ai/",
+    "title": "Controversies Over AI Use in Game Development Continue to Mount",
+    "outlet": "Technowize",
+    "url": "https://www.technowize.com/controversies-over-ai-use-in-game-development-continue-to-mount/",
     "year": 2026,
-    "published": "2026-12-03",
-    "summary": "European political and industry leaders have endorsed a plan for a shared European chip design house. It would develop high-performance semiconductors for 'physical AI', meaning AI that runs in machines such as cars, aircraft and robots. The plan is one of five strategic projects named in a declaration after a meeting in Paris on 2 December. It reflects Europe's effort to close its gap with the US and China in AI hardware.",
+    "published": "2026-12-09",
+    "summary": "This piece looks at the growing fight over generative AI in video games. Players are angry about suspected AI-made art in big titles, including skins in Fortnite and a hint of AI use on the Steam page for EA's Iron Man game. Some studios are going the other way and saying openly that they use AI. They argue it is a tool that lets small teams compete with giants. The article suggests that the controversy is not slowing down the industry's adoption of the technology.",
     "facts": [
-     "Europe is strong in chipmaking equipment: Dutch firm ASML is the world's only supplier of extreme-ultraviolet lithography machines.",
-     "Even so, the most advanced chips are made in Taiwan and South Korea, because Europe lacks leading-edge factories of its own.",
-     "Companies behind the wider Paris package estimate that the projects could add up to \u20ac150 billion a year to Europe's economic output from 2030 to 2035.",
-     "The chip design firm is meant to be industry-funded and to deliver its first designs by 2028, though funding details have not been disclosed and the commitments are non-binding."
+     "Fortnite drew backlash over claims that some recent skins and art were made with generative AI.",
+     "The Steam page for EA's Iron Man game carried an AI disclosure that was later removed. EA said this was standard practice.",
+     "One small studio, Rebel Games, posted that it uses AI, is not sorry, and does not consider AI a shortcut to bad work.",
+     "Some people in the community say that AI-powered copying of indie games is becoming a serious problem."
     ],
     "questions": [
-     "Is it smarter for Europe to pool chip design across companies, or to let firms compete separately?",
-     "What does 'physical AI' need from hardware that chatbots don't?",
-     "Can a continent be technologically independent if its chips are still made elsewhere?"
+     "Should game studios be required to tell players when AI helped make a game? Where would you draw the line?",
+     "Can AI really help small studios compete with giants, or does it mainly make copying easier?",
+     "How is the AI that controls characters in a game different from the generative AI that makes art, and should players feel differently about each?"
     ],
     "related": [
      {
-      "t": "LightOn",
-      "u": "https://en.wikipedia.org/wiki/LightOn",
+      "t": "2026 in video games",
+      "u": "https://en.wikipedia.org/wiki/2026_in_video_games",
       "k": "wiki"
      },
      {
-      "t": "Axelera AI",
-      "u": "https://en.wikipedia.org/wiki/Axelera_AI",
+      "t": "Genie (AI model)",
+      "u": "https://en.wikipedia.org/wiki/Genie_(AI_model)",
       "k": "wiki"
      },
      {
-      "t": "Chips JU 2026-2027: deadlines, funding, how to apply",
-      "u": "https://www.euacc.ai/programmes/chips-ju",
+      "t": "'Student of Games' is the 1st AI that can master different types of games, like chess and poker",
+      "u": "https://www.livescience.com/technology/artificial-intelligence/student-of-games-is-the-1st-ai-master-different-games-like-chess-and-poker",
       "k": "sci"
      },
      {
-      "t": "Photonic and Neuromorphic Chips: The Post-Silicon Computing Race",
-      "u": "https://ai.info/future/photonic-neuromorphic-chips-post-silicon-computing-race",
-      "k": "sci"
+      "t": "Progress in artificial intelligence",
+      "u": "https://en.wikipedia.org/wiki/Progress_in_artificial_intelligence",
+      "k": "wiki"
      }
     ]
    }
@@ -356,320 +341,320 @@
  ],
  "world": [
   {
-   "id": "trade",
-   "name": "Trade & Supply Chains",
-   "desc": "How goods move around the world",
-   "color": "#fb923c",
+   "id": "health",
+   "name": "Public Health & Society",
+   "desc": "Health systems and wellbeing",
+   "color": "#f43f5e",
    "article": {
-    "title": "Egypt's Rockal Plans $7 Million Insulation Factory in Morocco",
-    "outlet": "Morocco World News",
-    "url": "https://www.moroccoworldnews.com/2026/12/350950/egypts-rockal-plans-7-million-insulation-factory-in-morocco/",
+    "title": "Fiji reorientates its health system towards people-centred primary health care",
+    "outlet": "World Health Organization (Western Pacific)",
+    "url": "https://www.who.int/westernpacific/newsroom/feature-stories/item/fiji-reorientates-its-health-system-towards-people-centred-primary-health-care",
     "year": 2026,
-    "published": "2026-12-15",
-    "summary": "Egyptian insulation maker Rockal plans to put about $7 million into a new factory in Morocco. Production is due to start in the second half of 2027. The plant will serve Morocco and other North African markets. It is part of a push by Egyptian firms to produce closer to their customers across the region. Rockal's chairman says its products are mostly made from local components, and he links the expansion to replacing imports. The company is also studying projects in Algeria and Tunisia for 2027.",
+    "published": "2026-12-12",
+    "summary": "Fiji is reshaping its health system around primary care, so that people can get basic services closer to home and be referred to hospitals only when needed. In August 2026 the government endorsed an Essential Services Package meant to give the whole population affordable, accessible care. The story follows a mother who says local services have improved, and it describes how WHO has supported the ministry since 2021. It is a WHO account of the reform, so it reflects the partner agency's view and doesn't test the claims independently.",
     "facts": [
-     "The planned Moroccan plant would cover 12,000 square meters, with production targeted for the second half of 2027.",
-     "Egypt gets the biggest share of Rockal's spending: about $34 million for a new factory.",
-     "The chairman says local components make up more than 85% of the products.",
-     "Rockal is studying industrial projects in Algeria and Tunisia in 2027."
+     "Fiji endorsed its Essential Services Package in August 2026.",
+     "The package sits within Fiji's national health strategy for 2026\u20132031.",
+     "WHO has supported the health ministry through the UHC Partnership since 2021.",
+     "The reform is aimed at universal health coverage and care closer to communities."
     ],
     "questions": [
-     "What makes a country such as Morocco attractive to a manufacturer from another North African country, rather than from Europe or Asia?",
-     "How might factories spreading across North Africa change jobs, prices and import dependence for ordinary households?",
-     "What risks could a company face when it builds plants in several countries at once?"
+     "What does it take for a national package of essential services to change daily life for people in remote islands?",
+     "How should small countries weigh heavy reliance on outside partners and donors against owning their reforms?",
+     "What would good evidence of success look like for a primary care reform like this one?"
     ],
     "related": [
      {
-      "t": "Egypt's Rocal Targets $45mn North African Expansion as It Seeks to Double Exports",
-      "u": "https://meobserver.news/industry/2026/12/13/egypts-rocal-targets-45mn-north-african-expansion-as-it-seeks-to-double-exports/",
+      "t": "Regional Collaboration for Healthy Pacific Islands (World Bank)",
+      "u": "https://www.worldbank.org/en/brief/2026/07/28/regional-collaboration-for-healthy-pacific-islands",
       "k": "ref"
      },
      {
-      "t": "Stellantis Tafraoui Plant",
-      "u": "https://en.wikipedia.org/wiki/Stellantis_Tafraoui_Plant",
-      "k": "wiki"
-     },
-     {
-      "t": "Moroccan Agency for Investment and Export Development",
-      "u": "https://en.wikipedia.org/wiki/Moroccan_Agency_for_Investment_and_Export_Development",
-      "k": "wiki"
-     },
-     {
-      "t": "Digitalise to Industrialise: Egypt, Morocco, Tunisia (Policy Center for the New South)",
-      "u": "https://ccfranco-arabe.fr/wp-content/uploads/2022/12/Digitalise-to-industrialize-Egypte-Morocco-Tunisia-Policy-Center-for-the-new-South-November.pdf",
+      "t": "US$239 million Pacific health push targets NCD crisis (PINA)",
+      "u": "https://pina.com.fj/2026/04/24/us239-million-pacific-health-push-targets-ncd-crisis/",
       "k": "ref"
+     },
+     {
+      "t": "PACNEWS TWO, 10 December 2026 (ADB loan for rural health in Papua New Guinea)",
+      "u": "https://islandsbusiness.com/pacnews/pacnews-two-10-december-2026/",
+      "k": "ref"
+     },
+     {
+      "t": "Australian Healthcare and Hospitals Association (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Australian_Healthcare_and_Hospitals_Association",
+      "k": "wiki"
      }
     ]
    },
    "alt": {
-    "title": "Saudi Industry Tests its Path Toward 2030 Targets",
-    "outlet": "Asharq Al-Awsat",
-    "url": "https://english.aawsat.com/business/5352904-saudi-industry-tests-its-path-toward-2030-targets",
+    "title": "Health NZ refuses to release review of embattled health centre operator",
+    "outlet": "RNZ",
+    "url": "https://www.rnz.co.nz/news/health/3036238/health-nz-refuses-to-release-review-of-embattled-health-centre-operator",
     "year": 2026,
-    "published": "2026-12-16",
-    "summary": "Saudi Arabia is adding factories for cars, computers and medicines as it approaches the midpoint of its 2030 national industrial strategy. Examples include Lenovo's Riyadh plant, which the company calls its largest outside China. Officials point to large investment pipelines and signed agreements. The article also raises the question of whether new investment will turn into lasting production, exports and jobs.",
+    "published": "2026-12-07",
+    "summary": "Health NZ holds a review of a primary care operator in the MidCentral region but has declined to release it under the Official Information Act. It says the public interest did not outweigh assurances of confidentiality. In October it took over running Dannevirke Community Hospital after a temporary freeze on new patients in September over safety concerns. RNZ says it has asked Health NZ to reconsider or to publish a summary. RNZ also reports that one health centre was relying on telehealth, with overwhelmed staff and long patient waits. Health NZ says it is still working with the regional primary health organisation and the practices involved to address the issues found.",
     "facts": [
-     "Meeting the 2030 goals would need about SAR 564 billion ($150.4 billion) more industrial output than in 2020, and about 1.18 million extra jobs.",
-     "The strategy aims to lift industrial localization from 41% to 57%.",
-     "Lenovo's Riyadh plant is its largest outside China. It is the first in the company's network to make laptops, desktops, Motorola phones and servers at one site.",
-     "A companion report says Saudi manufacturing grew 6% in 2025, with 12,946 industrial facilities."
+     "Health NZ took over running Dannevirke Community Hospital in October 2026.",
+     "A temporary freeze on new patients was imposed in September over patient safety concerns.",
+     "The operator, Tararua Health Group, is owned by Omnihealth.",
+     "Health NZ declined to release the review under the Official Information Act."
     ],
     "questions": [
-     "What is the difference between a country assembling imported parts and building a full local industry, and why does it matter for workers?",
-     "How should a country judge whether factory announcements are really producing jobs and exports?",
-     "What might it mean for ordinary Saudis if manufacturing shifts from China into the Gulf?"
+     "When should the public be able to see reviews of health providers that deliver publicly funded care?",
+     "What does a health system gain and lose when it takes over a struggling community provider directly?",
+     "How can reforms be judged fairly when national targets improve but some local services still struggle?"
     ],
     "related": [
      {
-      "t": "List of Saudi Vision 2030 projects",
-      "u": "https://en.wikipedia.org/wiki/List_of_Saudi_Vision_2030_projects",
+      "t": "Public Health Agency (New Zealand) (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Public_Health_Agency_(New_Zealand)",
       "k": "wiki"
      },
      {
-      "t": "Saudi Arabian Military Industries",
-      "u": "https://en.wikipedia.org/wiki/Saudi_Arabian_Military_Industries",
-      "k": "wiki"
-     },
-     {
-      "t": "The Commercial Expansion of Chinese Companies in Saudi Arabia's Renewable Energy Sector (Duke University)",
-      "u": "https://dukespace.lib.duke.edu/server/api/core/bitstreams/f2d004f2-95b5-4cb7-b2e8-1fd028a36d1c/content",
+      "t": "More New Zealanders getting better access to healthcare (Health New Zealand)",
+      "u": "https://www.healthnz.govt.nz/news-and-updates/more-new-zealanders-getting-better-access-to-healthcare",
       "k": "ref"
      },
      {
-      "t": "Saudi Industry Tests Its Path Toward 2030 Targets (Alnahar360)",
-      "u": "https://alnahar360.com/en/saudi-industry-tests-its-path-toward",
-      "k": "ref"
-     }
-    ]
-   },
-   "region": "Middle East & North Africa"
-  },
-  {
-   "id": "cities",
-   "name": "Cities & Housing",
-   "desc": "Where and how people live",
-   "color": "#38bdf8",
-   "article": {
-    "title": "Greater Seoul Renters Face 7 Million Won Yearly Housing Costs, With More Hikes Ahead",
-    "outlet": "Seoul Economic Daily",
-    "url": "https://en.sedaily.com/economy/2026/12/26/seoul-renters-face-7-million-won-yearly-housing-costs-with",
-    "year": 2026,
-    "published": "2026-12-27",
-    "summary": "Renters in the Seoul area are paying more whether they sign a jeonse (lump-sum deposit) lease or a monthly-rent contract. Monthly rent has become the most common arrangement and now makes up about half of apartment leases in the capital region. The Bank of Korea links this to more single-person households, worries about jeonse fraud, and tighter jeonse loan rules. Landlords also like monthly rent because it brings steady cash flow. Both kinds of rent are expected to keep rising.",
-    "facts": [
-     "In the 12 months through November, Seoul jeonse prices and monthly rents each rose 8.7%.",
-     "Across greater Seoul, both jeonse and monthly rents rose 6.6% over the same period.",
-     "Monthly-rent households in greater Seoul spent an average of 6.95 million won a year on housing.",
-     "The monthly-rent share of apartment leases in greater Seoul rose from 31.5% in January 2020 to an average of 50.1% over the 12 months to September."
-    ],
-    "questions": [
-     "If tighter loan rules are pushing tenants toward monthly rent, how should policymakers weigh those rules against tenant costs?",
-     "What does the move away from jeonse mean for young and single-person households?",
-     "How might landlords' preference for steady monthly income change the long-term rental market?"
-    ],
-    "related": [
-     {
-      "t": "Home prices cool but tenants still struggle... Seoul jeonse seen up 3.7% next year",
-      "u": "https://en.nocutnews.co.kr/news/6626125",
+      "t": "Budget 2026 \u2013 Vote Health (NZ Ministry of Health)",
+      "u": "https://www.health.govt.nz/about-us/new-zealands-health-system/vote-health/budget-2026",
       "k": "ref"
      },
      {
-      "t": "Seoul housing crisis drives up jeonse deposits and monthly rent",
-      "u": "https://www.koreajoongangdaily.com/bilingual-news/how-everyone-ended-up-paying-rent-kor/13027552",
-      "k": "ref"
-     },
-     {
-      "t": "OECD Affordable Housing Database: housing costs over income",
-      "u": "https://www.oecd.org/content/dam/oecd/en/data/datasets/affordable-housing-database/hc1-2-housing-costs-over-income.pdf",
-      "k": "ref"
-     },
-     {
-      "t": "Affordable housing (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Affordable_housing",
-      "k": "wiki"
-     }
-    ]
-   },
-   "alt": null,
-   "region": "East Asia"
-  },
-  {
-   "id": "demographics",
-   "name": "Population & Migration",
-   "desc": "Births, aging and movement of people",
-   "color": "#f472b6",
-   "article": {
-    "title": "Central Asia's Population Exceeds 85 Million People",
-    "outlet": "tafs.uz",
-    "url": "https://tafs.uz/en/2026/12/14/central-asias-population-exceeds-85-million-people",
-    "year": 2026,
-    "published": "2026-12-16",
-    "summary": "The article compiles the latest official figures from national statistics agencies and says Central Asia now has more than 85 million people. Uzbekistan is by far the largest country, and Tajikistan is growing fastest. Turkmenistan has no current official figure, so the 2022 census is still its latest count. The piece also cites a census finding that large families are much less common than they were in 1989.",
-    "facts": [
-     "Uzbekistan had 39.54 million people on 1 October 2026, about 700,000 more than a year earlier.",
-     "Kazakhstan had 20.65 million people on 1 October 2026, and Tajikistan had 10.87 million, up 2% over the year.",
-     "Kyrgyzstan's permanent population reached 7.51 million by 1 November, after growing by 95,100 (1.3%) from January to September.",
-     "The share of women with five or more children fell from 35.7% in 1989 to 8.8% in 2026, according to the census. Turkmenistan's last official count is 7.06 million from the 2022 census."
-    ],
-    "questions": [
-     "What might falling family size mean for schools, jobs and pensions in Central Asia over the next 20 years?",
-     "Why might Tajikistan be growing faster than its neighbours, and what pressures does that create?",
-     "How reliable are population comparisons when one country, Turkmenistan, has no recent official data?"
-    ],
-    "related": [
-     {
-      "t": "Demographics of Central Asia",
-      "u": "https://en.wikipedia.org/wiki/Demographics_of_Central_Asia",
-      "k": "wiki"
-     },
-     {
-      "t": "Demographics of Uzbekistan",
-      "u": "https://en.wikipedia.org/wiki/Demographics_of_Uzbekistan",
-      "k": "wiki"
-     },
-     {
-      "t": "Central Asia Population Pyramid 2026 (UN World Population Prospects data)",
-      "u": "https://www.populationpyramid.net/central-asia/2026/",
-      "k": "ref"
-     },
-     {
-      "t": "Population by Subregion in Asia (2026) - Worldometer",
-      "u": "https://www.worldometers.info/world-population/population-by-asia-subregion/",
-      "k": "ref"
-     }
-    ]
-   },
-   "alt": {
-    "title": "Kazakhstan's Population Grows by Nearly 147,000 Since Start of 2026",
-    "outlet": "The Astana Times",
-    "url": "https://astanatimes.com/2026/12/kazakhstans-population-grows-by-nearly-147000-since-start-of-2026/",
-    "year": 2026,
-    "published": "2026-12-04",
-    "summary": "Kazakhstan's population has grown this year, according to its National Bureau of Statistics. Nearly all the growth comes from births outnumbering deaths, not from migration. Cities, especially the capital Astana, are gaining people. The countryside is losing residents to moves elsewhere, even though rural areas have more births than deaths.",
-    "facts": [
-     "Kazakhstan's population was 20,646,602 on 1 November, up 146,780 since the start of 2026.",
-     "Natural growth added 141,230 people this year, and net migration added 5,550.",
-     "The urban population grew by 183,328 and the rural population shrank by 36,548. Rural areas had natural growth of 54,393 but a migration outflow of 90,941.",
-     "Astana's population reached 1,712,912. The Almaty Region had the biggest regional increase, with natural growth of 26,646 offset by a migration outflow of 34,890."
-    ],
-    "questions": [
-     "Why might rural Kazakhstan lose people even though more babies are born there than people die?",
-     "What do the capital's rapid growth and rural decline mean for services, housing and regional development?",
-     "How should governments balance investment between fast-growing cities and shrinking rural areas?"
-    ],
-    "related": [
-     {
-      "t": "Demographics of Kazakhstan",
-      "u": "https://en.wikipedia.org/wiki/Demographics_of_Kazakhstan",
-      "k": "wiki"
-     },
-     {
-      "t": "Demographics of Central Asia",
-      "u": "https://en.wikipedia.org/wiki/Demographics_of_Central_Asia",
-      "k": "wiki"
-     },
-     {
-      "t": "Policy Brief: Migration flow change in Central Asia (University of Central Asia)",
-      "u": "https://www.ucentralasia.org/media/psdnh1p1/pbmigration-flow-change-in-central-asia-en.pdf",
-      "k": "ref"
-     },
-     {
-      "t": "Central Asia Population Pyramid 2026 (UN World Population Prospects data)",
-      "u": "https://www.populationpyramid.net/central-asia/2026/",
-      "k": "ref"
-     }
-    ]
-   },
-   "region": "Central Asia"
-  },
-  {
-   "id": "work",
-   "name": "Work & Jobs",
-   "desc": "Labor, wages and how people earn a living",
-   "color": "#f59e0b",
-   "article": {
-    "title": "Pacific Economic Update",
-    "outlet": "Westpac IQ",
-    "url": "https://www.westpaciq.com.au/economics/2026/12/pacific-update-dec-26",
-    "year": 2026,
-    "published": "2026-12-17",
-    "summary": "Westpac's December Pacific update looks at how Pacific countries that send workers to Australia and New Zealand are now short of workers at home. Money sent back by workers on the PALM scheme (Australia's Pacific labour scheme) is a major source of foreign exchange. But Samoa's Prime Minister has warned that critical workers are leaving. The report says sending countries have to weigh overseas opportunities against their own labour needs, and should invest in training and in helping returning workers reintegrate.",
-    "facts": [
-     "Around 16% of Samoan men aged 20\u201349 are working abroad, according to Samoa's Prime Minister.",
-     "Vanuatu is the largest PALM source with 6,665 workers. PNG's numbers are up about 75% since mid-2023 to 2,825, while Fiji's fell from over 6,500 to 4,460.",
-     "A government-commissioned report estimates PALM workers remitted over A$2bn between April 2022 and December 2025, including A$556mn in 2025. That is about A$1,460 per worker per month.",
-     "About 7,200 PALM workers left their employers, breaching visa conditions and often losing health cover."
-    ],
-    "questions": [
-     "How should Pacific countries weigh the remittances from overseas work against the loss of nurses, teachers and tradespeople at home?",
-     "What would make it attractive for skilled workers to stay, or to come back, in places where wages abroad are much higher?",
-     "Who should be responsible for protecting workers who leave their PALM employer and lose their health cover?"
-    ],
-    "related": [
-     {
-      "t": "Pacific Australia Labour Mobility scheme (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Pacific_Australia_Labour_Mobility_scheme",
-      "k": "wiki"
-     },
-     {
-      "t": "PALM sending-country diversification (Devpolicy Blog, ANU Development Policy Centre)",
-      "u": "https://devpolicy.org/palm-sending-country-equalisation-20260224/",
-      "k": "ref"
-     },
-     {
-      "t": "Dependence on seasonal worker schemes alarms Samoan PM",
-      "u": "https://nit.com.au/23-02-2026/22793/dependence-on-seasonal-worker-schemed-alarms-samoan-pm",
-      "k": "ref"
-     },
-     {
-      "t": "PALM Workers by Country: Ten Profiles",
-      "u": "https://www.orchardtech.com.au/news/palm-workers-country-profiles/",
-      "k": "ref"
-     }
-    ]
-   },
-   "alt": {
-    "title": "A$640,000 underpayment case exposes risks in Australian labour scheme employing 2,830 Tongans",
-    "outlet": "Kaniva Tonga News",
-    "url": "https://kanivatonga.co.nz/2026/12/a640000-underpayment-case-exposes-risks-in-australian-labour-scheme-employing-2830-tongans",
-    "year": 2026,
-    "published": "2026-12-26",
-    "summary": "An underpayment case involving Bulmer Farms has drawn attention to the risks facing Pacific workers in Australia's PALM scheme. The affected workers came from Kiribati, the Solomon Islands and Timor-Leste, and were recruited through the same scheme that employs thousands of Tongans. The farm admitted breaches but is still an approved PALM employer, according to the Department of Employment and Workplace Relations. Under the scheme, employers first cover costs such as airfares, and workers repay them through wage deductions.",
-    "facts": [
-     "The underpayment case involved about A$640,000.",
-     "Tongans made up about 8.8% of the PALM scheme's 31,985 workers in October 2026.",
-     "Tonga is the sixth-largest source country, behind Vanuatu, Timor-Leste, Solomon Islands, Fiji and Papua New Guinea.",
-     "Tongan PALM workers have sent home more than A$352 million since 2022, according to the Australian High Commission in Tonga."
-    ],
-    "questions": [
-     "Should an employer that admits underpaying workers stay on an approved list for hiring seasonal workers?",
-     "Is it fair for workers to repay travel costs through wage deductions? What protections would make that work?",
-     "How can countries get the benefits of labour mobility while limiting the risks of exploitation?"
-    ],
-    "related": [
-     {
-      "t": "Pacific Australia Labour Mobility scheme (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Pacific_Australia_Labour_Mobility_scheme",
-      "k": "wiki"
-     },
-     {
-      "t": "Minimum wage (Wikipedia)",
-      "u": "https://en.wikipedia.org/wiki/Minimum_wage",
-      "k": "wiki"
-     },
-     {
-      "t": "PALM sending-country diversification (Devpolicy Blog, ANU Development Policy Centre)",
-      "u": "https://devpolicy.org/palm-sending-country-equalisation-20260224/",
-      "k": "ref"
-     },
-     {
-      "t": "Pacific Economic Update (Westpac IQ)",
-      "u": "https://www.westpaciq.com.au/economics/2026/12/pacific-update-dec-26",
+      "t": "Building blocks for modern healthcare (Health New Zealand)",
+      "u": "https://mediarelease.co/nz/mr03844-building-blocks-for-modern-healthcare-15122026.html",
       "k": "ref"
      }
     ]
    },
    "region": "Oceania & Pacific"
+  },
+  {
+   "id": "education",
+   "name": "Education",
+   "desc": "Schools, skills and learning",
+   "color": "#a78bfa",
+   "article": {
+    "title": "Pilas estudiantes: Icetex pr\u00f3ximo 19 de febrero la etapa de solicitudes de cr\u00e9ditos",
+    "outlet": "HSB Noticias",
+    "url": "https://hsbnoticias.com/noticias/pilas-estudiantes-icetex-proximo-19-de-febrero-la-etapa-de-solicitudes-de-creditos",
+    "year": 2026,
+    "published": "2026-12-07",
+    "summary": "Colombia's state student lender, ICETEX, has pushed the deadline for undergraduate loan applications for the first half of 2027 to 19 February. The main product asks students to repay part of the loan while they study and the rest after graduating. The piece shows how many Colombian families rely on state credit to reach university, and what that credit costs once the degree is finished. Supporters see wider access. Critics of earlier policy have argued that rising interest and monthly payments leave many graduates struggling.",
+    "facts": [
+     "The application window for 2027 first-semester undergraduate loans now runs until 19 February 2027.",
+     "Under the 'T\u00fa Eliges 30%' plan, students repay 30% of the loan while studying and the remaining 70% after graduation.",
+     "The post-graduation interest rate is inflation (IPC) plus 9 points.",
+     "Maintenance loans of up to 5 monthly minimum wages are open to students at public and private institutions."
+    ],
+    "questions": [
+     "Is a loan that must be partly repaid during study a fair way to widen access for low-income students?",
+     "How should governments weigh generous loan terms against the risk that graduates end up with debts that keep growing?",
+     "What other costs besides tuition, such as housing and transport, should student support cover?"
+    ],
+    "related": [
+     {
+      "t": "Fundo de Financiamento ao Estudante do Ensino Superior (Brazil's FIES)",
+      "u": "https://en.wikipedia.org/wiki/Fundo_de_Financiamento_ao_Estudante_do_Ensino_Superior",
+      "k": "wiki"
+     },
+     {
+      "t": "University of Chile Student Federation",
+      "u": "https://en.wikipedia.org/wiki/University_of_Chile_Student_Federation",
+      "k": "wiki"
+     },
+     {
+      "t": "FES: Financiamiento para la Educaci\u00f3n Superior \u2013 preguntas y respuestas (Chile's Education Ministry)",
+      "u": "https://fes.mineduc.cl/preguntas-respuestas.html",
+      "k": "ref"
+     },
+     {
+      "t": "C\u00f3mo se dispararon los deudores del CAE bajo Boric (Ex-Ante)",
+      "u": "https://www.ex-ante.cl/como-se-dispararon-los-deudores-del-cae-bajo-boric-y-los-costos-de-la-gratuidad/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "El ICETEX ampl\u00eda hasta el pr\u00f3ximo 19 de febrero la etapa de solicitudes de cr\u00e9ditos para estudiar pregrado universitario en 2027",
+    "outlet": "ICETEX (official release)",
+    "url": "https://web.icetex.gov.co/es/-/icetex-amplia-hasta-proximo-19-febrero-etapa-solicitudes-creditos-estudiar-pregrado-universitario-en-2027",
+    "year": 2026,
+    "published": "2026-12-06",
+    "summary": "ICETEX, Colombia's public education lender, announced a longer window for students to apply for 2027 undergraduate credit. The announcement comes after the government said it wants to rebuild the agency's lending capacity, with new credits and relief for borrowers in arrears. The agency's president framed the extension as helping students enter, stay in and finish higher education. This is the agency's own communication, so it presents the government's view. Earlier decisions, such as removing interest-rate subsidies, drew criticism from student groups and opposition politicians.",
+    "facts": [
+     "The deadline for undergraduate loan requests for 2027 was extended to 19 February 2027.",
+     "Students repay 30% during their studies and the other 70% after graduating, at a rate of inflation plus 9 points.",
+     "Separately, the government announced 15,000 new credits for early 2027, aimed at students in income brackets 1, 2 and 3, with a goal of 25,000 credits in the year.",
+     "The announced package also includes forgiveness of up to 100% of overdue interest and the return of interest-rate subsidies."
+    ],
+    "questions": [
+     "Who should carry the cost of student debt relief: taxpayers, lenders or graduates?",
+     "How can a loan agency expand access without leaving borrowers with debts they cannot repay?",
+     "What does it mean for students when loan policy changes with each new government?"
+    ],
+    "related": [
+     {
+      "t": "Icetex ampli\u00f3 hasta febrero de 2027 las solicitudes de cr\u00e9ditos para estudiantes damnificados por el terremoto (Infobae)",
+      "u": "https://www.infobae.com/colombia/2026/11/21/el-icetex-amplio-hasta-febrero-de-2027-las-solicitudes-de-creditos-para-estudiantes-damnificados-por-el-terremoto/",
+      "k": "ref"
+     },
+     {
+      "t": "Fundo de Financiamento ao Estudante do Ensino Superior (Brazil's FIES)",
+      "u": "https://en.wikipedia.org/wiki/Fundo_de_Financiamento_ao_Estudante_do_Ensino_Superior",
+      "k": "wiki"
+     },
+     {
+      "t": "University of Chile Student Federation",
+      "u": "https://en.wikipedia.org/wiki/University_of_Chile_Student_Federation",
+      "k": "wiki"
+     },
+     {
+      "t": "FES: Financiamiento para la Educaci\u00f3n Superior \u2013 preguntas y respuestas (Chile's Education Ministry)",
+      "u": "https://fes.mineduc.cl/preguntas-respuestas.html",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "Latin America"
+  },
+  {
+   "id": "economy",
+   "name": "Economy & Markets",
+   "desc": "Growth, prices, money and markets",
+   "color": "#10b981",
+   "article": {
+    "title": "State Bank of Pakistan keeps policy rate unchanged at 12pc",
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051174",
+    "year": 2026,
+    "published": "2026-12-15",
+    "summary": "Pakistan's central bank held its main interest rate at 12% on 14 December. That followed a half-point rise in October. The bank said it wants to keep interest rates above inflation. It expects this to bring price rises down gradually towards its target range by the end of the 2026-27 fiscal year. It also noted renewed foreign investor interest in government bonds and a budget surplus helped by transfers of central bank profits. For households and borrowers, the hold means loan costs are not yet falling.",
+    "facts": [
+     "The policy rate stayed at 12%, after a 50-basis-point rise from 11.5% in October.",
+     "Pakistan's first rupee-denominated bond sold on international markets was issued, and foreign investors bought more government bonds.",
+     "Both the overall and primary fiscal balances were in surplus in the first quarter of FY27, largely due to profit transfers from the central bank.",
+     "Another report said November inflation was 9.74%, and that the SBP has cut rates by 1,050 basis points since mid-2024 from a record 22% in June 2023."
+    ],
+    "questions": [
+     "If borrowing costs stay high, who in Pakistan benefits most (savers, banks, the government), and who bears the cost?",
+     "How should a central bank weigh bringing down inflation against helping growth and giving relief to borrowers?",
+     "What does a country's first rupee-denominated international bond tell us about investor confidence, and what risks might come with it?"
+    ],
+    "related": [
+     {
+      "t": "Reserve Bank of India (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "k": "wiki"
+     },
+     {
+      "t": "State Bank of Pakistan: policy rate, reserves and KIBOR data",
+      "u": "https://www.sbp.org.pk/ecodata/kibor_index.asp",
+      "k": "ref"
+     },
+     {
+      "t": "Pakistan Interest Rate (Trading Economics)",
+      "u": "https://tradingeconomics.com/pakistan/interest-rate",
+      "k": "ref"
+     },
+     {
+      "t": "State Bank keeps policy rate unchanged at 12pc (Daily Times)",
+      "u": "https://dailytimes.com.pk/1595970/state-bank-keeps-policy-rate-unchanged-at-12pc/",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": {
+    "title": "Reserves rise to $ 7.1 b; rupee down 6.9% YTD",
+    "outlet": "The Economic Times LK",
+    "url": "https://economictimes.lk/index.php/2026/12/01/reserves-rise-to-7-1-b-rupee-down-6-9-ytd/",
+    "year": 2026,
+    "published": "2026-12-02",
+    "summary": "Sri Lanka's central bank reported that its foreign currency reserves grew in October. The rupee has still lost value against the US dollar this year. The reserves are supported by multilateral lenders' money and by the central bank buying dollars. They are meant to protect the country after its recent debt default. A weaker rupee raises the cost of imports for households and firms, even as reserves recover.",
+    "facts": [
+     "Gross official reserves reached $7.1 billion at the end of October 2026, including a swap line with China's central bank.",
+     "Those reserves cover 3.4 months of imports.",
+     "Including valuation changes, reserves rose by $236.9 million in October.",
+     "By the end of November the rupee had depreciated 6.9% against the dollar since the start of the year."
+    ],
+    "questions": [
+     "How does a weaker currency show up in everyday costs for a family in Sri Lanka?",
+     "Is it better for a central bank to build reserves quickly or slowly to avoid disturbing the currency? What are the trade-offs?",
+     "What can other countries learn from Sri Lanka's path from default to rebuilding reserves under an IMF programme?"
+    ],
+    "related": [
+     {
+      "t": "Central Bank of Sri Lanka (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Central_Bank_of_Sri_Lanka",
+      "k": "wiki"
+     },
+     {
+      "t": "Sri Lankan rupee (Wikipedia)",
+      "u": "https://en.wikipedia.org/wiki/Sri_Lankan_rupee",
+      "k": "wiki"
+     },
+     {
+      "t": "Sri Lanka central bank raises reserve ratio to 3-pct to absorb Rs150bn liquidity (EconomyNext)",
+      "u": "https://economynext.com/sri-lanka-central-bank-raises-reserve-ratio-to-3-pct-to-absorb-rs150bn-liquidity-290814/",
+      "k": "ref"
+     },
+     {
+      "t": "Bangladeshi Taka exchange rate and inflation data (Trading Economics)",
+      "u": "https://tradingeconomics.com/bangladesh/currency",
+      "k": "ref"
+     }
+    ]
+   },
+   "region": "South Asia"
+  },
+  {
+   "id": "techsociety",
+   "name": "Technology & Society",
+   "desc": "How tech is changing daily life",
+   "color": "#06b6d4",
+   "article": {
+    "title": "Kun.uz warns about fake Telegram channels distributing malicious files",
+    "outlet": "TAFS (Uzbekistan)",
+    "url": "https://tafs.uz/en/2026/12/18/kun-uz-warns-about-fake-telegram-channels-distributing-malicious-files",
+    "year": 2026,
+    "published": "2026-12-19",
+    "summary": "Uzbek news outlet Kun.uz says more and more fake Telegram channels are using its name, logo and brand colours. The scammers copy real Kun.uz stories into their channels and slip in files that may contain malware. The channels look almost identical to the real one, so they rely on readers' trust in a familiar outlet. Kun.uz lists the signs of the genuine channel and of a fake one so readers can check before opening anything.",
+    "facts": [
+     "The genuine Kun.uz Telegram channel has more than 1.1 million subscribers and a Telegram verification badge.",
+     "Fake channels typically have only a few hundred to a few thousand subscribers.",
+     "One fake channel had just 78 subscribers, yet a post with a file on it showed 45,800 views.",
+     "Scammers mix copied genuine news with suspicious files, so the channel looks real at first glance."
+    ],
+    "questions": [
+     "What habits help you tell a real news channel from a copy on a messaging app?",
+     "Who should take the main responsibility for stopping fake accounts: the platforms, the news outlets, the authorities or the users?",
+     "How does impersonating a trusted outlet change the way misinformation and fraud spread, compared with ordinary false posts?"
+    ],
+    "related": [
+     {
+      "t": "Mass media in Kyrgyzstan",
+      "u": "https://en.wikipedia.org/wiki/Mass_media_in_Kyrgyzstan",
+      "k": "wiki"
+     },
+     {
+      "t": "New report reveals scale of Kremlin's information warfare in Central Asia",
+      "u": "https://eualive.net/new-report-reveals-scale-of-kremlins-information-warfare-in-central-asia/",
+      "k": "ref"
+     },
+     {
+      "t": "Mapping Central Asia: Towards Healthier Information Ecosystems",
+      "u": "https://cfi.fr/en/news/mapping-central-asia-towards-healthier-information-ecosystems",
+      "k": "ref"
+     },
+     {
+      "t": "How cybercriminals used hacked accounts and fake documents to steal millions in Uzbekistan",
+      "u": "https://kun.uz/en/news/2026/07/13/how-cybercriminals-used-hacked-accounts-and-fake-documents-to-steal-millions-in-uzbekistan-201719",
+      "k": "ref"
+     }
+    ]
+   },
+   "alt": null,
+   "region": "Central Asia"
   }
  ]
 }
